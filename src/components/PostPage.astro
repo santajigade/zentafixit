@@ -34,7 +34,7 @@ const schema: object[] = [
     author: { '@type': 'Person', name: AUTHOR.name, url: authorUrl },
     publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
     mainEntityOfPage: url, articleSection: cat.name,
-    ...(shareImg ? { image: new URL(shareImg, SITE.url).href } : {}),
+    ...(shareImg ? { image: { '@type': 'ImageObject', url: new URL(shareImg, SITE.url).href, width: 1200, height: 630 } } : {}),
   },
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
