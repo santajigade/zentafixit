@@ -1,6 +1,6 @@
 # Topic queue (high search volume first)
 
-The daily writer takes the first 4 unchecked lines, writes them, then ticks them `[x]`.
+The daily writer picks 4 unchecked lines (at least 2 seasonal, see `design/daily-brief.md` step 2), writes them, then ticks them `[x]`.
 Format: `- [ ] category/subcategory | slug | working title`
 Slugs must not equal any existing guide slug or any subcategory slug.
 
@@ -125,3 +125,5 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [ ] hvac/air-filters-and-air-quality | air-purifier-vs-hvac-filter | Air Purifier vs Better HVAC Filter: Which Helps More?
 - [ ] appliances/refrigerators | refrigerator-door-seal | Refrigerator Door Seal Not Sealing? Fixes
 - [ ] gadgets/printers-and-scanners | printer-paper-jam | Printer Says Paper Jam but There Isn't One? Fixes
+
+## Seasonal

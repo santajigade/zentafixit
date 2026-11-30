@@ -7,8 +7,13 @@ Run this once per day. Work in the repo clone at /home/claude/zentafixit.
 2. Read `AUTHORING.md` and `design/batch2-brief.md` (the writing rules) in full, and two example posts: `src/content/blog/gfci-outlet-keeps-tripping.md` and `src/content/blog/breaker-keeps-tripping.md`.
 3. Verified external link lists: `design/calc-urls.txt` and `design/ib-urls.txt` (use these paths instead of the /home/claude/... paths mentioned in older briefs). Internal links: only to guides that exist in `src/content/blog/` (URL `/<category>/<slug>/`).
 
-## 2. Pick today's topics
-Take the first 4 unchecked lines in `design/topic-queue.md`. If fewer than 4 remain, add new high-search-volume US home and tech problems to the queue first (spread across categories, slugs must not clash with existing guides or subcategory slugs).
+## 2. Pick today's topics (seasonal first)
+Santaji's decision (2026-11-30): put seasonal topics first so guides have a better chance in Google Discover.
+1. Check today's month (US seasons). Examples: Dec to Feb furnaces, heat pumps, frozen pipes, space heaters, generators, ice dams, holiday lights; Mar to May sump pumps, AC tune-ups, lawn equipment, allergies and air quality; Jun to Aug AC not cooling, dehumidifiers, storms and power outages, pools; Sep to Nov furnace startup, smoke and CO alarms, gutters, winterizing.
+2. Of today's 4 guides, make at least 2 fit the current season. Take seasonal topics from anywhere in the unchecked lines of `design/topic-queue.md` first, then fill the rest with the first unchecked lines in order. Skip any line that is clearly out of season (for example AC topics in winter) and leave it unchecked for later.
+3. If the queue has fewer than 2 unchecked seasonal topics, add new high-search-volume US seasonal problems to the `## Seasonal` section of the queue first (slugs must not clash with existing guides or subcategory slugs, categories must exist in `src/data/categories.ts`), then pick from them.
+4. If fewer than 4 unchecked lines remain overall, add new high-search-volume US home and tech problems to the queue (spread across categories).
+5. Keep titles plain and accurate (no clickbait): Discover penalizes sensational titles.
 
 ## 3. Write each guide
 For each topic: the `.md` guide, 2 diagrams in `public/images/posts/<slug>-<name>.svg`, and a featured image `design/featured/<slug>.svg`, exactly as the rules say. Troubleshooting posts keep the default; explainer or how-to posts get `fixcheck: false`. Set `pubDate` to today. Auto-approve (Santaji's decision, 2026-11-08): add `reviewedBy: Santaji Gadepatil` and `reviewedDate: <today IST>` right after `pubDate` so the guides publish immediately.
