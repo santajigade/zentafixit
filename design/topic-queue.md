@@ -1,6 +1,6 @@
 # Topic queue (high search volume first)
 
-The daily writer picks 4 unchecked lines (at least 2 seasonal, see `design/daily-brief.md` step 2), writes them, then ticks them `[x]`.
+The daily writer picks 3 unchecked lines (at least 2 seasonal, see `design/daily-brief.md` step 2), writes them, then ticks them `[x]`.
 Format: `- [ ] category/subcategory | slug | working title`
 Slugs must not equal any existing guide slug or any subcategory slug.
 
