@@ -20,3 +20,4 @@ dishwasher-leaking
 microwave-sparking
 toilet-leaking-at-base
 power-strip-vs-surge-protector
+refrigerator-not-cooling-at-all
