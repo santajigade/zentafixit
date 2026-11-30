@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="500" fill="#f3f6fa"/>
+  <defs><marker id="pcsc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">The charging chain</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="30" y="54" width="160" height="56" rx="8"/>
+    <rect x="30" y="130" width="160" height="56" rx="8"/>
+    <rect x="30" y="206" width="160" height="56" rx="8"/>
+    <rect x="30" y="282" width="160" height="56" rx="8"/>
+    <rect x="30" y="358" width="160" height="56" rx="8"/>
+  </g>
+  <g fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5"><rect x="30" y="434" width="580" height="48" rx="8"/></g>
+  <g fill="none" stroke="#0f2240" stroke-width="1.8" marker-end="url(#pcsc)">
+    <path d="M110 110v18"/><path d="M110 186v18"/><path d="M110 262v18"/><path d="M110 338v18"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#14202c" text-anchor="middle">
+    <text x="110" y="87">Power source</text>
+    <text x="110" y="163">Power adapter</text>
+    <text x="110" y="239">Cable</text>
+    <text x="110" y="315">Phone's port</text>
+    <text x="110" y="391">Phone itself</text>
+    <text x="320" y="463">The slowest link sets the speed for the whole chain</text>
+  </g>
+  <g font-size="13" fill="#14202c">
+    <text x="210" y="78">Wall outlet beats a laptop, car or TV USB port.</text>
+    <text x="210" y="96" fill="#566475">Power banks vary a lot.</text>
+    <text x="210" y="154">Check the output on the label (volts x amps).</text>
+    <text x="210" y="172" fill="#566475">Small, older cubes are often the bottleneck.</text>
+    <text x="210" y="230">Frayed, very long or bargain cables limit power.</text>
+    <text x="210" y="248" fill="#566475">Fast charging usually needs a USB-C adapter end.</text>
+    <text x="210" y="306">Pocket lint stops the plug seating fully,</text>
+    <text x="210" y="324" fill="#566475">so it charges slowly or on and off.</text>
+    <text x="210" y="382">Heat, heavy use, battery-saving settings</text>
+    <text x="210" y="400" fill="#566475">and an aging battery all slow charging.</text>
+  </g>
+</svg>

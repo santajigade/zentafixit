@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- cable from adapter to phone -->
+  <path d="M320 450C420 450 420 570 520 570H570C600 570 600 560 600 548" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <!-- wall adapter -->
+  <g stroke="#0f2240" stroke-width="4">
+    <rect x="184" y="405" width="34" height="16" rx="3" fill="#f3f6fa"/>
+    <rect x="184" y="465" width="34" height="16" rx="3" fill="#f3f6fa"/>
+    <rect x="214" y="380" width="120" height="140" rx="16" fill="#f3f6fa"/>
+    <rect x="300" y="434" width="34" height="32" rx="6" fill="#fff"/>
+  </g>
+  <!-- phone -->
+  <rect x="470" y="60" width="260" height="480" rx="38" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="490" y="100" width="220" height="400" rx="18" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="575" y="76" width="50" height="10" rx="5" fill="#0f2240"/>
+  <rect x="584" y="526" width="32" height="26" rx="5" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <!-- battery icon, low charge -->
+  <rect x="580" y="196" width="40" height="18" rx="4" fill="#0f2240"/>
+  <rect x="545" y="212" width="110" height="200" rx="14" fill="none" stroke="#0f2240" stroke-width="7"/>
+  <rect x="559" y="356" width="82" height="42" rx="6" fill="#ffd23f" stroke="#0f2240" stroke-width="3"/>
+  <path d="M608 240l-30 56h22l-14 46 34-62h-22l14-40z" fill="none" stroke="#0f2240" stroke-width="4" stroke-linejoin="round"/>
+  <!-- clock: slow -->
+  <circle cx="930" cy="260" r="96" fill="none" stroke="#ffd23f" stroke-width="10"/>
+  <g stroke="#ffffff" stroke-width="10" stroke-linecap="round"><path d="M930 260V196M930 260l44 26"/></g>
+  <circle cx="930" cy="260" r="9" fill="#ffffff"/>
+  <g stroke="#ffd23f" stroke-width="6" stroke-linecap="round"><path d="M930 176v-10M930 354v-10M1014 260h10M836 260h10"/></g>
+  <!-- dimension lines -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M470 34h260M470 24v20M730 24v20"/><path d="M770 60v480M760 60h20M760 540h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <defs><marker id="nhdcp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Every link in the HDMI chain counts</text>
+  <text x="30" y="62" font-size="13" fill="#566475">Through a soundbar or receiver</text>
+  <text x="30" y="172" font-size="13" fill="#566475">Quick test: straight into the TV</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="30" y="74" width="150" height="60" rx="8"/>
+    <rect x="245" y="74" width="150" height="60" rx="8"/>
+    <rect x="460" y="74" width="150" height="60" rx="8"/>
+    <rect x="30" y="184" width="150" height="60" rx="8"/>
+    <rect x="460" y="184" width="150" height="60" rx="8"/>
+  </g>
+  <g fill="none" stroke="#0f2240" stroke-width="1.8" marker-end="url(#nhdcp)">
+    <path d="M182 104h61"/><path d="M397 104h61"/><path d="M182 214h276"/>
+  </g>
+  <g font-size="14" fill="#14202c" text-anchor="middle">
+    <text x="105" y="109">Streaming stick</text>
+    <text x="320" y="100">Soundbar or</text><text x="320" y="118">receiver</text>
+    <text x="535" y="109">TV</text>
+    <text x="105" y="219">Streaming stick</text>
+    <text x="535" y="219">TV</text>
+    <g font-size="12" fill="#566475"><text x="212" y="96">HDMI</text><text x="427" y="96">HDMI</text><text x="320" y="206">HDMI</text></g>
+  </g>
+  <rect x="30" y="268" width="580" height="112" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5"/>
+  <text x="50" y="294" font-size="14" font-weight="700" fill="#14202c">Works direct? The device in the middle is the problem.</text>
+  <g font-size="13" fill="#14202c">
+    <text x="50" y="318">Every device between the stick and the TV must support the copy</text>
+    <text x="50" y="338">protection (HDCP) the show uses, and 4K usually needs a newer</text>
+    <text x="50" y="358">version. Some TVs have it on only some HDMI ports: check the manual.</text>
+  </g>
+</svg>

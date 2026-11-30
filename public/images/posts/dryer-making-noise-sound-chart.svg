@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 476" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="476" fill="#f3f6fa"/>
+  <defs><marker id="dmnc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Match the sound to the likely cause</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="24" y="52" width="210" height="54" rx="8"/>
+    <rect x="24" y="118" width="210" height="54" rx="8"/>
+    <rect x="24" y="184" width="210" height="54" rx="8"/>
+    <rect x="24" y="250" width="210" height="54" rx="8"/>
+    <rect x="24" y="316" width="210" height="54" rx="8"/>
+    <rect x="24" y="382" width="210" height="54" rx="8"/>
+  </g>
+  <g fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5">
+    <rect x="274" y="52" width="342" height="54" rx="8"/>
+    <rect x="274" y="118" width="342" height="54" rx="8"/>
+    <rect x="274" y="184" width="342" height="54" rx="8"/>
+    <rect x="274" y="250" width="342" height="54" rx="8"/>
+    <rect x="274" y="316" width="342" height="54" rx="8"/>
+    <rect x="274" y="382" width="342" height="54" rx="8"/>
+  </g>
+  <g fill="none" stroke="#0f2240" stroke-width="1.8" marker-end="url(#dmnc)">
+    <path d="M236 79h36"/><path d="M236 145h36"/><path d="M236 211h36"/><path d="M236 277h36"/><path d="M236 343h36"/><path d="M236 409h36"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#14202c">
+    <text x="40" y="75">Thumping</text>
+    <text x="40" y="141">Squeaking, squealing</text>
+    <text x="40" y="207">Grinding, scraping</text>
+    <text x="40" y="273">Rattling, clicking</text>
+    <text x="40" y="339">Roaring</text>
+    <text x="40" y="405">Buzzing, humming</text>
+  </g>
+  <g font-size="12" fill="#566475">
+    <text x="40" y="94">beat with each drum turn</text>
+    <text x="40" y="160">high pitched, steady</text>
+    <text x="40" y="226">harsh, metal on metal</text>
+    <text x="40" y="292">loose, random noise</text>
+    <text x="40" y="358">loud rush of air</text>
+    <text x="40" y="424">drum may not turn</text>
+  </g>
+  <g font-size="13" fill="#14202c">
+    <text x="290" y="75">Cause 1: drum rollers or a worn belt</text>
+    <text x="290" y="141">Cause 2: idler pulley, glides or belt</text>
+    <text x="290" y="207">Cause 3: bearing, glides, trapped item</text>
+    <text x="290" y="273">Cause 4: loose objects in drum or blower</text>
+    <text x="290" y="339">Cause 5: blower wheel or a blocked vent</text>
+    <text x="290" y="405">Cause 6: motor, or a broken belt</text>
+  </g>
+  <g font-size="12" fill="#566475">
+    <text x="290" y="94">Rule out shoes or a balled-up load first</text>
+    <text x="290" y="160">A steady squeal often means the idler</text>
+    <text x="290" y="226">Stop using it until you find the cause</text>
+    <text x="290" y="292">Check pockets, then the lint screen slot</text>
+    <text x="290" y="358">Check the vent and outside hood too</text>
+    <text x="290" y="424">Hums but no tumble: unplug it now</text>
+  </g>
+  <text x="24" y="460" font-size="13" fill="#566475">Run the dryer empty first. If the noise stops, it was the load.</text>
+</svg>

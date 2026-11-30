@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- faucet -->
+  <path d="M930 250V170H850V200" fill="none" stroke="#0f2240" stroke-width="26" stroke-linejoin="round"/>
+  <path d="M930 250V170H850V200" fill="none" stroke="#f3f6fa" stroke-width="18" stroke-linejoin="round"/>
+  <!-- tub shell -->
+  <path d="M260 250H940V420Q940 500 860 500H340Q260 500 260 420Z" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="240" y="236" width="720" height="28" rx="14" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <!-- inner cavity with standing water -->
+  <path d="M300 264H900V400Q900 460 840 460H360Q300 460 300 400Z" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <path d="M302 330H898V400Q898 458 840 458H360Q302 458 302 400Z" fill="#7aace8" fill-opacity=".6"/>
+  <path d="M302 330q25-10 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t46 0" fill="none" stroke="#0f2240" stroke-width="3"/>
+  <!-- overflow plate -->
+  <circle cx="878" cy="300" r="15" fill="#ffd23f" stroke="#0f2240" stroke-width="3"/>
+  <!-- slow swirl over drain -->
+  <g fill="none" stroke="#ffd23f" stroke-width="5" stroke-linecap="round">
+    <path d="M770 430a50 16 0 1 1 100 0"/>
+    <path d="M790 438a30 9 0 1 1 60 0"/>
+  </g>
+  <!-- drain and trap -->
+  <rect x="806" y="454" width="28" height="10" rx="4" fill="#0f2240"/>
+  <path d="M820 464V540a26 26 0 0 0 52 0V520H960" fill="none" stroke="#0f2240" stroke-width="22"/>
+  <path d="M820 464V540a26 26 0 0 0 52 0V520H960" fill="none" stroke="#f3f6fa" stroke-width="14"/>
+  <!-- feet -->
+  <g fill="#f3f6fa" stroke="#0f2240" stroke-width="4"><rect x="320" y="496" width="44" height="40" rx="10"/><rect x="680" y="496" width="44" height="40" rx="10"/></g>
+  <!-- droplets -->
+  <g fill="#7aace8"><path d="M850 212c9 13 14 20 14 27a14 14 0 0 1-28 0c0-7 5-14 14-27z"/><path d="M850 262c6 9 9 14 9 18a9 9 0 0 1-18 0c0-4 3-9 9-18z" opacity=".7"/></g>
+  <!-- dimension lines -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M240 585H720M240 575v20M720 575v20"/><path d="M200 236V500M190 236h20M190 500h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

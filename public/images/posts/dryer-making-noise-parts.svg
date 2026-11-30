@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="500" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Parts that make a dryer noisy</text>
+  <!-- belt ring around drum -->
+  <circle cx="210" cy="200" r="114" fill="none" stroke="#1d5fae" stroke-width="5"/>
+  <!-- drum -->
+  <circle cx="210" cy="200" r="110" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <circle cx="210" cy="200" r="92" fill="#dfe9f7" stroke="#0f2240" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="210" y="150" font-size="14" font-weight="700" fill="#14202c" text-anchor="middle">Drum</text>
+  <!-- rear bearing -->
+  <circle cx="210" cy="200" r="9" fill="#ffd23f" stroke="#0f2240" stroke-width="2"/>
+  <!-- front glides -->
+  <circle cx="288" cy="122" r="7" fill="#ffd23f" stroke="#0f2240" stroke-width="2"/>
+  <circle cx="132" cy="122" r="7" fill="#ffd23f" stroke="#0f2240" stroke-width="2"/>
+  <!-- belt down to idler and motor pulley -->
+  <g fill="none" stroke="#1d5fae" stroke-width="5" stroke-linecap="round">
+    <path d="M188 313L203 368"/>
+    <path d="M234 312L262 337L218 370"/>
+  </g>
+  <!-- rollers -->
+  <g fill="#ffd23f" stroke="#0f2240" stroke-width="2">
+    <circle cx="132" cy="292" r="13"/>
+    <circle cx="288" cy="292" r="13"/>
+    <circle cx="270" cy="345" r="11"/>
+  </g>
+  <!-- motor and pulley -->
+  <rect x="165" y="385" width="90" height="44" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <circle cx="210" cy="373" r="8" fill="#0f2240"/>
+  <path d="M165 407H98" stroke="#0f2240" stroke-width="4"/>
+  <text x="210" y="412" font-size="13" font-weight="700" fill="#14202c" text-anchor="middle">Motor</text>
+  <!-- blower wheel -->
+  <circle cx="72" cy="407" r="26" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <g stroke="#0f2240" stroke-width="2"><path d="M72 385v44M50 407h44M57 392l30 30M87 392l-30 30"/></g>
+  <circle cx="72" cy="407" r="6" fill="#ffd23f" stroke="#0f2240" stroke-width="2"/>
+  <!-- leader lines -->
+  <g stroke="#566475" stroke-width="1.5" fill="none" stroke-dasharray="4 4">
+    <path d="M295 120L400 105"/>
+    <path d="M219 198L400 169"/>
+    <path d="M325 233H400"/>
+    <path d="M301 292H400"/>
+    <path d="M281 347L400 353"/>
+    <path d="M255 410L400 413"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#14202c">
+    <text x="410" y="110">Front glides, felt seal</text>
+    <text x="410" y="174">Rear drum bearing</text>
+    <text x="410" y="238">Drive belt</text>
+    <text x="410" y="298">Drum rollers</text>
+    <text x="410" y="358">Idler pulley</text>
+    <text x="410" y="418">Drive motor</text>
+    <text x="24" y="456">Blower wheel</text>
+  </g>
+  <g font-size="12" fill="#566475">
+    <text x="410" y="126">Squeaking or scraping</text>
+    <text x="410" y="190">On some models: grinding</text>
+    <text x="410" y="254">Thump, chirp, or no tumble</text>
+    <text x="410" y="314">Rhythmic thump or rumble</text>
+    <text x="410" y="374">Steady high squeal</text>
+    <text x="410" y="434">Hum or buzz if it stalls</text>
+    <text x="24" y="472">Rattle or roar</text>
+  </g>
+  <text x="200" y="472" font-size="12" fill="#566475">Layouts vary by brand. Check your model's service manual.</text>
+</svg>

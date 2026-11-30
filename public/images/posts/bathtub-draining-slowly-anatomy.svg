@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="440" fill="#f3f6fa"/>
+  <defs><marker id="tubArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Inside a bathtub drain</text>
+
+  <!-- tub shell -->
+  <rect x="30" y="64" width="240" height="182" rx="12" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <path d="M42 150H258V222Q258 234 246 234H54Q42 234 42 222Z" fill="#dfe9f7"/>
+  <path d="M42 64V222Q42 234 54 234H246Q258 234 258 222V64" fill="none" stroke="#0f2240" stroke-width="2"/>
+  <path d="M42 150H258" stroke="#1d5fae" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="140" y="198" font-size="13" fill="#1d5fae" text-anchor="middle">Standing water</text>
+
+  <!-- pipes: outline then fill -->
+  <g fill="none" stroke="#0f2240" stroke-width="16">
+    <path d="M220 236V276H300"/>
+    <path d="M262 100H300V276"/>
+    <path d="M300 276V330A30 30 0 0 0 360 330V310H392"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="11">
+    <path d="M220 236V276H300"/>
+    <path d="M262 100H300V276"/>
+    <path d="M300 276V330A30 30 0 0 0 360 330V310H392"/>
+  </g>
+  <path d="M300 320V330A30 30 0 0 0 360 330V320" fill="none" stroke="#dfe9f7" stroke-width="7"/>
+  <path d="M392 310H400" stroke="#0f2240" stroke-width="1.8" marker-end="url(#tubArrow)"/>
+
+  <!-- trip lever linkage inside overflow tube -->
+  <path d="M300 104V240" stroke="#566475" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- overflow plate on inner tub wall -->
+  <rect x="250" y="88" width="10" height="24" rx="3" fill="#ffd23f" stroke="#0f2240" stroke-width="1.5"/>
+  <!-- stopper in drain opening -->
+  <rect x="208" y="226" width="24" height="7" rx="3" fill="#0f2240"/>
+  <!-- hair clog highlight -->
+  <circle cx="220" cy="252" r="14" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5"/>
+
+  <!-- leader lines -->
+  <g stroke="#566475" stroke-width="1.2">
+    <path d="M310 100H410"/>
+    <path d="M310 170H410"/>
+    <path d="M366 350H410"/>
+    <path d="M206 262L160 290"/>
+  </g>
+
+  <!-- right labels: text from x=416, longest about 190px, ends near 606 -->
+  <g font-size="13" fill="#14202c">
+    <text x="416" y="104" font-weight="700">Overflow plate and lever</text>
+    <text x="416" y="122" font-size="12" fill="#566475">2 screws hold the linkage</text>
+    <text x="416" y="174" font-weight="700">Overflow tube</text>
+    <text x="416" y="192" font-size="12" fill="#566475">Hair wraps on the linkage</text>
+    <text x="412" y="315" font-weight="700">To vent and main drain</text>
+    <text x="416" y="354" font-weight="700">P-trap</text>
+    <text x="416" y="372" font-size="12" fill="#566475">Water seal blocks sewer gas</text>
+    <text x="40" y="306" font-weight="700">Drain under the stopper</text>
+    <text x="40" y="324" font-size="12" fill="#566475">Most hair clogs form here</text>
+  </g>
+  <text x="40" y="414" font-size="12" fill="#566475">The tub is often a low drain, so a main line clog may show here first.</text>
+</svg>

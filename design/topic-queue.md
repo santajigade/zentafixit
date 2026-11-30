@@ -105,10 +105,10 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] appliances/refrigerators | refrigerator-not-cooling-at-all | Refrigerator Not Cooling at All? Fixes
 - [x] electrical/breakers-and-panels | breaker-panel-labels | How to Map and Label Your Breaker Panel
 - [x] networking/ethernet-and-powerline | powerline-adapter-not-working | Powerline Adapter Not Working? Fixes
-- [ ] phones-tablets/charging-and-battery | phone-charging-slowly | Phone Charging Slowly? Fixes
-- [ ] plumbing/clogged-drains | bathtub-draining-slowly | Bathtub Draining Slowly? Fixes
-- [ ] tv-audio/streaming-problems | netflix-not-working-on-tv | Streaming App Not Working on Your TV? Fixes
-- [ ] appliances/washers-and-dryers | dryer-making-noise | Dryer Making Noise? What It Means
+- [x] phones-tablets/charging-and-battery | phone-charging-slowly | Phone Charging Slowly? Fixes
+- [x] plumbing/clogged-drains | bathtub-draining-slowly | Bathtub Draining Slowly? Fixes
+- [x] tv-audio/streaming-problems | netflix-not-working-on-tv | Streaming App Not Working on Your TV? Fixes
+- [x] appliances/washers-and-dryers | dryer-making-noise | Dryer Making Noise? What It Means
 - [ ] hvac/air-conditioners | ac-short-cycling | AC Turning On and Off Too Often? Fixes
 - [ ] gadgets/monitors-and-displays | second-monitor-not-detected | Second Monitor Not Detected? Fixes
 - [ ] electrical/lighting-and-ceiling-fans | ceiling-fan-wobbling | Ceiling Fan Wobbling? How to Fix It
