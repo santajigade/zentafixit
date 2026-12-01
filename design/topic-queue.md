@@ -115,7 +115,7 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [ ] smart-home/smart-locks | smart-lock-battery-dead | Smart Lock Battery Dead? How to Get In
 - [ ] pc-laptops/windows-problems | windows-11-wont-boot | Windows 11 Won't Boot? Fixes
 - [ ] appliances/dishwashers | dishwasher-smells-bad | Dishwasher Smells Bad? How to Clean It
-- [ ] plumbing/leaks-and-drips | how-to-shut-off-water-to-house | How to Shut Off Water to Your House
+- [x] plumbing/leaks-and-drips | how-to-shut-off-water-to-house | How to Shut Off Water to Your House
 - [ ] phones-tablets/iphone-problems | iphone-wifi-not-working | iPhone Wi-Fi Not Working? Fixes
 - [ ] electrical/wiring-basics | how-to-install-a-light-fixture | How to Replace a Light Fixture Safely
 - [ ] appliances/ovens-and-microwaves | electric-stove-burner-not-working | Electric Stove Burner Not Working? Fixes
@@ -127,3 +127,11 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [ ] gadgets/printers-and-scanners | printer-paper-jam | Printer Says Paper Jam but There Isn't One? Fixes
 
 ## Seasonal
+- [x] plumbing/leaks-and-drips | frozen-pipes | Frozen Pipes? How to Thaw Them Safely
+- [x] electrical/lighting-and-ceiling-fans | christmas-lights-not-working | Christmas Lights Not Working? Fixes
+- [ ] hvac/heat-pumps | heat-pump-iced-over | Heat Pump Covered in Ice? What's Normal and What to Do
+- [ ] hvac/furnaces | furnace-making-noise | Furnace Making Noise? What Each Sound Means
+- [ ] home-safety/fire-safety | space-heater-safety | Space Heater Safety: How to Use One Safely
+- [ ] hvac/air-filters-and-air-quality | house-too-dry-in-winter | House Too Dry in Winter? How to Add Humidity
+- [ ] home-safety/storm-and-outage-prep | ice-dams-on-roof | Ice Dams on Your Roof? Causes and What to Do
+- [ ] hvac/furnaces | furnace-smells-like-burning | Furnace Smells Like Burning? What's Normal and What Isn't

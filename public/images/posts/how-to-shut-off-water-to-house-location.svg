@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Where the water comes into your home</text>
+  <!-- ground -->
+  <rect x="24" y="200" width="356" height="120" fill="#dfe9f7"/>
+  <path d="M24 200H616" stroke="#566475" stroke-width="2"/>
+  <text x="24" y="190" font-size="13" font-weight="700" fill="#14202c">Street</text>
+  <!-- utility / your side -->
+  <path d="M250 140V320" stroke="#566475" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="150" y="160" font-size="12" fill="#566475" text-anchor="middle">Utility side</text>
+  <text x="315" y="160" font-size="12" fill="#566475" text-anchor="middle">Your side</text>
+  <!-- house -->
+  <path d="M380 80L498 50L616 80" fill="none" stroke="#0f2240" stroke-width="2"/>
+  <rect x="380" y="80" width="236" height="220" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <rect x="380" y="200" width="12" height="100" fill="#566475"/>
+  <!-- boxes in ground -->
+  <rect x="86" y="200" width="28" height="44" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <rect x="224" y="200" width="52" height="44" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <!-- pipe -->
+  <g fill="none" stroke="#1d5fae" stroke-width="5" stroke-linecap="round">
+    <path d="M40 262H470V128H560"/>
+    <path d="M470 262H500"/>
+  </g>
+  <!-- curb valve and meter -->
+  <path d="M100 244V262" stroke="#0f2240" stroke-width="3"/>
+  <path d="M90 262l10-7v14zM110 262l-10-7v14z" fill="#566475" stroke="#0f2240" stroke-width="1.5"/>
+  <circle cx="250" cy="262" r="12" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <!-- main shutoff -->
+  <circle cx="430" cy="262" r="20" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5"/>
+  <path d="M418 262l12-8v16zM442 262l-12-8v16z" fill="#1f8a5b" stroke="#0f2240" stroke-width="1.5"/>
+  <path d="M430 254v-14M422 240h16" stroke="#0f2240" stroke-width="3"/>
+  <!-- water heater -->
+  <rect x="500" y="226" width="48" height="70" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <text x="524" y="220" font-size="12" fill="#566475" text-anchor="middle">Water heater</text>
+  <!-- fixture -->
+  <path d="M560 128v-12h22" fill="none" stroke="#0f2240" stroke-width="4"/>
+  <path d="M582 116v10" stroke="#0f2240" stroke-width="4"/>
+  <text x="498" y="104" font-size="12" fill="#566475" text-anchor="middle">Faucets and fixtures</text>
+  <!-- leaders and labels -->
+  <g stroke="#566475" stroke-width="1.5" stroke-dasharray="4 4" fill="none"><path d="M100 274V330"/><path d="M250 274V330"/><path d="M430 282V330"/></g>
+  <g font-size="13" font-weight="700" fill="#14202c" text-anchor="middle">
+    <text x="100" y="350">Curb valve</text><text x="250" y="350">Water meter</text><text x="430" y="350" fill="#0f2240">Main shutoff valve</text>
+  </g>
+  <g font-size="12" fill="#566475" text-anchor="middle">
+    <text x="100" y="368">Utility's valve</text><text x="250" y="368">May be indoors</text><text x="430" y="368">Inside, where the line enters</text>
+  </g>
+</svg>

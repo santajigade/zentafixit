@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="440" fill="#f3f6fa"/>
+  <defs><marker id="clArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">What is dark tells you where to look</text>
+  <rect x="24" y="54" width="184" height="40" rx="8" fill="#0f2240"/><text x="116" y="79" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Whole strand dark</text>
+  <rect x="24" y="118" width="184" height="54" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/><text x="116" y="141" font-size="13" fill="#14202c" text-anchor="middle">Test the outlet</text><text x="116" y="159" font-size="13" fill="#14202c" text-anchor="middle">with a working lamp</text>
+  <path d="M116 94V116" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <rect x="24" y="194" width="184" height="54" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/><text x="116" y="217" font-size="13" fill="#14202c" text-anchor="middle">Reset the GFCI,</text><text x="116" y="235" font-size="13" fill="#14202c" text-anchor="middle">bypass any timer</text>
+  <path d="M116 172V192" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <rect x="24" y="270" width="184" height="54" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/><text x="116" y="293" font-size="13" fill="#14202c" text-anchor="middle">Replace both fuses</text><text x="116" y="311" font-size="13" fill="#14202c" text-anchor="middle">in the plug</text>
+  <path d="M116 248V268" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <path d="M116 324V344" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <rect x="24" y="346" width="184" height="54" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5"/><text x="116" y="369" font-size="13" font-weight="700" fill="#14202c" text-anchor="middle">Still dark: look</text><text x="116" y="387" font-size="13" fill="#14202c" text-anchor="middle">for damaged wire</text>
+  <rect x="228" y="54" width="184" height="40" rx="8" fill="#0f2240"/><text x="320" y="79" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">One section dark</text>
+  <rect x="228" y="118" width="184" height="54" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/><text x="320" y="141" font-size="13" fill="#14202c" text-anchor="middle">Push in every bulb</text><text x="320" y="159" font-size="13" fill="#14202c" text-anchor="middle">in the dark section</text>
+  <path d="M320 94V116" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <rect x="228" y="194" width="184" height="54" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/><text x="320" y="217" font-size="13" fill="#14202c" text-anchor="middle">Swap broken or</text><text x="320" y="235" font-size="13" fill="#14202c" text-anchor="middle">missing bulbs</text>
+  <path d="M320 172V192" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <rect x="228" y="270" width="184" height="54" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/><text x="320" y="293" font-size="13" fill="#14202c" text-anchor="middle">Swap bulbs one by</text><text x="320" y="311" font-size="13" fill="#14202c" text-anchor="middle">one, or use a tester</text>
+  <path d="M320 248V268" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <path d="M320 324V344" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <rect x="228" y="346" width="184" height="54" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5"/><text x="320" y="369" font-size="13" font-weight="700" fill="#14202c" text-anchor="middle">Section lights:</text><text x="320" y="387" font-size="13" fill="#14202c" text-anchor="middle">found the bad bulb</text>
+  <rect x="432" y="54" width="184" height="40" rx="8" fill="#0f2240"/><text x="524" y="79" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">LED flickers</text>
+  <rect x="432" y="118" width="184" height="54" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/><text x="524" y="141" font-size="13" fill="#14202c" text-anchor="middle">Check the fuses</text><text x="524" y="159" font-size="13" fill="#14202c" text-anchor="middle">and push in bulbs</text>
+  <path d="M524 94V116" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <rect x="432" y="194" width="184" height="54" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/><text x="524" y="217" font-size="13" fill="#14202c" text-anchor="middle">Check the controller</text><text x="524" y="235" font-size="13" fill="#14202c" text-anchor="middle">box and mode button</text>
+  <path d="M524 172V192" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <rect x="432" y="270" width="184" height="54" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/><text x="524" y="293" font-size="13" fill="#14202c" text-anchor="middle">Plug into the wall,</text><text x="524" y="311" font-size="13" fill="#14202c" text-anchor="middle">no dimmer or timer</text>
+  <path d="M524 248V268" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <path d="M524 324V344" stroke="#0f2240" stroke-width="1.8" marker-end="url(#clArrow)"/>
+  <rect x="432" y="346" width="184" height="54" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5"/><text x="524" y="369" font-size="13" font-weight="700" fill="#14202c" text-anchor="middle">Still bad:</text><text x="524" y="387" font-size="13" fill="#14202c" text-anchor="middle">replace the strand</text>
+  <text x="24" y="426" font-size="12" fill="#566475">Unplug the strand before changing any bulb or fuse.</text>
+</svg>
