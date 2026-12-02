@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="420" fill="#f3f6fa"/>
+  <defs><marker id="hpa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566475"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Where outdoor ice problems start</text>
+  <!-- wall and roof edge -->
+  <rect x="24" y="60" width="40" height="320" fill="#d5dee8"/>
+  <path d="M24 60h190v14H24z" fill="#566475"/>
+  <path d="M190 74h36v22c0 8-36 8-36 0z" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <g fill="#1d5fae"><path d="M206 104c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z"/><path d="M206 134c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" opacity=".7"/></g>
+  <!-- ground and snow -->
+  <rect x="24" y="380" width="592" height="16" fill="#d5dee8"/>
+  <path d="M64 380c20-36 60-44 70-44v44z" fill="#fff" stroke="#566475" stroke-width="1.5"/>
+  <!-- stand -->
+  <g stroke="#0f2240" stroke-width="2" fill="#fff"><rect x="128" y="320" width="10" height="60"/><rect x="278" y="320" width="10" height="60"/><rect x="120" y="312" width="176" height="10"/></g>
+  <!-- unit -->
+  <g stroke="#0f2240" stroke-width="2">
+    <rect x="128" y="182" width="160" height="130" rx="8" fill="#fff"/>
+    <rect x="122" y="168" width="172" height="16" rx="4" fill="#fff"/>
+  </g>
+  <g stroke="#566475" stroke-width="1.5"><path d="M146 196v104M162 196v104M178 196v104M194 196v104M210 196v104M226 196v104M242 196v104M258 196v104M274 196v104"/></g>
+  <path d="M124 164c30-8 140-8 168 0v6H124z" fill="#dfe9f7" stroke="#1d5fae" stroke-width="1.5"/>
+  <!-- labels -->
+  <g fill="none" stroke="#566475" stroke-width="1.5" marker-end="url(#hpa)">
+    <path d="M330 90H232"/><path d="M330 150H296"/><path d="M330 240H292"/><path d="M330 330H300"/><path d="M330 372H136"/>
+  </g>
+  <g font-size="14" fill="#14202c" font-weight="700">
+    <text x="340" y="86">Dripping gutter or roof edge</text>
+    <text x="340" y="146">Ice on the top grille and fan</text>
+    <text x="340" y="236">Outdoor coil (frost forms here)</text>
+    <text x="340" y="326">Raised stand above snow</text>
+    <text x="340" y="368">Snow drifted against the side</text>
+  </g>
+  <g font-size="12" fill="#566475">
+    <text x="340" y="104">Water refreezes faster than defrost</text>
+    <text x="340" y="164">Usually means water from above</text>
+    <text x="340" y="254">Light frost here is normal</text>
+    <text x="340" y="344">Lets meltwater drain away</text>
+    <text x="340" y="386">Blocks airflow and drainage</text>
+  </g>
+</svg>

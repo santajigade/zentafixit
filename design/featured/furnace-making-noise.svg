@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- duct -->
+  <rect x="470" y="40" width="260" height="70" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <!-- cabinet -->
+  <rect x="440" y="110" width="320" height="470" rx="18" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <path d="M440 330h320" stroke="#0f2240" stroke-width="4"/>
+  <!-- burners -->
+  <rect x="480" y="270" width="200" height="26" rx="8" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <g fill="#ffd23f"><path d="M510 270c-8-16 6-24 8-38 8 12 12 22 4 38z"/><path d="M570 270c-8-16 6-24 8-38 8 12 12 22 4 38z"/><path d="M630 270c-8-16 6-24 8-38 8 12 12 22 4 38z"/></g>
+  <g fill="none" stroke="#0f2240" stroke-width="4" opacity=".55"><path d="M500 140v70c0 18 30 18 30 0v-70M560 140v70c0 18 30 18 30 0v-70M620 140v70c0 18 30 18 30 0v-70"/></g>
+  <circle cx="712" cy="200" r="26" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <!-- blower -->
+  <circle cx="600" cy="455" r="88" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <circle cx="600" cy="455" r="60" fill="none" stroke="#0f2240" stroke-width="4" stroke-dasharray="10 10"/>
+  <circle cx="600" cy="455" r="22" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <!-- sound waves -->
+  <g fill="none" stroke="#ffd23f" stroke-width="7" stroke-linecap="round"><path d="M820 400c26 30 26 80 0 110"/><path d="M860 370c40 46 40 124 0 170"/></g>
+  <g fill="none" stroke="#9fc4f0" stroke-width="6" stroke-linecap="round"><path d="M380 400c-26 30-26 80 0 110"/><path d="M340 370c-40 46-40 124 0 170"/></g>
+  <!-- dimension line -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M440 596h320M440 586v20M760 586v20"/><path d="M960 110v470M950 110h20M950 580h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

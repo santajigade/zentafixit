@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="460" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">What that furnace sound usually means</text>
+  <rect x="24" y="50" width="592" height="30" rx="6" fill="#0f2240"/>
+  <g font-size="13" font-weight="700" fill="#fff"><text x="38" y="70">Sound</text><text x="206" y="70">Likely cause</text><text x="446" y="70">What to do</text></g>
+  <rect x="24" y="86" width="592" height="40" rx="6" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <rect x="24" y="86" width="8" height="40" rx="3" fill="#d9442b"/>
+  <text x="42" y="111" font-size="13" font-weight="700" fill="#14202c">Bang at startup</text>
+  <text x="206" y="111" font-size="13" fill="#14202c">Delayed ignition</text>
+  <text x="446" y="111" font-size="13" font-weight="700" fill="#d9442b">Turn off, call a pro</text>
+  <rect x="24" y="132" width="592" height="40" rx="6" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <rect x="24" y="132" width="8" height="40" rx="3" fill="#1d5fae"/>
+  <text x="42" y="157" font-size="13" font-weight="700" fill="#14202c">Popping in ducts</text>
+  <text x="206" y="157" font-size="13" fill="#14202c">Metal ducts expanding</text>
+  <text x="446" y="157" font-size="13" font-weight="400" fill="#566475">Usually normal</text>
+  <rect x="24" y="178" width="592" height="40" rx="6" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <rect x="24" y="178" width="8" height="40" rx="3" fill="#1d5fae"/>
+  <text x="42" y="203" font-size="13" font-weight="700" fill="#14202c">Squealing</text>
+  <text x="206" y="203" font-size="13" fill="#14202c">Motor bearing or belt</text>
+  <text x="446" y="203" font-size="13" font-weight="400" fill="#566475">Have it checked</text>
+  <rect x="24" y="224" width="592" height="40" rx="6" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <rect x="24" y="224" width="8" height="40" rx="3" fill="#1d5fae"/>
+  <text x="42" y="249" font-size="13" font-weight="700" fill="#14202c">Rattling</text>
+  <text x="206" y="249" font-size="13" fill="#14202c">Loose panel or screw</text>
+  <text x="446" y="249" font-size="13" font-weight="400" fill="#566475">Tighten panels</text>
+  <rect x="24" y="270" width="592" height="40" rx="6" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <rect x="24" y="270" width="8" height="40" rx="3" fill="#d9442b"/>
+  <text x="42" y="295" font-size="13" font-weight="700" fill="#14202c">Scraping, grinding</text>
+  <text x="206" y="295" font-size="13" fill="#14202c">Blower wheel or bearing</text>
+  <text x="446" y="295" font-size="13" font-weight="700" fill="#d9442b">Turn off, call a pro</text>
+  <rect x="24" y="316" width="592" height="40" rx="6" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <rect x="24" y="316" width="8" height="40" rx="3" fill="#1d5fae"/>
+  <text x="42" y="341" font-size="13" font-weight="700" fill="#14202c">Clicking, no heat</text>
+  <text x="206" y="341" font-size="13" fill="#14202c">Igniter or flame sensor</text>
+  <text x="446" y="341" font-size="13" font-weight="400" fill="#566475">Check gas and filter</text>
+  <rect x="24" y="362" width="592" height="40" rx="6" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <rect x="24" y="362" width="8" height="40" rx="3" fill="#d9442b"/>
+  <text x="42" y="387" font-size="13" font-weight="700" fill="#14202c">Loud buzzing</text>
+  <text x="206" y="387" font-size="13" fill="#14202c">Capacitor or motor</text>
+  <text x="446" y="387" font-size="13" font-weight="700" fill="#d9442b">Turn off, call a pro</text>
+  <rect x="24" y="408" width="592" height="40" rx="6" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <rect x="24" y="408" width="8" height="40" rx="3" fill="#1d5fae"/>
+  <text x="42" y="433" font-size="13" font-weight="700" fill="#14202c">Whistling</text>
+  <text x="206" y="433" font-size="13" fill="#14202c">Dirty filter or closed vents</text>
+  <text x="446" y="433" font-size="13" font-weight="400" fill="#566475">Replace the filter</text>
+</svg>

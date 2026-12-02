@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- wall and outlet -->
+  <rect x="140" y="80" width="60" height="500" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="200" y="250" width="54" height="80" rx="10" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <g fill="#0f2240"><rect x="216" y="268" width="6" height="18"/><rect x="232" y="268" width="6" height="22"/></g>
+  <!-- cord -->
+  <path d="M254 300c80 0 90 180 220 180h66" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <!-- safe zone -->
+  <ellipse cx="680" cy="420" rx="300" ry="160" fill="none" stroke="#ffd23f" stroke-width="5" stroke-dasharray="18 14"/>
+  <!-- heater -->
+  <rect x="540" y="290" width="280" height="210" rx="24" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="570" y="320" width="220" height="130" rx="12" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="6" stroke-linecap="round" opacity=".7"><path d="M595 345h170M595 370h170M595 395h170M595 420h170"/></g>
+  <rect x="560" y="500" width="40" height="18" rx="4" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <rect x="760" y="500" width="40" height="18" rx="4" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <!-- heat waves -->
+  <g fill="none" stroke="#9fc4f0" stroke-width="6" stroke-linecap="round"><path d="M620 250c-16-22 16-34 0-60"/><path d="M680 250c-16-22 16-34 0-60"/><path d="M740 250c-16-22 16-34 0-60"/></g>
+  <!-- dimension -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M820 160h160M820 150v20M980 150v20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

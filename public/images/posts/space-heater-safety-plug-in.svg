@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="360" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">How to plug in a space heater</text>
+  <g fill="#fff" stroke-width="2">
+    <rect x="24" y="54" width="184" height="230" rx="8" stroke="#1f8a5b"/>
+    <rect x="228" y="54" width="184" height="230" rx="8" stroke="#d9442b"/>
+    <rect x="432" y="54" width="184" height="230" rx="8" stroke="#d9442b"/>
+  </g>
+  <!-- wall outlets -->
+  <g fill="#f3f6fa" stroke="#0f2240" stroke-width="2">
+    <rect x="96" y="74" width="40" height="56" rx="6"/><rect x="300" y="74" width="40" height="56" rx="6"/><rect x="504" y="74" width="40" height="56" rx="6"/>
+  </g>
+  <g fill="#0f2240"><rect x="108" y="86" width="4" height="10"/><rect x="120" y="86" width="4" height="12"/><rect x="312" y="86" width="4" height="10"/><rect x="324" y="86" width="4" height="12"/><rect x="516" y="86" width="4" height="10"/><rect x="528" y="86" width="4" height="12"/></g>
+  <!-- cords -->
+  <g fill="none" stroke="#0f2240" stroke-width="2.5">
+    <path d="M116 130v60"/>
+    <path d="M320 130v24"/><path d="M320 176v14"/>
+    <path d="M524 130v20"/><path d="M524 166c0 10-40 6-40 24"/>
+  </g>
+  <!-- power strip -->
+  <rect x="270" y="154" width="100" height="22" rx="5" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+  <g fill="#0f2240"><circle cx="290" cy="165" r="3"/><circle cx="310" cy="165" r="3"/><circle cx="330" cy="165" r="3"/><circle cx="350" cy="165" r="3"/></g>
+  <!-- extension cord plug joint -->
+  <rect x="512" y="150" width="24" height="16" rx="3" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+  <!-- heaters -->
+  <g fill="#fff" stroke="#0f2240" stroke-width="2"><rect x="76" y="190" width="80" height="44" rx="8"/><rect x="280" y="190" width="80" height="44" rx="8"/><rect x="444" y="190" width="80" height="44" rx="8"/></g>
+  <g stroke="#d9442b" stroke-width="2"><path d="M88 202h56M88 212h56M88 222h56M292 202h56M292 212h56M292 222h56M456 202h56M456 212h56M456 222h56"/></g>
+  <!-- labels -->
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <text x="116" y="260" fill="#1f8a5b">Wall outlet: yes</text>
+    <text x="320" y="260" fill="#d9442b">Power strip: no</text>
+    <text x="524" y="260" fill="#d9442b">Extension cord: no</text>
+  </g>
+  <rect x="24" y="300" width="592" height="44" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5"/>
+  <text x="320" y="327" font-size="13" fill="#14202c" text-anchor="middle">1,500 W draws about 12.5 A at 120 V: a heavy load for strips and cords.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- stand -->
+  <g fill="#f3f6fa" stroke="#ffffff" stroke-width="4"><rect x="380" y="500" width="24" height="80"/><rect x="796" y="500" width="24" height="80"/><rect x="360" y="486" width="480" height="20"/></g>
+  <!-- unit -->
+  <rect x="380" y="190" width="440" height="296" rx="18" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="364" y="160" width="472" height="38" rx="10" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="4" opacity=".55"><path d="M420 225v230M460 225v230M500 225v230M540 225v230M580 225v230M620 225v230M660 225v230M700 225v230M740 225v230M780 225v230"/></g>
+  <!-- ice on coil and top -->
+  <path d="M400 330h400v120c0 14-10 20-24 20H424c-14 0-24-6-24-20z" fill="#dfe9f7" stroke="#9fc4f0" stroke-width="4"/>
+  <path d="M356 160c70-26 418-26 488 0v-6c0-14-10-22-24-22H380c-14 0-24 8-24 22z" fill="#dfe9f7" stroke="#9fc4f0" stroke-width="4"/>
+  <g fill="#dfe9f7" stroke="#9fc4f0" stroke-width="3"><path d="M420 198l10 44 10-44z"/><path d="M560 198l9 34 9-34z"/><path d="M700 198l10 50 10-50z"/></g>
+  <!-- yellow accent: defrost wave -->
+  <g fill="none" stroke="#ffd23f" stroke-width="7" stroke-linecap="round"><path d="M520 110c-14-18 14-30 0-50"/><path d="M600 110c-14-18 14-30 0-50"/><path d="M680 110c-14-18 14-30 0-50"/></g>
+  <!-- snowflakes -->
+  <g stroke="#9fc4f0" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M200 160v80M160 200h80M172 172l56 56M228 172l-56 56"/>
+    <path d="M1010 300v56M982 328h56M990 308l40 40M1030 308l-40 40"/>
+    <path d="M220 440v44M198 462h44M204 446l32 32M236 446l-32 32"/>
+  </g>
+  <!-- dimension line -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M880 486v94M870 486h20M870 580h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

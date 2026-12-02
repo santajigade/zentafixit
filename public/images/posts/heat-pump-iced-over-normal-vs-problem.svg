@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Frost or a problem? Compare your unit</text>
+  <rect x="20" y="52" width="290" height="330" rx="8" fill="#fff" stroke="#1f8a5b" stroke-width="2"/>
+  <rect x="330" y="52" width="290" height="330" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="165" y="76" font-size="14" font-weight="700" fill="#1f8a5b" text-anchor="middle">Normal: light frost</text>
+  <text x="475" y="76" font-size="14" font-weight="700" fill="#d9442b" text-anchor="middle">Needs attention: thick ice</text>
+  <!-- left unit -->
+  <g stroke="#0f2240" stroke-width="2">
+    <rect x="75" y="120" width="180" height="140" rx="8" fill="#f3f6fa"/>
+    <rect x="70" y="108" width="190" height="14" rx="4" fill="#fff"/>
+    <rect x="80" y="262" width="170" height="10" fill="#d5dee8"/>
+  </g>
+  <g stroke="#566475" stroke-width="1.5"><path d="M95 135v110M110 135v110M125 135v110M140 135v110M155 135v110M170 135v110M185 135v110M200 135v110M215 135v110M230 135v110"/></g>
+  <g fill="#dfe9f7" stroke="#1d5fae" stroke-width="1" opacity=".9"><rect x="88" y="132" width="152" height="10" rx="3"/><rect x="88" y="200" width="152" height="8" rx="3"/></g>
+  <g fill="none" stroke="#566475" stroke-width="2" stroke-linecap="round"><path d="M120 104c-6-6 6-10 0-16"/><path d="M165 104c-6-6 6-10 0-16"/><path d="M210 104c-6-6 6-10 0-16"/></g>
+  <g font-size="13" fill="#14202c">
+    <text x="40" y="300">Thin, even white frost</text>
+    <text x="40" y="324">Melts during a defrost cycle</text>
+    <text x="40" y="348">Steam rising is normal</text>
+    <text x="40" y="372">Fan spins freely</text>
+  </g>
+  <!-- right unit -->
+  <g stroke="#0f2240" stroke-width="2">
+    <rect x="385" y="120" width="180" height="140" rx="8" fill="#f3f6fa"/>
+    <rect x="380" y="108" width="190" height="14" rx="4" fill="#fff"/>
+    <rect x="390" y="262" width="170" height="10" fill="#d5dee8"/>
+  </g>
+  <g fill="#dfe9f7" stroke="#1d5fae" stroke-width="1.5">
+    <path d="M378 96c30-10 160-10 196 0v16H378z"/>
+    <rect x="390" y="126" width="170" height="128" rx="6"/>
+    <path d="M380 262c40-8 150-8 190 0v14H380z"/>
+    <path d="M410 122l4 18 4-18zM460 122l4 22 4-22zM520 122l4 16 4-16z"/>
+  </g>
+  <g stroke="#1d5fae" stroke-width="1" opacity=".5"><path d="M405 135v110M435 135v110M465 135v110M495 135v110M525 135v110"/></g>
+  <g font-size="13" fill="#14202c">
+    <text x="350" y="300">Thick ice hides the coil</text>
+    <text x="350" y="324">Ice on the top or the fan</text>
+    <text x="350" y="348">Never clears on its own</text>
+    <text x="350" y="372">Switch to emergency heat</text>
+  </g>
+</svg>
