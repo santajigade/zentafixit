@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="370" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">What that furnace smell usually means</text>
+  <rect x="24" y="50" width="592" height="30" rx="6" fill="#0f2240"/>
+  <g font-size="13" font-weight="700" fill="#fff"><text x="38" y="70">Smell</text><text x="206" y="70">Likely cause</text><text x="420" y="70">What to do</text></g>
+  <rect x="24" y="86" width="592" height="40" rx="6" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <rect x="24" y="86" width="8" height="40" rx="3" fill="#1d5fae"/>
+  <text x="42" y="111" font-size="13" font-weight="700" fill="#14202c">Dusty, first run</text>
+  <text x="206" y="111" font-size="13" fill="#14202c">Dust burning off</text>
+  <text x="420" y="111" font-size="13" fill="#566475">Usually normal</text>
+  <rect x="24" y="132" width="592" height="40" rx="6" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <rect x="24" y="132" width="8" height="40" rx="3" fill="#1d5fae"/>
+  <text x="42" y="157" font-size="13" font-weight="700" fill="#14202c">Dusty, keeps coming</text>
+  <text x="206" y="157" font-size="13" fill="#14202c">Clogged air filter</text>
+  <text x="420" y="157" font-size="13" fill="#566475">Replace the filter</text>
+  <rect x="24" y="178" width="592" height="40" rx="6" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <rect x="24" y="178" width="8" height="40" rx="3" fill="#d9442b"/>
+  <text x="42" y="203" font-size="13" font-weight="700" fill="#14202c">Hot plastic</text>
+  <text x="206" y="203" font-size="13" fill="#14202c">Wiring, motor or part</text>
+  <text x="420" y="203" font-size="13" font-weight="700" fill="#d9442b">Turn off, call a pro</text>
+  <rect x="24" y="224" width="592" height="40" rx="6" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <rect x="24" y="224" width="8" height="40" rx="3" fill="#d9442b"/>
+  <text x="42" y="249" font-size="13" font-weight="700" fill="#14202c">Burning rubber</text>
+  <text x="206" y="249" font-size="13" fill="#14202c">Blower motor or belt</text>
+  <text x="420" y="249" font-size="13" font-weight="700" fill="#d9442b">Turn off, call a pro</text>
+  <rect x="24" y="270" width="592" height="40" rx="6" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <rect x="24" y="270" width="8" height="40" rx="3" fill="#d9442b"/>
+  <text x="42" y="295" font-size="13" font-weight="700" fill="#14202c">Smoke or exhaust</text>
+  <text x="206" y="295" font-size="13" fill="#14202c">Venting problem</text>
+  <text x="420" y="295" font-size="13" font-weight="700" fill="#d9442b">Turn off, call a pro</text>
+  <rect x="24" y="316" width="592" height="40" rx="6" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <rect x="24" y="316" width="8" height="40" rx="3" fill="#d9442b"/>
+  <text x="42" y="341" font-size="13" font-weight="700" fill="#14202c">Rotten eggs</text>
+  <text x="206" y="341" font-size="13" fill="#14202c">Possible gas leak</text>
+  <text x="420" y="341" font-size="13" font-weight="700" fill="#d9442b">Leave, call from outside</text>
+</svg>

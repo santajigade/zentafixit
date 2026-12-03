@@ -132,6 +132,6 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] hvac/heat-pumps | heat-pump-iced-over | Heat Pump Covered in Ice? What's Normal and What to Do
 - [x] hvac/furnaces | furnace-making-noise | Furnace Making Noise? What Each Sound Means
 - [x] home-safety/fire-safety | space-heater-safety | Space Heater Safety: How to Use One Safely
-- [ ] hvac/air-filters-and-air-quality | house-too-dry-in-winter | House Too Dry in Winter? How to Add Humidity
-- [ ] home-safety/storm-and-outage-prep | ice-dams-on-roof | Ice Dams on Your Roof? Causes and What to Do
-- [ ] hvac/furnaces | furnace-smells-like-burning | Furnace Smells Like Burning? What's Normal and What Isn't
+- [x] hvac/air-filters-and-air-quality | house-too-dry-in-winter | House Too Dry in Winter? How to Add Humidity
+- [x] home-safety/storm-and-outage-prep | ice-dams-on-roof | Ice Dams on Your Roof? Causes and What to Do
+- [x] hvac/furnaces | furnace-smells-like-burning | Furnace Smells Like Burning? What's Normal and What Isn't

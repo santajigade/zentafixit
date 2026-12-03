@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <defs>
+    <marker id="ida" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d9442b"/></marker>
+    <marker id="idb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566475"/></marker>
+    <marker id="idc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d5fae"/></marker>
+  </defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">How an ice dam forms</text>
+  <!-- ground -->
+  <rect x="0" y="388" width="640" height="12" fill="#d5dee8"/>
+  <!-- wall and ceiling -->
+  <rect x="196" y="204" width="12" height="184" fill="#d5dee8" stroke="#566475" stroke-width="1.5"/>
+  <rect x="208" y="292" width="432" height="8" fill="#d5dee8" stroke="#566475" stroke-width="1.5"/>
+  <rect x="208" y="282" width="432" height="10" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1"/>
+  <!-- roof deck -->
+  <path d="M50 253L620 63V75L50 265Z" fill="#0f2240"/>
+  <!-- snow on upper roof, thinner where melting -->
+  <path d="M250 186L620 63V47L250 176Z" fill="#fff" stroke="#566475" stroke-width="1.5"/>
+  <!-- pooled water behind dam -->
+  <path d="M206 201L252 186V178L206 192Z" fill="#1d5fae"/>
+  <!-- ice dam -->
+  <path d="M60 250L208 201V186C170 186 120 204 72 232Z" fill="#dfe9f7" stroke="#1d5fae" stroke-width="2"/>
+  <!-- icicles -->
+  <g fill="#dfe9f7" stroke="#1d5fae" stroke-width="1.5"><path d="M54 256l7 40 7-42z"/><path d="M76 249l6 28 6-30z"/><path d="M98 241l5 22 5-24z"/></g>
+  <!-- leak path -->
+  <path d="M232 190C236 220 232 250 240 280" fill="none" stroke="#1d5fae" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#idc)"/>
+  <path d="M244 306c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z" fill="#1d5fae"/>
+  <!-- heat arrows -->
+  <g fill="none" stroke="#d9442b" stroke-width="2.5" marker-end="url(#ida)">
+    <path d="M340 276C330 240 350 210 340 176"/><path d="M400 276C390 230 410 190 400 156"/>
+  </g>
+  <!-- leaders -->
+  <g fill="none" stroke="#566475" stroke-width="1.5" marker-end="url(#idb)">
+    <path d="M210 82L330 146"/><path d="M196 152L226 184"/>
+  </g>
+  <!-- labels -->
+  <g font-size="14" font-weight="700" fill="#14202c">
+    <text x="24" y="70">Snow melts on the warm upper roof</text>
+    <text x="72" y="206">Ice dam</text>
+    <text x="24" y="320">Cold eave:</text>
+    <text x="440" y="208">Heat leaks into</text>
+    <text x="440" y="226">the attic</text>
+    <text x="270" y="330">Water backs up under the</text>
+    <text x="270" y="348">shingles and leaks inside</text>
+  </g>
+  <g font-size="12" fill="#566475">
+    <text x="112" y="148">Pooled water</text>
+    <text x="24" y="338">meltwater refreezes</text>
+    <text x="24" y="354">at the roof edge</text>
+    <text x="440" y="246">from gaps and thin</text>
+    <text x="440" y="262">insulation</text>
+    <text x="270" y="366">Ceiling stains, wet insulation</text>
+  </g>
+</svg>

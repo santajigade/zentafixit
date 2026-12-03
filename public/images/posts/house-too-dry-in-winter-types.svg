@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="420" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Humidifier types compared</text>
+  <rect x="24" y="50" width="592" height="30" rx="6" fill="#0f2240"/>
+  <g font-size="13" font-weight="700" fill="#fff"><text x="38" y="70">Type</text><text x="206" y="70">How it works</text><text x="420" y="70">Watch out for</text></g>
+  <g fill="#fff" stroke="#d5dee8" stroke-width="2">
+    <rect x="24" y="88" width="592" height="72" rx="6"/>
+    <rect x="24" y="168" width="592" height="72" rx="6"/>
+    <rect x="24" y="248" width="592" height="72" rx="6"/>
+    <rect x="24" y="328" width="592" height="72" rx="6"/>
+  </g>
+  <g><rect x="24" y="88" width="8" height="72" rx="3" fill="#1f8a5b"/><rect x="24" y="168" width="8" height="72" rx="3" fill="#1d5fae"/><rect x="24" y="248" width="8" height="72" rx="3" fill="#d9442b"/><rect x="24" y="328" width="8" height="72" rx="3" fill="#0f2240"/></g>
+  <g font-size="13" font-weight="700" fill="#14202c">
+    <text x="42" y="118">Evaporative</text><text x="42" y="198">Ultrasonic</text><text x="42" y="278">Warm mist</text><text x="42" y="358">Whole-house</text>
+  </g>
+  <g font-size="12" fill="#566475">
+    <text x="42" y="136">cool mist</text><text x="42" y="216">cool mist</text><text x="42" y="296">steam</text><text x="42" y="376">on the furnace</text>
+  </g>
+  <g font-size="13" fill="#14202c">
+    <text x="206" y="118">Fan blows air through</text><text x="206" y="136">a wet wick</text>
+    <text x="206" y="198">Vibrating plate makes</text><text x="206" y="216">a fine, cool mist</text>
+    <text x="206" y="278">Heats water into</text><text x="206" y="296">steam</text>
+    <text x="206" y="358">Adds moisture to air</text><text x="206" y="376">in the ductwork</text>
+  </g>
+  <g font-size="13" fill="#14202c">
+    <text x="420" y="118">Wick needs replacing.</text><text x="420" y="136">No white dust.</text>
+    <text x="420" y="198">White dust from tap</text><text x="420" y="216">water: use distilled</text>
+    <text x="420" y="278" font-weight="700" fill="#d9442b">Burn risk for kids</text><text x="420" y="296">and pets</text>
+    <text x="420" y="358">Needs a water line.</text><text x="420" y="376">Pro install.</text>
+  </g>
+</svg>

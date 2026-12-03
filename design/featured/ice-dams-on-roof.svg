@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- wall -->
+  <path d="M640 258L1040 142V606H640z" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <rect x="740" y="400" width="140" height="120" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <path d="M810 400v120M740 460h140" stroke="#0f2240" stroke-width="4"/>
+  <!-- roof -->
+  <path d="M240 330L1200 50V96L270 368z" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <!-- snow on roof -->
+  <path d="M520 240L1200 40V12L540 206z" fill="#f3f6fa" stroke="#9fc4f0" stroke-width="4"/>
+  <!-- ice dam -->
+  <path d="M250 326L560 236C520 214 430 222 340 262C300 280 270 300 250 326z" fill="#dfe9f7" stroke="#9fc4f0" stroke-width="4"/>
+  <!-- icicles -->
+  <g fill="#dfe9f7" stroke="#9fc4f0" stroke-width="3">
+    <path d="M250 334l14 120 14-128z"/><path d="M300 322l12 90 12-94z"/><path d="M350 308l10 130 10-134z"/><path d="M400 294l9 70 9-72z"/><path d="M450 280l8 96 8-98z"/>
+  </g>
+  <!-- yellow accent: meltwater drop behind dam -->
+  <path d="M600 140c18 26 28 40 28 54a28 28 0 0 1-56 0c0-14 10-28 28-54z" fill="#ffd23f"/>
+  <!-- dimension line -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M1090 160v446M1080 160h20M1080 606h20"/></g>
+  <!-- snowflakes -->
+  <g stroke="#9fc4f0" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M140 120v70M105 155h70M115 130l50 50M165 130l-50 50"/>
+    <path d="M140 470v50M115 495h50M122 477l36 36M158 477l-36 36"/>
+  </g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>
