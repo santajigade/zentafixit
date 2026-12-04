@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- floor -->
+  <rect x="120" y="560" width="960" height="10" fill="#9fc4f0" fill-opacity=".5"/>
+  <!-- vent pipes -->
+  <g fill="#f3f6fa" stroke="#0f2240" stroke-width="4"><rect x="392" y="40" width="30" height="180"/><rect x="432" y="40" width="30" height="180"/></g>
+  <!-- furnace -->
+  <rect x="470" y="120" width="300" height="440" rx="18" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="500" y="150" width="240" height="140" rx="10" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="4" opacity=".55"><path d="M520 180h200M520 210h200M520 240h200M520 270h200"/></g>
+  <rect x="500" y="320" width="240" height="210" rx="10" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <circle cx="530" cy="500" r="9" fill="#ffd23f"/>
+  <!-- trap and hose -->
+  <path d="M680 380h36v40a18 18 0 0 1-36 0z" fill="#dfe9f7" stroke="#0f2240" stroke-width="4"/>
+  <path d="M716 410H820V530H860" fill="none" stroke="#9fc4f0" stroke-width="8"/>
+  <!-- pump -->
+  <rect x="850" y="490" width="110" height="70" rx="8" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <!-- puddle and drops -->
+  <ellipse cx="560" cy="566" rx="200" ry="16" fill="#dfe9f7" stroke="#9fc4f0" stroke-width="4"/>
+  <g fill="#9fc4f0"><path d="M760 440c10 16 16 26 16 34a16 16 0 0 1-32 0c0-8 6-18 16-34z"/><path d="M300 380c14 22 22 36 22 46a22 22 0 0 1-44 0c0-10 8-24 22-46z"/></g>
+  <path d="M260 250c20 32 32 52 32 66a32 32 0 0 1-64 0c0-14 12-34 32-66z" fill="none" stroke="#ffd23f" stroke-width="7"/>
+  <!-- dimension line -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M1010 120v440M1000 120h20M1000 560h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

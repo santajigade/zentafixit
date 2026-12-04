@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- window frame -->
+  <rect x="330" y="70" width="540" height="470" rx="12" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="360" y="100" width="225" height="410" rx="6" fill="#dfe9f7" stroke="#0f2240" stroke-width="4"/>
+  <rect x="615" y="100" width="225" height="410" rx="6" fill="#dfe9f7" stroke="#0f2240" stroke-width="4"/>
+  <!-- fog at bottom -->
+  <path d="M362 400c40-14 80 10 120-4s70 10 101 0v108H362z" fill="#f3f6fa" fill-opacity=".85"/>
+  <path d="M617 410c40-14 80 10 120-4s70 10 101 0v98H617z" fill="#f3f6fa" fill-opacity=".85"/>
+  <!-- droplets -->
+  <g fill="#9fc4f0">
+    <circle cx="410" cy="170" r="9"/><circle cx="470" cy="230" r="12"/><circle cx="530" cy="160" r="8"/><circle cx="440" cy="320" r="11"/><circle cx="545" cy="300" r="9"/>
+    <circle cx="670" cy="200" r="10"/><circle cx="740" cy="150" r="8"/><circle cx="790" cy="260" r="12"/><circle cx="700" cy="330" r="9"/><circle cx="780" cy="360" r="8"/>
+  </g>
+  <g stroke="#9fc4f0" stroke-width="5" stroke-linecap="round"><path d="M470 242v60M790 272v70M440 331v40"/></g>
+  <!-- sill -->
+  <rect x="300" y="540" width="600" height="28" rx="6" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <ellipse cx="500" cy="540" rx="80" ry="6" fill="#9fc4f0"/>
+  <!-- hygrometer dial accent -->
+  <circle cx="1010" cy="200" r="70" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <path d="M960 220a52 52 0 0 1 100 0" fill="none" stroke="#ffd23f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M1010 200l30-30" stroke="#0f2240" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="1010" cy="200" r="8" fill="#0f2240"/>
+  <!-- snowflake -->
+  <g stroke="#9fc4f0" stroke-width="5" stroke-linecap="round" fill="none"><path d="M180 200v80M140 240h80M152 212l56 56M208 212l-56 56"/><path d="M200 440v44M178 462h44M184 446l32 32M216 446l-32 32"/></g>
+  <!-- dimension line -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M330 40h540M330 30v20M870 30v20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

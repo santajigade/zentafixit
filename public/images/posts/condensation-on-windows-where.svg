@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Where is the water? What it means</text>
+  <g stroke-width="2">
+    <rect x="20" y="52" width="190" height="330" rx="8" fill="#fff" stroke="#1d5fae"/>
+    <rect x="225" y="52" width="190" height="330" rx="8" fill="#fff" stroke="#1f8a5b"/>
+    <rect x="430" y="52" width="190" height="330" rx="8" fill="#fff" stroke="#d9442b"/>
+  </g>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <text x="115" y="78" fill="#1d5fae">On the inside</text>
+    <text x="320" y="78" fill="#1f8a5b">On the outside</text>
+    <text x="525" y="78" fill="#d9442b">Between the panes</text>
+  </g>
+  <!-- pane pairs -->
+  <g fill="#dfe9f7" stroke="#0f2240" stroke-width="2">
+    <rect x="98" y="96" width="6" height="120"/><rect x="126" y="96" width="6" height="120"/>
+    <rect x="303" y="96" width="6" height="120"/><rect x="331" y="96" width="6" height="120"/>
+    <rect x="508" y="96" width="6" height="120"/><rect x="536" y="96" width="6" height="120"/>
+  </g>
+  <g fill="#1d5fae">
+    <circle cx="140" cy="120" r="4"/><circle cx="141" cy="150" r="5"/><circle cx="140" cy="182" r="4"/><circle cx="141" cy="206" r="4"/>
+    <circle cx="295" cy="120" r="4"/><circle cx="294" cy="150" r="5"/><circle cx="295" cy="182" r="4"/><circle cx="294" cy="206" r="4"/>
+    <circle cx="525" cy="120" r="4"/><circle cx="524" cy="150" r="5"/><circle cx="525" cy="182" r="4"/><circle cx="524" cy="206" r="4"/>
+  </g>
+  <g font-size="12" fill="#566475" text-anchor="middle">
+    <text x="70" y="236">Out</text><text x="160" y="236">In</text>
+    <text x="275" y="236">Out</text><text x="365" y="236">In</text>
+    <text x="480" y="236">Out</text><text x="570" y="236">In</text>
+  </g>
+  <g font-size="13" fill="#14202c">
+    <text x="34" y="272">Indoor humidity is</text>
+    <text x="34" y="292">too high for the</text>
+    <text x="34" y="312">cold glass</text>
+    <text x="239" y="272">Common on cool,</text>
+    <text x="239" y="292">damp mornings with</text>
+    <text x="239" y="312">efficient glass</text>
+    <text x="444" y="272">The seal around the</text>
+    <text x="444" y="292">glass has failed</text>
+  </g>
+  <g font-size="13" font-weight="700">
+    <text x="34" y="352" fill="#1d5fae">Lower humidity</text>
+    <text x="239" y="352" fill="#1f8a5b">Normal, no fix</text>
+    <text x="444" y="352" fill="#d9442b">Replace the glass</text>
+  </g>
+</svg>

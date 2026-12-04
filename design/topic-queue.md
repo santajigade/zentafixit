@@ -135,3 +135,6 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] hvac/air-filters-and-air-quality | house-too-dry-in-winter | House Too Dry in Winter? How to Add Humidity
 - [x] home-safety/storm-and-outage-prep | ice-dams-on-roof | Ice Dams on Your Roof? Causes and What to Do
 - [x] hvac/furnaces | furnace-smells-like-burning | Furnace Smells Like Burning? What's Normal and What Isn't
+- [x] hvac/heat-pumps | heat-pump-emergency-heat | Heat Pump Emergency Heat: What It Is and When to Use It
+- [x] hvac/furnaces | furnace-leaking-water | Furnace Leaking Water? Causes and Fixes
+- [x] hvac/air-filters-and-air-quality | condensation-on-windows | Condensation on Windows in Winter? Causes and Fixes

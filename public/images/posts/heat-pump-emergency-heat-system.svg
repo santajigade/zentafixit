@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <defs><marker id="hpeh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d5fae"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Where emergency heat comes from</text>
+  <!-- outdoor unit -->
+  <rect x="40" y="160" width="150" height="130" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <rect x="34" y="148" width="162" height="14" rx="4" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <circle cx="115" cy="225" r="40" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+  <path d="M115 225l0-32M115 225l28 16M115 225l-28 16" stroke="#0f2240" stroke-width="2"/>
+  <text x="115" y="316" font-size="14" font-weight="700" fill="#14202c" text-anchor="middle">Outdoor unit</text>
+  <text x="115" y="334" font-size="12" fill="#d9442b" text-anchor="middle">Off in emergency heat</text>
+  <!-- wall -->
+  <path d="M250 60V350" stroke="#566475" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="258" y="74" font-size="12" fill="#566475">House wall</text>
+  <!-- refrigerant lines -->
+  <path d="M190 200H400M190 230H400" stroke="#1d5fae" stroke-width="3" fill="none"/>
+  <text x="264" y="190" font-size="13" fill="#14202c">Refrigerant lines</text>
+  <text x="270" y="252" font-size="12" fill="#566475">Moves heat inside</text>
+  <!-- air handler -->
+  <rect x="400" y="70" width="180" height="270" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <rect x="414" y="88" width="152" height="80" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <path d="M424 152l10-14 10 14 10-14 10 14 10-14 10 14 10-14 10 14 10-14 10 14 10-14 10 14" fill="none" stroke="#d9442b" stroke-width="2"/>
+  <text x="490" y="110" font-size="14" font-weight="700" fill="#14202c" text-anchor="middle">Backup heat</text>
+  <text x="490" y="128" font-size="12" fill="#566475" text-anchor="middle">strips or furnace</text>
+  <rect x="414" y="186" width="152" height="60" rx="8" fill="#dfe9f7" stroke="#1d5fae" stroke-width="2"/>
+  <text x="490" y="221" font-size="14" font-weight="700" fill="#14202c" text-anchor="middle">Indoor coil</text>
+  <rect x="414" y="262" width="152" height="62" rx="8" fill="#f3f6fa" stroke="#566475" stroke-width="2"/>
+  <text x="490" y="298" font-size="14" font-weight="700" fill="#14202c" text-anchor="middle">Blower</text>
+  <path d="M490 70V50" stroke="#1d5fae" stroke-width="2" marker-end="url(#hpeh)"/>
+  <text x="502" y="58" font-size="12" fill="#566475">Warm air</text>
+  <!-- notes -->
+  <text x="24" y="370" font-size="13" fill="#14202c"><tspan font-weight="700">Aux heat:</tspan> backup heat runs together with the outdoor unit.</text>
+  <text x="24" y="390" font-size="13" fill="#14202c"><tspan font-weight="700">Emergency heat:</tspan> outdoor unit off, backup heat only.</text>
+</svg>

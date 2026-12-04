@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <defs><marker id="cwy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566475"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Why water forms on the inside of the glass</text>
+  <rect x="24" y="56" width="270" height="230" rx="8" fill="#dfe9f7"/>
+  <rect x="326" y="56" width="290" height="230" rx="8" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <!-- window panes -->
+  <rect x="294" y="56" width="8" height="230" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <rect x="318" y="56" width="8" height="230" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <rect x="294" y="286" width="120" height="14" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <ellipse cx="350" cy="285" rx="22" ry="3" fill="#1d5fae" fill-opacity=".5"/>
+  <!-- droplets -->
+  <g fill="#1d5fae"><circle cx="333" cy="120" r="4"/><circle cx="335" cy="160" r="5"/><circle cx="332" cy="200" r="4"/><circle cx="334" cy="236" r="5"/><circle cx="333" cy="268" r="4"/><path d="M335 165V196" stroke="#1d5fae" stroke-width="2"/></g>
+  <!-- snowflake -->
+  <g stroke="#1d5fae" stroke-width="3" stroke-linecap="round"><path d="M150 160v60M120 190h60M129 169l42 42M171 169l-42 42"/></g>
+  <text x="44" y="86" font-size="14" font-weight="700" fill="#0f2240">Outside</text>
+  <text x="44" y="108" font-size="13" fill="#14202c">Cold air chills the glass</text>
+  <text x="44" y="262" font-size="12" fill="#566475">Colder outside means colder glass</text>
+  <text x="390" y="86" font-size="14" font-weight="700" fill="#0f2240">Inside</text>
+  <text x="390" y="108" font-size="13" fill="#14202c">Warm, moist air</text>
+  <g fill="none" stroke="#566475" stroke-width="2" marker-end="url(#cwy)"><path d="M540 150c-30-12-60 12-90 0s-50 0-90 6"/></g>
+  <text x="390" y="190" font-size="13" fill="#14202c">Water forms where the</text>
+  <text x="390" y="208" font-size="13" fill="#14202c">air meets cold glass</text>
+  <text x="390" y="262" font-size="12" fill="#566475">Drips collect on the sill</text>
+  <rect x="24" y="314" width="592" height="72" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="44" y="338" font-size="13" fill="#566475">Three ways to stop it</text>
+  <g font-size="14" font-weight="700" fill="#14202c">
+    <text x="44" y="366">Lower humidity</text>
+    <text x="230" y="366">Move air across glass</text>
+    <text x="440" y="366">Insulate the window</text>
+  </g>
+</svg>
