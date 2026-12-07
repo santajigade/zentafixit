@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="440" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Staying warm without power: safe vs never</text>
+  <rect x="24" y="54" width="286" height="300" rx="8" fill="#fff" stroke="#1f8a5b" stroke-width="2"/>
+  <text x="44" y="84" font-size="14" font-weight="700" fill="#1f8a5b">Safer choices</text>
+  <g font-size="13" fill="#14202c">
+    <text x="44" y="116">Layers, hats and blankets</text>
+    <text x="44" y="146">Sleeping bags in one room</text>
+    <text x="44" y="176">Fireplace or wood stove,</text>
+    <text x="56" y="194" fill="#566475">inspected, flue open</text>
+    <text x="44" y="224">Heater labeled for indoor use,</text>
+    <text x="56" y="242" fill="#566475">used exactly as directed</text>
+    <text x="44" y="272">Electric blanket on a</text>
+    <text x="56" y="290" fill="#566475">power station</text>
+    <text x="44" y="320">Furnace on a generator via</text>
+    <text x="56" y="338" fill="#566475">transfer switch or interlock</text>
+  </g>
+  <rect x="330" y="54" width="286" height="300" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="350" y="84" font-size="14" font-weight="700" fill="#d9442b">Never use indoors</text>
+  <g font-size="13" fill="#14202c">
+    <text x="350" y="116">Gas oven or stovetop</text>
+    <text x="350" y="146">Charcoal or gas grill</text>
+    <text x="350" y="176">Camp stove or patio heater</text>
+    <text x="350" y="206">Generator in the house,</text>
+    <text x="362" y="224" fill="#566475">garage, basement or shed</text>
+    <text x="350" y="254">Car running in an</text>
+    <text x="362" y="272" fill="#566475">attached garage</text>
+  </g>
+  <rect x="24" y="370" width="592" height="54" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="40" y="394" font-size="13" font-weight="700" fill="#14202c">Keep a battery CO alarm near sleeping areas.</text>
+  <text x="40" y="413" font-size="13" fill="#14202c">If it sounds, get everyone outside and call 911.</text>
+</svg>

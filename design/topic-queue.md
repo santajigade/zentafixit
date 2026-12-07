@@ -110,7 +110,7 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] tv-audio/streaming-problems | netflix-not-working-on-tv | Streaming App Not Working on Your TV? Fixes
 - [x] appliances/washers-and-dryers | dryer-making-noise | Dryer Making Noise? What It Means
 - [ ] hvac/air-conditioners | ac-short-cycling | AC Turning On and Off Too Often? Fixes
-- [ ] gadgets/monitors-and-displays | second-monitor-not-detected | Second Monitor Not Detected? Fixes
+- [x] gadgets/monitors-and-displays | second-monitor-not-detected | Second Monitor Not Detected? Fixes
 - [ ] electrical/lighting-and-ceiling-fans | ceiling-fan-wobbling | Ceiling Fan Wobbling? How to Fix It
 - [ ] smart-home/smart-locks | smart-lock-battery-dead | Smart Lock Battery Dead? How to Get In
 - [ ] pc-laptops/windows-problems | windows-11-wont-boot | Windows 11 Won't Boot? Fixes
@@ -138,3 +138,8 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] hvac/heat-pumps | heat-pump-emergency-heat | Heat Pump Emergency Heat: What It Is and When to Use It
 - [x] hvac/furnaces | furnace-leaking-water | Furnace Leaking Water? Causes and Fixes
 - [x] hvac/air-filters-and-air-quality | condensation-on-windows | Condensation on Windows in Winter? Causes and Fixes
+- [x] hvac/heat-pumps | heat-pump-running-constantly | Heat Pump Running Constantly in Winter? What's Normal and What to Fix
+- [x] home-safety/storm-and-outage-prep | keep-house-warm-power-outage | How to Keep Your House Warm During a Winter Power Outage
+- [ ] electrical/generators-and-transfer-switches | portable-generator-safety | Portable Generator Safety: Where to Run It and How to Connect It
+- [ ] plumbing/leaks-and-drips | frozen-outdoor-faucet | Outdoor Faucet Frozen or Leaking? How to Winterize a Hose Bib
+- [ ] plumbing/leaks-and-drips | burst-pipe-what-to-do | Burst Pipe? What to Do Right Now

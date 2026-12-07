@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- snow ground -->
+  <path d="M80 560c80-30 160-30 240-10s160 20 240 0 160-25 240-5v61H80z" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <!-- outdoor unit -->
+  <rect x="170" y="230" width="380" height="320" rx="18" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <path d="M160 232c40-30 360-30 400 0v18H160z" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <circle cx="360" cy="390" r="110" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="7" stroke-linecap="round"><path d="M360 390V305M360 390l74 42M360 390l-74 42"/></g>
+  <circle cx="360" cy="390" r="14" fill="#ffd23f" stroke="#0f2240" stroke-width="4"/>
+  <!-- motion arcs -->
+  <g fill="none" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"><path d="M240 330a130 130 0 0 1 60-60"/><path d="M480 450a130 130 0 0 1-60 60"/></g>
+  <!-- snowflakes -->
+  <g stroke="#9fc4f0" stroke-width="4" stroke-linecap="round"><path d="M640 120v40M620 140h40M626 126l28 28M654 126l-28 28"/><path d="M110 150v30M95 165h30"/><path d="M600 300v30M585 315h30"/></g>
+  <!-- thermostat -->
+  <rect x="770" y="180" width="270" height="300" rx="28" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="805" y="220" width="200" height="120" rx="12" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <circle cx="905" cy="280" r="38" fill="none" stroke="#ffd23f" stroke-width="10"/>
+  <path d="M905 280l22-20" stroke="#0f2240" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="850" cy="410" r="22" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <circle cx="960" cy="410" r="22" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <!-- dimension line -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M1090 180v300M1080 180h20M1080 480h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>
