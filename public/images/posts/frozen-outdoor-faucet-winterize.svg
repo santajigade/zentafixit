@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="380" fill="#f3f6fa"/>
+  <defs><marker id="fofArrowB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Winterize an outdoor faucet in 4 steps</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="24" y="56" width="276" height="120" rx="8"/>
+    <rect x="340" y="56" width="276" height="120" rx="8"/>
+    <rect x="24" y="200" width="276" height="120" rx="8"/>
+    <rect x="340" y="200" width="276" height="120" rx="8"/>
+  </g>
+  <path d="M302 116H336" stroke="#0f2240" stroke-width="2" marker-end="url(#fofArrowB)"/>
+  <path d="M478 178C478 190 162 186 162 196" fill="none" stroke="#0f2240" stroke-width="2" marker-end="url(#fofArrowB)"/>
+  <path d="M302 260H336" stroke="#0f2240" stroke-width="2" marker-end="url(#fofArrowB)"/>
+  <g fill="#ffd23f" stroke="#0f2240" stroke-width="1.5"><circle cx="52" cy="84" r="14"/><circle cx="368" cy="84" r="14"/><circle cx="52" cy="228" r="14"/><circle cx="368" cy="228" r="14"/></g>
+  <g font-size="14" font-weight="700" fill="#0f2240" text-anchor="middle"><text x="52" y="89">1</text><text x="368" y="89">2</text><text x="52" y="233">3</text><text x="368" y="233">4</text></g>
+  <g font-size="14" font-weight="700" fill="#14202c">
+    <text x="76" y="89">Disconnect the hose</text>
+    <text x="392" y="89">Close the indoor shutoff</text>
+    <text x="76" y="233">Open the outdoor faucet</text>
+    <text x="392" y="233">Fit an insulated cover</text>
+  </g>
+  <g font-size="13" fill="#566475">
+    <text x="44" y="124">Remove hoses, splitters</text>
+    <text x="44" y="144">and timers too.</text>
+    <text x="360" y="124">On the pipe just inside the</text>
+    <text x="360" y="144">wall, if you have one.</text>
+    <text x="44" y="268">Leave it open to drain. Open</text>
+    <text x="44" y="288">the bleeder cap over a bucket.</text>
+    <text x="360" y="268">Traps a little house heat</text>
+    <text x="360" y="288">and blocks the wind.</text>
+  </g>
+  <text x="24" y="352" font-size="13" fill="#d9442b">Frost-free faucets still need the hose removed to drain.</text>
+</svg>

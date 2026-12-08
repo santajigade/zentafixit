@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="420" fill="#f3f6fa"/>
+  <defs><marker id="bpArrowA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">What to do when a pipe bursts</text>
+  <rect x="24" y="52" width="380" height="44" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="24" y="112" width="380" height="44" rx="8"/>
+    <rect x="24" y="172" width="380" height="44" rx="8"/>
+    <rect x="24" y="232" width="380" height="44" rx="8"/>
+    <rect x="24" y="292" width="380" height="44" rx="8"/>
+    <rect x="24" y="352" width="380" height="44" rx="8"/>
+  </g>
+  <g stroke="#0f2240" stroke-width="2">
+    <path d="M214 96v12" marker-end="url(#bpArrowA)"/>
+    <path d="M214 156v12" marker-end="url(#bpArrowA)"/>
+    <path d="M214 216v12" marker-end="url(#bpArrowA)"/>
+    <path d="M214 276v12" marker-end="url(#bpArrowA)"/>
+    <path d="M214 336v12" marker-end="url(#bpArrowA)"/>
+  </g>
+  <g fill="#0f2240" font-size="14" font-weight="700" text-anchor="middle">
+    <text x="48" y="79">1</text><text x="48" y="139">2</text><text x="48" y="199">3</text><text x="48" y="259">4</text><text x="48" y="319">5</text><text x="48" y="379">6</text>
+  </g>
+  <g font-size="14" fill="#14202c">
+    <text x="70" y="79" font-weight="700">Shut off the main water valve</text>
+    <text x="70" y="139">Power off to wet areas, if safe to reach</text>
+    <text x="70" y="199">Open faucets to drain the pipes</text>
+    <text x="70" y="259">Turn off the water heater</text>
+    <text x="70" y="319">Call a plumber, take photos</text>
+    <text x="70" y="379">Dry out within 24 to 48 hours</text>
+  </g>
+  <rect x="424" y="52" width="192" height="128" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="440" y="76" font-size="14" font-weight="700" fill="#d9442b">Can't shut it off?</text>
+  <g font-size="13" fill="#14202c">
+    <text x="440" y="100">Call your water utility.</text>
+    <text x="440" y="120">They can shut off the</text>
+    <text x="440" y="140">water at the curb or</text>
+    <text x="440" y="160">meter.</text>
+  </g>
+  <rect x="424" y="196" width="192" height="88" rx="8" fill="#fff" stroke="#1d5fae" stroke-width="2"/>
+  <text x="440" y="220" font-size="14" font-weight="700" fill="#1d5fae">On a well?</text>
+  <g font-size="13" fill="#14202c">
+    <text x="440" y="244">Switch off the well</text>
+    <text x="440" y="264">pump breaker.</text>
+  </g>
+  <rect x="424" y="300" width="192" height="96" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="440" y="324" font-size="14" font-weight="700" fill="#d9442b">Stay out if</text>
+  <g font-size="13" fill="#14202c">
+    <text x="440" y="348">water touches outlets,</text>
+    <text x="440" y="368">the panel or a ceiling</text>
+    <text x="440" y="388">is sagging.</text>
+  </g>
+</svg>

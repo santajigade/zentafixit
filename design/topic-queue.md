@@ -140,6 +140,10 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] hvac/air-filters-and-air-quality | condensation-on-windows | Condensation on Windows in Winter? Causes and Fixes
 - [x] hvac/heat-pumps | heat-pump-running-constantly | Heat Pump Running Constantly in Winter? What's Normal and What to Fix
 - [x] home-safety/storm-and-outage-prep | keep-house-warm-power-outage | How to Keep Your House Warm During a Winter Power Outage
-- [ ] electrical/generators-and-transfer-switches | portable-generator-safety | Portable Generator Safety: Where to Run It and How to Connect It
-- [ ] plumbing/leaks-and-drips | frozen-outdoor-faucet | Outdoor Faucet Frozen or Leaking? How to Winterize a Hose Bib
-- [ ] plumbing/leaks-and-drips | burst-pipe-what-to-do | Burst Pipe? What to Do Right Now
+- [x] electrical/generators-and-transfer-switches | portable-generator-safety | Portable Generator Safety: Where to Run It and How to Connect It
+- [x] plumbing/leaks-and-drips | frozen-outdoor-faucet | Outdoor Faucet Frozen or Leaking? How to Winterize a Hose Bib
+- [x] plumbing/leaks-and-drips | burst-pipe-what-to-do | Burst Pipe? What to Do Right Now
+- [ ] appliances/water-heaters | water-heater-not-hot-enough | Water Heater Not Hot Enough in Winter? Causes and Fixes
+- [ ] hvac/air-filters-and-air-quality | humidifier-not-working | Whole-House Humidifier Not Working? Fixes
+- [ ] hvac/seasonal-maintenance | how-to-winterize-your-home | How to Winterize Your Home: A Checklist
+- [ ] home-safety/fire-safety | christmas-tree-fire-safety | Christmas Tree Fire Safety: Watering, Lights and Placement

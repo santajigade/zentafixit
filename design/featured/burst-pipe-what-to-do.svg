@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- pipe -->
+  <rect x="80" y="260" width="720" height="60" rx="8" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <!-- split -->
+  <path d="M400 262l14 14l-12 14l16 14l-10 14" fill="none" stroke="#0f2240" stroke-width="5" stroke-linejoin="round"/>
+  <!-- spray -->
+  <g stroke="#9fc4f0" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M410 250C390 200 360 160 320 130"/>
+    <path d="M412 248C420 190 430 150 450 110"/>
+    <path d="M416 250C460 210 500 190 540 180"/>
+  </g>
+  <g fill="#9fc4f0"><circle cx="300" cy="120" r="8"/><circle cx="458" cy="96" r="8"/><circle cx="560" cy="176" r="8"/></g>
+  <!-- main shutoff valve -->
+  <path d="M860 290l50-36v72zM960 290l-50-36v72z" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <rect x="900" y="200" width="20" height="56" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <rect x="860" y="182" width="100" height="24" rx="8" fill="#ffd23f" stroke="#0f2240" stroke-width="4"/>
+  <rect x="800" y="270" width="60" height="40" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="960" y="270" width="160" height="40" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <!-- bucket -->
+  <path d="M340 420h150l-18 130H358z" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <path d="M352 440h126" stroke="#9fc4f0" stroke-width="6"/>
+  <path d="M415 330c8 14 12 22 12 28a12 12 0 0 1-24 0c0-6 4-14 12-28z" fill="#ffd23f"/>
+  <!-- dimension line -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M80 360H800M80 348v24M800 348v24"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

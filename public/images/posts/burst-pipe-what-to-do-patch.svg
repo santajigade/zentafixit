@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="360" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Temporary patches for a leaking pipe</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="24" y="52" width="188" height="260" rx="8"/>
+    <rect x="226" y="52" width="188" height="260" rx="8"/>
+    <rect x="428" y="52" width="188" height="260" rx="8"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#14202c">
+    <text x="40" y="78">Repair clamp</text>
+    <text x="242" y="78">Epoxy putty</text>
+    <text x="444" y="78">Rubber and clamps</text>
+  </g>
+  <!-- pipes -->
+  <g fill="#dfe9f7" stroke="#1d5fae" stroke-width="2">
+    <rect x="40" y="118" width="156" height="22" rx="4"/>
+    <rect x="242" y="118" width="156" height="22" rx="4"/>
+    <rect x="444" y="118" width="156" height="22" rx="4"/>
+  </g>
+  <!-- clamp -->
+  <rect x="88" y="108" width="60" height="42" rx="6" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <g fill="#0f2240"><circle cx="98" cy="102" r="5"/><circle cx="138" cy="102" r="5"/><circle cx="98" cy="156" r="5"/><circle cx="138" cy="156" r="5"/></g>
+  <!-- putty -->
+  <ellipse cx="320" cy="129" rx="26" ry="18" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <!-- rubber + hose clamps -->
+  <rect x="482" y="112" width="80" height="34" rx="6" fill="#566475" stroke="#14202c" stroke-width="2"/>
+  <rect x="490" y="108" width="10" height="42" rx="2" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <rect x="544" y="108" width="10" height="42" rx="2" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <g font-size="13" fill="#566475">
+    <text x="40" y="196">Best for a split in a</text>
+    <text x="40" y="216">straight pipe. Center</text>
+    <text x="40" y="236">the pad on the split,</text>
+    <text x="40" y="256">tighten bolts evenly.</text>
+    <text x="242" y="196">For pinholes and small</text>
+    <text x="242" y="216">cracks. Dry the pipe,</text>
+    <text x="242" y="236">press it on, let it</text>
+    <text x="242" y="256">cure fully.</text>
+    <text x="444" y="196">A quick stopgap:</text>
+    <text x="444" y="216">rubber hose or sheet</text>
+    <text x="444" y="236">held by two or more</text>
+    <text x="444" y="256">hose clamps.</text>
+  </g>
+  <text x="24" y="340" font-size="13" font-weight="700" fill="#d9442b">Temporary only. Have a plumber replace the damaged section.</text>
+</svg>

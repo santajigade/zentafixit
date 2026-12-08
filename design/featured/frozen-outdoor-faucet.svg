@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- wall -->
+  <rect x="120" y="90" width="300" height="440" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <g stroke="#d5dee8" stroke-width="4"><path d="M120 150h300M120 210h300M120 270h300M120 330h300M120 390h300M120 450h300"/></g>
+  <!-- faucet -->
+  <rect x="420" y="250" width="160" height="80" rx="14" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="470" y="200" width="40" height="50" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <rect x="440" y="180" width="100" height="28" rx="10" fill="#ffd23f" stroke="#0f2240" stroke-width="4"/>
+  <rect x="540" y="300" width="50" height="70" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <!-- frost -->
+  <g stroke="#9fc4f0" stroke-width="5" stroke-linecap="round"><path d="M450 270l20 30M490 270l20 30M520 270l14 22"/></g>
+  <!-- loose hose coupling and hose -->
+  <rect x="534" y="380" width="62" height="34" rx="6" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <path d="M565 414C565 500 700 520 820 500" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
+  <!-- insulated cover -->
+  <path d="M820 200h180a20 20 0 0 1 20 20v150a20 20 0 0 1 -20 20H820z" fill="#ffd23f" stroke="#0f2240" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="4" stroke-opacity=".35"><path d="M850 220v150M890 220v150M930 220v150M970 220v150"/></g>
+  <!-- snowflakes -->
+  <g stroke="#9fc4f0" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M700 120v60M670 150h60M679 129l42 42M721 129l-42 42"/>
+    <path d="M1080 440v50M1055 465h50M1062 447l36 36M1098 447l-36 36"/>
+  </g>
+  <!-- dimension line -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M120 560H420M120 548v24M420 548v24"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <defs><marker id="pgsArrowB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Ways to connect a portable generator</text>
+  <!-- row 1 -->
+  <rect x="24" y="56" width="592" height="98" rx="8" fill="#fff" stroke="#1f8a5b" stroke-width="2"/>
+  <text x="40" y="82" font-size="14" font-weight="700" fill="#1f8a5b">Safe: extension cords to appliances</text>
+  <text x="40" y="106" font-size="13" fill="#14202c">Heavy-duty outdoor cords, rated for the load,</text>
+  <text x="40" y="126" font-size="13" fill="#14202c">from the generator to each appliance.</text>
+  <rect x="436" y="86" width="52" height="40" rx="6" fill="#f3f6fa" stroke="#0f2240" stroke-width="2"/>
+  <text x="462" y="142" font-size="12" fill="#566475" text-anchor="middle">Generator</text>
+  <path d="M490 106H534" stroke="#0f2240" stroke-width="2" marker-end="url(#pgsArrowB)"/>
+  <rect x="540" y="80" width="44" height="52" rx="6" fill="#dfe9f7" stroke="#1d5fae" stroke-width="2"/>
+  <text x="562" y="148" font-size="12" fill="#566475" text-anchor="middle">Fridge</text>
+  <!-- row 2 -->
+  <rect x="24" y="168" width="592" height="98" rx="8" fill="#fff" stroke="#1f8a5b" stroke-width="2"/>
+  <text x="40" y="194" font-size="14" font-weight="700" fill="#1f8a5b">Safe: transfer switch or interlock</text>
+  <text x="40" y="218" font-size="13" fill="#14202c">Cord to an inlet box, then a transfer switch or</text>
+  <text x="40" y="238" font-size="13" fill="#14202c">interlock installed by a licensed electrician.</text>
+  <rect x="430" y="198" width="44" height="36" rx="6" fill="#f3f6fa" stroke="#0f2240" stroke-width="2"/>
+  <path d="M476 216H496" stroke="#0f2240" stroke-width="2" marker-end="url(#pgsArrowB)"/>
+  <rect x="500" y="204" width="24" height="24" rx="4" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="512" y="254" font-size="12" fill="#566475" text-anchor="middle">Inlet</text>
+  <path d="M526 216H546" stroke="#0f2240" stroke-width="2" marker-end="url(#pgsArrowB)"/>
+  <rect x="550" y="190" width="40" height="52" rx="4" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <path d="M558 202h24M558 212h24M558 222h24M558 232h24" stroke="#566475" stroke-width="2"/>
+  <text x="570" y="258" font-size="12" fill="#566475" text-anchor="middle">Panel</text>
+  <!-- row 3 -->
+  <rect x="24" y="280" width="592" height="98" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="40" y="306" font-size="14" font-weight="700" fill="#d9442b">Never: a cord into a wall or dryer outlet</text>
+  <text x="40" y="330" font-size="13" fill="#14202c">A double-male backfeed cord sends power onto</text>
+  <text x="40" y="350" font-size="13" fill="#14202c">utility lines. It can kill line workers.</text>
+  <rect x="436" y="310" width="52" height="40" rx="6" fill="#f3f6fa" stroke="#0f2240" stroke-width="2"/>
+  <path d="M490 330H534" stroke="#0f2240" stroke-width="2"/>
+  <rect x="540" y="306" width="40" height="48" rx="6" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <path d="M553 320v8M567 320v8M560 336v6" stroke="#0f2240" stroke-width="2"/>
+  <path d="M500 304l40 52M540 304l-40 52" stroke="#d9442b" stroke-width="4" stroke-linecap="round"/>
+</svg>
