@@ -1,9 +1,10 @@
 ---
-title: "Streaming App Not Working on Your TV? 9 Fixes to Try"
+title: "Netflix Not Working on Your TV? 9 Fixes for Any Streaming App"
 description: "Netflix or another streaming app not working on your smart TV or streaming stick? Check for an outage, restart, reinstall, update, then fix network and HDMI."
 pubDate: 2026-11-30
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-30
+updatedDate: 2026-12-09
 category: tv-audio
 subcategory: streaming-problems
 tags: [streaming, netflix, smart tv, streaming stick, apps, hdmi, wi-fi]
@@ -30,6 +31,8 @@ faq:
     a: "Streaming services stop supporting older TVs and devices over time, usually because the device can no longer run the current app or its security requirements. If the app is gone or says the device is no longer supported, a low-cost streaming stick plugged into an HDMI port is the usual fix."
   - q: "Can a VPN stop streaming apps from working?"
     a: "Yes. Many streaming services detect VPN and proxy connections and may refuse to play, show an error or show a different catalog. Turn the VPN off on the TV, the streaming stick or the router and try again."
+  - q: "Why are none of my streaming apps working on my TV?"
+    a: "When every app fails at once, the cause is usually the network or the TV itself, not the apps. Restart the router, unplug the TV for 60 seconds, then check the date and time and run a software update. If you use a streaming stick, restart that too."
 ---
 
 When Netflix or another streaming app stops working on your TV, it might refuse to open, freeze on a loading screen, show an error, or play sound over a black picture. The same steps work for most services, whether the app is built into a smart TV or runs on a streaming stick or box.
@@ -150,6 +153,8 @@ When a streaming stick, box or game console connects through a soundbar, AV rece
 3. Try a different HDMI cable. A damaged or older cable can cause dropouts and black screens.
 4. Turn everything off, then power it on in order: TV first, then the soundbar or receiver, then the streaming device.
 5. Check for firmware updates for the soundbar or receiver, and check its manual for HDCP or 4K settings.
+
+If the stick itself freezes or shows a black screen, see [Roku or streaming stick not working](/tv-audio/roku-not-working/).
 
 ## App missing or won't open on an older TV?
 

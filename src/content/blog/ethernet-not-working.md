@@ -1,9 +1,10 @@
 ---
-title: "Ethernet Not Working? Fixes for a Wired Connection"
+title: "Ethernet Not Working? 8 Fixes for a Wired Connection"
 description: "Ethernet not working on your PC, console or TV? Check link lights, cables and ports, then fix adapter, driver, IP and powerline adapter problems step by step."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-09
 category: networking
 subcategory: ethernet-and-powerline
 tags: [ethernet, wired, network cable, router, powerline, windows, adapter]
@@ -30,6 +31,8 @@ faq:
     a: "Most makers say no. Surge protectors and power strips filter the high-frequency signal powerline adapters use, which can cut speed or stop them pairing. Plug the adapter straight into a wall outlet. Some adapters have a pass-through socket you can plug the strip into."
   - q: "What Ethernet cable should I buy?"
     a: "Cat 5e or Cat 6 cable handles gigabit home internet. Cat 6 has a little more headroom. Pick a length that reaches without being stretched tight, and avoid flat cables pinched under doors."
+  - q: "Why does Ethernet say connected but there's no internet?"
+    a: "The cable link to your router is working, but the router isn't getting internet from the modem or your provider. Check whether Wi-Fi devices are online too. If nothing is online, restart the modem and router and check the modem's online light."
 ---
 
 When a wired connection fails, your computer, console or TV usually says **"network cable unplugged"**, shows no internet, or simply never gets an address. Ethernet is simpler than Wi-Fi, so the fault is almost always in one of a few places along the wire.
@@ -81,6 +84,8 @@ Router ports can fail, especially after a power surge or a storm. Restarting the
 - Restart the router by unplugging its power for about 30 seconds.
 - If you have a separate **network switch** between the router and your device, make sure it has power, then try plugging the device straight into the router to rule the switch out.
 - If one port never lights up with any cable or device, that port is likely dead. Use another one, or replace the router if several are dead.
+
+If no device in the house can get online, check your modem's lights with our [modem lights guide](/networking/modem-lights-meaning/) and see [how to reset a router](/networking/how-to-reset-router/) the right way.
 
 ## 4. Make sure the Ethernet adapter is enabled
 

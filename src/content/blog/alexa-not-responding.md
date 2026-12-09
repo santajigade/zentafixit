@@ -1,9 +1,10 @@
 ---
-title: "Alexa Not Responding? 9 Fixes for Echo Speakers"
+title: "Alexa Not Responding? 9 Fixes for Echo and Echo Dot"
 description: "Alexa not responding on your Echo? Check the mic button, Wi-Fi, wake word, placement and volume, then restart, and reset only as a last resort."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-09
 category: smart-home
 subcategory: smart-speakers
 tags: [alexa, echo, smart speaker, wi-fi, wake word, voice assistant]
@@ -30,6 +31,10 @@ faq:
     a: "No. Unplugging and plugging the Echo back in is a simple restart. Your Wi-Fi details, routines and linked devices stay saved. Only a factory reset erases them."
   - q: "How far away can Alexa hear me?"
     a: "It depends on the model, how loud the room is and where the speaker sits. In a quiet room most people can talk to an Echo from across the room. Noise from a TV, fan or dishwasher, or a speaker tucked into a corner or cabinet, cuts that range a lot."
+  - q: "Why does Alexa respond but there's no sound?"
+    a: "If the light ring reacts but you hear nothing, the volume may be at zero or the Echo may be sending audio to a Bluetooth speaker or another device in a speaker group. Turn the volume up on the Echo itself, then disconnect any Bluetooth device in the Alexa app."
+  - q: "What does Device is unresponsive mean in the Alexa app?"
+    a: "Alexa can't reach that smart device. The Echo itself is fine. Check that the device has power and works in its own app, then disable and re-enable its skill in the Alexa app and ask Alexa to discover devices."
 ---
 
 When Alexa stops responding, the Echo is rarely broken. Something is usually stopping it from **hearing you**, **reaching the internet**, or **playing its answer** where you can hear it.

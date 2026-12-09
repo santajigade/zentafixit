@@ -4,6 +4,7 @@ description: "Roku or other streaming stick not working? Fix a black screen, a d
 pubDate: 2026-11-11
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-11
+updatedDate: 2026-12-09
 category: tv-audio
 subcategory: streaming-problems
 tags: [roku, fire tv, streaming stick, remote, hdmi, wi-fi, streaming]
@@ -30,6 +31,10 @@ faq:
     a: "Yes. A factory reset erases your settings, signed-in apps and network details and returns the device to how it came out of the box. Your account and any subscriptions stay with the service, so you can sign back in afterward. Try the other fixes first."
   - q: "How long do streaming sticks last?"
     a: "There is no fixed lifespan. Many work for years, but older models eventually stop getting software updates and some apps stop supporting them. If an older stick struggles with every app after a reset, a newer model is often the practical fix."
+  - q: "Can you use a Fire TV Stick on a Roku TV?"
+    a: "Yes. A Roku TV has normal HDMI ports, so any streaming stick works in it. Plug the Fire TV Stick into a free HDMI port, power it from its own adapter, and switch the Roku TV to that HDMI input from the Roku home screen."
+  - q: "I plugged in my Roku stick and nothing happened. What should I do?"
+    a: "Switch the TV to the HDMI input the stick is plugged into, then check that the stick has power from its own adapter in a wall outlet, not a weak USB port on the TV. If the status light stays off, try a different outlet and HDMI port."
 ---
 
 When a Roku, Fire TV Stick or other streaming stick stops working, the problem is usually simple: **the TV is on the wrong input**, the stick **isn't getting enough power**, the **remote has lost its connection**, or the **Wi-Fi has dropped**. Most fixes take a few minutes and none need tools.
@@ -140,6 +145,15 @@ If you changed the resolution or a display setting and the screen went black or 
 - Try a different HDMI port, ideally one labeled for 4K or HDR if your TV has one.
 - Some sticks have a remote shortcut to reset display settings. Check the maker's help page for your model.
 - In the display settings, choose **auto-detect** or a lower resolution like 1080p.
+
+## Using a Fire TV Stick on a Roku TV?
+
+A Roku TV is a normal TV with HDMI ports, so a Fire TV Stick or any other streaming stick works in it.
+
+- **Plug the stick into a free HDMI port** and power it from its own adapter in a wall outlet.
+- **Switch the input** from the Roku home screen. Each HDMI port shows as a tile. Select the one the stick is in.
+- **One remote:** turn on **HDMI-CEC** in the Roku TV's settings (often listed as control other devices) and the Fire TV remote can usually turn the TV on and off. Fire TV's equipment control settings can also set up TV volume.
+- If the stick shows nothing, work through causes 2 and 3 above.
 
 ## Still not working? Factory reset
 

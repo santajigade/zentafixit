@@ -1,9 +1,10 @@
 ---
-title: "HDMI ARC vs eARC: What's the Difference and How to Set It Up"
-description: "HDMI ARC vs eARC explained: what each can carry, when you need eARC for lossless audio and Atmos, which cable to use and how to set up your soundbar."
+title: "HDMI ARC vs eARC vs CEC: Which One Do You Need?"
+description: "ARC, eARC or CEC? See what each one does, when you need eARC for Dolby Atmos and lossless audio, how CEC gives you one remote, and how to set it all up."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-09
 category: tv-audio
 subcategory: home-theater-setup
 tags: [hdmi, arc, earc, soundbar, receiver, dolby-atmos, hdmi-cec, home-theater]
@@ -31,6 +32,8 @@ faq:
     a: "Usually yes. ARC lets the TV remote control the soundbar and, on many TVs, carries formats optical can't, such as Dolby Digital Plus. Optical is a good fallback when ARC isn't available or won't work."
   - q: "Why does my soundbar show PCM instead of Dolby?"
     a: "The TV's digital audio output is probably set to PCM, or the source is sending stereo. Set the TV output to Auto, Bitstream or Passthrough and check that the soundbar supports the format."
+  - q: "Do I need ARC, eARC and CEC to use one remote?"
+    a: "For one remote to control power and volume, you need HDMI-CEC turned on in both the TV and the soundbar, plus an ARC or eARC connection between them. eARC isn't needed for one remote. It only matters for lossless audio and full Dolby Atmos."
 ---
 
 HDMI ARC (Audio Return Channel) lets your TV send its sound **back down the same HDMI cable** to a soundbar or AV receiver. One cable carries the picture into the TV and the sound out of it, and your TV remote can usually control the soundbar's volume too.

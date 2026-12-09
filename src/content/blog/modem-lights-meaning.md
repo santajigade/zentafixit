@@ -1,9 +1,10 @@
 ---
-title: "Modem Lights Meaning: What Each Light Tells You"
-description: "What your modem lights mean: power, downstream, upstream, online, Ethernet and Wi-Fi, solid vs blinking, and what to do when the online light is off."
+title: "Modem Lights Meaning: Solid, Blinking and Off Explained"
+description: "What each modem light means when it's solid, blinking or off, with a color guide for power, DS, US, online and Wi-Fi lights and what to do when online is off."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-09
 category: networking
 subcategory: routers-and-modems
 tags: [modem, modem lights, cable modem, router, internet, isp, ethernet]

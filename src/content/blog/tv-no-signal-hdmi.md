@@ -1,9 +1,10 @@
 ---
-title: "TV Says No Signal on HDMI? 9 Fixes That Work"
-description: "TV shows No Signal on HDMI? Check the input, cable, port, HDMI-CEC, receiver, resolution and HDCP with these step-by-step fixes that work on any TV."
+title: "TV Says No Signal? 9 Fixes for HDMI, Cable Box and More"
+description: "TV says No Signal even though everything is plugged in? Check the input, HDMI cable and port, cable box, CEC, resolution and HDCP with these simple fixes."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-09
 category: tv-audio
 subcategory: hdmi-and-connectivity
 tags: [hdmi, tv, no-signal, 4k, soundbar, receiver, hdcp]
@@ -30,6 +31,10 @@ faq:
     a: "That port may be damaged, have a different feature setting from the others, or not support the format your device is sending. Many TVs support 4K at 120Hz on only some ports. Check the labels next to the ports and your TV's manual."
   - q: "Should I turn off HDMI-CEC?"
     a: "Only as a test or if it keeps causing problems. CEC lets one remote control several devices, which is handy. If turning it off fixes the no signal problem, you can leave it off or try turning it back on after a firmware update."
+  - q: "What does No Signal mean on a TV?"
+    a: "It means the TV is on and working, but the input it's set to isn't receiving a picture. The cause is almost always outside the screen itself: the wrong input, a device that's off or asleep, a loose or faulty cable, or a cable box that has lost its own signal."
+  - q: "Why did my TV suddenly start saying No Signal?"
+    a: "A sudden No Signal after it worked fine usually means a device went to sleep, the input changed after a power cut, a cable was knocked loose, or a cable box lost its service. Check the input, then unplug the TV and the device for 60 seconds and plug them back in."
 ---
 
 A **No Signal** message means the TV is working but isn't receiving a picture on the input you've selected. The TV, the cable and the device (cable box, streaming stick, game console or computer) all have to be on, connected and agreeing on the same format.
@@ -150,6 +155,20 @@ HDMI cables are certified by speed, not by version number. A cable that worked f
 - For 4K at 120Hz (newer consoles and gaming PCs), use a **certified Ultra High Speed HDMI** cable. Certified cables carry a label on the packaging you can scan to check it.
 - Plug it into an **HDMI 2.1** port that supports 120Hz. On many TVs that's only one or two of the ports.
 - For long runs, use an **active or fiber optic HDMI cable**. These are usually directional, so the end marked "source" must go to the device.
+
+## No signal from a cable box, satellite or antenna?
+
+If the TV shows No Signal only on the cable or satellite box, the TV is usually fine and the box has lost its picture or its service.
+
+**Fix:**
+
+- **Check the box is on.** Look for its power or clock light. Press the power button on the box, not just the TV remote.
+- **Restart the box.** Unplug it for 60 seconds, plug it back in and wait a few minutes for it to fully start.
+- **Tighten the coax cable** on the back of the box and at the wall outlet, finger tight.
+- **Check for an outage** in your provider's app or website, especially after a storm.
+- **Using an antenna?** Set the TV's input to **TV**, **Antenna** or **Air**, not HDMI, then run a **channel scan** from the TV's settings.
+
+If your streaming stick shows nothing, see [Roku or streaming stick not working](/tv-audio/roku-not-working/). If the TV itself won't power on, see [TV won't turn on](/tv-audio/tv-wont-turn-on/).
 
 ## Still no signal? Update firmware, then reset
 

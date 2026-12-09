@@ -1,9 +1,10 @@
 ---
-title: "Smart TV Won't Connect to Wi-Fi? Fixes"
+title: "Smart TV Won't Connect to Wi-Fi? 8 Quick Fixes That Work"
 description: "Smart TV won't connect to Wi-Fi? Restart the TV from the wall, check the router, password and band, fix DNS and date settings, update firmware or use Ethernet."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-09
 category: tv-audio
 subcategory: smart-tvs
 tags: [smart tv, wifi, router, dns, ethernet, streaming]
@@ -146,6 +147,8 @@ If your TV has an Ethernet (LAN) port, a cable is the most reliable fix. It avoi
 - Check the streaming service's status page or social media for an outage.
 - **Clear the app's cache** if the TV offers it in the app settings.
 - If only one app fails and everything else works, the TV may be too old for the latest version of that app. A plug-in streaming stick is a cheap workaround.
+
+For Netflix and other apps that won't open, see [streaming app not working on your TV](/tv-audio/netflix-not-working-on-tv/). For a stick or box, see [Roku or streaming stick not working](/tv-audio/roku-not-working/).
 
 ## When to call a pro
 

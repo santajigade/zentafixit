@@ -1,9 +1,10 @@
 ---
-title: "TV Won't Turn On? 8 Causes and Fixes"
-description: "TV won't turn on? Check the outlet, power strip, remote and standby light, do a proper power cycle and a flashlight backlight test before paying for repair."
+title: "TV Won't Turn On? 8 Fixes When the Red Light Is On or Off"
+description: "TV won't turn on, or the light blinks and nothing happens? Check the outlet and remote, power cycle it, read the standby light and do a flashlight test."
 pubDate: 2026-11-06
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-06
+updatedDate: 2026-12-09
 category: tv-audio
 subcategory: smart-tvs
 tags: [tv, smart-tv, power, remote, standby-light, backlight, hdmi-cec]
@@ -30,6 +31,10 @@ faq:
     a: "Turn the TV on in a dark room and shine a flashlight close to the screen at an angle. If you can faintly see the picture or menu, the TV is working but the backlight isn't. This test applies to LCD and LED TVs. OLED TVs have no backlight."
   - q: "Is it worth repairing a TV that won't turn on?"
     a: "Check your warranty first, including any extended coverage from your credit card. Outside warranty, a power board or backlight repair can cost a good share of what a new TV costs, so get a written quote and compare it with a replacement before you decide."
+  - q: "Why is my TV light flashing but the TV won't turn on?"
+    a: "A flashing standby light usually means the TV is trying to start and stopping because it detected a fault. Unplug it for 60 seconds with every cable removed and try again. If it keeps flashing, count the blinks and look up the pattern in your manual or on the maker's support site."
+  - q: "My smart TV stopped working suddenly. What should I check first?"
+    a: "Check that the outlet works with a lamp or charger, then unplug the TV for 60 seconds and press the power button on the TV itself, not the remote. If you hear sound but see no picture, do the flashlight test to check the backlight."
 ---
 
 A TV that won't turn on is usually not dead. Most of the time the cause is outside the TV: **a switched-off power strip or dead outlet**, **weak remote batteries**, or **a TV that's frozen in standby** and needs a proper reset.
@@ -152,6 +157,8 @@ If you've tried a known-good wall outlet, a 60 second power cycle with every cab
 - **Write down what you see:** light color, blink pattern, clicks or sounds. Repair shops will ask.
 
 Stop there. Don't open the back panel. Internal repairs involve high voltage and stored charge, and opening the TV can void your warranty.
+
+If the TV turns on but a streaming stick shows nothing, see [Roku or streaming stick not working](/tv-audio/roku-not-working/).
 
 ## When to get it repaired
 

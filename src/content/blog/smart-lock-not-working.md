@@ -1,9 +1,10 @@
 ---
-title: "Smart Lock Not Locking or Unlocking? 8 Causes and Fixes"
+title: "Smart Lock Not Working? 8 Fixes for Locking and Unlocking"
 description: "Smart lock not locking or unlocking? Check the batteries, door alignment, calibration, Bluetooth or Wi-Fi bridge, auto-lock settings and the keypad."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-09
 category: smart-home
 subcategory: smart-locks
 tags: [smart lock, deadbolt, batteries, keypad, bluetooth, wi-fi bridge, auto-lock]
