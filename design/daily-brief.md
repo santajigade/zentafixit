@@ -1,4 +1,4 @@
-# Daily guide run (3 guides per day)
+# Daily guide run (2 guides per day)
 
 Run this once per day. Work in the repo clone at /home/claude/zentafixit.
 
@@ -10,9 +10,9 @@ Run this once per day. Work in the repo clone at /home/claude/zentafixit.
 ## 2. Pick today's topics (seasonal first)
 Santaji's decision (2026-11-30): put seasonal topics first so guides have a better chance in Google Discover.
 1. Check today's month (US seasons). Examples: Dec to Feb furnaces, heat pumps, frozen pipes, space heaters, generators, ice dams, holiday lights; Mar to May sump pumps, AC tune-ups, lawn equipment, allergies and air quality; Jun to Aug AC not cooling, dehumidifiers, storms and power outages, pools; Sep to Nov furnace startup, smoke and CO alarms, gutters, winterizing.
-2. Of today's 3 guides, make at least 2 fit the current season. (Santaji cut the daily count from 4 to 3 on 2026-11-30.) Take seasonal topics from anywhere in the unchecked lines of `design/topic-queue.md` first, then fill the rest with the first unchecked lines in order. Skip any line that is clearly out of season (for example AC topics in winter) and leave it unchecked for later.
+2. Of today's 2 guides, make at least 1 fit the current season. (Santaji cut the daily count from 4 to 3 on 2026-11-30 and from 3 to 2 on 2026-12-09.) Take seasonal topics from anywhere in the unchecked lines of `design/topic-queue.md` first, then fill the rest with the first unchecked lines in order. Skip any line that is clearly out of season (for example AC topics in winter) and leave it unchecked for later.
 3. If the queue has fewer than 2 unchecked seasonal topics, add new high-search-volume US seasonal problems to the `## Seasonal` section of the queue first (slugs must not clash with existing guides or subcategory slugs, categories must exist in `src/data/categories.ts`), then pick from them.
-4. If fewer than 3 unchecked lines remain overall, add new high-search-volume US home and tech problems to the queue (spread across categories).
+4. If fewer than 2 unchecked lines remain overall, add new high-search-volume US home and tech problems to the queue (spread across categories).
 5. Keep titles plain and accurate (no clickbait): Discover penalizes sensational titles.
 
 ## 3. Write each guide
@@ -26,7 +26,7 @@ For each topic: the `.md` guide, 2 diagrams in `public/images/posts/<slug>-<name
 5. Tick the 3 topics `[x]` in `design/topic-queue.md`.
 
 ## 5. Publish
-Commit with message `Add 3 guides: <slugs>` (use the real count if any were left out) and push to main. The push deploys to the live site via GitHub Actions ("Build and deploy to Hostinger"); confirm that run succeeds. Never push a failing build. If a guide cannot pass every check, leave it out (do not tick it) and publish the rest.
+Commit with message `Add 2 guides: <slugs>` (use the real count if any were left out) and push to main. The push deploys to the live site via GitHub Actions ("Build and deploy to Hostinger"); confirm that run succeeds. Never push a failing build. If a guide cannot pass every check, leave it out (do not tick it) and publish the rest.
 
 ## 6. Report
 Send Santaji a short message: the titles with live URLs (`https://zentafixit.com/<category>/<slug>/`), any facts worth checking, anything skipped, and a reminder to request indexing in Google Search Console. Keep it short and use no dashes.
