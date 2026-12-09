@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="420" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Keep 3 feet clear around the tree</text>
+  <!-- room -->
+  <rect x="30" y="54" width="580" height="300" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <!-- door opening on right wall -->
+  <path d="M610 262v70" stroke="#fff" stroke-width="4"/>
+  <path d="M610 262l-56 26" stroke="#0f2240" stroke-width="2" fill="none"/>
+  <path d="M554 288a62 62 0 0 0 56 44" stroke="#566475" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+  <!-- clearance circle -->
+  <circle cx="320" cy="200" r="110" fill="#dfe9f7" fill-opacity=".6" stroke="#1d5fae" stroke-width="2" stroke-dasharray="8 6"/>
+  <!-- tree top view -->
+  <circle cx="320" cy="200" r="40" fill="#1f8a5b" stroke="#0f2240" stroke-width="2"/>
+  <circle cx="320" cy="200" r="7" fill="#0f2240"/>
+  <path d="M320 200H430" stroke="#1d5fae" stroke-width="1.5"/>
+  <text x="366" y="192" font-size="13" font-weight="700" fill="#1d5fae">3 feet</text>
+  <!-- fireplace -->
+  <rect x="30" y="160" width="42" height="80" fill="#d5dee8" stroke="#0f2240" stroke-width="2"/>
+  <path d="M51 214c-8-8-4-18 0-24 4 6 8 16 0 24z" fill="#d9442b"/>
+  <!-- space heater -->
+  <rect x="490" y="76" width="44" height="30" rx="4" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <path d="M498 91h28" stroke="#d9442b" stroke-width="2"/>
+  <!-- heat vent -->
+  <rect x="150" y="340" width="64" height="12" fill="#d5dee8" stroke="#0f2240" stroke-width="1.5"/>
+  <!-- candle -->
+  <rect x="122" y="84" width="10" height="18" fill="#fff" stroke="#0f2240" stroke-width="1.5"/>
+  <path d="M127 82c-4-4-2-9 0-12 2 3 4 8 0 12z" fill="#d9442b"/>
+  <!-- exit path -->
+  <path d="M440 300H560" stroke="#1f8a5b" stroke-width="2" stroke-dasharray="6 5"/>
+  <g font-size="13" fill="#14202c">
+    <text x="82" y="204" font-weight="700">Fireplace</text>
+    <text x="458" y="126" font-weight="700">Space heater</text>
+    <text x="150" y="332" font-weight="700">Heat vent</text>
+    <text x="142" y="98" font-weight="700">Candles</text>
+    <text x="400" y="320" font-weight="700" fill="#1f8a5b">Exit path: keep clear</text>
+  </g>
+  <g font-size="13" fill="#566475">
+    <text x="30" y="380">Keep the tree 3 feet from fireplaces, heaters, vents, candles and lamps.</text>
+    <text x="30" y="402">Never let the tree block a door, hallway or stairway.</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- supply plenum and duct -->
+  <rect x="440" y="60" width="240" height="170" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="680" y="80" width="300" height="90" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <!-- furnace cabinet -->
+  <rect x="420" y="230" width="280" height="340" rx="10" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="450" y="262" width="220" height="130" rx="8" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="450" y="410" width="220" height="130" rx="8" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="4" stroke-linecap="round"><path d="M480 300h160M480 324h160M480 348h160"/></g>
+  <circle cx="560" cy="475" r="34" fill="none" stroke="#0f2240" stroke-width="4"/>
+  <!-- humidifier box on plenum -->
+  <rect x="290" y="90" width="150" height="130" rx="10" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="3"><path d="M312 205l30-100M340 205l30-100M368 205l30-100M396 205l30-100"/></g>
+  <rect x="300" y="100" width="130" height="18" rx="4" fill="#ffd23f" stroke="#0f2240" stroke-width="3"/>
+  <!-- water line and solenoid -->
+  <path d="M120 160H250V130H300" fill="none" stroke="#9fc4f0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="236" y="138" width="30" height="40" rx="5" fill="#f3f6fa" stroke="#ffffff" stroke-width="3"/>
+  <rect x="96" y="140" width="24" height="40" rx="4" fill="#ffd23f" stroke="#0f2240" stroke-width="3"/>
+  <!-- drain line -->
+  <path d="M365 220V560" fill="none" stroke="#9fc4f0" stroke-width="5" stroke-dasharray="14 10" stroke-linecap="round"/>
+  <!-- droplets -->
+  <g fill="#7aace8"><path d="M210 300c18 26 28 40 28 54a28 28 0 0 1-56 0c0-14 10-28 28-54z"/><path d="M150 410c12 17 18 26 18 35a18 18 0 0 1-36 0c0-9 6-18 18-35z" opacity=".75"/><path d="M250 450c9 13 14 20 14 27a14 14 0 0 1-28 0c0-7 5-14 14-27z" opacity=".55"/></g>
+  <!-- warm air waves into duct -->
+  <g stroke="#ffd23f" stroke-width="6" stroke-linecap="round" fill="none"><path d="M760 125q20-18 40 0t40 0t40 0"/><path d="M800 270q20-18 40 0t40 0t40 0" opacity=".7"/><path d="M820 340q20-18 40 0t40 0" opacity=".5"/></g>
+  <!-- dimension lines -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M420 590h280M420 580v20M700 580v20"/><path d="M740 230v340M730 230h20M730 570h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>
