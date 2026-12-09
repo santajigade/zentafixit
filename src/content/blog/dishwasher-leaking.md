@@ -4,6 +4,7 @@ description: "Water on the floor by the dishwasher? Find the leak at the door, u
 pubDate: 2026-11-21
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-21
+updatedDate: 2026-12-09
 category: appliances
 subcategory: dishwashers
 tags: [dishwasher, leak, door gasket, drain hose, water inlet valve, suds]
@@ -41,6 +42,8 @@ The most common causes are **too many suds from the wrong detergent, a worn or d
 <div class="key"><strong>Quick answer</strong><p>If water or foam comes from the door, check for the wrong detergent, a dirty or worn door gasket, and whether the dishwasher is level. If water shows up under the unit or in the sink cabinet, turn off the power and water and check the drain hose, supply line and inlet valve for drips. Call a pro if the leak is from the pump or inside the tub.</p></div>
 
 > **Safety first:** Water and electricity don't mix. Before you remove the kick plate or touch anything under the dishwasher, unplug it or turn off its circuit breaker, and turn off its water supply valve (usually under the kitchen sink). Mop up standing water before you work.
+
+**Seeing a code on the display?** Look it up in our [GE](/error-codes/ge-dishwasher/) and [Bosch](/error-codes/bosch-dishwasher/) dishwasher error code lists.
 
 ## How to tell what's causing it: quick test
 

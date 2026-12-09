@@ -4,6 +4,7 @@ description: "Washer won't spin or clothes come out soaking? Check the load bala
 pubDate: 2026-11-07
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-08
+updatedDate: 2026-12-09
 category: appliances
 subcategory: washers-and-dryers
 tags: [washer, washing machine, not spinning, spin cycle, lid switch, drive belt, front loader, top loader]
@@ -41,6 +42,8 @@ The most common causes are **an unbalanced load, water that hasn't drained, a li
 <div class="key"><strong>Quick answer</strong><p>Unplug the washer for a minute, spread the load evenly (or remove a single heavy item), close the lid or door firmly and run a Drain and Spin cycle. If water stays in the tub, fix the drain first, because a washer won't spin until it drains. If it drains but still won't spin, check the lid lock, the cycle setting and the suds before suspecting the belt or motor.</p></div>
 
 > **Safety first:** Unplug the washer before you reach into the drum, remove a panel or tip the machine. The water inside may be hot after a warm or hot cycle, so let it cool before you drain it. Never force a locked front-load door or pry at the lock. A washer full of wet laundry is very heavy, so get help before you move it.
+
+**Seeing a code on the display?** Look it up in our [Samsung](/error-codes/samsung-washer/), [LG](/error-codes/lg-washer/) and [Whirlpool](/error-codes/whirlpool-washer/) washer error code lists.
 
 ## How to tell what's causing it: quick test
 

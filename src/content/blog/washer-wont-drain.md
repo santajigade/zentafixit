@@ -4,6 +4,7 @@ description: "Washer full of water? Check the lid lock, a kinked drain hose, the
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-09
 category: appliances
 subcategory: washers-and-dryers
 tags: [washer, washing machine, wont drain, drain pump, drain hose, front loader, top loader]
@@ -41,6 +42,8 @@ The most common causes are **a lid or door lock that isn't latching, a kinked or
 <div class="key"><strong>Quick answer</strong><p>Unplug the washer, check that the drain hose behind it is not kinked or crushed, and on a front loader clean the drain pump filter behind the small panel at the bottom front. If the pump hums but no water moves, something is stuck in it. If water backs up out of the standpipe, the clog is in your house drain, not the washer.</p></div>
 
 > **Safety first:** Unplug the washer before you touch the filter, hoses or pump. Water and 120 V do not mix. If the last cycle was hot, let the water cool before draining it. Turn off both water valves before pulling the washer away from the wall, and get help moving it: a washer full of water is very heavy.
+
+**Seeing a code on the display?** Look it up in our [Samsung](/error-codes/samsung-washer/), [LG](/error-codes/lg-washer/) and [Whirlpool](/error-codes/whirlpool-washer/) washer error code lists.
 
 ## How to tell what's causing it: quick test
 

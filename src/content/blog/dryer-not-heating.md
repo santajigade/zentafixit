@@ -4,6 +4,7 @@ description: "Dryer tumbling but not heating? Check the breaker, lint and vent, 
 pubDate: 2026-11-04
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-04
+updatedDate: 2026-12-09
 category: appliances
 subcategory: washers-and-dryers
 tags: [dryer, no heat, thermal fuse, heating element, dryer vent, gas dryer, laundry]
@@ -41,6 +42,8 @@ The most common causes are a **half-tripped 240 V breaker**, a **clogged vent** 
 <div class="key"><strong>Quick answer</strong><p>Make sure you're not on an air-only setting, clean the lint screen and check the vent for blockages. On an electric dryer, reset the double-pole breaker fully. If there's still no heat, test the thermal fuse and heating element for continuity, or check the igniter on a gas dryer.</p></div>
 
 > **Safety first:** Unplug the dryer before removing any panel. Electric dryers run on 240 V. For a gas dryer, also turn off the gas valve behind it. If you smell gas, leave the house and call your gas utility from outside. Don't bypass any fuse or thermostat: they are there to prevent fires.
+
+**LG dryer showing d80, d90 or a tE code?** See the [LG dryer error codes](/error-codes/lg-dryer/).
 
 ## How to tell what's causing it: quick test
 

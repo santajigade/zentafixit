@@ -1,0 +1,105 @@
+---
+import Base from '../../layouts/Base.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { SITE } from '../../data/site';
+import { CODE_SETS, codeId, setUrl } from '../../data/error-codes';
+
+// Small index for the search box: one row per code group.
+const rows = CODE_SETS.flatMap((s) => s.codes.map((c) => ({
+  b: s.brand, a: s.appliance, c: c.codes, n: c.name, u: `${setUrl(s)}#${codeId(c.codes[0])}`,
+})));
+const appliances = [...new Set(CODE_SETS.map((s) => s.appliance))];
+const total = rows.reduce((n, r) => n + r.c.length, 0);
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Error codes', item: `${SITE.url}/error-codes/` },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: CODE_SETS.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.title, url: `${SITE.url}${setUrl(s)}` })) },
+];
+---
+<Base title="Appliance Error Code Lookup: Washer, Dryer and Dishwasher" description="Look up any Samsung, LG, Whirlpool, GE or Bosch washer, dryer or dishwasher error code. See what it means and what to try before you call for repair." schema={schema}>
+  <header slot="band" class="band blueprint">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Error codes</nav>
+      <h1>Appliance error code lookup</h1>
+      <p class="lede">Type the brand and the code on your display, like "samsung 4c" or "bosch e24". See what it means and what to try before you pay for a repair.</p>
+      <form class="ec-find" role="search" onsubmit="return false">
+        <label for="ecq" class="sr">Brand and code</label>
+        <input id="ecq" type="search" placeholder="e.g. lg oe, whirlpool f9 e1, ge c1" autocomplete="off" spellcheck="false" />
+      </form>
+      <ul class="ec-results" id="ecr" aria-live="polite"></ul>
+      <p class="ec-count">{total} codes across {CODE_SETS.length} brands and appliances, more added regularly</p>
+    </div>
+  </header>
+
+  {appliances.map((a) => (
+    <section class="ec-group">
+      <h2>{a} error codes</h2>
+      <ul class="ec-sets">
+        {CODE_SETS.filter((s) => s.appliance === a).map((s) => (
+          <li><a href={setUrl(s)}>
+            <strong>{s.brand} {s.appliance.toLowerCase()}</strong>
+            <span>{s.codes.slice(0, 5).map((c) => c.codes[0]).join(', ')} and more</span>
+          </a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <AdSlot />
+
+  <section class="ec-how">
+    <h2>Code not listed?</h2>
+    <p>Codes vary by model. Write down the exact code, find the model number on the appliance's tag, then check the owner's manual or the tech sheet hidden inside the appliance. Our guide shows where to look: <a href="/appliances/how-to-read-appliance-error-codes/">how to find what any appliance error code means</a>.</p>
+  </section>
+
+  <script id="ec-data" type="application/json" set:html={JSON.stringify(rows)}></script>
+  <script>
+    type Row = { b: string; a: string; c: string[]; n: string; u: string };
+    const rows: Row[] = JSON.parse(document.getElementById('ec-data')!.textContent || '[]');
+    const q = document.getElementById('ecq') as HTMLInputElement;
+    const out = document.getElementById('ecr')!;
+    const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+    const esc = (s: string) => s.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]!));
+    function run() {
+      const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+      if (!words.length) { out.innerHTML = ''; return; }
+      // Words that name a brand or appliance filter by it; the rest are matched against the code.
+      const brandish = (w: string) => rows.some((r) => r.b.toLowerCase().startsWith(w) || r.a.toLowerCase().startsWith(w));
+      const filters = words.filter((w) => w.length > 1 && brandish(w) && !rows.some((r) => r.c.some((c) => norm(c) === norm(w))));
+      const code = norm(words.filter((w) => !filters.includes(w)).join(''));
+      const hits = rows.filter((r) =>
+        filters.every((f) => r.b.toLowerCase().startsWith(f) || r.a.toLowerCase().startsWith(f)) &&
+        (!code || r.c.some((c) => norm(c).startsWith(code)) || norm(r.n).includes(code))
+      ).sort((x, y) => Number(y.c.some((c) => norm(c) === code)) - Number(x.c.some((c) => norm(c) === code))).slice(0, 10);
+      out.innerHTML = hits.length
+        ? hits.map((h) => `<li><a href="${h.u}"><strong>${esc(h.b)} ${esc(h.a.toLowerCase())}: ${esc(h.c.slice(0, 4).join(', '))}</strong><span>${esc(h.n)}</span></a></li>`).join('')
+        : '<li class="none">No match yet. Check the brand spelling and look-alike characters (0 and O, 5 and S).</li>';
+    }
+    q.addEventListener('input', run);
+    q.form?.addEventListener('submit', () => { const a = out.querySelector('a'); if (a) location.href = a.getAttribute('href')!; });
+  </script>
+</Base>
+
+<style>
+  .sr { position: absolute; left: -999px; }
+  .ec-find { margin-top: 22px; max-width: 680px; }
+  .ec-find input { width: 100%; box-sizing: border-box; font: 500 19px var(--body); padding: 14px 16px; border: 3px solid var(--yellow); border-radius: var(--r); background: #fff; color: #14202c; }
+  .ec-find input:focus { outline: none; box-shadow: 0 0 0 3px rgba(255, 210, 63, .35); }
+  .ec-results { list-style: none; margin: 8px 0 0; padding: 0; max-width: 680px; background: var(--surface); border-radius: var(--r); overflow: hidden; }
+  .ec-results:empty { display: none; }
+  .ec-results :global(a) { display: block; padding: 12px 16px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .ec-results :global(a:hover), .ec-results :global(a:focus) { background: var(--paper); outline: none; }
+  .ec-results :global(strong) { display: block; font-weight: 600; }
+  .ec-results :global(span) { font-size: 14px; color: var(--muted); }
+  .ec-results :global(.none) { padding: 12px 16px; color: var(--muted); }
+  .ec-count { margin: 10px 0 0; font: 500 13px var(--mono); color: #9fb7da; }
+  .ec-group h2 { margin: 8px 0 12px; }
+  .ec-sets { list-style: none; padding: 0; margin: 0 0 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+  .ec-sets a { display: block; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--yellow); border-radius: var(--r); padding: 14px 16px; color: var(--ink); text-decoration: none; }
+  .ec-sets a:hover { border-color: var(--brand); }
+  .ec-sets strong { display: block; font-size: 18px; }
+  .ec-sets span { font: 500 13px var(--mono); color: var(--muted); }
+  .ec-how { max-width: 68ch; margin-bottom: 40px; }
+</style>

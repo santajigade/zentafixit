@@ -98,6 +98,7 @@ const countSub = (c: string, sc: string) => live.filter((p) => p.data.category =
             ))}
           </div>
         </details>
+        <a href="/error-codes/" class="hide-sm">Error codes</a>
         <a href="/about/" class="hide-sm">About</a>
         <button class="icon-btn" type="button" id="theme-toggle" aria-label="Switch dark or light mode">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -124,6 +125,7 @@ const countSub = (c: string, sc: string) => live.filter((p) => p.data.category =
         </div>
         <ul class="footer-cats">{CATEGORIES.map((c) => <li><a href={`/${c.slug}/`}>{c.name}</a></li>)}</ul>
         <ul>
+          <li><a href="/error-codes/">Appliance error codes</a></li>
           <li><a href="/about/">About</a></li>
           <li><a href="/contact/">Contact</a></li>
           <li><a href="/editorial-policy/">Editorial policy</a></li>

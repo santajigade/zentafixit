@@ -4,6 +4,7 @@ description: "Why your washing machine shakes, bangs or walks across the floor o
 pubDate: 2026-11-11
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-11
+updatedDate: 2026-12-09
 category: appliances
 subcategory: washers-and-dryers
 tags: [washer, washing machine, shaking, vibration, walking, spin cycle, leveling, front loader, top loader]
@@ -41,6 +42,8 @@ The most common causes are an **unbalanced load**, **uneven or loose leveling fe
 <div class="key"><strong>Quick answer</strong><p>Stop the cycle and spread the load evenly. Then push down on each top corner of the washer: if it rocks, adjust the feet until all four sit firmly on the floor and tighten their lock nuts. If the washer is new, make sure the shipping bolts were removed from the back. If it still shakes with balanced loads, worn suspension or shock absorbers are likely.</p></div>
 
 > **Safety first:** Unplug the washer before you tilt it, adjust it or remove any panel. Washers are heavy, so get a helper to move or tip one, and never tip a washer with water in the tub. Turn off the water valves if you need to pull it out far enough to stretch the hoses. Stop any cycle that is banging hard against walls or other appliances.
+
+**Seeing a code on the display?** Look it up in our [Samsung](/error-codes/samsung-washer/), [LG](/error-codes/lg-washer/) and [Whirlpool](/error-codes/whirlpool-washer/) washer error code lists.
 
 ## How to tell what's causing it: quick test
 

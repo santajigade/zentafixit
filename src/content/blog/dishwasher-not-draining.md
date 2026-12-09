@@ -4,6 +4,7 @@ description: "Water left in the bottom of your dishwasher? Clean the filter, the
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-09
 category: appliances
 subcategory: dishwashers
 tags: [dishwasher, not draining, standing water, dishwasher filter, air gap, garbage disposal, drain pump]
@@ -41,6 +42,8 @@ The most common causes are **a clogged filter, a kinked drain hose, a garbage di
 <div class="key"><strong>Quick answer</strong><p>Start by twisting out and cleaning the filter in the bottom of the tub. Then check that the drain hose under the sink isn't kinked, that the disposal knockout plug was removed on a new install, and that the air gap and sink drain are clear. If all of those are fine and the pump only hums, the drain pump needs attention.</p></div>
 
 > **Safety first:** Turn off the dishwasher at its breaker, or unplug it if it plugs in under the sink, before reaching into the tub or under the sink. Watch for broken glass in the bottom of the tub. Never put your hand into a garbage disposal: turn off its power and use pliers or tongs.
+
+**Seeing a code on the display?** Look it up in our [GE](/error-codes/ge-dishwasher/) and [Bosch](/error-codes/bosch-dishwasher/) dishwasher error code lists.
 
 ## How to tell what's causing it: quick test
 

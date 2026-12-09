@@ -4,6 +4,7 @@ description: "Dishwasher won't start? Check the door latch, control lock, delay 
 pubDate: 2026-11-13
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-13
+updatedDate: 2026-12-09
 category: appliances
 subcategory: dishwashers
 tags: [dishwasher, won't start, door latch, control lock, delay start, no power, float switch, thermal fuse]
@@ -41,6 +42,8 @@ The most common causes are **a door that isn't latched, the control lock (child 
 <div class="key"><strong>Quick answer</strong><p>If the lights come on, close the door firmly until it clicks, turn off the control lock and delay start, then press Start and shut the door right away. If the panel is completely dark, check the breaker, any GFCI outlets, a wall switch near the sink and the plug under the sink, then turn the breaker off for a minute to reset it.</p></div>
 
 > **Safety first:** A dishwasher combines 120 V power and water. Turn off its breaker (or unplug it under the sink) before removing the kick plate, the inner door panel or any cover, and confirm it's dead with a non-contact voltage tester. Never touch wiring with wet hands or while standing in water. If you're not comfortable with this, stop at cause 7 and call a technician.
+
+**Seeing a code on the display?** Look it up in our [GE](/error-codes/ge-dishwasher/) and [Bosch](/error-codes/bosch-dishwasher/) dishwasher error code lists.
 
 ## How to tell what's causing it: quick test
 

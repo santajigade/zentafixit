@@ -1,0 +1,153 @@
+---
+import Base from '../../layouts/Base.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { SITE } from '../../data/site';
+import { CODE_SETS, KIND_LABEL, codeId, setUrl, type CodeSet } from '../../data/error-codes';
+
+export function getStaticPaths() {
+  return CODE_SETS.map((set) => ({ params: { set: set.slug }, props: { set } }));
+}
+const { set } = Astro.props as { set: CodeSet };
+const checked = new Date(set.checked + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const others = CODE_SETS.filter((s) => s.slug !== set.slug);
+const url = `${SITE.url}${setUrl(set)}`;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Error codes', item: `${SITE.url}/error-codes/` },
+    { '@type': 'ListItem', position: 3, name: `${set.brand} ${set.appliance}`, item: url },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: set.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={set.title} description={set.description} schema={schema}>
+  <header slot="band" class="band blueprint">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/error-codes/">Error codes</a> / {set.brand} {set.appliance}</nav>
+      <h1>{set.title}</h1>
+      <p class="lede">{set.intro}</p>
+      <form class="ec-find" role="search" onsubmit="return false">
+        <label for="ec-q" class="sr">Type your code</label>
+        <input id="ec-q" type="search" placeholder={`Type the code on your ${set.brand} ${set.appliance.toLowerCase()}, e.g. ${set.codes[0].codes[0]}`} autocomplete="off" spellcheck="false" />
+      </form>
+      <p class="ec-count" id="ec-count" aria-live="polite">{set.codes.length} codes on this page</p>
+    </div>
+  </header>
+
+  <div class="ec-layout">
+    <div class="ec-main">
+      {set.safety && <p class="ec-safety"><strong>Safety:</strong> {set.safety}</p>}
+      <section class="ec-reset">
+        <h2>Try a reset first</h2>
+        <ol>{set.reset.map((r) => <li>{r}</li>)}</ol>
+        <p class="small muted">A reset clears the code. If the cause is still there, the code comes back, so work through the steps for your code below.</p>
+      </section>
+
+      <ul class="ec-list" id="ec-list">
+        {set.codes.map((c) => (
+          <li class="ec-card" id={codeId(c.codes[0])} data-k={[...c.codes, c.name].join(' ').toLowerCase()}>
+            <div class="ec-head">
+              <p class="ec-codes">{c.codes.map((x) => <code>{x}</code>)}</p>
+              <span class={`ec-kind ${c.kind}`}>{KIND_LABEL[c.kind]}</span>
+            </div>
+            <h2>{c.name}</h2>
+            <p>{c.meaning}</p>
+            <ol>{c.steps.map((s) => <li>{s}</li>)}</ol>
+          </li>
+        ))}
+      </ul>
+      <p class="ec-none" id="ec-none" hidden>No match on this page. Check for look-alike characters (0 and O, 5 and S, 6 and b), or see the <a href="/appliances/how-to-read-appliance-error-codes/">guide to finding any error code</a>.</p>
+
+      <AdSlot />
+
+      {set.lights && (
+        <section class="ec-lights">
+          <h2>No display? Blinking light codes</h2>
+          <p>Models without a display flash a combination of lights instead.</p>
+          <table>
+            <thead><tr><th>Lights flashing</th><th>What it means</th></tr></thead>
+            <tbody>{set.lights.map((l) => <tr><td>{l.lights}</td><td>{l.meaning}</td></tr>)}</tbody>
+          </table>
+        </section>
+      )}
+
+      <section class="faq">
+        <h2 id="faq">Questions people ask</h2>
+        {set.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+      </section>
+
+      <section class="ec-source">
+        <h2>Where this comes from</h2>
+        <p>Written in plain English from the manufacturer's own support pages, checked on {checked}. Codes vary by model, so if a step doesn't match your machine, check your owner's manual or the tech sheet inside the appliance.</p>
+        <ul>{set.sources.map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.name}</a></li>)}</ul>
+      </section>
+    </div>
+
+    <aside class="side">
+      <h2>Related fixes</h2>
+      <ul class="tools-list">{set.related.map((r) => <li><a href={r.u}>{r.t}</a></li>)}</ul>
+      <h2>Other error code lists</h2>
+      <ul class="tools-list">{others.map((s) => <li><a href={setUrl(s)}>{s.brand} {s.appliance.toLowerCase()} codes</a></li>)}</ul>
+      <AdSlot kind="rail" />
+    </aside>
+  </div>
+
+  <script>
+    const q = document.getElementById('ec-q') as HTMLInputElement;
+    const cards = [...document.querySelectorAll<HTMLElement>('.ec-card')];
+    const count = document.getElementById('ec-count')!;
+    const none = document.getElementById('ec-none')!;
+    const total = cards.length;
+    const norm = (s: string) => s.toLowerCase().replace(/\s+/g, '');
+    function filter() {
+      const v = norm(q.value);
+      let shown = 0;
+      cards.forEach((c) => {
+        const keys = (c.dataset.k || '').split(' ');
+        const hit = !v || keys.some((k) => norm(k).startsWith(v)) || norm(c.dataset.k || '').includes(v);
+        c.hidden = !hit; if (hit) shown++;
+      });
+      none.hidden = shown > 0;
+      count.textContent = v ? `${shown} matching ${shown === 1 ? 'code' : 'codes'}` : `${total} codes on this page`;
+    }
+    q.addEventListener('input', filter);
+    // Open with ?code=4C, or highlight a #code link
+    const p = new URLSearchParams(location.search).get('code');
+    if (p) { q.value = p; filter(); }
+    if (location.hash) document.querySelector(location.hash)?.classList.add('ec-hit');
+  </script>
+</Base>
+
+<style>
+  .sr { position: absolute; left: -999px; }
+  .ec-find { margin-top: 22px; max-width: 620px; }
+  .ec-find input { width: 100%; box-sizing: border-box; font: 500 19px var(--body); padding: 14px 16px; border: 3px solid var(--yellow); border-radius: var(--r); background: #fff; color: #14202c; }
+  .ec-find input:focus { outline: none; box-shadow: 0 0 0 3px rgba(255, 210, 63, .35); }
+  .ec-count { margin: 8px 0 0; font: 500 13px var(--mono); color: #9fb7da; }
+  .ec-layout { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 48px; }
+  @media (max-width: 960px) { .ec-layout { grid-template-columns: 1fr; gap: 24px; } .ec-layout .side { order: 1; } }
+  .ec-safety { border-left: 4px solid var(--danger); background: var(--surface); padding: 12px 16px; border-radius: var(--r); }
+  .ec-reset { border: 2px solid var(--navy); background: var(--surface); border-radius: var(--r); padding: 6px 20px 12px; margin-bottom: 28px; }
+  :root[data-theme='dark'] .ec-reset { border-color: var(--yellow); }
+  .ec-reset h2 { font-size: 20px; margin: 12px 0 4px; }
+  .ec-reset ol { margin: 0 0 6px; padding-left: 22px; }
+  .ec-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .ec-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 20px 6px; scroll-margin-top: 90px; }
+  .ec-card.ec-hit, .ec-card:target { border-color: var(--yellow); box-shadow: 0 0 0 3px rgba(255, 210, 63, .35); }
+  .ec-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+  .ec-codes { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .ec-codes code { font: 600 17px var(--mono); background: var(--navy); color: var(--yellow); padding: 2px 10px; border-radius: 4px; }
+  .ec-kind { font: 600 12px var(--mono); padding: 3px 10px; border-radius: 99px; white-space: nowrap; }
+  .ec-kind.fix { background: #e3f4ec; color: #145c3c; }
+  .ec-kind.service { background: #fde7e2; color: #8a2a17; }
+  .ec-kind.info { background: #e6eefa; color: #1d4b85; }
+  .ec-card h2 { font-size: 20px; margin: 10px 0 2px; }
+  .ec-card p { margin: 0 0 6px; }
+  .ec-card ol { margin: 0 0 10px; padding-left: 22px; }
+  .ec-card li { margin: 2px 0; }
+  .ec-none { padding: 16px 20px; border: 1px dashed var(--line); border-radius: var(--r); }
+  .ec-lights table { width: 100%; border-collapse: collapse; background: var(--surface); }
+  .ec-lights th, .ec-lights td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .ec-lights th { font: 600 13px var(--mono); color: var(--muted); }
+  .ec-source ul { padding-left: 20px; }
+</style>

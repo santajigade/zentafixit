@@ -4,6 +4,7 @@ description: "How to look up any washer, dryer, fridge, dishwasher or oven error
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-09
 category: appliances
 subcategory: appliance-error-codes
 tags: [error codes, appliances, washer, dryer, refrigerator, dishwasher, oven, model number]
@@ -41,6 +42,8 @@ The catch is that codes aren't universal. The same letters can mean different th
 <div class="key"><strong>Quick answer</strong><p>Write down the exact code, find the model number on the tag (often inside the door frame or behind a drawer), and look the code up in the owner's manual or the tech sheet tucked inside the appliance. Fix the simple cause, power cycle it once, and call for service if the code returns.</p></div>
 
 > **Safety first:** Unplug the appliance or switch off its breaker before removing any panel, kick plate or cover. For gas appliances, don't loosen gas fittings. If you smell gas, leave and call your gas utility from outside. Water and electricity mix badly, so dry up any leak before touching cords or outlets.
+
+<div class="key"><strong>Look up your code</strong><p>Washers: <a href="/error-codes/samsung-washer/">Samsung</a>, <a href="/error-codes/lg-washer/">LG</a>, <a href="/error-codes/whirlpool-washer/">Whirlpool</a>. Dryers: <a href="/error-codes/lg-dryer/">LG</a>. Dishwashers: <a href="/error-codes/ge-dishwasher/">GE</a>, <a href="/error-codes/bosch-dishwasher/">Bosch</a>. Or search them all on the <a href="/error-codes/">error code lookup</a>.</p></div>
 
 ## How to look up any error code: quick steps
 

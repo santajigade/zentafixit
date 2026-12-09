@@ -4,6 +4,7 @@ description: "Dryer taking two cycles to dry? Find the cause step by step: lint 
 pubDate: 2026-11-20
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-20
+updatedDate: 2026-12-09
 category: appliances
 subcategory: washers-and-dryers
 tags: [dryer, slow drying, dryer vent, lint, moisture sensor, gas dryer, laundry]
@@ -43,6 +44,8 @@ The most common causes are a **clogged lint screen**, a **blocked or crushed ven
 <div class="key"><strong>Quick answer</strong><p>Clean the lint screen (and wash it if water won't pass through), then check that strong, warm air comes out of the outdoor vent while the dryer runs. Weak airflow means the vent needs cleaning. If airflow is strong, look at load size, washer spin, cycle choice and the heat source.</p></div>
 
 > **Safety first:** Unplug the dryer before moving it or removing any panel. Electric dryers run on 240 V. On a gas dryer, also close the gas shutoff valve before pulling it out. **If you smell gas, don't touch any switches or plugs, leave the house and call your gas utility or 911 from outside.** Lint is very flammable, and a lint-packed vent is a real fire risk, so don't keep running a slow dryer and hope.
+
+**LG dryer showing d80, d90 or a tE code?** See the [LG dryer error codes](/error-codes/lg-dryer/).
 
 ## How to tell what's causing it: quick test
 
