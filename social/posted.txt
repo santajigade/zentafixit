@@ -22,3 +22,4 @@ toilet-leaking-at-base
 power-strip-vs-surge-protector
 refrigerator-not-cooling-at-all
 christmas-tree-fire-safety
+water-heater-not-hot-enough
