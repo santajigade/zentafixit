@@ -147,3 +147,5 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] hvac/air-filters-and-air-quality | humidifier-not-working | Whole-House Humidifier Not Working? Fixes
 - [ ] hvac/seasonal-maintenance | how-to-winterize-your-home | How to Winterize Your Home: A Checklist
 - [x] home-safety/fire-safety | christmas-tree-fire-safety | Christmas Tree Fire Safety: Watering, Lights and Placement
+- [x] hvac/seasonal-maintenance | best-thermostat-setting-winter | What Temperature Should You Set Your Thermostat in Winter?
+- [x] phones-tablets/charging-and-battery | phone-dies-in-cold-weather | Phone Dies in Cold Weather? Why It Happens and What to Do

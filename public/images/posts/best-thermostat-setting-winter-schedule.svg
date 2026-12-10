@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="380" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Example winter schedule (furnace or boiler)</text>
+  <text x="24" y="56" font-size="12" fill="#566475">Daytime 68°F, setback 7°F to 10°F for about 8 hours (DOE)</text>
+  <g stroke="#d5dee8" stroke-width="1"><path d="M70 120H600M70 230H600"/></g>
+  <rect x="70" y="80" width="132" height="210" fill="#dfe9f7" fill-opacity=".6"/>
+  <rect x="556" y="80" width="44" height="210" fill="#dfe9f7" fill-opacity=".6"/>
+  <path d="M247 120V230H445V120" fill="none" stroke="#1d5fae" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <path d="M70 230H202V120H556V230H600" fill="none" stroke="#0f2240" stroke-width="3.5"/>
+  <g font-size="13" fill="#14202c">
+    <text x="456" y="110">68°F home, awake</text>
+    <text x="80" y="250">Setback: 7°F</text>
+    <text x="80" y="266">to 10°F lower</text>
+    <text x="270" y="250" fill="#1d5fae">Optional: out 4 h or more</text>
+  </g>
+  <path d="M70 290H600" stroke="#0f2240" stroke-width="2"/>
+  <g stroke="#0f2240" stroke-width="2"><path d="M70 290v6M202 290v6M335 290v6M467 290v6M600 290v6"/></g>
+  <g font-size="12" fill="#566475" text-anchor="middle">
+    <text x="70" y="312">12 am</text><text x="202" y="312">6 am</text><text x="335" y="312">12 pm</text><text x="467" y="312">6 pm</text><text x="590" y="312">12 am</text>
+  </g>
+  <rect x="70" y="326" width="16" height="16" fill="#dfe9f7" stroke="#1d5fae" stroke-width="1"/>
+  <text x="94" y="339" font-size="13" fill="#14202c">Asleep: 10 pm to 6 am, about 8 hours</text>
+  <text x="24" y="366" font-size="12" fill="#566475">Heat pumps with a basic thermostat: keep one steady setting instead.</text>
+</svg>

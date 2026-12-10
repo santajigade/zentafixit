@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <defs><marker id="pc1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">What the cold does to a phone battery</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="180" y="52" width="280" height="40" rx="8"/>
+    <rect x="180" y="116" width="280" height="40" rx="8"/>
+    <rect x="180" y="180" width="280" height="40" rx="8"/>
+    <rect x="30" y="250" width="270" height="44" rx="8"/>
+    <rect x="340" y="250" width="270" height="44" rx="8"/>
+  </g>
+  <g fill="none" stroke="#0f2240" stroke-width="1.8" marker-end="url(#pc1)">
+    <path d="M320 92v22"/><path d="M320 156v22"/><path d="M260 220L170 248"/><path d="M380 220L470 248"/><path d="M165 294v22"/><path d="M475 294v22"/>
+  </g>
+  <g font-size="14" fill="#14202c" text-anchor="middle">
+    <text x="320" y="77">Phone gets cold (below 32°F)</text>
+    <text x="320" y="141">Lithium ions move more slowly</text>
+    <text x="320" y="205">Battery delivers less power</text>
+    <text x="165" y="277">Phone shuts off early</text>
+    <text x="475" y="277">Charging paused or limited</text>
+  </g>
+  <rect x="30" y="318" width="270" height="62" rx="8" fill="#1f8a5b" fill-opacity=".12" stroke="#1f8a5b" stroke-width="2"/>
+  <rect x="340" y="318" width="270" height="62" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5"/>
+  <g font-size="13" text-anchor="middle">
+    <text x="165" y="343" fill="#1f8a5b" font-weight="700">Warm it up</text>
+    <text x="165" y="362" fill="#14202c">Battery life returns to normal</text>
+    <text x="475" y="343" fill="#14202c" font-weight="700">Don't force a cold charge</text>
+    <text x="475" y="362" fill="#14202c">Lithium plating cuts capacity</text>
+  </g>
+</svg>
