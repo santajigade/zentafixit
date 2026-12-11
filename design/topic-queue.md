@@ -149,3 +149,5 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] home-safety/fire-safety | christmas-tree-fire-safety | Christmas Tree Fire Safety: Watering, Lights and Placement
 - [x] hvac/seasonal-maintenance | best-thermostat-setting-winter | What Temperature Should You Set Your Thermostat in Winter?
 - [x] phones-tablets/charging-and-battery | phone-dies-in-cold-weather | Phone Dies in Cold Weather? Why It Happens and What to Do
+- [x] hvac/seasonal-maintenance | drafty-house | Drafty House in Winter? How to Find and Seal Air Leaks
+- [x] home-safety/fire-safety | fireplace-safety | Fireplace Safety: Chimney Checks, What to Burn and Ash Disposal

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- mantel and fireplace -->
+  <rect x="250" y="120" width="560" height="40" rx="6" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="290" y="160" width="480" height="400" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <g stroke="#d5dee8" stroke-width="3"><path d="M290 220H770M290 280H770M290 340H770M290 400H770M290 460H770M290 520H770"/><path d="M370 160V220M530 160V220M690 160V220M450 220V280M610 220V280"/></g>
+  <path d="M370 560V330a160 120 0 0 1 320 0V560z" fill="#0f2240" stroke="#0f2240" stroke-width="5"/>
+  <!-- flames -->
+  <path d="M530 530c-70 0-90-60-60-110 10 30 30 30 30 10 0-40 20-70 50-100-10 50 40 60 40 110 15-10 20-30 20-40 30 40 20 130-80 130z" fill="#ffd23f"/>
+  <g stroke="#f3f6fa" stroke-width="10" stroke-linecap="round"><path d="M450 545h170M470 530l130 20"/></g>
+  <!-- screen -->
+  <rect x="350" y="400" width="360" height="160" rx="10" fill="none" stroke="#9fc4f0" stroke-width="5"/>
+  <g stroke="#9fc4f0" stroke-width="1.5" opacity=".7"><path d="M380 400V560M410 400V560M440 400V560M470 400V560M500 400V560M530 400V560M560 400V560M590 400V560M620 400V560M650 400V560M680 400V560M350 440H710M350 480H710M350 520H710"/></g>
+  <!-- ash can -->
+  <rect x="890" y="430" width="110" height="130" rx="8" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="878" y="410" width="134" height="22" rx="6" fill="#ffd23f" stroke="#0f2240" stroke-width="3"/>
+  <path d="M930 410v-16h30v16" fill="none" stroke="#f3f6fa" stroke-width="6"/>
+  <g stroke="#0f2240" stroke-width="3"><path d="M910 460h70M910 500h70M910 540h70"/></g>
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M290 590h480M290 580v20M770 580v20"/><path d="M200 160v400M190 160h20M190 560h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

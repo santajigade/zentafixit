@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="360" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">One fireplace season, step by step</text>
+  <path d="M44 70V312" stroke="#d5dee8" stroke-width="4"/>
+  <g font-size="13" fill="#14202c">
+    <circle cx="44" cy="82" r="11" fill="#0f2240"/>
+    <text x="68" y="78" font-size="14" font-weight="700">Before the season</text>
+    <text x="68" y="98">Chimney inspected and cleaned by a professional. Test alarms.</text>
+    <circle cx="44" cy="144" r="11" fill="#1d5fae"/>
+    <text x="68" y="140" font-size="14" font-weight="700">Each fire</text>
+    <text x="68" y="160">Wood under 20% moisture. Screen in place. 3 feet clear.</text>
+    <circle cx="44" cy="206" r="11" fill="#1f8a5b"/>
+    <text x="68" y="202" font-size="14" font-weight="700">While it burns</text>
+    <text x="68" y="222">Hot fire, not smoldering. Stove doors closed. Out before bed.</text>
+    <circle cx="44" cy="268" r="11" fill="#d9442b"/>
+    <text x="68" y="264" font-size="14" font-weight="700">Next day</text>
+    <text x="68" y="284">Ashes into a lidded metal can, outside, 10 feet or more away.</text>
+  </g>
+  <text x="24" y="340" font-size="12" fill="#566475">Sources: USFA safety card, EPA Burn Wise, Portland Fire and Rescue.</text>
+</svg>
