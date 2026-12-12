@@ -24,3 +24,4 @@ refrigerator-not-cooling-at-all
 christmas-tree-fire-safety
 water-heater-not-hot-enough
 best-thermostat-setting-winter
+fireplace-safety
