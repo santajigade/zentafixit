@@ -151,3 +151,5 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] phones-tablets/charging-and-battery | phone-dies-in-cold-weather | Phone Dies in Cold Weather? Why It Happens and What to Do
 - [x] hvac/seasonal-maintenance | drafty-house | Drafty House in Winter? How to Find and Seal Air Leaks
 - [x] home-safety/fire-safety | fireplace-safety | Fireplace Safety: Chimney Checks, What to Burn and Ash Disposal
+- [x] ev-charging/charging-costs | ev-range-cold-weather | EV Range in Cold Weather: How Much You Lose and How to Keep More
+- [x] tools/power-tools | snow-blower-wont-start | Snow Blower Won't Start? What to Check, in Order

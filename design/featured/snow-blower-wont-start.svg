@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- snowflakes -->
+  <g stroke="#f3f6fa" stroke-width="4" stroke-linecap="round" opacity=".8">
+    <path d="M120 100v36M102 118h36M107 105l26 26M133 105l-26 26"/>
+    <path d="M980 80v30M965 95h30M970 85l20 20M990 85l-20 20"/>
+    <path d="M1100 220v24M1088 232h24"/>
+  </g>
+  <!-- handles -->
+  <path d="M560 300 L700 120 L740 120" stroke="#f3f6fa" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <!-- auger housing -->
+  <path d="M140 300 h340 v190 h-340 q-40 0 -40 -40 v-110 q0 -40 40 -40z" fill="#f3f6fa" stroke="#0f2240" stroke-width="6"/>
+  <path d="M110 300 h380 v-14 h-380z" fill="#ffffff"/>
+  <circle cx="300" cy="400" r="62" fill="none" stroke="#0f2240" stroke-width="6"/>
+  <path d="M250 360 Q300 400 350 440 M250 440 Q300 400 350 360" stroke="#0f2240" stroke-width="6" fill="none"/>
+  <!-- chute -->
+  <path d="M380 300 L380 190 Q380 150 420 150 L470 150 L470 180 L420 180 L420 300z" fill="#ffd23f" stroke="#0f2240" stroke-width="5"/>
+  <!-- engine -->
+  <rect x="480" y="300" width="200" height="150" rx="14" fill="#f3f6fa" stroke="#0f2240" stroke-width="6"/>
+  <rect x="510" y="270" width="140" height="40" rx="10" fill="#dfe9f7" stroke="#0f2240" stroke-width="5"/>
+  <circle cx="580" cy="375" r="34" fill="none" stroke="#0f2240" stroke-width="5"/>
+  <!-- wheel -->
+  <circle cx="620" cy="490" r="56" fill="#0f2240" stroke="#f3f6fa" stroke-width="10"/><circle cx="620" cy="490" r="18" fill="#f3f6fa"/>
+  <!-- spark plug -->
+  <g transform="rotate(20 900 330)">
+    <rect x="880" y="200" width="40" height="40" rx="6" fill="#f3f6fa" stroke="#ffffff" stroke-width="3"/>
+    <rect x="886" y="240" width="28" height="90" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+    <path d="M876 330h48l-6 28h-36z" fill="#9fc4f0" stroke="#0f2240" stroke-width="4"/>
+    <path d="M900 358v30h18" stroke="#f3f6fa" stroke-width="6" fill="none"/>
+    <path d="M940 384l20-10M944 400l22 4M934 410l12 18" stroke="#ffd23f" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- fuel can -->
+  <path d="M1000 380 h120 v150 h-140 v-130z" fill="#f3f6fa" stroke="#0f2240" stroke-width="6"/>
+  <path d="M1020 380 l30 -40 h40 v40" fill="none" stroke="#f3f6fa" stroke-width="10"/>
+  <rect x="1010" y="440" width="90" height="50" rx="6" fill="none" stroke="#0f2240" stroke-width="4"/>
+  <!-- snow ground -->
+  <path d="M0 560 Q150 530 300 556 Q450 580 600 552 Q760 526 900 556 Q1050 580 1200 548 V606 H0z" fill="#f3f6fa" opacity=".9"/>
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M100 250h580M100 240v20M680 240v20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>
