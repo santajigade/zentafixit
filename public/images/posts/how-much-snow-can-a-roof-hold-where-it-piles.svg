@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Open Sans, Arial, sans-serif">
+  <defs><marker id="snowarr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <rect width="640" height="380" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Where snow piles up on a house</text>
+  <line x1="24" y1="330" x2="616" y2="330" stroke="#566475" stroke-width="2"/>
+  <!-- tall part -->
+  <rect x="300" y="170" width="200" height="160" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <path d="M290 172L400 100L510 172" fill="none" stroke="#0f2240" stroke-width="3"/>
+  <path d="M296 166L400 98L504 166L504 160L400 90L296 160z" fill="#dfe9f7" stroke="#1d5fae" stroke-width="1.5"/>
+  <!-- lower wing -->
+  <rect x="120" y="240" width="180" height="90" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <path d="M110 242L300 242" stroke="#0f2240" stroke-width="3"/>
+  <path d="M112 240L112 232L240 232Q285 225 300 190L300 240z" fill="#dfe9f7" stroke="#1d5fae" stroke-width="1.5"/>
+  <!-- porch roof -->
+  <path d="M500 250L570 270" stroke="#0f2240" stroke-width="3"/>
+  <line x1="565" y1="270" x2="565" y2="330" stroke="#0f2240" stroke-width="2"/>
+  <path d="M500 250L500 230Q520 236 570 262L570 270z" fill="#dfe9f7" stroke="#1d5fae" stroke-width="1.5"/>
+  <!-- labels -->
+  <rect x="40" y="60" width="216" height="50" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="52" y="81" font-size="13" fill="#14202c">Drift against the taller wall:</text>
+  <text x="52" y="99" font-size="13" fill="#14202c">heaviest load, clear first</text>
+  <line x1="200" y1="110" x2="280" y2="210" stroke="#0f2240" stroke-width="2" marker-end="url(#snowarr)"/>
+  <rect x="508" y="176" width="110" height="46" rx="8" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <text x="516" y="195" font-size="12" fill="#14202c">Porch roof:</text>
+  <text x="516" y="212" font-size="12" fill="#14202c">drifts, slides</text>
+  <rect x="380" y="52" width="236" height="30" rx="8" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <text x="392" y="72" font-size="13" fill="#14202c">Leave about 2 inches on top</text>
+  <!-- person with rake -->
+  <circle cx="60" cy="282" r="8" fill="#0f2240"/>
+  <line x1="60" y1="290" x2="60" y2="315" stroke="#0f2240" stroke-width="3"/>
+  <line x1="60" y1="315" x2="52" y2="330" stroke="#0f2240" stroke-width="3"/>
+  <line x1="60" y1="315" x2="68" y2="330" stroke="#0f2240" stroke-width="3"/>
+  <line x1="60" y1="298" x2="150" y2="236" stroke="#1f8a5b" stroke-width="3"/>
+  <line x1="144" y1="230" x2="156" y2="242" stroke="#1f8a5b" stroke-width="4"/>
+  <text x="24" y="358" font-size="12" fill="#566475">Rake from the ground. Keep clear of power lines and sliding snow.</text>
+</svg>

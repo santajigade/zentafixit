@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="360" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Using the balancing kit, in four steps</text>
+  <g font-size="12" fill="#14202c">
+    <!-- panel template x offsets: 24, 176, 328, 480 width 136 -->
+    <rect x="24" y="56" width="136" height="270" rx="8" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+    <rect x="176" y="56" width="136" height="270" rx="8" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+    <rect x="328" y="56" width="136" height="270" rx="8" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+    <rect x="480" y="56" width="136" height="270" rx="8" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+    <circle cx="48" cy="82" r="13" fill="#0f2240"/><text x="48" y="87" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+    <circle cx="200" cy="82" r="13" fill="#0f2240"/><text x="200" y="87" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+    <circle cx="352" cy="82" r="13" fill="#0f2240"/><text x="352" y="87" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+    <circle cx="504" cy="82" r="13" fill="#0f2240"/><text x="504" y="87" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+    <!-- blades -->
+    <rect x="38" y="120" width="108" height="30" rx="6" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+    <rect x="190" y="120" width="108" height="30" rx="6" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+    <rect x="342" y="120" width="108" height="30" rx="6" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+    <rect x="494" y="120" width="108" height="30" rx="6" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+    <!-- clips -->
+    <rect x="86" y="144" width="12" height="14" fill="#d9442b"/>
+    <rect x="238" y="144" width="12" height="14" fill="#d9442b"/>
+    <rect x="404" y="144" width="12" height="14" fill="#d9442b"/>
+    <path d="M380 168h60" stroke="#0f2240" stroke-width="2"/><path d="M380 168l6 -4v8z M440 168l-6 -4v8z" fill="#0f2240"/>
+    <rect x="556" y="128" width="14" height="10" rx="2" fill="#ffd23f" stroke="#c9a10a" stroke-width="2"/>
+    <text x="38" y="196">Clip the back</text><text x="38" y="214">edge, halfway</text><text x="38" y="232">out. Run on</text><text x="38" y="250">high.</text>
+    <text x="190" y="196">Move the clip</text><text x="190" y="214">blade to blade.</text><text x="190" y="232">Keep the one</text><text x="190" y="250">that helps most.</text>
+    <text x="342" y="196">Slide it in</text><text x="342" y="214">small steps to</text><text x="342" y="232">the least</text><text x="342" y="250">wobble.</text>
+    <text x="494" y="196">Stick a weight</text><text x="494" y="214">in line with</text><text x="494" y="232">the clip, then</text><text x="494" y="250">remove the clip.</text>
+  </g>
+  <text x="24" y="348" font-size="12" fill="#566475">Let the adhesive dry before testing. Repeat if needed; more than one weight is normal.</text>
+</svg>

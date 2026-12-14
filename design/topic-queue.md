@@ -111,7 +111,7 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] appliances/washers-and-dryers | dryer-making-noise | Dryer Making Noise? What It Means
 - [ ] hvac/air-conditioners | ac-short-cycling | AC Turning On and Off Too Often? Fixes
 - [x] gadgets/monitors-and-displays | second-monitor-not-detected | Second Monitor Not Detected? Fixes
-- [ ] electrical/lighting-and-ceiling-fans | ceiling-fan-wobbling | Ceiling Fan Wobbling? How to Fix It
+- [x] electrical/lighting-and-ceiling-fans | ceiling-fan-wobbling | Ceiling Fan Wobbling? How to Fix It
 - [ ] smart-home/smart-locks | smart-lock-battery-dead | Smart Lock Battery Dead? How to Get In
 - [ ] pc-laptops/windows-problems | windows-11-wont-boot | Windows 11 Won't Boot? Fixes
 - [ ] appliances/dishwashers | dishwasher-smells-bad | Dishwasher Smells Bad? How to Clean It
@@ -127,6 +127,7 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [ ] gadgets/printers-and-scanners | printer-paper-jam | Printer Says Paper Jam but There Isn't One? Fixes
 
 ## Seasonal
+- [x] home-safety/storm-and-outage-prep | how-much-snow-can-a-roof-hold | How Much Snow Can a Roof Hold? Snow Weight and Warning Signs
 - [x] plumbing/leaks-and-drips | frozen-pipes | Frozen Pipes? How to Thaw Them Safely
 - [x] electrical/lighting-and-ceiling-fans | christmas-lights-not-working | Christmas Lights Not Working? Fixes
 - [x] hvac/heat-pumps | heat-pump-iced-over | Heat Pump Covered in Ice? What's Normal and What to Do

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- house -->
+  <rect x="380" y="320" width="440" height="230" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <path d="M340 330L600 150L860 330" fill="none" stroke="#dfe9f7" stroke-width="10"/>
+  <path d="M336 320L600 138L864 320L874 296Q770 200 600 66Q430 200 326 296z" fill="#ffffff" stroke="#9fc4f0" stroke-width="4"/>
+  <rect x="440" y="380" width="110" height="100" fill="#dfe9f7" stroke="#0f2240" stroke-width="5"/>
+  <rect x="640" y="400" width="100" height="150" fill="#fff" stroke="#0f2240" stroke-width="5"/>
+  <circle cx="725" cy="478" r="7" fill="#0f2240"/>
+  <!-- snowflakes -->
+  <g stroke="#f3f6fa" stroke-width="4" stroke-linecap="round">
+    <path d="M200 120v40M180 140h40M186 126l28 28M214 126l-28 28"/>
+    <path d="M1000 160v32M984 176h32M989 165l22 22M1011 165l-22 22"/>
+    <path d="M960 70v24M948 82h24"/>
+  </g>
+  <!-- roof rake -->
+  <path d="M1050 560L860 300" stroke="#ffd23f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M830 312L880 282" stroke="#ffd23f" stroke-width="14" stroke-linecap="round"/>
+  <!-- dimension -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M260 66v254M250 66h20M250 320h20"/><path d="M380 590h440M380 580v20M820 580v20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>
