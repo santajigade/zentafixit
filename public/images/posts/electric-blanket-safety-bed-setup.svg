@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="380" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Setting up the bed (side view)</text>
+  <rect x="40" y="150" width="340" height="44" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <text x="56" y="178" font-size="13" fill="#566475">Mattress</text>
+  <rect x="40" y="200" width="340" height="40" rx="8" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+  <text x="56" y="226" font-size="13" fill="#566475">Box spring</text>
+  <rect x="40" y="136" width="340" height="10" rx="3" fill="#ffd23f" stroke="#c9a10a" stroke-width="2"/>
+  <text x="56" y="126" font-size="13" font-weight="700" fill="#14202c">Electric blanket: flat on top, not tucked</text>
+  <line x1="40" y1="240" x2="40" y2="270" stroke="#0f2240" stroke-width="4"/>
+  <line x1="380" y1="240" x2="380" y2="270" stroke="#0f2240" stroke-width="4"/>
+  <path d="M380 141c40 0 50 30 60 60s10 50 30 50" fill="none" stroke="#14202c" stroke-width="3"/>
+  <rect x="470" y="236" width="40" height="30" rx="4" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <path d="M510 251h36" fill="none" stroke="#14202c" stroke-width="3"/>
+  <rect x="546" y="222" width="30" height="58" rx="4" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <text x="440" y="306" font-size="12" fill="#1f8a5b">Controller, then</text>
+  <text x="440" y="322" font-size="12" fill="#1f8a5b">straight to the wall</text>
+  <rect x="24" y="290" width="380" height="74" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="40" y="312" font-size="13" font-weight="700" fill="#d9442b">Avoid</text>
+  <text x="40" y="332" font-size="12" fill="#14202c">Heating pad underneath, cord between mattress</text>
+  <text x="40" y="350" font-size="12" fill="#14202c">and box spring, adjustable or pullout bed frames</text>
+  <rect x="420" y="70" width="196" height="94" rx="8" fill="#fff" stroke="#1f8a5b" stroke-width="2"/>
+  <text x="434" y="92" font-size="13" font-weight="700" fill="#1f8a5b">Do</text>
+  <text x="434" y="112" font-size="12" fill="#14202c">Warm the bed first</text>
+  <text x="434" y="130" font-size="12" fill="#14202c">Switch off at bedtime</text>
+  <text x="434" y="148" font-size="12" fill="#14202c">Nothing piled on top</text>
+</svg>

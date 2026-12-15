@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="340" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Home candle fires: the bedroom share</text>
+  <text x="24" y="56" font-size="12" fill="#566475">NFPA data for 2015 to 2019, via the Illinois State Fire Marshal</text>
+  <line x1="210" y1="76" x2="210" y2="252" stroke="#d5dee8" stroke-width="2"/>
+  <text x="24" y="100" font-size="13" fill="#14202c">Started in a bedroom</text>
+  <rect x="210" y="84" width="148" height="24" rx="4" fill="#1d5fae"/>
+  <text x="366" y="101" font-size="13" font-weight="700" fill="#14202c">37% of fires</text>
+  <rect x="210" y="114" width="140" height="24" rx="4" fill="#d9442b"/>
+  <text x="358" y="131" font-size="13" font-weight="700" fill="#14202c">35% of deaths</text>
+  <rect x="210" y="144" width="188" height="24" rx="4" fill="#0f2240"/>
+  <text x="406" y="161" font-size="13" font-weight="700" fill="#14202c">47% of injuries</text>
+  <text x="24" y="206" font-size="13" fill="#14202c">Someone fell asleep</text>
+  <rect x="210" y="190" width="40" height="24" rx="4" fill="#1d5fae"/>
+  <text x="258" y="207" font-size="13" font-weight="700" fill="#14202c">10% of fires</text>
+  <rect x="210" y="220" width="48" height="24" rx="4" fill="#d9442b"/>
+  <text x="266" y="237" font-size="13" font-weight="700" fill="#14202c">12% of deaths</text>
+  <rect x="24" y="268" width="592" height="52" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="40" y="290" font-size="13" fill="#14202c">One scale for all bars. Shares of candle fires, deaths, injuries.</text>
+  <text x="40" y="309" font-size="13" fill="#14202c">Use flameless candles in bedrooms and anywhere you might doze off.</text>
+</svg>

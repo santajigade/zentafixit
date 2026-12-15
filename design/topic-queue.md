@@ -154,3 +154,5 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] home-safety/fire-safety | fireplace-safety | Fireplace Safety: Chimney Checks, What to Burn and Ash Disposal
 - [x] ev-charging/charging-costs | ev-range-cold-weather | EV Range in Cold Weather: How Much You Lose and How to Keep More
 - [x] tools/power-tools | snow-blower-wont-start | Snow Blower Won't Start? What to Check, in Order
+- [x] home-safety/fire-safety | candle-fire-safety | Candle Fire Safety: Real vs Flameless and How to Burn One Safely
+- [x] home-safety/electrical-safety | electric-blanket-safety | Electric Blanket Safety: Inspection, Recalls and Overnight Use
