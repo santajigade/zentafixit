@@ -156,3 +156,5 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] tools/power-tools | snow-blower-wont-start | Snow Blower Won't Start? What to Check, in Order
 - [x] home-safety/fire-safety | candle-fire-safety | Candle Fire Safety: Real vs Flameless and How to Burn One Safely
 - [x] home-safety/electrical-safety | electric-blanket-safety | Electric Blanket Safety: Inspection, Recalls and Overnight Use
+- [x] hvac/furnaces | radiator-not-heating | Radiator Not Heating? Hot Water and Steam Fixes, in Order
+- [x] hvac/seasonal-maintenance | baseboard-heater-not-working | Baseboard Heater Not Working? Fixes and the Readings to Expect

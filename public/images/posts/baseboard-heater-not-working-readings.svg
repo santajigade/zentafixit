@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Expected element reading, 240 V heaters</text>
+  <text x="24" y="54" font-size="12" fill="#566475">Ohms = volts x volts / watts. Real readings land close, not exact.</text>
+  <line x1="130" y1="76" x2="130" y2="300" stroke="#d5dee8" stroke-width="2"/>
+  <g font-size="13" fill="#14202c" text-anchor="end">
+    <text x="120" y="100">500 W</text><text x="120" y="144">750 W</text><text x="120" y="188">1,000 W</text><text x="120" y="232">1,500 W</text><text x="120" y="276">2,000 W</text>
+  </g>
+  <g fill="#1d5fae">
+    <rect x="130" y="84" width="380" height="24" rx="4"/>
+    <rect x="130" y="128" width="254" height="24" rx="4"/>
+    <rect x="130" y="172" width="191" height="24" rx="4"/>
+    <rect x="130" y="216" width="127" height="24" rx="4"/>
+    <rect x="130" y="260" width="95" height="24" rx="4"/>
+  </g>
+  <g font-size="13" fill="#14202c">
+    <text x="518" y="101">about 115</text><text x="392" y="145">about 77</text><text x="329" y="189">about 58</text><text x="265" y="233">about 38</text><text x="233" y="277">about 29</text>
+  </g>
+  <rect x="24" y="314" width="290" height="70" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="38" y="338" font-size="13" font-weight="700" fill="#d9442b">OL or infinite</text>
+  <text x="38" y="356" font-size="12" fill="#566475">Open element, or the limit in</text>
+  <text x="38" y="372" font-size="12" fill="#566475">series has tripped or failed</text>
+  <rect x="326" y="314" width="290" height="70" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="340" y="338" font-size="13" font-weight="700" fill="#d9442b">Near zero</text>
+  <text x="340" y="356" font-size="12" fill="#566475">Short circuit. Leave the breaker</text>
+  <text x="340" y="372" font-size="12" fill="#566475">off; replace or call an electrician</text>
+</svg>

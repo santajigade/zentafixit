@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Open Sans, Arial, sans-serif">
+  <defs><marker id="bh-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566475"/></marker></defs>
+  <rect width="640" height="440" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Heater stays cold: work from panel to element</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="24" y="56" width="370" height="56" rx="8"/><rect x="24" y="136" width="370" height="56" rx="8"/><rect x="24" y="216" width="370" height="56" rx="8"/><rect x="24" y="296" width="370" height="56" rx="8"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#14202c">
+    <text x="40" y="80">1. Breaker on, voltage matches label</text>
+    <text x="40" y="160">2. Thermostat above room temperature</text>
+    <text x="40" y="240">3. Limit cooled or reset</text>
+    <text x="40" y="320">4. Element reads close to expected ohms</text>
+  </g>
+  <g font-size="12" fill="#566475">
+    <text x="40" y="100">240 V heater on 120 V gives only 25% heat</text>
+    <text x="40" y="180">Turn a built-in dial all the way up to test</text>
+    <text x="40" y="260">Trips again? Clean the fins, clear the front</text>
+    <text x="40" y="340">OL or near zero: repair or replace the heater</text>
+  </g>
+  <g stroke="#566475" stroke-width="2"><path d="M200 112v22" marker-end="url(#bh-a)"/><path d="M200 192v22" marker-end="url(#bh-a)"/><path d="M200 272v22" marker-end="url(#bh-a)"/></g>
+  <rect x="414" y="56" width="202" height="296" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="428" y="82" font-size="14" font-weight="700" fill="#14202c">Clearances (Cadet)</text>
+  <g font-size="13" fill="#14202c">
+    <text x="428" y="112">6 in from inside</text>
+    <text x="428" y="130">corners and walls</text>
+    <text x="428" y="166">3 ft from furniture</text>
+    <text x="428" y="184">directly in front</text>
+  </g>
+  <g font-size="12" fill="#566475">
+    <text x="428" y="222">A couch against the</text>
+    <text x="428" y="238">heater can trip the</text>
+    <text x="428" y="254">limit again and again</text>
+  </g>
+  <rect x="24" y="372" width="592" height="52" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="40" y="395" font-size="13" font-weight="700" fill="#d9442b">Before any cover comes off</text>
+  <text x="40" y="413" font-size="12" fill="#566475">Breaker off, wires tested dead. Single-pole thermostats have no true off.</text>
+</svg>

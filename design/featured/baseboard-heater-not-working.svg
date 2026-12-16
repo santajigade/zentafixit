@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- window -->
+  <rect x="300" y="90" width="420" height="260" rx="6" fill="#1d5fae" fill-opacity=".35" stroke="#ffffff" stroke-width="6"/>
+  <path d="M510 90v260M300 220h420" stroke="#ffffff" stroke-width="6"/>
+  <!-- wall line and floor -->
+  <line x1="100" y1="520" x2="1100" y2="520" stroke="#9fc4f0" stroke-width="4"/>
+  <!-- baseboard heater -->
+  <rect x="200" y="420" width="620" height="84" rx="10" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="4"><path d="M240 440h540M240 456h540M240 472h540"/></g>
+  <rect x="200" y="420" width="70" height="84" rx="10" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="750" y="420" width="70" height="84" rx="10" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <circle cx="785" cy="462" r="14" fill="#ffd23f" stroke="#0f2240" stroke-width="4"/>
+  <!-- heat waves -->
+  <g fill="none" stroke="#9fc4f0" stroke-width="6" stroke-linecap="round"><path d="M380 400c-16-22 16-34 0-60"/><path d="M500 400c-16-22 16-34 0-60"/><path d="M620 400c-16-22 16-34 0-60"/></g>
+  <!-- wall thermostat -->
+  <rect x="160" y="250" width="80" height="110" rx="10" fill="#ffffff" stroke="#f3f6fa" stroke-width="4"/>
+  <circle cx="200" cy="300" r="22" fill="none" stroke="#0f2240" stroke-width="4"/>
+  <path d="M200 300l12-12" stroke="#0f2240" stroke-width="4"/>
+  <!-- multimeter -->
+  <rect x="900" y="300" width="150" height="210" rx="16" fill="#ffd23f" stroke="#ffffff" stroke-width="4"/>
+  <rect x="920" y="320" width="110" height="56" rx="6" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <circle cx="975" cy="440" r="32" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <path d="M975 440l18-20" stroke="#0f2240" stroke-width="5"/>
+  <path d="M940 510c-20 40-120 40-170 0" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <path d="M1010 510c20 50 -40 70 -100 60" fill="none" stroke="#d5dee8" stroke-width="5"/>
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M200 395h620M200 385v20M820 385v20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

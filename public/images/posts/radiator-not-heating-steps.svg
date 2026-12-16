@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Open Sans, Arial, sans-serif">
+  <defs><marker id="rs-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566475"/></marker></defs>
+  <rect width="640" height="440" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Cold radiator: what to check, in order</text>
+  <rect x="170" y="52" width="300" height="44" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="320" y="79" font-size="14" text-anchor="middle" fill="#14202c">Is the room actually cold?</text>
+  <text x="486" y="79" font-size="12" fill="#566475">No: leave it</text>
+  <path d="M320 96v22" stroke="#566475" stroke-width="2" marker-end="url(#rs-a)"/>
+  <rect x="170" y="120" width="300" height="40" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <text x="320" y="145" font-size="14" text-anchor="middle" fill="#14202c">Which system do you have?</text>
+  <path d="M250 160l-80 30" stroke="#566475" stroke-width="2" marker-end="url(#rs-a)"/><path d="M390 160l80 30" stroke="#566475" stroke-width="2" marker-end="url(#rs-a)"/>
+  <text x="28" y="212" font-size="14" font-weight="700" fill="#1d5fae">Hot water</text>
+  <text x="340" y="212" font-size="14" font-weight="700" fill="#1d5fae">Steam</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="24" y="222" width="280" height="36" rx="8"/><rect x="24" y="268" width="280" height="36" rx="8"/><rect x="24" y="314" width="280" height="36" rx="8"/><rect x="24" y="360" width="280" height="36" rx="8"/>
+    <rect x="336" y="222" width="280" height="36" rx="8"/><rect x="336" y="268" width="280" height="36" rx="8"/><rect x="336" y="314" width="280" height="36" rx="8"/><rect x="336" y="360" width="280" height="36" rx="8"/>
+  </g>
+  <g font-size="13" fill="#14202c">
+    <text x="38" y="245">1. Gauge about 12 to 15 psi?</text>
+    <text x="38" y="291">2. Heat off, let it cool</text>
+    <text x="38" y="337">3. Bleed top floor, farthest first</text>
+    <text x="38" y="383">4. Recheck the pressure</text>
+    <text x="350" y="245">1. Valve fully open</text>
+    <text x="350" y="291">2. Vent clean, hole facing up</text>
+    <text x="350" y="337">3. Radiator tilts toward valve</text>
+    <text x="350" y="383">4. Waterline about halfway</text>
+  </g>
+  <text x="24" y="422" font-size="12" fill="#566475">Pressure keeps dropping, or the boiler gauges look wrong: call a heating technician.</text>
+</svg>
