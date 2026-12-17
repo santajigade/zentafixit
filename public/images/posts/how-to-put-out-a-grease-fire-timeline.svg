@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Open Sans, Arial, sans-serif">
+  <defs><marker id="gft" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#566475"/></marker></defs>
+  <rect width="640" height="420" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Grease fire in a pan: what to do, in order</text>
+  <line x1="40" y1="70" x2="600" y2="70" stroke="#d5dee8" stroke-width="4"/>
+  <circle cx="110" cy="70" r="10" fill="#1d5fae"/><circle cx="320" cy="70" r="10" fill="#1d5fae"/><circle cx="530" cy="70" r="10" fill="#1f8a5b"/>
+  <rect x="24" y="94" width="172" height="96" rx="8" fill="#fff" stroke="#1d5fae" stroke-width="2"/>
+  <text x="38" y="118" font-size="14" font-weight="700" fill="#14202c">1. Cover it</text>
+  <text x="38" y="140" font-size="12" fill="#566475">Slide a lid or baking</text>
+  <text x="38" y="157" font-size="12" fill="#566475">sheet over the pan.</text>
+  <text x="38" y="174" font-size="12" fill="#566475">Wear an oven mitt.</text>
+  <rect x="234" y="94" width="172" height="96" rx="8" fill="#fff" stroke="#1d5fae" stroke-width="2"/>
+  <text x="248" y="118" font-size="14" font-weight="700" fill="#14202c">2. Burner off</text>
+  <text x="248" y="140" font-size="12" fill="#566475">Turn off the heat.</text>
+  <text x="248" y="157" font-size="12" fill="#566475">Do not lift or move</text>
+  <text x="248" y="174" font-size="12" fill="#566475">the pan.</text>
+  <rect x="444" y="94" width="172" height="96" rx="8" fill="#fff" stroke="#1f8a5b" stroke-width="2"/>
+  <text x="458" y="118" font-size="14" font-weight="700" fill="#14202c">3. Wait</text>
+  <text x="458" y="140" font-size="12" fill="#566475">Keep the lid on until</text>
+  <text x="458" y="157" font-size="12" fill="#566475">the pan is completely</text>
+  <text x="458" y="174" font-size="12" fill="#566475">cool.</text>
+  <line x1="196" y1="142" x2="230" y2="142" stroke="#566475" stroke-width="2" marker-end="url(#gft)"/>
+  <line x1="406" y1="142" x2="440" y2="142" stroke="#566475" stroke-width="2" marker-end="url(#gft)"/>
+  <line x1="110" y1="190" x2="110" y2="226" stroke="#d9442b" stroke-width="2" marker-end="url(#gft)"/>
+  <text x="122" y="214" font-size="12" fill="#d9442b">No lid, or flames still going?</text>
+  <rect x="24" y="232" width="282" height="82" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="38" y="256" font-size="13" font-weight="700" fill="#14202c">Small fire: baking soda or salt</text>
+  <text x="38" y="278" font-size="12" fill="#566475">Bigger: extinguisher labeled B or K,</text>
+  <text x="38" y="296" font-size="12" fill="#566475">PASS method from at least 6 feet</text>
+  <line x1="306" y1="273" x2="334" y2="273" stroke="#d9442b" stroke-width="2" marker-end="url(#gft)"/>
+  <rect x="338" y="232" width="278" height="82" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="352" y="256" font-size="13" font-weight="700" fill="#d9442b">Still burning or spreading?</text>
+  <text x="352" y="278" font-size="12" fill="#566475">Get everyone out, close the door,</text>
+  <text x="352" y="296" font-size="12" fill="#566475">call 911 from outside</text>
+  <rect x="24" y="334" width="592" height="66" rx="8" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <text x="38" y="358" font-size="13" font-weight="700" fill="#d9442b">Never: water, flour, or carrying the pan</text>
+  <text x="38" y="380" font-size="12" fill="#566475">Water turns to steam and throws burning oil out of the pan.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <defs><marker id="clf" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#566475"/></marker></defs>
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Price your display: one formula</text>
+  <rect x="24" y="54" width="592" height="52" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="40" y="86" font-size="14" font-weight="700" fill="#14202c">Watts x hours a night x nights / 1,000 x price per kWh = cost</text>
+  <text x="24" y="140" font-size="14" font-weight="700" fill="#14202c">Ten 100-bulb incandescent mini strands</text>
+  <rect x="24" y="152" width="134" height="62" rx="8" fill="#fff" stroke="#1d5fae" stroke-width="2"/>
+  <text x="38" y="176" font-size="13" font-weight="700" fill="#14202c">480 W</text><text x="38" y="198" font-size="12" fill="#566475">10 x 48 W</text>
+  <rect x="176" y="152" width="134" height="62" rx="8" fill="#fff" stroke="#1d5fae" stroke-width="2"/>
+  <text x="190" y="176" font-size="13" font-weight="700" fill="#14202c">270 hours</text><text x="190" y="198" font-size="12" fill="#566475">6 h x 45 nights</text>
+  <rect x="328" y="152" width="134" height="62" rx="8" fill="#fff" stroke="#1d5fae" stroke-width="2"/>
+  <text x="342" y="176" font-size="13" font-weight="700" fill="#14202c">129.6 kWh</text><text x="342" y="198" font-size="12" fill="#566475">480 x 270 / 1,000</text>
+  <rect x="480" y="152" width="136" height="62" rx="8" fill="#fff" stroke="#d9442b" stroke-width="2"/>
+  <text x="494" y="176" font-size="14" font-weight="700" fill="#d9442b">About $23.55</text><text x="494" y="198" font-size="12" fill="#566475">at 18.17 cents</text>
+  <line x1="158" y1="183" x2="172" y2="183" stroke="#566475" stroke-width="2" marker-end="url(#clf)"/>
+  <line x1="310" y1="183" x2="324" y2="183" stroke="#566475" stroke-width="2" marker-end="url(#clf)"/>
+  <line x1="462" y1="183" x2="476" y2="183" stroke="#566475" stroke-width="2" marker-end="url(#clf)"/>
+  <text x="24" y="256" font-size="14" font-weight="700" fill="#14202c">Same 1,000 bulbs as LED (0.08 W each)</text>
+  <rect x="24" y="268" width="134" height="62" rx="8" fill="#fff" stroke="#1f8a5b" stroke-width="2"/>
+  <text x="38" y="292" font-size="13" font-weight="700" fill="#14202c">80 W</text><text x="38" y="314" font-size="12" fill="#566475">1,000 x 0.08 W</text>
+  <rect x="176" y="268" width="134" height="62" rx="8" fill="#fff" stroke="#1f8a5b" stroke-width="2"/>
+  <text x="190" y="292" font-size="13" font-weight="700" fill="#14202c">270 hours</text><text x="190" y="314" font-size="12" fill="#566475">6 h x 45 nights</text>
+  <rect x="328" y="268" width="134" height="62" rx="8" fill="#fff" stroke="#1f8a5b" stroke-width="2"/>
+  <text x="342" y="292" font-size="13" font-weight="700" fill="#14202c">21.6 kWh</text><text x="342" y="314" font-size="12" fill="#566475">80 x 270 / 1,000</text>
+  <rect x="480" y="268" width="136" height="62" rx="8" fill="#fff" stroke="#1f8a5b" stroke-width="2"/>
+  <text x="494" y="292" font-size="14" font-weight="700" fill="#1f8a5b">About $3.92</text><text x="494" y="314" font-size="12" fill="#566475">at 18.17 cents</text>
+  <line x1="158" y1="299" x2="172" y2="299" stroke="#566475" stroke-width="2" marker-end="url(#clf)"/>
+  <line x1="310" y1="299" x2="324" y2="299" stroke="#566475" stroke-width="2" marker-end="url(#clf)"/>
+  <line x1="462" y1="299" x2="476" y2="299" stroke="#566475" stroke-width="2" marker-end="url(#clf)"/>
+  <text x="24" y="366" font-size="12" fill="#566475">Use the full price per kWh from your bill. Tag in amps? Watts = amps x 120.</text>
+</svg>

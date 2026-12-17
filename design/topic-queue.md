@@ -158,3 +158,5 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] home-safety/electrical-safety | electric-blanket-safety | Electric Blanket Safety: Inspection, Recalls and Overnight Use
 - [x] hvac/furnaces | radiator-not-heating | Radiator Not Heating? Hot Water and Steam Fixes, in Order
 - [x] hvac/seasonal-maintenance | baseboard-heater-not-working | Baseboard Heater Not Working? Fixes and the Readings to Expect
+- [x] home-safety/fire-safety | how-to-put-out-a-grease-fire | How to Put Out a Grease Fire: Lid On, Burner Off, Then Wait
+- [x] solar-power/electric-bill-reduction | cost-to-run-christmas-lights | How Much Does It Cost to Run Christmas Lights? LED vs Incandescent

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- house -->
+  <path d="M160 300L400 130L640 300" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <rect x="200" y="300" width="400" height="260" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <rect x="270" y="360" width="90" height="80" rx="4" fill="#9fc4f0" stroke="#0f2240" stroke-width="4"/>
+  <rect x="440" y="420" width="80" height="140" rx="4" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <!-- light string along roof -->
+  <path d="M170 300Q230 330 285 255T400 150T515 255T630 300" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <g fill="#ffd23f" stroke="#ffffff" stroke-width="3">
+    <ellipse cx="200" cy="318" rx="10" ry="15"/><ellipse cx="258" cy="292" rx="10" ry="15"/><ellipse cx="320" cy="226" rx="10" ry="15"/>
+    <ellipse cx="400" cy="170" rx="10" ry="15"/><ellipse cx="480" cy="226" rx="10" ry="15"/><ellipse cx="542" cy="292" rx="10" ry="15"/><ellipse cx="600" cy="318" rx="10" ry="15"/>
+  </g>
+  <!-- electric meter -->
+  <rect x="790" y="230" width="220" height="300" rx="20" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="900" cy="350" r="80" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <g fill="none" stroke="#0f2240" stroke-width="4"><circle cx="860" cy="330" r="16"/><circle cx="900" cy="330" r="16"/><circle cx="940" cy="330" r="16"/></g>
+  <rect x="850" y="372" width="100" height="22" rx="4" fill="#0f2240"/>
+  <line x1="900" y1="350" x2="900" y2="290" stroke="#ffd23f" stroke-width="6"/>
+  <rect x="860" y="460" width="80" height="34" rx="6" fill="#ffffff" stroke="#0f2240" stroke-width="4"/>
+  <!-- cord -->
+  <path d="M630 300C700 320 720 480 790 480" fill="none" stroke="#9fc4f0" stroke-width="4" stroke-dasharray="12 10"/>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>
