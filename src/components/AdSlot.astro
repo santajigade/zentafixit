@@ -1,5 +1,6 @@
 ---
-// Ad slot. Renders nothing on the live site until SITE.adsenseClient is set.
+// Ad slot. Renders nothing on the live site until SITE.adsenseClient is set
+// and the slot has an ad unit id (Auto ads fill the page until then).
 // In review previews (SHOW_DRAFTS=1) a placeholder shows where ads will go.
 // Keep slots away from buttons and interactive elements (AdSense policy).
 import { SITE } from '../data/site';
@@ -7,7 +8,7 @@ interface Props { slot?: string; kind?: 'rail' | 'inline' }
 const { slot = '', kind = 'inline' } = Astro.props;
 const preview = process.env.SHOW_DRAFTS === '1';
 ---
-{SITE.adsenseClient ? (
+{SITE.adsenseClient && slot ? (
   <div class={`ad-slot ad-${kind}`}>
     <ins class="adsbygoogle" style="display:block" data-ad-client={SITE.adsenseClient} data-ad-slot={slot}
       data-ad-format={kind === 'rail' ? 'vertical' : 'auto'} data-full-width-responsive={kind === 'rail' ? 'false' : 'true'}></ins>

@@ -9,7 +9,7 @@ export const SITE = {
   // Posts go live only when they have a reviewedDate (keeps "Reviewed by" honest).
   requireReview: true,
   // AdSense publisher ID, e.g. 'ca-pub-1234567890123456'. Leave empty until approved.
-  adsenseClient: '',
+  adsenseClient: 'ca-pub-3931314195561246',
   // Google Analytics 4 measurement ID
   ga4: 'G-26F4V2JBS4',
   social: {
