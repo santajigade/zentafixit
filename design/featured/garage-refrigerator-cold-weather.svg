@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- garage outline -->
+  <path d="M120 250L420 110L720 250V560H120Z" fill="none" stroke="#9fc4f0" stroke-width="4" stroke-dasharray="14 10"/>
+  <!-- fridge -->
+  <rect x="300" y="210" width="240" height="350" rx="16" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <line x1="300" y1="320" x2="540" y2="320" stroke="#0f2240" stroke-width="4"/>
+  <rect x="500" y="240" width="14" height="60" rx="7" fill="#0f2240"/>
+  <rect x="500" y="350" width="14" height="100" rx="7" fill="#0f2240"/>
+  <!-- drip from freezer -->
+  <path d="M330 320q8 18 0 26q-8-8 0-26z" fill="#ffd23f"/>
+  <!-- thermometer -->
+  <rect x="820" y="150" width="60" height="320" rx="30" fill="#ffffff" stroke="#f3f6fa" stroke-width="4"/>
+  <circle cx="850" cy="480" r="48" fill="#ffffff" stroke="#f3f6fa" stroke-width="4"/>
+  <circle cx="850" cy="480" r="32" fill="#ffd23f"/>
+  <rect x="840" y="360" width="20" height="100" fill="#ffd23f"/>
+  <g stroke="#0f2240" stroke-width="4"><line x1="830" y1="200" x2="850" y2="200"/><line x1="830" y1="250" x2="850" y2="250"/><line x1="830" y1="300" x2="850" y2="300"/><line x1="830" y1="350" x2="850" y2="350"/></g>
+  <!-- snowflakes -->
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="round">
+    <path d="M1000 200v60M970 230h60M979 209l42 42M1021 209l-42 42"/>
+    <path d="M1060 360v44M1038 382h44M1044 366l32 32M1076 366l-32 32"/>
+    <path d="M980 470v36M962 488h36M967 475l26 26M993 475l-26 26"/>
+  </g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

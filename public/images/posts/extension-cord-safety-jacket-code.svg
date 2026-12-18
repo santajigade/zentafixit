@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="380" fill="#f3f6fa"/>
+  <defs><marker id="ecarr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Reading the print on a cord jacket</text>
+  <text x="24" y="56" font-size="12" fill="#566475">Letter meanings from the Electrical Safety Foundation (ESFI)</text>
+  <rect x="40" y="90" width="560" height="56" rx="28" fill="#fff" stroke="#14202c" stroke-width="2"/>
+  <text x="180" y="126" font-size="22" font-weight="700" fill="#14202c">16 AWG</text>
+  <g font-size="22" font-weight="700" fill="#14202c"><text x="340" y="126">S</text><text x="370" y="126">J</text><text x="396" y="126">T</text></g>
+  <rect x="418" y="102" width="32" height="32" rx="6" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="424" y="126" font-size="22" font-weight="700" fill="#14202c">W</text>
+  <g stroke="#0f2240" stroke-width="2" fill="none">
+    <line x1="220" y1="150" x2="140" y2="196" marker-end="url(#ecarr)"/>
+    <line x1="347" y1="150" x2="300" y2="196" marker-end="url(#ecarr)"/>
+    <line x1="376" y1="150" x2="376" y2="250" marker-end="url(#ecarr)"/>
+    <line x1="402" y1="150" x2="440" y2="196" marker-end="url(#ecarr)"/>
+    <line x1="434" y1="150" x2="520" y2="250" marker-end="url(#ecarr)"/>
+  </g>
+  <g font-size="13" fill="#14202c">
+    <text x="40" y="216" font-weight="700">Wire size</text>
+    <text x="40" y="234" fill="#566475">Lower number</text>
+    <text x="40" y="250" fill="#566475">means thicker wire</text>
+    <text x="250" y="216" font-weight="700">S: general use</text>
+    <text x="400" y="216" font-weight="700">T: vinyl</text>
+    <text x="300" y="272" font-weight="700">J: 300 volt</text>
+    <text x="300" y="290" fill="#566475">insulation</text>
+    <text x="460" y="272" font-weight="700" fill="#1f8a5b">W: outdoor use</text>
+    <text x="460" y="290" fill="#566475">Look for this</text>
+  </g>
+  <text x="40" y="340" font-size="12" fill="#566475">Other letters: P parallel wire, O oil resistant, E TPE jacket. Color tells you nothing about gauge.</text>
+</svg>

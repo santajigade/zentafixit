@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="380" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Max amps by gauge and cord length</text>
+  <text x="24" y="56" font-size="12" fill="#566475">Upper limits from the ESFI extension cord chart. Bars scaled to 20 A.</text>
+  <rect x="380" y="70" width="14" height="14" rx="3" fill="#1d5fae"/><text x="400" y="82" font-size="13" fill="#14202c">25 to 50 ft</text>
+  <rect x="490" y="70" width="14" height="14" rx="3" fill="#d9442b"/><text x="510" y="82" font-size="13" fill="#14202c">100 ft</text>
+  <g font-size="14" font-weight="700" fill="#14202c">
+    <text x="24" y="134">16 AWG</text><text x="24" y="204">14 AWG</text><text x="24" y="274">12 AWG</text><text x="24" y="344">10 AWG</text>
+  </g>
+  <!-- scale: 20 A = 400 px from x=100 -->
+  <g>
+    <rect x="100" y="106" width="260" height="20" rx="3" fill="#1d5fae"/><rect x="100" y="130" width="200" height="20" rx="3" fill="#d9442b"/>
+    <rect x="100" y="176" width="300" height="20" rx="3" fill="#1d5fae"/><rect x="100" y="200" width="260" height="20" rx="3" fill="#d9442b"/>
+    <rect x="100" y="246" width="400" height="20" rx="3" fill="#1d5fae"/><rect x="100" y="270" width="300" height="20" rx="3" fill="#d9442b"/>
+    <rect x="100" y="316" width="400" height="20" rx="3" fill="#1d5fae"/><rect x="100" y="340" width="400" height="20" rx="3" fill="#d9442b"/>
+  </g>
+  <g font-size="13" fill="#14202c">
+    <text x="368" y="121">13 A</text><text x="308" y="145">10 A</text>
+    <text x="408" y="191">15 A</text><text x="368" y="215">13 A</text>
+    <text x="508" y="261">20 A</text><text x="408" y="285">15 A</text>
+    <text x="508" y="331">20 A</text><text x="508" y="355">20 A</text>
+  </g>
+</svg>

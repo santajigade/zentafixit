@@ -160,3 +160,5 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] hvac/seasonal-maintenance | baseboard-heater-not-working | Baseboard Heater Not Working? Fixes and the Readings to Expect
 - [x] home-safety/fire-safety | how-to-put-out-a-grease-fire | How to Put Out a Grease Fire: Lid On, Burner Off, Then Wait
 - [x] solar-power/electric-bill-reduction | cost-to-run-christmas-lights | How Much Does It Cost to Run Christmas Lights? LED vs Incandescent
+- [x] appliances/refrigerators | garage-refrigerator-cold-weather | Garage Fridge Not Working in Winter? Why Cold Stops It and What Helps
+- [x] home-safety/electrical-safety | extension-cord-safety | Extension Cord Safety: Gauge, Outdoor Ratings and What Not to Plug In

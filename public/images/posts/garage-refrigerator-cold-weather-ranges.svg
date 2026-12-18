@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="420" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Garage temperature ranges makers give</text>
+  <text x="24" y="56" font-size="12" fill="#566475">Room air around the fridge, °F. From GE Appliances, AHAM, Whirlpool and Maytag.</text>
+  <!-- scale: y = 380 - (T-30)*3.4 ; 110 -> 108, 60 -> 278, 38 -> 352.8, 32 -> 373.2 -->
+  <line x1="90" y1="90" x2="90" y2="390" stroke="#d5dee8" stroke-width="2"/>
+  <g font-size="13" fill="#14202c" text-anchor="end">
+    <text x="82" y="112">110°F</text><text x="82" y="282">60°F</text><text x="82" y="357">38°F</text><text x="82" y="383">32°F</text>
+  </g>
+  <g stroke="#d5dee8" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="90" y1="108" x2="600" y2="108"/><line x1="90" y1="278" x2="600" y2="278"/><line x1="90" y1="353" x2="600" y2="353"/><line x1="90" y1="373" x2="600" y2="373"/>
+  </g>
+  <rect x="120" y="108" width="150" height="170" rx="8" fill="#dfe9f7" stroke="#1d5fae" stroke-width="2"/>
+  <text x="195" y="186" font-size="14" font-weight="700" fill="#0f2240" text-anchor="middle">Standard</text>
+  <text x="195" y="206" font-size="13" fill="#14202c" text-anchor="middle">60 to 110°F</text>
+  <rect x="300" y="108" width="150" height="245" rx="8" fill="#dfe9f7" stroke="#1f8a5b" stroke-width="2"/>
+  <text x="375" y="220" font-size="14" font-weight="700" fill="#0f2240" text-anchor="middle">Garage ready</text>
+  <text x="375" y="240" font-size="13" fill="#14202c" text-anchor="middle">38 to 110°F</text>
+  <rect x="120" y="282" width="150" height="68" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <text x="195" y="310" font-size="13" fill="#14202c" text-anchor="middle">Below 60°F:</text>
+  <text x="195" y="328" font-size="13" fill="#14202c" text-anchor="middle">food may not</text>
+  <text x="195" y="344" font-size="13" fill="#14202c" text-anchor="middle">stay fresh</text>
+  <g font-size="12" fill="#566475">
+    <text x="470" y="282">AHAM and GE limit</text>
+    <text x="470" y="298">for indoor models</text>
+    <text x="470" y="349">Compressor may stop</text>
+    <text x="470" y="390">May be no cooling</text>
+  </g>
+</svg>
