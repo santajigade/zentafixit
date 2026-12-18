@@ -123,7 +123,7 @@ If warm, humid kitchen air gets in past a torn or dirty door gasket, it turns to
 
 - Close the door on a dollar bill at several points. You should feel resistance when you pull it out. If it slides out easily, the gasket isn't sealing there.
 - Clean the gasket with warm, soapy water and dry it. Sticky gaskets can fold and leave gaps.
-- Replace a torn or flattened gasket with the part for your model number.
+- [Replace a torn or flattened gasket](https://www.energystar.gov/products/refrigerators) with the part for your model number.
 - Make sure nothing in the fridge stops the door from closing fully.
 
 ## 7. Ice maker or dispenser fill problems
@@ -143,7 +143,7 @@ The ice maker can leak if its fill tube is out of position, the ice maker isn't 
 - **Water keeps flowing with the fridge unplugged:** shut off the water supply valve. The leak is in the supply line, a fitting or the inlet valve.
 - **The defrost drain refreezes within days:** the defrost heater, sensor or control may be failing. That's a job for a technician.
 - **Water is near the power cord, outlet or compressor area:** leave the fridge unplugged and dry the area before using it again.
-- **The floor is soft or stained:** the leak may have been running for a while. Check under the floor if you can, and dry it out to prevent mold.
+- **The floor is soft or stained:** the leak may have been running for a while. Check under the floor if you can, and dry it out [to prevent mold](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home).
 
 ## When to call an appliance technician
 

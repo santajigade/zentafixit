@@ -36,7 +36,7 @@ faq:
 
 An ice dam is a **ridge of ice along the edge of your roof** that stops melting snow from draining. Water pools behind it, works its way **under the shingles**, and can show up as stains on your ceiling, wet insulation, peeling paint or water running down inside a wall.
 
-The root cause is almost always **heat escaping into the attic**, which warms the upper roof and melts snow while the overhang at the eaves stays below freezing. **Air leaks from the house**, **thin attic insulation** and **poor roof ventilation** are the usual culprits. Clogged gutters can make it worse, but they rarely cause it on their own.
+The root cause is almost always [**heat escaping into the attic**](https://basc.pnnl.gov/resource-guides/construct-roofs-and-attics-ice-dam-prevention), which warms the upper roof and melts snow while the overhang at the eaves stays below freezing. **Air leaks from the house**, **thin attic insulation** and **poor roof ventilation** are the usual culprits. Clogged gutters can make it worse, but they rarely cause it on their own.
 
 <figure><img src="/images/posts/ice-dams-on-roof-how-it-forms.svg" alt="Cross-section of a roof edge showing warm air leaking into the attic, snow melting on the warm upper roof, water running down and refreezing as an ice dam over the cold eave, and pooled water backing up under the shingles into the ceiling" width="640" height="400" loading="lazy" /><figcaption>A warm upper roof melts snow; the cold eave refreezes it into a dam.</figcaption></figure>
 
@@ -108,7 +108,7 @@ Once leaks are sealed, insulation keeps the remaining heat in the house. Thin or
 
 - Measure the depth of your attic insulation in a few spots. Gaps, low spots and packed-down areas are common.
 - The right amount depends on your climate zone. The Department of Energy and ENERGY STAR publish recommended levels by region, and colder areas need more.
-- Keep insulation from blocking the soffit vents at the eaves. Baffles (vent chutes) hold an air path open.
+- Keep insulation from [blocking the soffit vents](https://www.energystar.gov/saveathome/seal_insulate/attic-insulation-project) at the eaves. Baffles (vent chutes) hold an air path open.
 - Blown-in insulation is often a job for an insulation contractor, especially in tight attics.
 
 ## 6. Improve roof ventilation

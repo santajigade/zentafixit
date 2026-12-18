@@ -69,7 +69,7 @@ A clogged filter is the most common cause of a frozen AC. It chokes the airflow,
 **Fix:**
 
 - Replace the filter with the size printed on the old filter's frame. Point the airflow arrow toward the blower.
-- Check it monthly in cooling season. Many households need a new filter every 1 to 3 months, more often with pets or dust. See [how often to change your furnace filter](/hvac/how-often-change-furnace-filter/).
+- [Check it monthly](https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently) in cooling season. Many households need a new filter every 1 to 3 months, more often with pets or dust. See [how often to change your furnace filter](/hvac/how-often-change-furnace-filter/).
 - A very restrictive high-MERV filter can also cut airflow on some systems. If your system freezes with a brand new filter, try the rating your equipment manual recommends.
 
 ## 2. Closed vents or blocked returns
@@ -84,7 +84,7 @@ Closing vents in unused rooms seems like it saves energy, but it reduces the tot
 
 ## 3. A dirty evaporator coil
 
-Dust that slips past a filter builds up on the indoor coil over time. A matted coil blocks air just like a dirty filter does, and it's often the reason a system that used to run fine now freezes.
+Dust that slips past a filter [builds up on the indoor coil](https://www.energy.gov/energysaver/maintaining-your-air-conditioner) over time. A matted coil blocks air just like a dirty filter does, and it's often the reason a system that used to run fine now freezes.
 
 <figure><img src="/images/posts/ac-unit-freezing-up-causes.svg" alt="Comparison chart of AC freezing causes: dirty filter, blocked vents and cool weather are do it yourself fixes; dirty coil and weak blower may be do it yourself or pro; low refrigerant and refrigerant restrictions are pro only" width="640" height="400" loading="lazy" /><figcaption>Start with the fixes you can do, then call a pro if the ice comes back.</figcaption></figure>
 
@@ -142,4 +142,4 @@ Call a licensed HVAC technician if:
 - The coil is dirty and sealed inside the cabinet.
 - You see oil stains on the copper lines or fittings, which can mark a leak.
 
-Once it's fixed, keep the filter fresh, the vents open and the yearly maintenance visit on the calendar. If it thaws but still won't cool, see [AC running but not cooling](/hvac/ac-running-not-cooling/).
+Once it's fixed, keep the filter fresh, the vents open and [the yearly maintenance visit](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) on the calendar. If it thaws but still won't cool, see [AC running but not cooling](/hvac/ac-running-not-cooling/).

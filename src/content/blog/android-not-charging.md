@@ -65,7 +65,7 @@ Cables wear out at the ends from bending, and chargers can fail without any visi
 
 ## 2. Clean lint out of the USB-C port
 
-Pocket lint gets pressed into the port every time you plug in. Over time it packs down so the plug can't seat fully, and the phone charges only at an angle or not at all.
+[Pocket lint gets pressed into the port](https://support.google.com/pixelphone/answer/7167687?hl=en) every time you plug in. Over time it packs down so the plug can't seat fully, and the phone charges only at an angle or not at all.
 
 **Fix:**
 
@@ -127,7 +127,7 @@ Wireless charging is sensitive to position and to anything between the phone and
 
 **Fix:**
 
-- Center the phone on the pad. Many pads have a sweet spot, and small shifts matter.
+- [Center the phone on the pad](https://support.google.com/pixelphone/answer/12816122?hl=en). Many pads have a sweet spot, and small shifts matter.
 - Remove thick cases, metal plates, magnetic mounts, credit cards or pop sockets from the back.
 - Make sure the pad has its own power adapter with enough output. Check the pad's manual.
 - Confirm your phone supports wireless charging. Not all Android models do.
@@ -158,4 +158,4 @@ Take the phone to the maker or an authorized repair shop if:
 - It won't charge with any cable, charger or wireless pad.
 - It got wet and still won't charge after drying.
 
-Don't try to replace a phone battery yourself unless you have the right tools and parts. Damaged lithium-ion batteries can catch fire.
+Don't try to replace a phone battery yourself unless you have the right tools and parts. [Damaged lithium-ion batteries can catch fire](https://www.epa.gov/recycle/used-lithium-ion-batteries).

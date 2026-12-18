@@ -33,7 +33,7 @@ faq:
     a: "It has to connect to the modem with an Ethernet cable, but the cable can be long. If your modem is at one end of the house, a longer cable that moves the main node toward the middle usually gives better coverage."
 ---
 
-A mesh Wi-Fi system uses a **main node** (connected to your modem) and one or more **satellite nodes** that pass the signal along. Each satellite can only give your devices a signal as good as the link it gets from the node before it. That's why **placement matters more than how many nodes you buy**.
+[A mesh Wi-Fi system](https://www.wi-fi.org/discover-wi-fi/wi-fi-easymesh) uses a **main node** (connected to your modem) and one or more **satellite nodes** that pass the signal along. Each satellite can only give your devices a signal as good as the link it gets from the node before it. That's why **placement matters more than how many nodes you buy**.
 
 The basics: put the **main node near the modem and as central as you can**, place each **satellite about halfway** between the last node and the dead zone, keep nodes **in the open and off the floor**, and use **wired backhaul** if your home has Ethernet. Then test, and move nodes a few feet if needed.
 
@@ -92,7 +92,7 @@ Some materials and devices weaken Wi-Fi more than others.
 - **Water:** fish tanks, water heaters and large plants. Water absorbs Wi-Fi signals.
 - **TVs and big screens:** don't put a node directly behind one.
 - **Dense walls:** brick, stone, concrete and plaster with metal lath.
-- **Interference:** microwave ovens and some older cordless phones and baby monitors use the same 2.4 GHz band.
+- **Interference:** [microwave ovens and some older cordless phones](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout) and baby monitors use the same 2.4 GHz band.
 
 ## 5. Use wired backhaul if you can
 

@@ -65,13 +65,13 @@ What about the plug-in "garage kits" and heater kits sold online? GE is direct: 
 
 If your garage fridge is a standard indoor model, work through these steps this week. Each one is quick.
 
-1. **Measure, don't guess.** Hang one appliance thermometer in the garage near the fridge and put another in the middle of the freezer. Read both early in the morning, when the garage is coldest.
+1. **Measure, don't guess.** Hang one [appliance thermometer](https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety) in the garage near the fridge and put another in the middle of the freezer. Read both early in the morning, when the garage is coldest.
 2. **Find your model's rated range.** Look in the owner's manual or on the maker's support site using the model number on the label inside the door. If it says garage ready or lists a low limit, you now know your margin.
 3. **Compare the two numbers.** If the garage stays above 60°F, you are inside the normal range. Between 38°F and 60°F, watch the freezer reading closely. Below 38°F, plan on the freezer warming.
 4. **Use the cold weather setting if you have one.** Follow your manual's garage or cold weather settings, like the GE and Whirlpool steps above. Change them back when the garage warms up, because each setting is meant for a band of room temperatures.
 5. **Move the frozen food before it thaws.** AHAM says to empty the freezer if the room will drop below 60°F. Use the fresh food side for drinks and sturdy items only, and keep checking its temperature too.
 6. **Shut it down if you won't use it.** For a long stretch without use, AHAM recommends turning the unit off and propping the door open so mold and odors don't build up.
-7. **Keep the breathing room.** Maytag recommends at least ½ inch on each side and 1 inch at the back. Don't wrap a garage fridge in blankets or box it in to keep it warm.
+7. **Keep the breathing room.** Maytag recommends at least ½ inch on each side and 1 inch at the back. Don't wrap a garage fridge in blankets or box it in to keep it warm, because a fridge needs [space for air circulation](https://www.energystar.gov/products/refrigerators).
 
 If your garage is often below 38°F in winter, no setting will make a standard fridge freezer dependable out there. The practical choices are to bring the frozen food inside for the season, use a manual defrost freezer that its manual allows in an unheated space, or run the fridge for drinks only and accept a warm freezer until spring.
 

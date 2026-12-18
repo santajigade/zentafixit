@@ -72,7 +72,7 @@ The refresh rate is how many times per second the screen redraws. If Windows sen
 3. Under **Choose a refresh rate**, try the monitor's rated rate. If that flickers, try a lower one, such as 60 Hz, to see if it settles.
 4. While you're in Display settings, set the resolution to the one marked **(Recommended)**.
 
-If the monitor supports a high refresh rate but flickers at it, check that you are using a port and cable that support that rate. Your monitor's manual lists what each input can do.
+If the monitor supports a high refresh rate but flickers at it, check that you are using [a port and cable](https://www.hdmi.org/resource/cables) that support that rate. Your monitor's manual lists what each input can do.
 
 ## 3. Restart, update or roll back the graphics driver
 
@@ -81,7 +81,7 @@ The graphics driver is the software that lets Windows talk to the graphics chip.
 **Fix:**
 
 - **Restart it:** press **Windows + Ctrl + Shift + B**. The screen goes dark for a moment and comes back. This is a quick way to clear a glitch.
-- **Update it:** get the latest driver through Windows Update, your PC maker's support app or the graphics chip maker's website. See [how to update drivers in Windows 11 safely](/pc-laptops/update-drivers-windows-11/) for each method.
+- **Update it:** get the latest driver through [Windows Update](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers), your PC maker's support app or the graphics chip maker's website. See [how to update drivers in Windows 11 safely](/pc-laptops/update-drivers-windows-11/) for each method.
 - **Roll it back** if the flicker started right after a driver update:
     1. Right-click **Start** and choose **Device Manager**.
     2. Expand **Display adapters**, right-click your graphics adapter and choose **Properties**.
@@ -90,7 +90,7 @@ The graphics driver is the software that lets Windows talk to the graphics chip.
 
 ## 4. Update or remove an incompatible app
 
-If Task Manager stays steady while the rest of the screen flickers, an app is probably clashing with Windows or the graphics driver. Antivirus suites, screen overlay tools, older utilities and some browsers have caused this after updates.
+If Task Manager stays steady while the rest of the screen flickers, [an app is probably clashing](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-screen-flickering-in-windows) with Windows or the graphics driver. Antivirus suites, screen overlay tools, older utilities and some browsers have caused this after updates.
 
 **Fix:**
 

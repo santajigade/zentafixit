@@ -53,7 +53,7 @@ The most common causes are **a stuck job blocking the print queue**, **printing 
 
 ## 1. Clear jobs stuck in the print queue
 
-The print queue works in order. If the first job gets stuck, perhaps because of a huge file or a printer that was off when you hit Print, every job behind it waits too.
+The print queue works in order. If the [first job gets stuck](https://support.microsoft.com/en-us/windows/fix-print-job-stuck-in-queue-errors-in-windows-9ee21bad-4488-45b5-b497-2d8299bd74aa), perhaps because of a huge file or a printer that was off when you hit Print, every job behind it waits too.
 
 **Fix (Windows):**
 
@@ -140,7 +140,7 @@ The driver turns your document into instructions the printer understands. A dama
 **Fix:**
 
 - Remove the printer from Printers & scanners (Windows) or Printers & Scanners (Mac), restart the computer, then add it again.
-- If that doesn't help, download the current driver or software for your exact model from the printer maker's own support site. Avoid third-party "driver updater" sites.
+- If that doesn't help, [download the current driver](https://support.microsoft.com/en-us/windows/fix-printer-connection-and-printing-problems-in-windows-fb830bff-7702-6349-33cd-9443fe987f73) or software for your exact model from the printer maker's own support site. Avoid third-party "driver updater" sites.
 - If the maker's full software package causes trouble, the basic driver that Windows or macOS installs on its own is often enough for everyday printing.
 
 For more on safe driver updates, see our guide to [updating drivers in Windows 11](/pc-laptops/update-drivers-windows-11/).

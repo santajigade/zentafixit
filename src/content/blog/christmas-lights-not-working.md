@@ -42,7 +42,7 @@ That's because most mini light strands are wired in **sections**, and the bulbs 
 
 <div class="key"><strong>Quick answer</strong><p>If the whole strand is dark, check the outlet, any GFCI and timer, then replace the fuses in the plug. If only a section is dark, push each bulb firmly into its socket and swap any broken or missing bulbs with spares. Don't connect more strands end to end than the tag allows.</p></div>
 
-> **Safety first:** Unplug the strand before changing bulbs or fuses. Throw away any strand with cracked or bare wire, melted sockets or a scorched plug. Use only lights and extension cords marked for outdoor use outside, and plug outdoor lights into a GFCI-protected outlet. Don't leave lights on when you go to bed or leave home.
+> **Safety first:** Unplug the strand before changing bulbs or fuses. Throw away any strand with cracked or bare wire, melted sockets or a scorched plug. Use only lights and extension cords [marked for outdoor use](https://cpsc.gov/content/put-safety-at-the-top-of-your-list-when-decorating-this-holiday-season) outside, and plug outdoor lights into a GFCI-protected outlet. Don't leave lights on when you go to bed or leave home.
 
 ## How to tell what's causing it: quick test
 
@@ -108,7 +108,7 @@ Each strand can only carry so much current through to the next one. The limit is
 
 **Fix:**
 
-- Count how many strands you have connected in a run and compare with the tag. Incandescent strands usually allow only a few; LED strands often allow many more.
+- Count how many strands you have connected in a run and [compare with the tag](https://sfm.illinois.gov/currentfocus/winter-holiday-safety.html). Incandescent strands usually allow only a few; LED strands often allow many more.
 - Split long runs into separate runs, each going back to an extension cord or outlet.
 - Don't mix incandescent and LED strands in the same run.
 - To total up the load on one outlet or circuit, add the watts on each tag. The [amps to watts calculator](https://zentacalculator.com/electrical/amps-to-watts/) converts between the two at 120 V.
@@ -142,7 +142,7 @@ Squirrels, staples, ladders and car doors damage light strands. Heat damage show
 **Fix:**
 
 - Inspect the whole strand before you hang it. If you find bare copper, cracked insulation, melted plastic or a scorched plug, throw the strand away. Taping it isn't a safe repair.
-- Hang lights with insulated hooks or clips, not nails or staples through the wire.
+- Hang lights with [insulated hooks or clips, not nails](https://www.nps.gov/articles/p52-deck-the-halls-safely.htm) or staples through the wire.
 
 ## Still won't light?
 

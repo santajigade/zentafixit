@@ -81,7 +81,7 @@ A restart clears temporary glitches on both sides and is worth doing before you 
 
 ## 4. Improve the signal at the thermostat
 
-Thermostats often sit in a hallway or on an interior wall, far from the router. Walls, floors, mirrors, appliances and metal ductwork all weaken Wi-Fi, and a weak signal causes drops even when setup succeeded.
+Thermostats often sit in a hallway or on an interior wall, far from the router. Walls, floors, mirrors, appliances and metal ductwork all weaken Wi-Fi, and [a weak signal causes drops](https://www.energystar.gov/products/smart_thermostats) even when setup succeeded.
 
 **Fix:**
 
@@ -91,7 +91,7 @@ Thermostats often sit in a hallway or on an interior wall, far from the router. 
 
 ## 5. Check for low power or a missing C-wire
 
-Wi-Fi uses more power than an old dial thermostat ever did. The **C-wire (common wire)** gives a smart thermostat a steady 24 V supply. Without one, many models "power steal" a little current through the heating or cooling wires, and when that isn't enough, the thermostat may switch Wi-Fi off to save power, show a low battery warning or keep rebooting.
+Wi-Fi uses more power than an old dial thermostat ever did. The **C-wire (common wire)** gives a smart thermostat a steady 24 V supply. Without one, many models "power steal" a little current through the heating or cooling wires, and when that isn't enough, the thermostat may [switch Wi-Fi off to save power](https://support.google.com/googlenest/answer/9233319), show a low battery warning or keep rebooting.
 
 <figure><img src="/images/posts/smart-thermostat-c-wire.svg" alt="Diagram of the 24 volt transformer in the HVAC system connected to the thermostat by the R wire and the C wire, with W, Y and G control wires; the C wire completes the circuit for steady power" width="640" height="380" loading="lazy" /><figcaption>The R and C wires together give the thermostat constant power.</figcaption></figure>
 
@@ -109,7 +109,7 @@ Manufacturers fix connection bugs through firmware updates. Most thermostats upd
 **Fix:**
 
 - Once the thermostat connects, even briefly, leave it powered and connected so it can download any pending update. Your app may show the current software version.
-- Update your router's firmware through its app or web page. An old router firmware can cause problems with newer devices.
+- [Update your router's firmware](https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home) through its app or web page. An old router firmware can cause problems with newer devices.
 
 ## 7. Check your router's security settings
 

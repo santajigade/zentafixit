@@ -65,7 +65,7 @@ Many laptops have a **function key** with an antenna or airplane icon, often on 
 **Fix:**
 
 - Press the wireless or airplane key once, or **Fn** plus that key, then wait a few seconds.
-- Look along the edges of the laptop for a small slide switch. Your manual shows where it is.
+- Look along the edges of the laptop for a [small slide switch](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows). Your manual shows where it is.
 - If the key does nothing, install your laptop maker's hotkey or system utility. Some keys only work with it.
 
 ## 3. Turn the Wi-Fi adapter back on
@@ -100,7 +100,7 @@ A driver that broke during an update is one of the most common reasons Wi-Fi dis
 1. In Device Manager, right-click the Wi-Fi adapter and choose **Properties**, then open the **Driver** tab.
 2. If Wi-Fi stopped after an update, click **Roll Back Driver** if it's available.
 3. Otherwise, close the window, right-click the adapter and choose **Uninstall device**. Leave the box to delete the driver unticked for now, then restart. Windows usually reinstalls the driver on its own.
-4. Still missing? Download the Wi-Fi (WLAN or wireless) driver for your **exact model** from your laptop or motherboard maker's support site. With no internet, use another computer and a USB flash drive, or plug in an Ethernet cable. Our guide on [updating drivers in Windows 11](/pc-laptops/update-drivers-windows-11/) walks through it.
+4. Still missing? Download the Wi-Fi (WLAN or wireless) driver for your **exact model** from your [laptop or motherboard maker's support site](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers). With no internet, use another computer and a USB flash drive, or plug in an Ethernet cable. Our guide on [updating drivers in Windows 11](/pc-laptops/update-drivers-windows-11/) walks through it.
 
 ## 6. Restart the WLAN AutoConfig service
 
@@ -153,7 +153,7 @@ If you can see other networks but not yours, Windows and the adapter are fine. T
 - **Router off or restarting.** Check its lights, restart it and wait a few minutes for Wi-Fi to come back. Can your phone see the network?
 - **Band your laptop can't use.** Older or budget adapters may only support 2.4 GHz, and only Wi-Fi 6E or Wi-Fi 7 adapters can see 6 GHz networks. To check, open Command Prompt and run `netsh wlan show drivers`, then look at **Radio types supported**. If it lists 802.11a, 802.11ac or 802.11ax, the adapter can use 5 GHz. If it only lists 802.11b, g and n, it may be 2.4 GHz only. Make sure the router's 2.4 GHz band is turned on in its app or settings page.
 - **Hidden network name.** If the router hides its name (SSID), it won't appear in the list. Go to **Settings > Network & internet > Wi-Fi > Manage known networks > Add network** and type the name, security type and password exactly.
-- **Too far away.** Walls, floors and appliances weaken the signal. Move next to the router and refresh the list. If that fixes it, the laptop is simply out of range.
+- **Too far away.** Walls, floors and appliances [weaken the signal](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout). Move next to the router and refresh the list. If that fixes it, the laptop is simply out of range.
 - **New network name.** If you changed the router's name or password, or replaced the router, the old saved network won't work. Forget it in **Manage known networks** and connect again.
 
 ## When to call a pro

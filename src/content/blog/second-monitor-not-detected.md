@@ -83,7 +83,7 @@ Windows sometimes misses a display that was connected after startup. You can tel
 
 ## 4. Set the projection mode to Extend
 
-If the projection mode is set to **PC screen only**, Windows ignores the second monitor. If it's set to **Duplicate**, both screens show the same picture.
+If the [projection mode](https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows) is set to **PC screen only**, Windows ignores the second monitor. If it's set to **Duplicate**, both screens show the same picture.
 
 **Fix:**
 
@@ -103,7 +103,7 @@ A graphics driver that's stuck or out of date can stop Windows from seeing new d
 
 ## 6. Check USB-C ports, hubs and docks
 
-Many laptops have USB-C ports that carry data and charging but **not video**. A port needs to support **DisplayPort Alt Mode, Thunderbolt or USB4** to send a picture directly to a monitor.
+Many laptops have USB-C ports that carry data and charging but **not video**. A port needs to support **DisplayPort Alt Mode, Thunderbolt or USB4** to [send a picture directly to a monitor](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows).
 
 **Fix:**
 
@@ -126,7 +126,7 @@ If a monitor is detected for a moment and then drops out, or shows a black scree
 
 ## 8. Mac: Detect Displays and display limits
 
-Macs usually find a monitor right away, but not always. Some models also support fewer external displays than you might expect.
+Macs usually find a monitor right away, but not always. Some models also [support fewer external displays](https://support.apple.com/en-us/102501) than you might expect.
 
 **Fix:**
 

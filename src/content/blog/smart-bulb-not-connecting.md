@@ -117,7 +117,7 @@ Zigbee bulbs, and some Thread and Matter bulbs, connect through a hub, bridge or
 
 - Make sure the hub has power and its status light shows it's connected. Restart it by unplugging it for 30 seconds.
 - Check the hub's network cable is firmly plugged into the router if it uses one.
-- Add the bulb from the hub's app, not just the bulb maker's app, if the instructions say so.
+- Add the bulb from the hub's app, not just the bulb maker's app, [if the instructions say so](https://support.google.com/googlenest/answer/9893532).
 - Keep the hub away from the router itself and other 2.4 GHz gear. Zigbee and Wi-Fi share the same band, and some makers suggest a little space between them.
 - For Matter bulbs, see our guide to a [Matter device that won't pair](/smart-home/matter-device-wont-pair/).
 
@@ -149,7 +149,7 @@ An old app version, a bulb still registered to someone else's account, or the wr
 
 **Fix:**
 
-- Update the bulb's app, and the voice assistant app if you use one, then sign out and back in.
+- [Update the bulb's app](https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home), and the voice assistant app if you use one, then sign out and back in.
 - If you bought the bulb used, or moved it from another home, reset it fully. Some brands also require the old owner to remove it from their account.
 - Check that the app's region or country matches where you live.
 - If the bulb works in its own app but not with a voice assistant, unlink and relink the bulb's service in the assistant app.

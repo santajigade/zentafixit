@@ -75,7 +75,7 @@ Every UPS has a limit, listed in VA and watts on its label. Plug in more than th
 
 1. Unplug devices from the **battery backup outlets** one at a time until the alarm stops.
 2. Move anything that doesn't need backup (printers, speakers, lamps) to the **surge-only outlets**, which don't draw on the battery.
-3. Never plug a **laser printer, space heater or hair dryer** into a battery outlet. Their power spikes can overload it.
+3. Never plug a **laser printer, [space heater](https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters) or hair dryer** into a battery outlet. Their power spikes can overload it.
 4. If your essential devices still overload it, you need a bigger UPS. This [UPS sizing calculator](https://zentacalculator.com/electrical/ups-sizing/) helps you add up the load.
 
 <figure><img src="/images/posts/ups-beeping-outlets.svg" alt="Back of a generic UPS with two groups of outlets: battery backup and surge outlets for the computer, monitor, modem and router, and surge-only outlets for the printer, speakers and lamp. Laser printers, space heaters and hair dryers are marked as never on battery outlets" width="640" height="400" loading="lazy" /><figcaption>Only what must stay on goes on the battery outlets.</figcaption></figure>
@@ -99,7 +99,7 @@ Most home and office UPS units use sealed lead-acid batteries that typically las
 1. Check the **model number** on the label and find the exact replacement battery listed in the manual or on the maker's site.
 2. Follow the maker's steps. Many models have a battery door and let you swap the battery with the UPS on, while others must be shut down and unplugged first. Check your manual.
 3. Let the new battery charge fully, then run a **self-test** to clear the warning.
-4. **Recycle the old battery.** Lead-acid batteries must not go in the trash. Many auto parts, hardware and electronics stores take them.
+4. **Recycle the old battery.** [Lead-acid batteries must not go in the trash](https://www.epa.gov/recycle/used-household-batteries). Many auto parts, hardware and electronics stores take them.
 
 If the battery is **swollen, leaking or hot**, stop using the UPS, unplug it and keep it away from anything flammable.
 

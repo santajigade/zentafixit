@@ -102,7 +102,7 @@ A dirty filter cuts airflow. The heat exchanger overheats, and a **high-limit sw
 1. Turn off the furnace power switch.
 2. Slide out the filter. Note the size printed on the frame.
 3. Replace it if it's grey or clogged, with the airflow arrow pointing toward the furnace.
-4. Turn the power back on. Check the filter monthly in winter.
+4. Turn the power back on. [Check the filter monthly](https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently) in winter.
 
 ## 6. Dirty flame sensor
 
@@ -153,10 +153,10 @@ Hot surface igniters crack with age, and control boards, pressure switches and i
 Call a licensed technician if:
 
 - You **smell gas** (after leaving the house and calling the gas company from outside).
-- Your **carbon monoxide alarm** goes off. Get out and call 911.
+- Your **carbon monoxide alarm** goes off. [Get out and call 911](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers).
 - The breaker trips again, or you smell burning.
 - It locks out repeatedly, or shows the same error code after the simple fixes.
 - The flame sensor cleaning, condensate drain or pilot relighting is beyond your comfort level.
 - You see soot, scorch marks or rust around the burners or vent.
 
-An annual tune-up before winter keeps the flame sensor clean, checks the venting and catches weak igniters before they leave you without heat.
+[An annual tune-up](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) before winter keeps the flame sensor clean, checks the venting and catches weak igniters before they leave you without heat.

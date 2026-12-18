@@ -55,7 +55,7 @@ What matters is getting the **timing** right, buying a filter that **matches you
 
 ## 1. Know when it's due
 
-Most refrigerator makers recommend changing the filter about **every 6 months**. Each filter is also rated for a certain number of gallons. Whichever comes first is when it's due. A large household that uses a lot of water and ice may reach the gallon limit before 6 months.
+Most refrigerator makers recommend changing the filter about **[every 6 months](https://www.epa.gov/system/files/documents/2025-08/choose-the-water-filter-thats-right-for-you.pdf)**. Each filter is also rated for a certain number of gallons. Whichever comes first is when it's due. A large household that uses a lot of water and ice may reach the gallon limit before 6 months.
 
 Signs it's time:
 
@@ -136,7 +136,7 @@ Look for certification from an accredited body such as **NSF**, **IAPMO** or **W
 | NSF/ANSI 401 | Certain emerging contaminants, as listed on the filter |
 | NSF/ANSI 372 | Lead content of the filter's own materials |
 
-Read the list of contaminants each filter is certified to reduce. Two filters can both say "NSF certified" and cover very different things. Prices range widely, roughly $15 to $60 or more, depending on brand and certifications.
+Read the list of contaminants each filter is [certified to reduce](https://www.epa.gov/system/files/documents/2024-04/water-filter-fact-sheet.pdf). Two filters can both say "NSF certified" and cover very different things. Prices range widely, roughly $15 to $60 or more, depending on brand and certifications.
 
 ## 7. Get the water and ice right after the change
 

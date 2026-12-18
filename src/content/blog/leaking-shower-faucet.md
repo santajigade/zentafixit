@@ -32,7 +32,7 @@ faq:
     a: "Yes. A steady drip runs all day and night, and if the drip is hot, you also pay to heat it. Fixing it is usually a small part and an hour or so of work."
 ---
 
-A shower faucet that keeps dripping after you turn it off has a valve that no longer seals tightly. Water pressure pushes a little past a worn part and comes out of the shower head or the tub spout.
+A shower faucet that keeps dripping after you turn it off has a valve that no longer seals tightly. Water pressure pushes a little past a worn part and comes out of the shower head or the tub spout. Even a slow drip adds up: the EPA says [a showerhead leaking at 10 drips per minute](https://www.epa.gov/watersense/fix-leak-week) wastes more than 500 gallons a year.
 
 The usual cause is **a worn or gritty cartridge in a single-handle valve, or a hardened rubber washer in an older two or three handle valve**. Before you take anything apart, make sure the drip isn't just leftover water draining out, which is normal.
 
@@ -91,7 +91,7 @@ The same stem and washer layout is used in many sink faucets. Our [dripping fauc
 
 ## 4. Mineral buildup or debris in the valve
 
-Hard water leaves scale on cartridges and seats, and grit from a water main repair or plumbing work can lodge in the valve. Either one can stop a seal from closing fully, even on a newer cartridge.
+[Hard water](https://www.usgs.gov/water-science-school/science/hardness-water) leaves scale on cartridges and seats, and grit from a water main repair or plumbing work can lodge in the valve. Either one can stop a seal from closing fully, even on a newer cartridge.
 
 **Fix:**
 

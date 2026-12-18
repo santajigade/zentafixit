@@ -34,7 +34,7 @@ faq:
     a: "Settings, seals, coils and vents cost little or nothing. A fan motor, start relay or defrost part is often a reasonable repair. A failed compressor or refrigerant leak on an older unit often costs more than it's worth, so get a quote and compare it with a replacement."
 ---
 
-When a freezer stops freezing, ice cream turns soft, meat feels spongy and frost may appear in odd places. A freezer should hold **0°F**, which is the FDA's recommended temperature. Anything much warmer and food starts to thaw.
+When a freezer stops freezing, ice cream turns soft, meat feels spongy and frost may appear in odd places. A freezer should hold **0°F**, which is [the FDA's recommended temperature](https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety). Anything much warmer and food starts to thaw.
 
 Most of the time the cause is simple: **a wrong setting, a door that isn't sealing, blocked vents or dirty condenser coils**. If those check out, look for **frost on the back wall (a defrost problem) or a fan that has stopped**. Here's how to find which.
 
@@ -95,7 +95,7 @@ The condenser coils release the heat pulled out of the freezer. When they are co
 
 1. Unplug the refrigerator.
 2. Find the coils: behind the front kick plate at the bottom, or on the back on older models.
-3. Clean them with a coil brush and a vacuum. Once or twice a year is a good habit, more often with pets.
+3. [Clean them](https://www.energystar.gov/products/refrigerators) with a coil brush and a vacuum. Once or twice a year is a good habit, more often with pets.
 4. Leave the clearance your manual lists around the sides, top and back.
 5. If it lives in a garage, check your manual for the rated room temperature range. On many single-control models, a cold garage makes the compressor run less, so the freezer warms up.
 

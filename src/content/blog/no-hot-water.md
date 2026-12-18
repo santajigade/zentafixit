@@ -71,7 +71,7 @@ Electric tanks have a **high-limit switch** (often called the ECO) that cuts pow
 
 1. **Turn off the breaker** for the water heater.
 2. Remove the upper access panel screws and the panel. Fold back the insulation and remove the plastic safety cover if there is one. Don't touch any wires.
-3. Confirm power is off with a non-contact voltage tester.
+3. [Confirm power is off](https://www.esfi.org/do-it-yourself-diy-electrical-safety/) with a non-contact voltage tester.
 4. Press the red reset button firmly. You may feel or hear a click.
 5. Replace the cover, insulation and panel, then turn the breaker back on. Give the tank an hour or more to heat.
 
@@ -146,8 +146,8 @@ If the water is warm but not hot, the thermostat may be set too low or may have 
 **Fix:**
 
 - **Gas:** turn the dial on the control valve up a little. Many dials use words or letters rather than degrees.
-- **Electric:** the thermostats are behind the access panels. Turn off the breaker before adjusting them, and set the upper and lower thermostats to the same setting.
-- **120°F** is a commonly recommended setting. It's hot enough for most homes and lowers the risk of scalding. Wait a few hours, then check the temperature at a tap with a thermometer.
+- **Electric:** the thermostats are behind the access panels. [Turn off the breaker](https://basc.pnnl.gov/diy-guides/check-water-heater-temperature) before adjusting them, and set the upper and lower thermostats to the same setting.
+- **120°F** is a commonly recommended setting. It's hot enough for most homes and [lowers the risk of scalding](https://www.energy.gov/node/3520390). Wait a few hours, then check the temperature at a tap with a thermometer.
 - If you often run out, your tank may be too small for your household. A bigger tank or a different heater type may help. To estimate how long your tank takes to reheat, try this [water heater time calculator](https://zentacalculator.com/other/water-heater-time/).
 
 ## Hot water at some taps but not others?

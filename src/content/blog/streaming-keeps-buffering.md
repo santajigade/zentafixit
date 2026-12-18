@@ -49,7 +49,7 @@ The usual causes are **weak Wi-Fi at the TV**, **too little speed for the qualit
 
 ## 1. Check your speed against what the stream needs
 
-Every stream needs a steady speed, and higher quality needs more. These are **rough figures per stream**. Each service publishes its own recommendations, so check its help page for exact numbers.
+Every stream needs a steady speed, and higher quality needs more. These are **rough figures per stream**. Each service [publishes its own recommendations](https://help.netflix.com/en/node/306), so check its help page for exact numbers.
 
 | Quality | Rough speed per stream |
 | --- | --- |
@@ -129,7 +129,7 @@ TVs and streaming sticks run for weeks without a real restart. Many TVs only go 
 **Fix:**
 
 1. **Unplug the TV and any streaming device** from the power for about a minute, then plug them back in.
-2. **Restart the modem and router:** unplug both, wait about 30 seconds, plug in the modem first and wait for its online light, then plug in the router.
+2. **Restart the modem and router:** [unplug both, wait about 30 seconds](https://help.netflix.com/en/node/230), plug in the modem first and wait for its online light, then plug in the router.
 3. Start the stream again and test.
 
 ## 8. Check whether the problem is your provider or the service
@@ -146,7 +146,7 @@ Sometimes nothing in your home is wrong.
 ## Buffering on every service, every night?
 
 - **Test speed with a cable** plugged straight into the router at the busy time. If it's far below your plan, the bottleneck is your provider, not your Wi-Fi.
-- **Check your plan.** A plan that was fine for one TV may not cover several 4K streams plus remote work. Compare your real use with fix 1.
+- **Check your plan.** [A plan that was fine for one TV](https://www.fcc.gov/consumers/guides/household-broadband-guide) may not cover several 4K streams plus remote work. Compare your real use with fix 1.
 - **Check your equipment's age.** An old router or modem may not handle your plan's full speed. Your provider can check a rented modem for you.
 
 ## When to call your internet provider

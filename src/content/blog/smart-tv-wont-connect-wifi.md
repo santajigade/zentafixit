@@ -67,7 +67,7 @@ If the router has been running for weeks, or it lost its connection to your inte
 **Fix:**
 
 1. Unplug the **modem** and the **router** (or the single gateway box from your provider).
-2. Wait 30 seconds. Plug the modem in first and wait until its lights settle, usually a couple of minutes.
+2. [Wait 30 seconds](https://help.netflix.com/en/node/230). Plug the modem in first and wait until its lights settle, usually a couple of minutes.
 3. Plug in the router and wait for its Wi-Fi light.
 4. Restart the TV and reconnect.
 
@@ -94,7 +94,7 @@ Most routers broadcast on two bands. **2.4 GHz** reaches farther and through mor
 
 - If the router shows two networks (often one name ends in 5G), try the other one on the TV.
 - If the router uses **one combined name** for both bands and the TV won't join, check your router app for an option to split the bands or create a 2.4 GHz network, then connect the TV to that.
-- If your router is set to **WPA3 only**, an older TV may not support it. A WPA2/WPA3 mixed (transition) mode lets older devices join. Check your router's app or manual.
+- If your router is set to [**WPA3 only**](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network), an older TV may not support it. A WPA2/WPA3 mixed (transition) mode lets older devices join. Check your router's app or manual.
 - If your network is **hidden** (not broadcasting its name), use the TV's option to add a network manually, or unhide it.
 - Move the router higher and closer to the TV, or add a mesh node nearby.
 

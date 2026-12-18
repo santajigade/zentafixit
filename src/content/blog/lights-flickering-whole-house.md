@@ -95,7 +95,7 @@ This is the serious one. US homes get two 120 V "legs" plus a neutral, giving 12
 
 The large wires from the meter land on the main breaker or main lugs in your panel. If those connections loosen over time (heating and cooling cycles, aluminum wire, a poor original install), they can arc and heat up, and every light in the house flickers.
 
-**Fix:** This is a job for a licensed electrician only, plus the utility if the meter has to be pulled. Signs that make it urgent: a warm or discolored panel cover, a buzzing or crackling sound, or a burning smell.
+**Fix:** This is a job for a licensed electrician only, plus the utility if the meter has to be pulled. Signs that make it urgent: a [warm or discolored panel cover](https://www.esfi.org/home-wiring-safety-tips/), a buzzing or crackling sound, or a burning smell.
 
 ## 5. A loose breaker or bus connection in the panel
 
@@ -125,7 +125,7 @@ If the flicker is really in one room or one circuit, a heavy load on that circui
 
 **Fix:**
 
-- Move heavy appliances to a different circuit.
+- [Move heavy appliances to a different circuit](https://www.ul.com/insights/8-signs-you-may-have-problem-your-electrical-wiring).
 - If the lights dim badly even with modest loads, or the breaker trips, have an electrician check for a loose connection on that circuit.
 - One fixture or one dimmed room flickering? See [LED lights flickering on a dimmer](/electrical/led-lights-flicker-on-dimmer/).
 

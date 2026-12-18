@@ -134,15 +134,15 @@ Firmware is the router's built-in software. A bug, a crash or an update interrup
 **Fix:**
 
 - Restart it once and wait a full 5 minutes. A router finishing an update can take longer than usual to boot.
-- If it starts, update the firmware from the app or admin page, and don't unplug it while it updates.
+- If it starts, [update the firmware](https://www.cisa.gov/tips/st15-002) from the app or admin page, and don't unplug it while it updates.
 - If it never finishes booting, do a factory reset. Our guide on [how to reset your router](/networking/how-to-reset-router/) shows how long to hold the button and what you'll lose.
 - Some routers have a recovery mode for a failed update. Check the maker's support site for your exact model rather than guessing.
 
 ## Router still completely dead?
 
-If you've tried a known-good outlet and a matching adapter, and there are still no lights, the router has most likely failed. Check whether it's under warranty or, if your ISP supplied it, ask them for a replacement. A router that's several years old and no longer getting firmware updates is worth replacing anyway, because missing security patches leave your network exposed.
+If you've tried a known-good outlet and a matching adapter, and there are still no lights, the router has most likely failed. Check whether it's under warranty or, if your ISP supplied it, ask them for a replacement. A router that's several years old and [no longer getting firmware updates](https://media.defense.gov/2023/Feb/22/2003165170/-1/-1/0/CSI_BEST_PRACTICS_FOR_SECURING_YOUR_HOME_NETWORK.PDF) is worth replacing anyway, because missing security patches leave your network exposed.
 
-When you set up a new one, use a strong Wi-Fi password and sign in to change the default admin password straight away.
+When you set up a new one, use a strong Wi-Fi password and sign in to [change the default admin password](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network) straight away.
 
 ## When to call your ISP or replace the router
 

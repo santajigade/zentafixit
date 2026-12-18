@@ -40,7 +40,7 @@ The most common causes are **a closed fuel valve or empty tank**, **the choke in
 
 <div class="key"><strong>Quick answer</strong><p>Make sure the tank has fresh fuel, the fuel valve is open, the engine switch is ON, the oil is full and the generator is on level ground. Set the choke for a cold start and unplug everything. If it still won't start, check the spark plug, then suspect stale fuel in the carburetor.</p></div>
 
-> **Safety first:** Carbon monoxide from a generator can kill in minutes, and you can't see or smell it. Run and test it **outdoors only**, never in a garage, basement or shed, even with the door open. Common guidance is to keep it **at least 20 feet from the house**, with the exhaust pointing away from windows, doors and vents. Check your manual, which may say more. Let the engine cool before refueling, and wipe up spilled gas.
+> **Safety first:** Carbon monoxide from a generator can kill in minutes, and you can't see or smell it. Run and test it **outdoors only**, never in a garage, basement or shed, even with the door open. Common guidance is to keep it **at least 20 feet from the house**, with the exhaust pointing away from windows, doors and vents. Check your manual, which may say more. [Let the engine cool before refueling](https://www.osha.gov/Publications/OSHA3286.pdf), and wipe up spilled gas.
 
 ## How to tell what's causing it: quick test
 
@@ -136,13 +136,13 @@ Electric start models use a small battery that drains in storage. A click, a slo
 - **Low oil or a slope** (cause 3). The low-oil shutoff can let the engine start, then stop it.
 - **Fuel starving:** a closed gas cap vent, a partly closed fuel valve, or varnish in the carburetor (causes 1 and 5).
 - **Overload:** something plugged in. Start with nothing connected.
-- **CO shutoff:** many newer generators have a **carbon monoxide safety shutoff**. If yours shuts down and shows a CO warning, move it farther from the building into open air, and check your manual before restarting.
+- **CO shutoff:** many newer generators have a [**carbon monoxide safety shutoff**](https://www.cpsc.gov/Newsroom/News-Releases/2026/Winter-Storms-Arent-Over-CPSC-Warns-of-Deadly-Carbon-Monoxide-Risks-and-Fires-During-Power-Outages). If yours shuts down and shows a CO warning, move it farther from the building into open air, and check your manual before restarting.
 
 ## Never backfeed your house
 
 Don't plug a generator into a wall outlet or dryer outlet with a double-male cord to power the house. This "backfeeding" can send power out onto the utility lines, where it can injure or kill line workers, and it can start a fire or damage your generator when grid power returns. The safe way is a **transfer switch** or **panel interlock kit** installed by a licensed electrician, usually with a permit. Otherwise, run heavy-duty extension cords from the generator to individual appliances. To work out how big a generator you need for those loads, try this [generator size calculator](https://zentacalculator.com/electrical/generator-size/).
 
-Also fit **battery-powered CO alarms** inside your home. If anyone feels dizzy, sick or weak while the generator runs, get everyone into fresh air and call 911. For more outage planning, see the [power outage checklist](/home-safety/power-outage-checklist/).
+Also fit [**battery-powered CO alarms**](https://www.cpsc.gov/Safety-Education/Safety-Guides/home-indoors/carbon-monoxide) inside your home. If anyone feels dizzy, sick or weak while the generator runs, get everyone into fresh air and call 911. For more outage planning, see the [power outage checklist](/home-safety/power-outage-checklist/).
 
 ## When to call a small engine repair shop
 

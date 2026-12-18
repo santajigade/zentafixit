@@ -70,7 +70,7 @@ A dishwasher won't run unless a switch inside the latch tells the control board 
 
 ## 2. Control lock is on
 
-The **control lock** (often called child lock) disables the buttons so a child can't start or change a cycle. It's easy to turn on by accident while wiping the panel. When it's on, buttons may do nothing, or the panel may beep or flash a lock symbol.
+The **control lock** (often called child lock) [disables the buttons](https://products.geappliances.com/appliance/gea-support-search-content?contentId=18900) so a child can't start or change a cycle. It's easy to turn on by accident while wiping the panel. When it's on, buttons may do nothing, or the panel may beep or flash a lock symbol.
 
 **Fix:**
 
@@ -80,7 +80,7 @@ The **control lock** (often called child lock) disables the buttons so a child c
 
 ## 3. Delay start is set
 
-**Delay start** lets you run the dishwasher hours later, for example at night. If it's been set, the dishwasher accepts the cycle and then waits silently. Many displays show a clock, a number of hours or a countdown.
+**Delay start** lets you run the dishwasher hours later, for example at night. If it's been set, the dishwasher [accepts the cycle and then waits](https://products.geappliances.com/appliance/gea-support-search-content?contentId=17397) silently. Many displays show a clock, a number of hours or a countdown.
 
 **Fix:**
 
@@ -103,7 +103,7 @@ If the panel is completely dark, start with the power supply. Dishwashers are us
 **Fix:**
 
 - **Breaker:** Find the dishwasher breaker in your panel. If it's tripped (in the middle or off position), push it fully to OFF, then back to ON.
-- **GFCI:** Many dishwasher circuits are GFCI protected. Press RESET on any GFCI outlets in the kitchen, and check for a GFCI breaker in the panel. If it trips again straight away, see our guide on [why a GFCI keeps tripping](/electrical/gfci-outlet-keeps-tripping/).
+- **GFCI:** Many dishwasher circuits are [GFCI protected](https://www.esfi.org/program/ground-fault-circuit-interrupters/). Press RESET on any GFCI outlets in the kitchen, and check for a GFCI breaker in the panel. If it trips again straight away, see our guide on [why a GFCI keeps tripping](/electrical/gfci-outlet-keeps-tripping/).
 - **Wall switch:** Some kitchens have a wall switch near the sink that controls the dishwasher, often right next to the garbage disposal switch. Make sure it's on.
 - **Plug:** If your dishwasher plugs in under the sink, check that the plug hasn't been knocked loose by items stored there.
 

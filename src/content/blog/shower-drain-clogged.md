@@ -31,7 +31,7 @@ faq:
     a: "Fit a hair catcher over or inside the drain, clean it after every few showers, brush long hair before showering, and flush the drain with very hot tap water now and then. Pull the hair from the strainer every month or two before it builds up."
 ---
 
-A clogged shower drain is almost always **hair tangled with soap scum**, caught just below the drain cover. The water drains slower and slower until you're standing in it. Shampoo, conditioner, body oils and hard water minerals make the clog sticky, so it grabs more hair each time.
+A clogged shower drain is almost always **hair tangled with soap scum**, caught just below the drain cover. The water drains slower and slower until you're standing in it. Shampoo, conditioner, body oils and [hard water minerals](https://www.usgs.gov/water-science-school/science/hardness-water) make the clog sticky, so it grabs more hair each time.
 
 The good news: most shower clogs sit within the first few inches of the drain, so you can usually clear them yourself without chemicals. The usual fixes are **pulling out the hair at the strainer**, **plunging**, and **using a small drain snake**.
 
@@ -136,7 +136,7 @@ Once the drain runs freely, keep it that way.
 If the shower, the tub, the toilet and the sinks are all slow, or water rises in the shower when you flush the toilet or run the washing machine, the clog is in the **main drain or sewer line**, not the shower. The shower is often one of the lowest drains in the house, so wastewater backs up there first.
 
 - Stop using water in the house as much as you can.
-- Don't use chemical drain cleaners. They won't reach the clog and will sit in your pipes.
+- Don't use [chemical drain cleaners](https://medlineplus.gov/ency/article/002779.htm). They won't reach the clog and will sit in your pipes.
 - Call a plumber. A main line clog usually needs a professional machine at a cleanout, and sometimes a camera inspection to find roots or a broken pipe.
 
 Low flow from the showerhead is a different problem. See [low water pressure in the shower](/plumbing/low-water-pressure-shower/). For sinks, see [clogged sink drain](/plumbing/clogged-sink-drain/).

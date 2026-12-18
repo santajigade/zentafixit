@@ -97,7 +97,7 @@ More detergent doesn't mean cleaner clothes. Extra soap doesn't rinse out, and i
 
 **Fix:**
 
-- If your washer has the HE symbol, use only detergent marked HE.
+- If your washer has the HE symbol, use [only detergent marked HE](https://basc.pnnl.gov/resource-guides/clothes-washers).
 - Measure. Use the line on the cap for your load size, not a full cap.
 - Go easy on liquid fabric softener. It leaves a waxy film that holds odors.
 - Wash towels and workout clothes in warm or hot water now and then if the care labels allow it.
@@ -110,7 +110,7 @@ A closed washer stays damp inside for hours or days, which is exactly what mold 
 **Fix:**
 
 - Move clothes to the dryer or line as soon as the cycle ends.
-- Leave the door or lid open between loads so air can dry the drum. Pull the detergent drawer out a little too.
+- [Leave the door or lid open](https://www.energystar.gov/products/clothes_washers) between loads so air can dry the drum. Pull the detergent drawer out a little too.
 - If you have small children or pets, keep the laundry room door closed instead of the washer door, and never let a child play inside a washer.
 
 ## 6. A clogged drain pump filter

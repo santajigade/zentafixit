@@ -72,7 +72,7 @@ Most washers have **adjustable feet** with a lock nut. If one foot isn't touchin
 
 1. **Unplug** the washer and pull it out a little if you need room to reach the feet.
 2. **Loosen the lock nut** on each front foot with a wrench or pliers.
-3. Turn the feet in or out until the washer is **level side to side and front to back**, and it no longer rocks when you push each corner. Keep the feet as short as practical.
+3. Turn the feet in or out until the washer is [level side to side and front to back](https://basc.pnnl.gov/resource-guides/clothes-washers), and it no longer rocks when you push each corner. Keep the feet as short as practical.
 4. **Tighten the lock nuts** up against the cabinet so the feet can't turn.
 5. If your washer has self-leveling rear legs, your manual will usually explain how to tilt the washer forward a few inches and set it down so they adjust. Get a helper for this.
 
@@ -80,7 +80,7 @@ Most washers have **adjustable feet** with a lock nut. If one foot isn't touchin
 
 ## 3. Shipping bolts still in place
 
-Front-loading washers ship with **transit bolts** that lock the drum so it doesn't get damaged on the truck. If they aren't removed, the drum can't float on its suspension, and the washer shakes violently on its first spins.
+Front-loading washers ship with **transit bolts** that lock the drum so it doesn't get damaged on the truck. If they [aren't removed](https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Washer_is_Vibrating%2C_Walking_or_Moving), the drum can't float on its suspension, and the washer shakes violently on its first spins.
 
 **Fix:**
 
@@ -125,7 +125,7 @@ Wood-framed floors, especially upstairs laundry rooms or older floors, can flex 
 
 - Place the washer as close to a **wall or over a joist** as practical, where the floor is stiffest.
 - Use **anti-vibration pads** or a solid, flat platform under the feet.
-- If the floor itself is sagging or soft, have a contractor look at it. Don't ignore a floor that feels weak.
+- If the [floor itself is sagging or soft](https://products.geappliances.com/appliance/gea-support-search-content?contentId=17446), have a contractor look at it. Don't ignore a floor that feels weak.
 
 ## 8. A pedestal, stacking kit or loose cabinet parts
 

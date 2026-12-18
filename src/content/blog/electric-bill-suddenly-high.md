@@ -86,7 +86,7 @@ A new hot tub, second fridge, electric dryer, EV, aquarium, crypto miner or gami
 **Fix:**
 
 - Think back to what changed around the date the bill went up.
-- Plug suspect 120 V devices into a **plug-in watt meter** for a day to see their real kWh.
+- Plug suspect 120 V devices into a **[plug-in watt meter](https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use)** for a day to see their real kWh.
 - Estimate the cost of anything with this [electricity cost calculator](https://zentacalculator.com/everyday-life/electricity-cost/): watts, hours per day and your rate.
 
 ## 5. Space heaters
@@ -96,7 +96,7 @@ Most portable space heaters draw up to about **1,500 W** on high. Run one for 8 
 **Fix:**
 
 - Use the lowest setting that keeps you comfortable, and only in the room you're in.
-- Turn them off when the room is empty, and never leave them running unattended or overnight near bedding or curtains.
+- Turn them off when the room is empty, and [never leave them running unattended](https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters) or overnight near bedding or curtains.
 - Fix drafts or a weak furnace rather than relying on space heaters long term.
 
 ## 6. The water heater
@@ -128,7 +128,7 @@ A fridge or freezer with **dirty condenser coils**, a **torn door gasket** or a 
 
 **Fix:**
 
-- Vacuum the condenser coils (unplug first).
+- [Vacuum the condenser coils](https://www.energystar.gov/products/refrigerators) (unplug first).
 - Close the door on a dollar bill. If it slides out easily, the gasket isn't sealing.
 - Listen: if it never cycles off or the inside isn't staying cold, it may need service.
 - Unplug a nearly empty second fridge if you don't need it.

@@ -57,7 +57,7 @@ Wi-Fi spreads out from the router and weakens through walls, floors and furnitur
 
 **Fix:**
 
-- Move the router to a **central, open spot**, on a shelf or table rather than the floor.
+- Move the router to a [**central, open spot**](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout), on a shelf or table rather than the floor.
 - If the modem is at one end of the house, a **longer Ethernet cable** between modem and router lets you move the router without moving the modem.
 - Keep it away from **metal, fish tanks, microwaves and the back of a TV**.
 - Restart the router and retest each room.
@@ -139,13 +139,13 @@ Many ISPs supply a **gateway**, a modem and router in one box.
 2. Put the **gateway in bridge mode** (sometimes called modem only or passthrough) so the mesh does all the routing. Not every ISP gateway offers this. Check with your ISP.
 3. Turn off the gateway's Wi-Fi, or give it a different name, so devices don't jump between the two networks.
 
-Some ISP routers and extenders also support a shared mesh standard called **EasyMesh**, which lets compatible devices from different makers work together. Check both product pages before relying on it.
+Some ISP routers and extenders also support a [shared mesh standard](https://wi-fi.org/discover-wi-fi/wi-fi-easymesh) called **EasyMesh**, which lets compatible devices from different makers work together. Check both product pages before relying on it.
 
 ## 8. Placement basics
 
 The same rule applies to extenders and mesh satellites: put it **about halfway** between the router (or the last node) and the weak area, where it still gets a **strong** signal. A box in the dead zone can only repeat a weak signal.
 
-- Keep it **in the open, off the floor**, away from metal and appliances.
+- Keep it **in the open, off the floor**, [away from metal and appliances](https://support.apple.com/en-us/102319).
 - Use the device's **signal light or app test** to confirm a good link.
 - Fewer walls between hops is better. Hallways, doorways and open stairwells help.
 

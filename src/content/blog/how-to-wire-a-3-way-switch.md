@@ -43,7 +43,7 @@ Wiring one comes down to three things: knowing **which screw is the common**, co
 
 <div class="key"><strong>Quick answer</strong><p>A 3-way switch has one dark common screw, two brass traveler screws and a green ground screw. The two travelers (usually red and black in a 3-wire cable) run between the two switches. The common at one switch gets the hot from the panel, and the common at the other switch feeds the light.</p></div>
 
-> **Safety first:** Switch boxes carry 120 V, and a 3-way box can still have power on some wires even when the light is off. **Turn off the breaker**, then **test every wire** in the box with a non-contact voltage tester before you touch anything. Codes and permit rules vary by city and county. If you find aluminum wiring, no ground wire, or anything that does not match this guide, stop and call a licensed electrician.
+> **Safety first:** Switch boxes carry 120 V, and a 3-way box can still have power on some wires even when the light is off. **Turn off the breaker**, then [**test every wire**](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333) in the box with a non-contact voltage tester before you touch anything. Codes and permit rules vary by city and county. If you find aluminum wiring, no ground wire, or anything that does not match this guide, stop and call a licensed electrician.
 
 ## How a 3-way switch works
 
@@ -152,7 +152,7 @@ Call a licensed electrician if:
 
 - The wires are **dull silver aluminum** rather than copper. Standard switches are not rated for aluminum wire, and only devices marked for it (such as CO/ALR) should be used.
 - There is **no ground wire** in the box, or the box is metal with no clear ground path.
-- You find **scorch marks**, melted insulation, or a switch that feels warm.
+- You find **scorch marks**, melted insulation, or a [switch that feels warm](https://www.esfi.org/home-wiring-safety-tips/).
 - The wire colors do not match what you expect, there are **more wires than this guide shows**, or you cannot identify the common.
 - You need **new cable runs**, want to add a switch location, or a permit is required where you live.
 

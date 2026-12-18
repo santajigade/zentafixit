@@ -84,7 +84,7 @@ A clogged filter cuts airflow. Heat builds up in the furnace, and a **high-limit
 2. Slide out the filter and note the size printed on the frame.
 3. Replace it if it's grey or clogged, with the airflow arrow pointing toward the furnace.
 4. Make sure supply vents and return grilles aren't blocked by furniture or rugs.
-5. Turn the power back on. Check the filter monthly during heating season.
+5. Turn the power back on. [Check the filter monthly](https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently) during heating season.
 
 If it still overheats with a clean filter and open vents, a technician should check the blower and the limit switch. Never bypass a limit switch.
 
@@ -143,7 +143,7 @@ If the air is warm near the furnace but cold at a far room, the heat may be esca
 
 - Check that the vents in the cold room are open.
 - Look at the ducts you can safely reach for gaps, loose joints or a section that has fallen off.
-- Seal small gaps at joints with foil tape or duct mastic, not cloth duct tape.
+- Seal small gaps at joints with [foil tape or duct mastic](https://www.energy.gov/energysaver/articles/tips-air-ducts), not cloth duct tape.
 - For a disconnected or crushed run, or ducts in a tight attic, call an HVAC technician.
 
 ## 9. You have a heat pump in defrost
@@ -169,4 +169,4 @@ Call a licensed technician if:
 - The pilot won't stay lit, or the same error code comes back.
 - You see soot, scorch marks or rust around the burners or vent pipe.
 
-An annual tune-up before winter keeps the flame sensor clean, checks the venting and drain, and catches weak parts before they leave you with cold air on the first cold night.
+[An annual tune-up](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) before winter keeps the flame sensor clean, checks the venting and drain, and catches weak parts before they leave you with cold air on the first cold night.

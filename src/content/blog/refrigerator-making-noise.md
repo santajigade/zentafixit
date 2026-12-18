@@ -120,7 +120,7 @@ If the buzzing continues with water flowing and the ice maker still isn't making
 
 **Fix:**
 
-- Clean the condenser coils (section 8) and make sure there is space around the fridge for airflow, because an overheated compressor can trip its overload.
+- Clean the condenser coils (section 8) and make sure there is [space around the fridge](https://www.energystar.gov/products/refrigerators) for airflow, because an overheated compressor can trip its overload.
 - Move perishable food to a cooler while you arrange a repair.
 - Call an appliance technician to test the relay, overload and compressor. A compressor replacement is a sealed system job.
 
@@ -179,7 +179,7 @@ If the buzzing continues with water flowing and the ice maker still isn't making
 
 ## Noisy and getting warm?
 
-If a noise comes with the fridge or freezer warming up, protect your food first. Keep the fridge at 40°F or below and the freezer at 0°F, and move perishables to a cooler with ice if the fridge rises above 40°F. Then check the clues:
+If a noise comes with the fridge or freezer warming up, protect your food first. Keep the [fridge at 40°F or below](https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety) and the freezer at 0°F, and move perishables to a cooler with ice if the fridge rises above 40°F. Then check the clues:
 
 - **Clicking with no hum:** the compressor isn't starting (section 5).
 - **Freezer quiet or scraping:** the evaporator fan has stopped or is iced (sections 6 and 7).

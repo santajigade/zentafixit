@@ -32,7 +32,7 @@ faq:
     a: "In Windows 11, open Settings > System > About and look at Installed RAM. Task Manager > Performance > Memory also shows the total, the speed, how many slots are used and the form factor."
 ---
 
-Adding memory is one of the cheapest ways to help a laptop that slows down with lots of browser tabs or apps open. The work itself is usually a few screws and one click. The part that trips people up is **finding out whether the RAM can be upgraded at all**, and then **buying the exact type the laptop supports**.
+Adding memory is one of the cheapest ways to help a laptop that [slows down with lots of browser tabs](https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-computer-memory) or apps open. The work itself is usually a few screws and one click. The part that trips people up is **finding out whether the RAM can be upgraded at all**, and then **buying the exact type the laptop supports**.
 
 You need three answers before you order: **is there a removable slot**, **how many slots and how much memory the laptop supports**, and **which DDR type and speed it uses**. Then it's static safety, the bottom panel and the module itself.
 
@@ -61,7 +61,7 @@ Many thin and light laptops have all their memory soldered. Some have a mix: par
 
 A few newer laptops use a different removable module called **CAMM2** (or LPCAMM2). If your spec page mentions it, buy only that type and follow the maker's instructions.
 
-If everything is soldered, adding RAM isn't an option. Closing unused apps and browser tabs, or the fixes in [why a Windows computer runs slow](/pc-laptops/computer-running-slow-windows/), are the next best thing.
+If everything is soldered, adding RAM isn't an option. [Closing unused apps and browser tabs](https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows), or the fixes in [why a Windows computer runs slow](/pc-laptops/computer-running-slow-windows/), are the next best thing.
 
 ## 2. Find your slot count, type and maximum
 

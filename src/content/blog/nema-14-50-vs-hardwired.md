@@ -41,7 +41,7 @@ Both work well. The real differences are **maximum charging speed, how well the 
 
 <div class="key"><strong>Quick answer</strong><p>A NEMA 14-50 outlet is a good, flexible choice if 40 A charging is enough and you will leave the charger plugged in. Hardwire if you want up to 48 A, are installing outdoors, or want to avoid plug wear and costly GFCI breaker trips. Either way, use a licensed electrician and get a permit.</p></div>
 
-> **Safety first:** A 240 V, 50 or 60 A circuit carries enough energy to cause serious injury and fires. Installing the outlet or charger means working in your electrical panel, so it is a job for a licensed electrician in most homes. Never use adapters, extension cords or a dryer outlet "for now" with an EV charger.
+> **Safety first:** A 240 V, 50 or 60 A circuit carries enough energy to cause serious injury and fires. Installing the outlet or charger means working in your electrical panel, so it is a job for a licensed electrician in most homes. Never use [adapters, extension cords](https://www.usfa.fema.gov/prevention/vehicle-fires/electric-vehicles/) or a dryer outlet "for now" with an EV charger.
 
 ## How to decide: quick checklist
 
@@ -133,7 +133,7 @@ Total costs vary widely by region and house, from a few hundred dollars for a sh
 Whichever you choose, the steps are the same:
 
 1. **Load calculation.** The electrician checks your panel can handle a 40 to 60 A continuous load on top of your AC, dryer, range and other big loads. If not, options include a smaller circuit, a load management device or a panel upgrade.
-2. **Permit.** Most US jurisdictions require a permit for a new 240 V circuit. It means an inspector checks the work, which protects you and can matter to your home insurance.
+2. **Permit.** Most US jurisdictions require a permit for a new 240 V circuit, and [appropriate permits may be required](https://afdc.energy.gov/fuels/electricity-charging-home) for home charging equipment. It means an inspector checks the work, which protects you and can matter to your home insurance.
 3. **Install to the charger manual.** Breaker size, wire size and settings must match what the charger's manual says. Hardwired chargers usually have a setting (switch or app) for the circuit size.
 4. **Inspection** and then your first charge.
 
@@ -148,7 +148,7 @@ Whichever you choose, the steps are the same:
 
 Call a licensed electrician to:
 
-- Install any new 240 V outlet or hardwired charger.
+- Install any new 240 V outlet or hardwired charger. [EV chargers should be installed](https://www.esfi.org/electric-vehicle-charging-safety/) by a qualified electrician.
 - Check an existing outlet before using it for daily EV charging.
 - Look at any **warm plug, discolored outlet, burning smell or tripping breaker**. Stop charging until it's checked.
 - Work out panel capacity, GFCI needs and permits for your area.

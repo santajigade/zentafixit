@@ -58,7 +58,7 @@ Your router is often at the back or the middle of the house, while the doorbell 
 
 - Open the doorbell app and check the signal strength reading. Many apps show it as a word (good, fair, poor) or as a number in dBm, where numbers closer to zero are stronger. (For what dBm means, see this [decibel and dBm explainer](https://www.instrumentationblog.in/decibel-in-electronics-db-dbm/).)
 - Stand at the door with your phone and run a speed test on Wi-Fi. A very slow result there means the doorbell is struggling too.
-- Move the router to a more central, higher spot, away from metal objects and appliances.
+- [Move the router](https://support.google.com/googlenest/answer/9247327) to a more central, higher spot, away from metal objects and appliances.
 - If the doorbell is on a metal frame, ask the maker whether a wedge or corner mount that moves it slightly away from the frame is available for your model.
 
 ## 2. Check the power to a wired doorbell
@@ -126,7 +126,7 @@ Doorbell makers fix connection bugs through firmware updates, which install auto
 
 - Check the firmware version in the app's device info and compare it with the maker's latest, if listed.
 - Improve the signal or power first so the doorbell stays online long enough to update.
-- Update your router's firmware too, through its app or web page.
+- [Update your router's firmware](https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home) too, through its app or web page.
 
 ## 8. Check your upload speed and router limits
 

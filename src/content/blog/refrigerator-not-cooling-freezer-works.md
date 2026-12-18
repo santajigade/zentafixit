@@ -46,7 +46,7 @@ So when only the fridge warms up, the problem is usually **airflow**: **blocked 
 
 <figure><img src="/images/posts/refrigerator-not-cooling-freezer-works-flow.svg" alt="Flowchart: check settings and vents first; then look at the freezer back panel; heavy frost points to a defrost problem; no frost and a silent fan points to the evaporator fan; a running fan with no air reaching the fridge points to a blocked vent or the damper" width="640" height="420" loading="lazy" /><figcaption>Three checks narrow it down to one part.</figcaption></figure>
 
-1. **Put an appliance thermometer** in a glass of water on the middle shelf and read it after several hours. Over 40°F confirms the fridge is too warm.
+1. **Put an appliance thermometer** in [a glass of water](https://basc.pnnl.gov/diy-guides/check-refrigerator-temperature) on the middle shelf and read it after several hours. Over 40°F confirms the fridge is too warm.
 2. **Check the settings and the vents.** Make sure the control wasn't bumped and that no food is pressed against the vent openings.
 3. **Open the freezer and look at the back wall.** A thick white layer of frost or ice on the panel points to a defrost problem.
 4. **Open the freezer door and press the door switch** (the small button or lever the door pushes in). On many models the fan only runs with the door closed or the switch pressed. Listen and feel for airflow.
@@ -60,7 +60,7 @@ It sounds obvious, but controls get bumped by bins and kids. On many fridges the
 **Fix:**
 
 - Set the fridge to the middle or recommended setting. Many dials use a 1 to 9 scale where a higher number means colder, but check the label or manual for your model.
-- Aim for **37 to 40°F** in the fridge and **0°F** in the freezer, measured with a thermometer.
+- Aim for **37 to 40°F** in the fridge and **0°F** in the freezer, [measured with a thermometer](https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety).
 - Check for a vacation, sabbath or demo mode on digital controls. The way to turn these off varies by brand, so check your manual.
 - After any change, allow up to 24 hours for temperatures to settle.
 
@@ -146,4 +146,4 @@ Call a qualified appliance technician if:
 - **Both** the freezer and fridge are warm, and the compressor at the back is silent, clicks on and off, or runs nonstop.
 - You hear hissing, see oily residue near the tubing, or smell something unusual.
 
-Problems with the compressor or refrigerant are sealed system repairs that require a certified technician. On an older refrigerator, ask for a repair estimate before you commit, because it may cost close to the price of a new one.
+Problems with the compressor or refrigerant are sealed system repairs that require [a certified technician](https://www.epa.gov/section608/section-608-technician-certification-requirements). On an older refrigerator, ask for a repair estimate before you commit, because it may cost close to the price of a new one.

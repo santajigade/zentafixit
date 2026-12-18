@@ -46,7 +46,7 @@ The most common causes are **a dirty filter, clogged spray arms, dishes blocking
 
 1. **Look at what's left on the dishes.** Food bits point to the filter, spray arms or loading. A white film points to hard water or detergent. Undissolved detergent points to water temperature, fill or the dispenser.
 2. **Check where the dirt is.** Dirty only on the top rack or only on one side usually means one spray arm is blocked or not spinning.
-3. **Test your hot water.** Run the kitchen tap until it's hot, fill a cup and check it with a cooking thermometer. Around 120°F is a common guideline.
+3. **Test your hot water.** Run the kitchen tap until it's hot, fill a cup and check it with a [cooking thermometer](https://basc.pnnl.gov/diy-guides/check-water-heater-temperature). Around 120°F is a common guideline.
 4. **Watch the fill.** A few minutes into a cycle, carefully open the door (most models pause when you do). You should see water covering the bottom of the tub around the filter. Little or none points to cause 8.
 
 ## 1. Dirty or clogged filter
@@ -86,7 +86,7 @@ Water has to reach every dirty surface. Overloaded racks, nested bowls and big p
 - Don't nest bowls or spoons, and leave space between items.
 - Put large pots and pans on the bottom rack, angled down, not on top of other dishes.
 - Keep tall items, cutting boards and sheet pans away from the detergent cup door and the spray arms. Spin the arms by hand after loading.
-- Scrape off food scraps, but you don't usually need to pre-rinse.
+- Scrape off food scraps, but you [don't usually need to pre-rinse](https://www.energystar.gov/products/dishwashers).
 
 ## 4. Wrong detergent or the wrong amount
 
@@ -127,7 +127,7 @@ Detergent dissolves and cuts grease best in hot water. If the first fill is cold
 **Fix:**
 
 - Run the kitchen tap hot until it stays hot before you start the dishwasher.
-- Check the tap temperature with a cooking thermometer. Around 120°F is a common guideline. Turning a water heater much higher raises the risk of scalding at other taps, so don't go above what's safe for your home.
+- Check the tap temperature with a cooking thermometer. Around 120°F is a common guideline. Turning a water heater much higher [raises the risk of scalding](https://www.energy.gov/node/3520390) at other taps, so don't go above what's safe for your home.
 - If the tap never gets hot, the problem is the water heater. See our [no hot water](/appliances/no-hot-water/) guide.
 - Turn on any high temperature or sanitize option your model offers for heavily soiled loads.
 - If the dishes and tub feel cool at the end of a cycle even with hot tap water, the dishwasher's heater or temperature sensor may have failed. That's a technician job.

@@ -74,7 +74,7 @@ Calibration tells the controller where "center" is. If that point is off after a
 
 **Fix:**
 
-- **Nintendo Switch:** System Settings > Controllers and Sensors > **Calibrate Control Sticks**. Follow the on-screen steps.
+- **Nintendo Switch:** System Settings > Controllers and Sensors > [**Calibrate Control Sticks**](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22340/~/how-to-calibrate-the-controllers). Follow the on-screen steps.
 - **PC:** in Windows, search for "Set up USB game controllers", select the controller, then open Properties. Some controllers show a **Calibrate** option there. Steam also offers controller calibration in its controller settings for many gamepads.
 - **Xbox and PlayStation:** the consoles don't offer a general stick calibration tool for standard controllers. Skip to deadzone settings, and check your controller's app if it's a premium or third-party model.
 
@@ -136,7 +136,7 @@ If the controller behaves on a console but drifts on a computer, the cause may b
 
 - **Two programs reading the same controller.** Steam Input, the maker's app and a game's own controller support can all apply their own settings. Close extra controller apps, or turn Steam Input on or off for that game, and test again.
 - **An old calibration saved in Windows.** In "Set up USB game controllers", some controllers have a **Reset to default** button under Properties. Use it, then recalibrate.
-- **A wireless adapter or Bluetooth issue.** Try a USB cable. If the drift disappears, update the adapter's driver or the PC's Bluetooth driver.
+- **A wireless adapter or Bluetooth issue.** Try a USB cable. If the drift disappears, update the adapter's driver or [the PC's Bluetooth driver](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows).
 
 ## When to call a pro
 

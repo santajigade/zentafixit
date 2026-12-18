@@ -121,7 +121,7 @@ The **high limit switch** shuts the burners off if the furnace gets too hot. Tha
 - Open closed supply vents and clear furniture or rugs off return grilles.
 - Make sure the blower door is fully seated.
 
-If the limit code keeps coming back with a clean filter and open vents, the blower motor, its capacitor or the heat exchanger may need checking. A limit switch that trips repeatedly is a reason to call a pro, not to keep resetting.
+If the limit code keeps coming back with a clean filter and open vents, the blower motor, its capacitor or [the heat exchanger](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) may need checking. A limit switch that trips repeatedly is a reason to call a pro, not to keep resetting.
 
 Some furnaces also have a separate **flame rollout switch** near the burners. A rollout code means flames came out of the burner area, which can point to a blocked heat exchanger or vent. Don't reset it yourself. Call a technician.
 
@@ -135,7 +135,7 @@ A reset clears the code, but not the cause. Repeated resets can be unsafe:
 
 - **Ignition and flame faults:** each failed attempt can let a small amount of unburned gas into the burner area.
 - **Limit and rollout faults:** the furnace is overheating or flames are where they shouldn't be.
-- **Pressure switch faults:** combustion gases may not be venting properly, which is a carbon monoxide risk.
+- **Pressure switch faults:** combustion gases may not be venting properly, which is [a carbon monoxide risk](https://www.energy.gov/node/374305).
 
 **Reset once:** turn the service switch or breaker off, wait about 30 seconds, turn it back on and watch what the light does. If the same code returns, stop there.
 
@@ -152,7 +152,7 @@ A reset clears the code, but not the cause. Repeated resets can be unsafe:
 Call a licensed HVAC technician if:
 
 - You smell gas (leave first and call the gas utility from outside).
-- Your carbon monoxide alarm sounds.
+- Your [carbon monoxide alarm sounds](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers).
 - The same code comes back after one reset and a fresh filter.
 - The chart points to rollout, a gas valve, a heat exchanger or a control board fault.
 - You can't find the chart or the meaning for your model.

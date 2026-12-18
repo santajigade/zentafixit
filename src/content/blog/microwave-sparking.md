@@ -59,7 +59,7 @@ Metal is the number one cause. Thin or crumpled metal, sharp edges and points (f
 
 **Fix:**
 
-- Remove all foil, twist ties, clips, staples and utensils before heating.
+- [Remove all foil](https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens), twist ties, clips, staples and utensils before heating.
 - Move food into a plain glass or ceramic dish labeled microwave safe.
 - Don't use plates, bowls or mugs with metallic paint, trim or a metallic glaze.
 - Some manufacturers allow small, smooth pieces of foil for shielding. Only do this if your manual says so, and keep foil well away from the walls.
@@ -153,7 +153,7 @@ Call a qualified appliance technician, or plan to replace the microwave, if:
 - You see burnt metal or grease inside the waveguide opening.
 - The stirrer doesn't turn, or you hear loud buzzing or smell burning from the vents.
 - There was a fire inside it.
-- The door, hinges or door seal are damaged, or the door doesn't close firmly.
+- The door, hinges or door seal are damaged, or [the door doesn't close firmly](https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens).
 - Chipped or rusted paint covers a large area.
 
 For a countertop microwave, a repair inside the cabinet can cost close to the price of a new one, so replacing it often makes sense. Over-the-range and built-in models cost more to replace, so a repair quote is more often worth getting.

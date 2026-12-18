@@ -80,7 +80,7 @@ A furnace problem can release **carbon monoxide**, a gas you can't see or smell.
 - Press and hold the **test button** on each CO and smoke alarm until it sounds.
 - Replace batteries in battery-powered alarms, and the backup battery in hardwired ones.
 - Check the **date on the back**. Smoke alarms are generally replaced every 10 years. CO alarms often have a shorter life, so follow the replace-by date the maker prints on it.
-- Make sure you have CO alarms on each level and near sleeping areas, following the alarm maker's instructions.
+- Make sure you have [CO alarms on each level](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms) and near sleeping areas, following the alarm maker's instructions.
 
 If a CO alarm goes off at any point, treat it as real. See [what to do when a carbon monoxide alarm goes off](/home-safety/carbon-monoxide-alarm-going-off/).
 
@@ -145,7 +145,7 @@ Some traps can be removed and rinsed, but the design varies by brand. Check your
 - **Yellow, orange, floppy (lazy) or wavy flames** can mean poor combustion.
 - **Flames that lift off the burner**, roar or flicker wildly are also a problem.
 
-If you see anything other than steady blue, turn the furnace off at the thermostat and call a technician. Poor combustion can produce carbon monoxide. Don't remove panels to look, since most furnaces have a door switch that shuts them off, and the burner area should only be opened by a pro.
+If you see anything other than steady blue, turn the furnace off at the thermostat and call a technician. Poor combustion can [produce carbon monoxide](https://www.energy.gov/node/374305). Don't remove panels to look, since most furnaces have a door switch that shuts them off, and the burner area should only be opened by a pro.
 
 ## 8. Test-run the heat before the first cold night
 
@@ -161,7 +161,7 @@ A dusty smell on the first run is common and should fade. If the furnace won't s
 
 ## 9. Book a professional tune-up
 
-Some checks need instruments and training. A yearly tune-up, ideally in early fall, usually includes:
+Some checks need instruments and training. [A yearly tune-up](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist), ideally in early fall, usually includes:
 
 - **Heat exchanger inspection** for cracks or corrosion, which can leak exhaust into the air you breathe.
 - **Gas pressure** checked and adjusted to the manufacturer's setting.

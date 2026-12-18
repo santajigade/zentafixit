@@ -142,7 +142,7 @@ HDCP is the copy protection used by streaming apps, cable boxes and Blu-ray play
 
 ## 9. Use a cable fast enough for 4K and 120Hz
 
-HDMI cables are certified by speed, not by version number. A cable that worked fine for 1080p can fail at 4K with HDR or at 120Hz, showing No Signal, flickering or sparkles. Long cable runs make it worse. (If you're curious why fast signals are so fussy about cables, here's a primer on [signal integrity](https://www.instrumentationblog.in/what-is-signal-integrity/).)
+HDMI cables are [certified by speed](https://www.hdmi.org/resource/cables), not by version number. A cable that worked fine for 1080p can fail at 4K with HDR or at 120Hz, showing No Signal, flickering or sparkles. Long cable runs make it worse. (If you're curious why fast signals are so fussy about cables, here's a primer on [signal integrity](https://www.instrumentationblog.in/what-is-signal-integrity/).)
 
 | Cable label | Max bandwidth | Good for |
 | --- | --- | --- |
@@ -152,7 +152,7 @@ HDMI cables are certified by speed, not by version number. A cable that worked f
 
 **Fix:**
 
-- For 4K at 120Hz (newer consoles and gaming PCs), use a **certified Ultra High Speed HDMI** cable. Certified cables carry a label on the packaging you can scan to check it.
+- For 4K at 120Hz (newer consoles and gaming PCs), use a **certified Ultra High Speed HDMI** cable. Certified cables carry [a label on the packaging you can scan](https://www.hdmi.org/spec2sub/ultrahdmicables) to check it.
 - Plug it into an **HDMI 2.1** port that supports 120Hz. On many TVs that's only one or two of the ports.
 - For long runs, use an **active or fiber optic HDMI cable**. These are usually directional, so the end marked "source" must go to the device.
 

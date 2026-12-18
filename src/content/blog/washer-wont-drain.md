@@ -114,7 +114,7 @@ The washer pumps water up the drain hose into a **standpipe** (a vertical pipe i
 - Watch the standpipe during a drain cycle. If water rises up and spills out, the clog is in the house plumbing.
 - Clear the trap or pipe with a drain snake (auger). Lint is the usual culprit. Avoid harsh chemical drain cleaners, which can damage pipes and splash back.
 - If the washer drains into a laundry sink, clean the sink strainer and see our guide to [fixing a clogged sink drain](/plumbing/clogged-sink-drain/).
-- Don't push the drain hose too far down into the standpipe or seal it airtight. That can cause siphoning. Your manual gives the recommended hose height and depth.
+- Don't [push the drain hose too far](https://basc.pnnl.gov/resource-guides/clothes-washers) down into the standpipe or seal it airtight. That can cause siphoning. Your manual gives the recommended hose height and depth.
 - A lint trap or mesh sleeve on the end of the hose can stop lint reaching the pipe. Clean it regularly.
 
 ## 6. Too many suds or the wrong cycle
@@ -153,6 +153,6 @@ Call a technician if:
 - The pump is clear but still hums, or makes no sound at all during a drain cycle.
 - The lid lock or door lock won't engage, or a lock code keeps coming back.
 - You'd need to tip a top loader or remove cabinet panels to reach the pump.
-- You see burnt wiring, smell burning or the washer trips a breaker.
+- You see burnt wiring, smell burning or the washer [trips a breaker](https://www.esfi.org/home-electrical-fires/).
 
 If the problem is a clogged standpipe you can't clear with a snake, call a plumber instead. For a similar problem in the kitchen, see our guide to a [dishwasher not draining](/appliances/dishwasher-not-draining/).

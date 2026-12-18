@@ -46,7 +46,7 @@ The most common causes are a **bad driver or Windows update**, **corrupted syste
 
 ## How to tell what's causing it: quick test
 
-1. **Write down the stop code.** It appears in capital letters with underscores, such as CRITICAL_PROCESS_DIED. If the screen also shows a "What failed" line with a file ending in .sys, write that down too. It is usually a driver name. Taking a phone photo is easiest.
+1. **Write down the [stop code](https://support.microsoft.com/en-us/windows/windows-blue-screen-errors-60b01860-58f2-be66-7516-5c45a66ae3c6).** It appears in capital letters with underscores, such as CRITICAL_PROCESS_DIED. If the screen also shows a "What failed" line with a file ending in .sys, write that down too. It is usually a driver name. Taking a phone photo is easiest.
 2. **Ask what changed recently.** A new driver, a Windows update, a new app, new RAM or a new graphics card is the most likely suspect.
 3. **Open Reliability Monitor.** Search Start for "reliability" and open **View reliability history**. Red X icons mark crashes. Click a day to see what failed and what was installed just before.
 4. **Note when it crashes.** Crashes only while gaming or under heavy load point toward heat or power. Crashes at startup point toward drivers, the boot drive or system files. Random crashes often point toward RAM.
@@ -70,7 +70,7 @@ Once things are stable, get drivers from Windows Update or your PC or device mak
 
 ## 2. Start Windows in Safe Mode
 
-Safe Mode starts Windows with only basic drivers. If the crashes stop there, a driver or startup app is the likely cause, and it gives you a stable place to undo changes and copy your files.
+[Safe Mode starts Windows](https://support.microsoft.com/en-us/windows/experience/startup-boot/windows-startup-settings) with only basic drivers. If the crashes stop there, a driver or startup app is the likely cause, and it gives you a stable place to undo changes and copy your files.
 
 **Fix:**
 
@@ -159,7 +159,7 @@ Malware that tampers with system files or drivers can cause crashes, though it's
 
 If Windows crashes every time it starts, you can still fix it from the recovery screen.
 
-- **Run Startup Repair:** let the PC fail to start two or three times to open the recovery screen, then choose **Troubleshoot > Advanced options > Startup Repair**.
+- **Run Startup Repair:** let the PC fail to start two or three times to open the recovery screen, then choose [**Troubleshoot > Advanced options > Startup Repair**](https://support.microsoft.com/en-us/windows/experience/startup-boot/startup-repair).
 - **Undo the latest update:** under **Troubleshoot > Advanced options > Uninstall Updates**, remove the latest quality or feature update.
 - **Try Safe Mode or System Restore** (fixes 2 and 3) from the same menu.
 - **Check recent BIOS changes.** If INACCESSIBLE_BOOT_DEVICE appeared after a BIOS change or update, the storage setting may have changed. Restore BIOS defaults and check your manual.

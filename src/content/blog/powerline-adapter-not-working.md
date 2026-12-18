@@ -50,7 +50,7 @@ When it stops working, the cause is usually **a power strip or surge protector i
 
 ## 1. Plugged into a power strip or surge protector
 
-This is the most common problem. Surge protectors, power strips, UPS battery backups and some extension cords filter or absorb the high-frequency signal the adapters use. The adapter gets power, its lights come on, but the data signal is weak or gone.
+This is the most common problem. Surge protectors, power strips, UPS battery backups and some extension cords filter or absorb the high-frequency signal the adapters use. The adapter gets power, its lights come on, but the data signal is weak or gone. Unlike a plain power strip, a surge protector has [an internal component that clamps voltage surges](https://www.ul.com/insights/guide-power-strips-and-surge-protectors).
 
 **Fix:**
 
@@ -109,7 +109,7 @@ The powerline link can be fine while the Ethernet side fails. A damaged cable, a
 
 **Fix:**
 
-- Swap each Ethernet cable for a **known-good cable**. Make sure the plugs click in.
+- [Swap each Ethernet cable](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows) for a **known-good cable**. Make sure the plugs click in.
 - Try a **different port on the router**.
 - Plug the far device straight into the router with the same cable. If it still fails, the problem is the device or cable, not the adapters. Our guide to [Ethernet not working](/networking/ethernet-not-working/) covers that side in detail.
 

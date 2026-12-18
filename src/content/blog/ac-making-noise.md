@@ -105,7 +105,7 @@ Banging or clanking means something is loose or broken and hitting other parts. 
 
 A brief hiss or gurgle for a few seconds after the system shuts off can be normal as pressures even out. A hiss or bubbling that goes on while the system runs, especially at the copper refrigerant lines, can mean a **refrigerant leak**. A loud, high-pitched scream from the outdoor unit can mean very high pressure inside the compressor and is a reason to shut the system off at once.
 
-**Fix:** Turn the system off and call a licensed HVAC technician. Refrigerant doesn't get used up, so a low level means a leak that has to be found and repaired. Under EPA rules, refrigerant work requires a certified technician. Other signs of a leak include ice on the lines, oily residue on the copper fittings and weak cooling. See [AC unit freezing up](/hvac/ac-unit-freezing-up/) if you also see ice.
+**Fix:** Turn the system off and call a licensed HVAC technician. Refrigerant doesn't get used up, so a low level means a leak that has to be found and repaired. Under EPA rules, [refrigerant work requires a certified technician](https://www.epa.gov/section608/section-608-technician-certification-requirements). Other signs of a leak include ice on the lines, oily residue on the copper fittings and weak cooling. See [AC unit freezing up](/hvac/ac-unit-freezing-up/) if you also see ice.
 
 ## 7. Gurgling or dripping: condensate drain
 
@@ -125,7 +125,7 @@ Whistling at the vents or the return grille usually means air is being forced th
 
 **Fix:**
 
-- Replace a dirty filter. Check it monthly in cooling season and follow the filter maker's guidance on how often to change it.
+- Replace a dirty filter. [Check it monthly](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) in cooling season and follow the filter maker's guidance on how often to change it.
 - Open closed supply vents and move furniture or rugs off vents and returns.
 - Make sure the filter fits its slot and the slot cover is in place.
 - If one duct joint whistles, a technician can seal it. Foil tape made for ducts is also sold for small gaps.

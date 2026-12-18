@@ -51,7 +51,7 @@ The most common causes are **a charging schedule or limit in the car**, **a conn
 
 ## 1. Check the car's charging schedule and limit
 
-Most EVs let you set a **scheduled charging** time or departure time, often to use cheaper overnight electricity rates. When you plug in outside that window, the car waits and nothing seems to happen. Charging also stops, or never starts, when the battery is already at the **charge limit** you set, such as 80%.
+Most EVs let you set a **scheduled charging** time or departure time, often to use [cheaper overnight electricity rates](https://www.energy.gov/energysaver/articles/ev-charging-home). When you plug in outside that window, the car waits and nothing seems to happen. Charging also stops, or never starts, when the battery is already at the **charge limit** you set, such as 80%.
 
 **Fix:**
 
@@ -116,7 +116,7 @@ The cable gets driven over, stepped on and dragged across the garage floor. Dama
 
 - With the handle unplugged from the car, look along the cable for cuts, crushed spots, kinks or exposed inner layers.
 - Check the handle for cracks, a broken latch or signs of water inside.
-- On a **plug-in charger**, look at the plug and the outlet. Discoloration, melted plastic or a plug that feels hot after charging are warning signs. **Stop using it** and have an electrician check the outlet. Some plug-in chargers also have a temperature sensor in the plug and will slow down or stop when the connection gets too warm.
+- On a **plug-in charger**, look at the plug and the outlet. Discoloration, melted plastic or a plug that feels hot after charging [are warning signs](https://www.esfi.org/home-wiring-safety-tips/). **Stop using it** and have an electrician check the outlet. Some plug-in chargers also have a temperature sensor in the plug and will slow down or stop when the connection gets too warm.
 - Hang the cable on its holster so it stays off the floor.
 
 Don't tape or repair a damaged EV charging cable. Contact the maker about a replacement.
@@ -164,4 +164,4 @@ Call a licensed electrician if:
 - You want to move, add or upgrade the circuit, or change the charger's maximum current setting to match a new breaker.
 - The charger has no power and you can't find a tripped breaker.
 
-Any work inside the panel, on the circuit or at the outlet involves 240 volts and often needs a permit. Leave it to a licensed electrician.
+Any work inside the panel, on the circuit or at the outlet involves 240 volts and [often needs a permit](https://www.afdc.energy.gov/fuels/electricity-charging-home). Leave it to a licensed electrician.

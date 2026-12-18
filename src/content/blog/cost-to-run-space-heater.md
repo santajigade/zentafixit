@@ -109,11 +109,11 @@ For a 750 W low setting, halve every number in the table.
 
 Electric resistance heaters convert close to **100% of their electricity into heat**. That sounds ideal, but it doesn't make them the cheapest heat per unit. One kWh through a space heater gives you about 3,412 BTU of heat, and that's the ceiling.
 
-- **Heat pump:** a heat pump moves heat from outside rather than making it, so in mild weather it can deliver roughly **2 to 3 times more heat per kWh** than a space heater, sometimes more. The advantage shrinks in very cold weather. For heating the whole house, a working heat pump is usually cheaper per unit of heat.
+- **Heat pump:** a heat pump [moves heat from outside](https://www.energystar.gov/products/air_source_heat_pumps) rather than making it, so in mild weather it can deliver roughly **2 to 3 times more heat per kWh** than a space heater, sometimes more. The advantage shrinks in very cold weather. For heating the whole house, a working heat pump is usually cheaper per unit of heat.
 - **Electric furnace or baseboard heat:** these are also resistance heat, so the cost per unit of heat is about the same as a space heater.
 - **Gas furnace:** whether gas is cheaper depends on your local gas and electric prices. Compare using your own bills.
 
-**Where a space heater can save money** is **zone heating**: warming one small room you're sitting in while you turn the whole house thermostat down a few degrees. If you leave the central heat where it was and add a space heater on top, your bill goes up.
+**Where a space heater can save money** is **zone heating**: [warming one small room](https://www.energy.gov/energysaver/small-space-heaters) you're sitting in while you turn the whole house thermostat down a few degrees. If you leave the central heat where it was and add a space heater on top, your bill goes up.
 
 ## 6. Ways to cut what it costs
 
@@ -129,7 +129,7 @@ Electric resistance heaters convert close to **100% of their electricity into he
 <figure><img src="/images/posts/cost-to-run-space-heater-safety.svg" alt="Top-down view of a space heater plugged directly into a wall outlet with a 3 foot clear zone around it, and a checklist: no extension cords or power strips, tip-over and overheat protection, safety listing label such as UL or ETL, turn it off when you leave or sleep" width="640" height="400" loading="lazy" /><figcaption>Wall outlet only, a 3 foot clear zone, and a heater with tip-over and overheat shutoff.</figcaption></figure>
 
 1. **Plug directly into a wall outlet.** No extension cords and no power strips. A 1,500 W heater draws about 12.5 A, which can overheat cords and strips not built for it.
-2. **Keep 3 feet clear** around the heater: curtains, bedding, furniture, paper, clothes and anything flammable.
+2. **[Keep 3 feet clear](https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters)** around the heater: curtains, bedding, furniture, paper, clothes and anything flammable.
 3. **Buy one with tip-over and overheat protection.** These shut the heater off if it falls over or gets too hot.
 4. **Look for a safety certification mark** from a recognized testing lab, such as UL, ETL or CSA, on the heater or its label.
 5. **Don't leave it running unattended** or while you sleep, unless the manufacturer's instructions say that model is designed for it.

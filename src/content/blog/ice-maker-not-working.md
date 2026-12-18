@@ -67,7 +67,7 @@ Ice makers only harvest once the cubes are frozen solid, and a sensor in the mol
 
 **Fix:**
 
-- Set the freezer to **0 °F**, the setting the FDA recommends for food storage.
+- Set the freezer to **0 °F**, the setting [the FDA recommends](https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety) for food storage.
 - Keep vents inside the freezer clear and don't overpack it.
 - Check the door seals close tightly all the way around.
 - If both sections are warm, or the fridge side is warm but the freezer is fine, see our guide to a [refrigerator not cooling](/appliances/refrigerator-not-cooling-freezer-works/).
@@ -141,7 +141,7 @@ If water reaches the dispenser but never fills the mold, the **water inlet valve
 
 ## Water leaking or ice maker overflowing?
 
-- **Water on the floor behind the fridge:** turn off the water valve and check the line and its connection to the fridge. A cracked line or a loose fitting needs replacing.
+- **Water on the floor behind the fridge:** turn off the water valve and check the line and its connection to the fridge. A cracked line or a loose fitting needs replacing. Dry the area quickly [to prevent mold](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home).
 - **Ice maker overflows or the bin fills with frozen water:** the inlet valve may not be closing, or the fridge isn't level. Turn the ice maker off and call a technician if leveling doesn't help.
 - **The fridge itself isn't cooling:** deal with that first. The ice maker can't work until the freezer stays near 0 °F.
 

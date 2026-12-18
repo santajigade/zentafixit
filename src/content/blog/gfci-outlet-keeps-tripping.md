@@ -129,8 +129,8 @@ A nearby lightning strike or utility switching can trip a GFCI once. That's norm
 Call a licensed electrician if:
 
 - It trips with nothing plugged in and no moisture, and a new GFCI doesn't fix it.
-- You see scorch marks, smell burning, or feel heat at the outlet.
+- You see scorch marks, [smell burning, or feel heat](https://www.esfi.org/home-wiring-safety-tips/) at the outlet.
 - The breaker trips along with the GFCI.
 - It trips whenever it rains and you can't find the wet spot.
 
-Never replace a GFCI with a regular outlet where one is required (bathrooms, kitchens, garages, outdoors, basements and laundry areas under current US electrical codes). It's there to prevent shocks.
+Never replace a GFCI with a regular outlet [where one is required](https://esfi.org/ground-fault-circuit-interrupter) (bathrooms, kitchens, garages, outdoors, basements and laundry areas under current US electrical codes). It's there to prevent shocks.

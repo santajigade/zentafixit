@@ -58,7 +58,7 @@ Every outlet and circuit has a limit. Most household outlets are on **15 or 20 a
 **Fix:**
 
 - Unplug some of the load and spread appliances across outlets on **different circuits**.
-- Never plug heaters, microwaves, toasters, coffee makers or hair dryers into the same outlet at once.
+- Never plug heaters, microwaves, toasters, coffee makers or hair dryers [into the same outlet at once](https://www.usfa.fema.gov/downloads/pdf/publications/electrical-fire-safety-infographic.pdf).
 - Check the wattage on each appliance's label. To convert watts to amps (at 120 V), use this [amps to watts calculator](https://zentacalculator.com/electrical/amps-to-watts/).
 - If the breaker trips when you use these together, the circuit is overloaded. See [why a breaker keeps tripping](/electrical/breaker-keeps-tripping/).
 
@@ -68,7 +68,7 @@ A typical 1,500 W space heater draws about **12.5 amps** at 120 V, close to the 
 
 **Fix:**
 
-- Plug space heaters **directly into a wall outlet**. Don't use extension cords or power strips with them, as most heater manuals warn.
+- Plug space heaters [**directly into a wall outlet**](https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_portable-heater-fire-safety_flyer.pdf). Don't use extension cords or power strips with them, as most heater manuals warn.
 - Don't run another major load on the same outlet or circuit at the same time.
 - If the plug or outlet gets more than slightly warm, stop using the heater on that outlet and have the outlet checked.
 - Check the heater's plug and cord. A **discolored or hot plug** can mean a worn plug or a failing outlet. Replace a damaged heater rather than repairing the cord.
@@ -80,7 +80,7 @@ Inside an outlet, spring contacts grip the plug blades. Over years of use those 
 **Fix:**
 
 - Try a different plug in the outlet. If plugs slip out easily, the receptacle is worn.
-- **Have the receptacle replaced.** They're inexpensive, and an electrician can check the wiring at the same time. Use a tamper-resistant outlet, which current codes generally require in homes.
+- [**Have the receptacle replaced.**](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical) They're inexpensive, and an electrician can check the wiring at the same time. Use a tamper-resistant outlet, which current codes generally require in homes.
 - Don't bend plug blades apart to make them grip tighter.
 
 <figure><img src="/images/posts/outlet-warm-hot-heat-points.svg" alt="Back and front view of a standard outlet showing where heat starts: worn spring contacts that grip the plug loosely, loose terminal screws, push-in backstab connections, and current passing through to other outlets on the circuit" width="640" height="420" loading="lazy" /><figcaption>Heat starts where the connection is weakest.</figcaption></figure>

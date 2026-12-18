@@ -61,7 +61,7 @@ The lint screen is the first place air gets choked. Even a thin layer of lint sl
 
 **Fix:**
 
-- Pull the lint off **before every load**, not just when it looks full.
+- [Pull the lint off](https://www.nps.gov/articles/p52-dryer-fires.htm) **before every load**, not just when it looks full.
 - Hold the screen under running water. If water beads up and sits on top, wash it with **warm soapy water and a soft brush**, rinse and let it dry fully before putting it back.
 - Vacuum the slot the screen sits in with a crevice tool. Lint collects below the screen too.
 - Check the screen for tears. A torn screen lets lint straight into the vent and should be replaced.
@@ -77,7 +77,7 @@ This is the most common cause of slow drying and the most important one to fix. 
 1. Unplug the dryer (and close the gas valve on a gas model), then pull it out gently.
 2. Check the **transition hose** between the dryer and the wall. Straighten kinks and replace crushed or torn hose. Foil or plastic hose should be replaced with semi-rigid or rigid metal duct, following your dryer manual.
 3. Disconnect the hose and brush out the duct from both ends with a vent brush kit.
-4. Clean the **outdoor hood** and make sure the flap opens freely.
+4. Clean the **outdoor hood** and make sure [the flap opens freely](https://www.usfa.fema.gov/downloads/pdf/publications/clothes_dryer_fire_safety_flyer.pdf).
 5. Reconnect, push the dryer back without crushing the hose, and repeat the airflow test.
 
 Our step-by-step [dryer vent cleaning guide](/home-safety/dryer-vent-cleaning/) covers each step and which duct types are safe. Very long or complicated duct runs, or ones through the roof, are worth handing to a professional vent cleaner.
@@ -98,7 +98,7 @@ Clothes need room to tumble so air can move between them. An overstuffed drum, o
 
 **Fix:**
 
-- Leave room for clothes to tumble freely. Many manuals suggest filling the drum no more than about **three quarters full**, so check yours.
+- [Leave room for clothes](https://www.energystar.gov/products/clothes_dryers) to tumble freely. Many manuals suggest filling the drum no more than about **three quarters full**, so check yours.
 - Dry sheets with a few smaller items, and untangle them halfway through if they ball up.
 - Dry heavy items like towels and jeans separately from light ones, so the light items aren't overdried while the heavy ones stay wet.
 

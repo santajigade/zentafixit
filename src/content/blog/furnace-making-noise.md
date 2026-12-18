@@ -82,7 +82,7 @@ A high-pitched squeal usually comes from a **motor bearing** wearing out, either
 
 ## 4. Rattling
 
-A rattle is often something simple: a **loose access panel**, a **loose screw**, or a **duct joint** vibrating. It can also be a loose part inside the blower, or in rare cases a **cracked heat exchanger**, which is a safety issue.
+A rattle is often something simple: a **loose access panel**, a **loose screw**, or a **duct joint** vibrating. It can also be a loose part inside the blower, or in rare cases a **cracked heat exchanger**, which is [a safety issue](https://www.energy.gov/node/374305).
 
 **Fix:**
 
@@ -120,7 +120,7 @@ Whistling usually means air is squeezing through a small gap. Common causes are 
 
 - Replace the filter with the exact size printed on the old one. See [how often to change a furnace filter](/hvac/how-often-change-furnace-filter/).
 - Open closed vents and move furniture or rugs off return grilles.
-- Seal leaky, accessible duct joints with foil HVAC tape or duct mastic, not cloth duct tape.
+- Seal leaky, accessible duct joints with [foil HVAC tape or duct mastic](https://www.energy.gov/energysaver/articles/tips-air-ducts), not cloth duct tape.
 
 ## Rumbling after the burners shut off?
 
@@ -128,7 +128,7 @@ A rumble or roar that continues **after the burners should have shut off** can m
 
 - Turn the furnace off at the thermostat.
 - If you smell gas, leave and call your gas utility from outside.
-- Check that your carbon monoxide alarms work, and book an HVAC technician to inspect the burners and gas valve.
+- Check that your [carbon monoxide alarms](https://www.cdc.gov/carbon-monoxide/about/index.html) work, and book an HVAC technician to inspect the burners and gas valve.
 
 ## When to call an HVAC technician
 

@@ -42,7 +42,7 @@ A frozen pipe isn't damaged yet, but it can be. Ice blocks the pipe and pressure
 
 <div class="key"><strong>Quick answer</strong><p>Find your main water shutoff in case the pipe has split. Open the faucet that isn't working, then warm the pipe starting nearest the faucet and working back, using a hair dryer, heating pad or warm towels. Never use an open flame. Keep heating until full flow returns, then check the pipe for leaks.</p></div>
 
-> **Safety first:** Never use a torch, open flame, kerosene or propane heater, or charcoal grill to thaw pipes. They cause house fires and fuel-burning heaters can fill a room with carbon monoxide. Keep hair dryers and heaters away from standing water, plug them into a GFCI-protected outlet where you can, and turn off the power at the breaker before going near any appliance or outlet that's wet. Know where your main water shutoff is before you start.
+> **Safety first:** Never use a torch, open flame, kerosene or propane heater, or charcoal grill to thaw pipes. They cause house fires and [fuel-burning heaters can fill a room with carbon monoxide](https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality). Keep hair dryers and heaters away from standing water, plug them into a GFCI-protected outlet where you can, and turn off the power at the breaker before going near any appliance or outlet that's wet. Know where your main water shutoff is before you start.
 
 ## How to tell if a pipe is frozen: quick check
 
@@ -127,7 +127,7 @@ A pipe can crack while frozen and stay sealed by the ice. You find out when it t
 
 - With water flowing again, look along the pipe and its fittings for drips or spray for the next hour or so.
 - Check ceilings and walls below the pipe for wet spots or stains, and look in the crawl space if the pipe runs there.
-- Watch your water meter with all faucets closed. If it still moves, water is leaking somewhere. Our guide to [hearing water running in the walls](/plumbing/running-water-sound-in-walls/) shows how to track a hidden leak.
+- [Watch your water meter](https://www.epa.gov/watersense/home-maintenance) with all faucets closed. If it still moves, water is leaking somewhere. Our guide to [hearing water running in the walls](/plumbing/running-water-sound-in-walls/) shows how to track a hidden leak.
 
 ## Pipe burst? Do this now
 
@@ -138,7 +138,7 @@ If water is spraying, dripping through a ceiling or pooling on the floor:
 3. **Open faucets** to drain the remaining water out of the pipes.
 4. **Turn off the water heater** if the house will be without water for a while: set a gas unit to its pilot or vacation setting, or turn off the breaker for an electric one.
 5. **Call a plumber**, take photos of the damage, and call your insurer.
-6. **Mop up and dry out** as fast as you can. Fans and a dehumidifier help stop mold.
+6. **Mop up and dry out** as fast as you can. Fans and a dehumidifier [help stop mold](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home).
 
 ## How to keep pipes from freezing
 

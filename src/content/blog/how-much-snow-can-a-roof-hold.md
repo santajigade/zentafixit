@@ -26,7 +26,7 @@ The trouble is that depth alone tells you very little. A foot of fluffy snow and
 
 ## A foot of snow can weigh 3 pounds or 21
 
-FEMA's Snow Load Safety Guide (FEMA P-957) gives the range for one foot of fresh snow: about 3 pounds per square foot (psf) for light, dry snow and about 21 psf for wet, heavy snow. That is a sevenfold difference for the same depth. Ice is in another class: a little under 5 psf for every inch, or about 57 psf for a foot.
+FEMA's [Snow Load Safety Guide](https://www.govinfo.gov/content/pkg/GOVPUB-HS5_100-PURL-gpo59955/pdf/GOVPUB-HS5_100-PURL-gpo59955.pdf) (FEMA P-957) gives the range for one foot of fresh snow: about 3 pounds per square foot (psf) for light, dry snow and about 21 psf for wet, heavy snow. That is a sevenfold difference for the same depth. Ice is in another class: a little under 5 psf for every inch, or about 57 psf for a foot.
 
 <figure><img src="/images/posts/how-much-snow-can-a-roof-hold-weights.svg" alt="Bar chart of roof load from one foot of material: light dry snow about 3 pounds per square foot, wet heavy snow about 21, and ice about 57, with a marker at 20 pounds per square foot where IBHS says most house roofs start to feel stress." width="640" height="360" loading="lazy" /><figcaption>Same depth, very different loads. Figures from FEMA P-957.</figcaption></figure>
 
@@ -46,7 +46,7 @@ To estimate your own load, measure the depth in a spot that has not drifted, not
 
 ## What a house roof is built to carry
 
-The IBHS figure quoted by PNNL is the one most homeowners can use: most residential roofs, wherever the house is, "should be able to support 20 pounds per square foot of snow" before they become stressed. Homes in snowy regions are often built for more. NDSU says most house roofs in eastern and northern North Dakota should hold 30 to 40 psf, and about 30 psf in the southwest of the state.
+The IBHS figure quoted by PNNL is the one most homeowners can use: [most residential roofs](https://basc.pnnl.gov/resource-guides/managing-snow-loads-roofs-and-decks), wherever the house is, "should be able to support 20 pounds per square foot of snow" before they become stressed. Homes in snowy regions are often built for more. NDSU says most house roofs in eastern and northern North Dakota should hold 30 to 40 psf, and about 30 psf in the southwest of the state.
 
 Those are design figures, not guarantees, and several things lower the real margin:
 

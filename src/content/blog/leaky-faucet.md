@@ -34,7 +34,7 @@ faq:
     a: "That usually means a worn O-ring or packing around the valve stem or spout, not the main seal. Replacing the O-ring and adding a thin coat of plumber's grease normally stops it."
 ---
 
-A dripping faucet means something inside the valve no longer seals tightly when the handle is off. Water pressure pushes a little past the worn part, and it drips from the spout or seeps out around the handle.
+A dripping faucet means something inside the valve no longer seals tightly when the handle is off. Water pressure pushes a little past the worn part, and it drips from the spout or seeps out around the handle. The EPA says [a faucet that drips once per second](https://www.epa.gov/watersense/fix-leak-week) can waste more than 3,000 gallons a year.
 
 The cause is almost always **a hardened rubber washer, a worn cartridge, or tired O-rings and seals**. The fix depends on which of the four faucet types you have, so start by identifying it.
 
@@ -160,4 +160,4 @@ Call a licensed plumber if:
 - The faucet body is cracked or water is leaking under the sink or into the cabinet.
 - You've replaced the worn part and it still drips, or you can't identify the faucet or find parts.
 
-A plumber can also replace the whole faucet and the shutoff valves in one visit, which is often worth it on fixtures that are decades old.
+A plumber can also replace the whole faucet and the shutoff valves in one visit, which is often worth it on fixtures that are decades old. On a bathroom sink, a [WaterSense labeled faucet](https://www.epa.gov/watersense/bathroom-faucets) uses no more than 1.5 gallons per minute.

@@ -71,7 +71,7 @@ A setting that was fine in summer can feel too cool in winter. Dials also get bu
 
 - **Gas:** set the dial on the gas control valve. Many have marks like "Hot" or letters instead of degrees, so check your manual for what each mark means.
 - **Electric:** turn off the breaker, remove the access panels, fold back the insulation and confirm power is off with a tester. Set the upper and lower thermostats with a flat screwdriver, usually to the same temperature. Replace the covers before restoring power.
-- **120°F** is a commonly recommended setting. Going higher raises the risk of scalding. If you need a hotter tank to get enough hot water, ask a plumber about an **anti-scald (thermostatic mixing) valve** at the heater outlet. It blends cold water in so the taps stay at a safe temperature.
+- **120°F** is a [commonly recommended setting](https://basc.pnnl.gov/diy-guides/check-water-heater-temperature). Going higher raises the risk of scalding. If you need a hotter tank to get enough hot water, ask a plumber about an **anti-scald (thermostatic mixing) valve** at the heater outlet. It blends cold water in so the taps stay at a safe temperature.
 
 ## 3. A failed heating element or thermostat (electric)
 
@@ -127,7 +127,7 @@ If only one shower is lukewarm, the heater is fine. Many single-handle shower va
 
 **Fix:**
 
-- Remove the shower handle and adjust the limit stop to allow a little more hot water, following the valve maker's instructions. Test the temperature with your hand before getting in.
+- Remove the shower handle and adjust the limit stop to allow a little more hot water, following the valve maker's instructions. [Test the temperature with your hand](https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf) before getting in.
 - If the temperature drifts or the handle feels stiff, replace the cartridge.
 - If every tap is lukewarm and there's a tempering valve on the heater outlet, check its setting or have a plumber replace it.
 
@@ -140,7 +140,7 @@ A gas heater with a small, weak or yellow flame heats slowly. A pilot that keeps
 - Look through the viewing window. A healthy burner flame is mostly blue. A lazy yellow flame or soot means the burner needs cleaning and adjusting by a pro.
 - Keep the area around the heater clear, and vacuum dust and lint from around the air intake.
 - If the pilot keeps going out, see [water heater pilot light out](/appliances/water-heater-pilot-light-out/).
-- Leave gas valve, burner and venting repairs to a licensed plumber or gas technician.
+- Leave gas valve, burner and venting repairs to a licensed plumber or gas technician. A malfunctioning gas water heater can be a [source of carbon monoxide](https://cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet).
 
 ## No hot water at all?
 

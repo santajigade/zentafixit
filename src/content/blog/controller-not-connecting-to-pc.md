@@ -70,7 +70,7 @@ Turning a controller on is not the same as pairing mode. It must be actively loo
 - **PlayStation DualSense:** hold the Create and PS buttons together until the lights around the touch pad flash.
 - **Other controllers:** check the manual. Many use a dedicated sync button or a button combination held for a few seconds.
 
-Then, on Windows 11, open **Settings**, then **Bluetooth and devices**, make sure Bluetooth is on, choose **Add device**, then **Bluetooth**, and pick the controller from the list. Pairing mode only lasts a short time, so start the search on the PC first if it keeps timing out.
+Then, on Windows 11, open **Settings**, then **Bluetooth and devices**, make sure Bluetooth is on, [choose **Add device**, then **Bluetooth**](https://support.microsoft.com/en-US/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242), and pick the controller from the list. Pairing mode only lasts a short time, so start the search on the PC first if it keeps timing out.
 
 ## 3. Remove the old pairing and start again
 
@@ -92,7 +92,7 @@ Controllers get firmware updates that fix connection bugs, and older firmware ca
 **Fix:**
 
 - **Xbox controllers:** install the Xbox Accessories app from the Microsoft Store, connect the controller with USB, and check for an update.
-- **PlayStation controllers:** firmware updates usually come through a PlayStation console, or through a firmware update tool from the maker for some models. Check the maker's support site.
+- **PlayStation controllers:** firmware updates usually come through a PlayStation console, or through [a firmware update tool](https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/) from the maker for some models. Check the maker's support site.
 - Run **Windows Update** and install optional driver updates if any are listed for Bluetooth.
 - Update your PC's Bluetooth driver from the PC or motherboard maker's support page if Windows has nothing new.
 
@@ -106,7 +106,7 @@ If the controller connects but drops out, freezes or lags, the wireless link is 
 
 - Move closer and make sure nothing metal or the PC case sits between the controller and the Bluetooth adapter.
 - If you use a Bluetooth dongle, plug it into a short USB extension cable so it sits on the desk, not behind the PC.
-- Keep the dongle away from USB 3 drives and hubs, which can interfere with nearby 2.4 GHz radios.
+- Keep the dongle away from [USB 3 drives and hubs](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows), which can interfere with nearby 2.4 GHz radios.
 - Disconnect Bluetooth devices you aren't using, such as old headphones.
 - If your controller has its own USB wireless adapter, try it. It is often steadier than Bluetooth.
 - In **Device Manager**, open your Bluetooth adapter's Properties and, on the Power Management tab if there is one, untick the option that lets Windows turn it off to save power.

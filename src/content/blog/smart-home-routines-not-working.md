@@ -107,7 +107,7 @@ Voice assistants and hub apps often control devices through a **linked account**
 
 1. Open the maker's own app and confirm the device works there.
 2. In your main smart home app, find the linked service and check its status.
-3. **Unlink and link it again**, signing in with the maker's account.
+3. **[Unlink and link it again](https://support.google.com/googlenest/answer/9159862)**, signing in with the maker's account.
 4. Reopen the routine and reselect any devices that disappeared.
 
 If you use voice routines and the speaker itself has stopped answering, see [why Alexa is not responding](/smart-home/alexa-not-responding/).
@@ -130,7 +130,7 @@ Updates can change how triggers work, rename devices, move routines to a new sec
 
 **Fix:**
 
-- Update the app, the hub and the device firmware to the latest versions.
+- Update the app, the hub and [the device firmware](https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home) to the latest versions.
 - Open the routine and look for warnings, missing devices or blank steps.
 - **Edit and save** the routine again, or delete it and recreate it.
 - Read the app's release notes or help pages for known issues.

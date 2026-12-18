@@ -49,7 +49,7 @@ All three do the same essential job: they make it **impossible for the generator
 
 "Backfeeding" means pushing generator power into a regular outlet so it flows backward into your panel. People do it with a cord that has a male plug on both ends, nicknamed a **suicide cord** for good reason.
 
-- **It can kill line workers.** With your main breaker on, the power flows out through your meter to the transformer on the pole, which steps it up to thousands of volts on the lines. A crew working on "dead" lines can be electrocuted.
+- **It can [kill line workers](https://datcp.wi.gov/Pages/Publications/Generators231.aspx).** With your main breaker on, the power flows out through your meter to the transformer on the pole, which steps it up to thousands of volts on the lines. A crew working on "dead" lines can be electrocuted.
 - **It can kill you.** The pins on the loose end of the cord are live as soon as the generator runs.
 - **It can start a fire.** Outlets and household cords aren't built to feed a whole panel, and nothing protects the wiring from overload the way a proper generator breaker does.
 - **It can wreck the generator** when utility power returns.
@@ -67,7 +67,7 @@ Until you have transfer equipment, run **heavy-duty outdoor extension cords** fr
 
 ## 1. Manual transfer switch
 
-A manual transfer switch is a separate box, mounted next to your main panel, that works like a small subpanel. The electrician moves a **selected set of circuits** (often somewhere around 6 to 10, depending on the model) so they run through it. Each circuit gets its own switch with two positions: **LINE** (utility) and **GEN** (generator).
+A manual transfer switch is a separate box, [mounted next to your main panel](https://basc.pnnl.gov/information/generators-back-power-during-outages), that works like a small subpanel. The electrician moves a **selected set of circuits** (often somewhere around 6 to 10, depending on the model) so they run through it. Each circuit gets its own switch with two positions: **LINE** (utility) and **GEN** (generator).
 
 **Good to know:**
 
@@ -159,7 +159,7 @@ Hire a **licensed electrician**. They'll confirm the panel can take the equipmen
 
 ## Using it safely during an outage
 
-- **Set up:** generator outdoors and far from the house, cord connected to the inlet before you start it.
+- **Set up:** [generator outdoors and far from the house](https://www.cpsc.gov/Newsroom/News-Releases/2024/Stay-Safe-While-Staying-Warm-This-Winter-CPSC-Warns-Consumers-to-be-Cautious-When-Using-Generators-Furnaces-and-Space-Heaters), cord connected to the inlet before you start it.
 - **Switch over:** main off (or circuits to GEN), start the generator, then turn on the generator side and add loads one at a time.
 - **Switch back** when power returns: generator breaker off, back to utility, then stop the generator. Refuel only with the engine off and cool. The [power outage checklist](/home-safety/power-outage-checklist/) covers the rest of your plan.
 

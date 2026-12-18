@@ -68,7 +68,7 @@ See [how often to change your furnace filter](/hvac/how-often-change-furnace-fil
 
 ## 2. Closed or blocked supply and return vents
 
-Closing lots of supply registers to "save heat" in unused rooms, or blocking return grilles with furniture, rugs or drapes, has the same effect as a dirty filter: less airflow and an overheating furnace.
+Closing lots of supply registers to "save heat" in unused rooms, or [blocking return grilles with furniture](https://www.energy.gov/energysaver/articles/tips-air-ducts), rugs or drapes, has the same effect as a dirty filter: less airflow and an overheating furnace.
 
 **Fix:**
 
@@ -153,10 +153,10 @@ If the filter is new, vents are open and it still trips on the limit, the proble
 Call a licensed HVAC technician if:
 
 - You **smell gas** (after leaving the house and calling the gas company from outside).
-- Your **carbon monoxide alarm** sounds. Get everyone out and call 911 first.
+- Your **carbon monoxide alarm** sounds. [Get everyone out and call 911](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers) first.
 - It keeps short cycling with a clean filter, open vents and a well-placed thermostat.
 - The same code returns after one reset, or the chart points to a limit, rollout, pressure switch or control board fault.
 - You see soot, scorch marks, rust or water around the burners or flue.
 - You suspect the furnace is oversized.
 
-An annual tune-up before winter checks the flame sensor, venting, pressure switch and airflow, which covers most of the causes in this guide.
+[An annual tune-up](https://www.cdc.gov/carbon-monoxide/about/index.html) before winter checks the flame sensor, venting, pressure switch and airflow, which covers most of the causes in this guide.

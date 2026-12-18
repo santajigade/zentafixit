@@ -65,7 +65,7 @@ Many Matter devices, especially battery sensors, locks and some bulbs, use **Thr
 
 **Fix:**
 
-- Check the box or manual for **Thread**. If it says Thread, you need a border router.
+- Check the box or manual for **Thread**. If it says Thread, [you need a border router](https://support.apple.com/102078).
 - Confirm one of your devices is a Thread border router (check its specifications).
 - Do the first setup with the device **in the same room** as the border router. Thread devices that plug in can extend the network for others later.
 - If you use more than one ecosystem, keep your border routers up to date. Border routers from different brands don't always share one Thread network, so a device may join one brand's Thread network but not another's.
@@ -94,7 +94,7 @@ Every Matter device has a **setup code**, printed as a **QR code** and a **numer
 
 ## 5. The device is already paired to another ecosystem
 
-A device that was set up before, by you, a previous owner or in a store demo, won't accept its printed code until it is reset or shared. Matter supports **multi-admin**, so you can add one device to several ecosystems, but the second one needs a new code.
+A device that was set up before, by you, a previous owner or in a store demo, won't accept its printed code until it is reset or shared. Matter supports **multi-admin**, so you can [add one device to several ecosystems](https://support.google.com/googlehome/answer/13127223?hl=en), but the second one needs a new code.
 
 **Fix:**
 
@@ -115,7 +115,7 @@ Many Wi-Fi Matter devices only support **2.4 GHz**. Network trouble at the end o
 - Pause any **VPN** on your phone during setup.
 - Make sure the device's location has a good Wi-Fi signal.
 
-Matter also uses **IPv6** on your local network. Most routers handle this without any setup. If you've turned off IPv6 or local network features in your router, check your router's help pages.
+Matter also [uses **IPv6** on your local network](https://support.google.com/googlehome/answer/12391458). Most routers handle this without any setup. If you've turned off IPv6 or local network features in your router, check your router's help pages.
 
 ## 7. Update the app, controller and device
 

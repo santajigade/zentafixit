@@ -62,7 +62,7 @@ Answer these before you pull the pin. If any answer is no, leave.
 Stand back from the fire, often given as **about 6 to 8 feet**, with your exit behind you. Hold the extinguisher upright.
 
 1. **Pull** the pin. Twist it to break the plastic tamper seal and pull it straight out. Keep the nozzle pointed away from you.
-2. **Aim** the nozzle or hose **low, at the base of the fire**. Spraying the flames themselves does little. You need to hit the fuel that's burning.
+2. **Aim** the nozzle or hose [**low, at the base of the fire**](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/). Spraying the flames themselves does little. You need to hit the fuel that's burning.
 3. **Squeeze** the handle slowly and evenly. Letting go stops the spray.
 4. **Sweep** from side to side across the base of the fire until it looks out. Move closer slowly as the fire shrinks.
 
@@ -117,7 +117,7 @@ Expect roughly **$20 to $60** for a typical home unit, more for larger rechargea
 An extinguisher only helps if you can grab it in a few seconds.
 
 - **One on every level** of the home, including the basement.
-- **In or near the kitchen**, along your path out of the room, not right next to the stove. You don't want to reach over flames to get it.
+- [**In or near the kitchen**](https://www.ready.gov/home-fires), along your path out of the room, not right next to the stove. You don't want to reach over flames to get it.
 - **In the garage** and any workshop, where fuel, solvents and tools are stored.
 - **Near the bedrooms**, so you can protect an escape route.
 - **Mounted on its bracket**, at a height everyone who might use it can reach. Not on the floor behind clutter, and not locked in a cabinet.

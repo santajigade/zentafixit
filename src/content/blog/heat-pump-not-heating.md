@@ -110,7 +110,7 @@ The balance point depends on your unit, your insulation and your climate, so the
 
 - Running constantly in very cold weather is normal. Watch whether the thermostat shows **AUX** or "AUX HEAT".
 - If it never shows AUX on the coldest days and the house keeps falling behind, check the panel for a tripped **heat strip breaker** (often a separate double breaker, sometimes at the air handler). Reset it once.
-- Avoid large set point jumps and deep night setbacks, which make recovery slow and can bring on expensive aux heat.
+- Avoid large set point jumps and deep night setbacks, which make recovery slow and can bring on [expensive aux heat](https://basc.pnnl.gov/resource-guides/thermostat-controls).
 - If the house can't keep up even in mild weather, the unit may be undersized or the ducts may be leaking. A technician can check.
 
 ## 6. A failed capacitor, contactor or fan motor
@@ -121,7 +121,7 @@ If the outdoor unit **hums, buzzes or clicks** but the fan doesn't spin or the c
 
 ## 7. Low refrigerant from a leak
 
-Refrigerant isn't used up. If the charge is low, there's a leak. Signs include weak heating with the unit running, frequent icing, **hissing** or bubbling sounds, and oily spots on the copper lines.
+Refrigerant isn't used up. If the charge is low, there's a leak. Signs include [weak heating](https://www.energy.gov/energysaver/air-source-heat-pumps) with the unit running, frequent icing, **hissing** or bubbling sounds, and oily spots on the copper lines.
 
 **Fix:** Call a licensed HVAC technician. Finding and repairing leaks and recharging refrigerant require EPA certification and special tools. Topping it up without fixing the leak only delays the problem.
 
@@ -152,4 +152,4 @@ Call a licensed technician if:
 - You notice hissing, oily spots on the lines, or a burning smell.
 - You're relying on emergency heat for more than a day or two.
 
-Annual maintenance before heating season, including a check of the defrost controls, capacitor and refrigerant charge, is the best way to avoid a breakdown during the first cold snap.
+[Annual maintenance](https://www.energystar.gov/products/air_source_heat_pumps) before heating season, including a check of the defrost controls, capacitor and refrigerant charge, is the best way to avoid a breakdown during the first cold snap.

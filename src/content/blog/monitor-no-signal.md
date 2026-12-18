@@ -83,7 +83,7 @@ On a desktop PC with a separate graphics card, the video ports on the motherboar
 
 ## 4. Check the Windows projection mode
 
-Windows can send the picture to only one screen. If it's set to "PC screen only" on a laptop or "Second screen only," the other screen gets nothing. This is the usual cause when a **second monitor** or a laptop's external monitor shows No Signal.
+Windows can [send the picture to only one screen](https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows). If it's set to "PC screen only" on a laptop or "Second screen only," the other screen gets nothing. This is the usual cause when a **second monitor** or a laptop's external monitor shows No Signal.
 
 **Fix:**
 
@@ -99,7 +99,7 @@ If the monitor shows No Signal after the PC has been idle, the PC may still be a
 **Fix:**
 
 - Move the mouse and press a key. Press the PC's power button briefly if nothing happens (don't hold it).
-- Press **Windows + Ctrl + Shift + B**. Windows restarts the graphics driver, and you may hear a beep. This often brings the picture back.
+- Press **Windows + Ctrl + Shift + B**. Windows [restarts the graphics driver](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows), and you may hear a beep. This often brings the picture back.
 - Turn the monitor off and on with its own button while the PC is awake.
 - If this happens often, update the graphics driver (fix 8). Some monitors also have a deep sleep or power saving option for DisplayPort that can cause wake problems. Check your monitor's manual.
 
@@ -112,7 +112,7 @@ If you changed the resolution or refresh rate and the screen went blank, the mon
 - **Wait about 15 seconds.** Windows reverts a display change you don't confirm.
 - If it stays blank, connect a different screen, open **Settings > System > Display**, and choose the **Recommended** resolution. Under **Advanced display**, choose a lower refresh rate.
 - No other screen? Use low-resolution mode. If Windows is interrupted while starting two or three times in a row (hold the power button to turn it off as the logo shows), it opens the blue recovery screen. Choose **Troubleshoot > Advanced options > Startup Settings > Restart**, then **Enable low-resolution video**, and fix the setting from there.
-- High refresh rates often need DisplayPort or a newer HDMI port and cable. Check what your monitor supports on each input.
+- High refresh rates often need DisplayPort or [a newer HDMI port and cable](https://www.hdmi.org/resource/cables). Check what your monitor supports on each input.
 
 ## 7. Try another cable, port or adapter
 

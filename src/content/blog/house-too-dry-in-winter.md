@@ -65,7 +65,7 @@ Guessing is how people end up with wet windows and mold. A **digital hygrometer*
 
 ## 2. Aim for 30 to 50 percent humidity
 
-The EPA recommends keeping indoor relative humidity between **30 and 50 percent**. Below about 30 percent, you'll feel the dry air and see more static. Above 50 percent in winter, moisture starts condensing on cold glass and inside cold exterior walls.
+[The EPA recommends](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) keeping indoor relative humidity between **30 and 50 percent**. Below about 30 percent, you'll feel the dry air and see more static. Above 50 percent in winter, moisture starts condensing on cold glass and inside cold exterior walls.
 
 **Fix:**
 
@@ -80,7 +80,7 @@ Every gap that lets cold air in also pushes moist indoor air out. Sealing drafts
 **Fix:**
 
 - Add or replace **weatherstripping** on exterior doors and a door sweep at the bottom.
-- **Caulk** gaps around window trim and where pipes or cables go through exterior walls.
+- **Caulk** [gaps around window trim](https://www.energy.gov/energysaver/do-it-yourself-savings-project-seal-air-leaks-caulk) and where pipes or cables go through exterior walls.
 - Fit **foam gaskets** behind outlet and switch covers on exterior walls. Turn off the circuit breaker before removing a cover.
 - Keep the fireplace damper closed when the fireplace isn't in use.
 - Don't block combustion air openings for a furnace or water heater. Those need fresh air to work safely.
@@ -96,7 +96,7 @@ A portable humidifier is the quickest fix for a bedroom or living area. The main
 - **Warm mist (steam):** boils water, so it's less likely to spread germs, but the hot water can burn. Keep it out of reach of kids and pets.
 - Size the humidifier to the room. The box usually lists the room size or square footage it covers.
 - Set it on a flat, water-safe surface, a few feet from walls, furniture and bedding.
-- **Clean it often.** The EPA advises emptying and drying the tank daily and cleaning it every few days, or as your manual says. Don't let water sit for days.
+- **Clean it often.** [The EPA advises](https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers) emptying and drying the tank daily and cleaning it every few days, or as your manual says. Don't let water sit for days.
 - Use one with a built-in **humidistat** or auto shutoff, or check your hygrometer and turn it down once the room passes 45 to 50 percent.
 
 <figure><img src="/images/posts/house-too-dry-in-winter-types.svg" alt="Comparison of humidifier types: evaporative cool mist uses a fan and wick and leaves no white dust; ultrasonic cool mist is quiet but needs distilled water to avoid white dust; warm mist steam boils water and has a burn risk; whole-house humidifiers mount on the furnace ductwork and need a water line" width="640" height="420" loading="lazy" /><figcaption>Pick by room size, noise, upkeep and who lives in the house.</figcaption></figure>

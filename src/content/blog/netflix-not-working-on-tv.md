@@ -78,7 +78,7 @@ Turning a TV off with the remote often puts it into standby rather than a full s
 
 **Fix:**
 
-1. Unplug the TV (and the streaming stick or box, if you use one) from the wall outlet or power strip.
+1. Unplug the TV (and [the streaming stick or box](https://support.roku.com/en-us/article/29562302017815), if you use one) from the wall outlet or power strip.
 2. Wait about a minute.
 3. Plug it back in, turn it on and open the app.
 
@@ -169,6 +169,6 @@ Streaming services drop support for older TVs and devices over time, often becau
 Most streaming app problems are software or network issues you can fix yourself. Get help if:
 
 - **The TV itself misbehaves:** it restarts on its own, freezes in every menu, or won't finish a software update. Contact the TV maker's support or a TV repair shop, and check the warranty first.
-- **Every device in the house has trouble streaming** and restarting the router doesn't help. Call your internet provider.
+- **Every device in the house has trouble streaming** and restarting the router doesn't help. [Call your internet provider](https://help.netflix.com/en/node/230).
 - **Your account is blocked or billed wrongly.** Contact the streaming service's support through its official website.
 - **A home theater setup** with a receiver, switches and long cable runs keeps losing picture. A home theater installer can check the HDMI chain and settings.

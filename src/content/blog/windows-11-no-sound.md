@@ -106,11 +106,11 @@ Bluetooth audio drops out when the headphones connect to another device first, t
 1. Charge the headphones, and turn off Bluetooth on your phone for a moment so it doesn't grab them.
 2. Open **Settings > Bluetooth & devices** and check the headphones say **Connected**. If not, click them and choose **Connect**.
 3. Under **Output** in Sound settings, pick the stereo entry for listening to music and videos.
-4. If they still won't play, remove the device in **Bluetooth & devices**, put the headphones in pairing mode, and choose **Add device** to pair them again.
+4. If they still won't play, [remove the device](https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows) in **Bluetooth & devices**, put the headphones in pairing mode, and choose **Add device** to pair them again.
 
 ## 6. Run the audio troubleshooter
 
-Windows 11 has a built-in audio troubleshooter that checks for muted or disabled devices, stopped services and some driver problems.
+Windows 11 has a [built-in audio troubleshooter](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) that checks for muted or disabled devices, stopped services and some driver problems.
 
 **Fix:**
 
@@ -141,7 +141,7 @@ A corrupted or wrong driver can make sound disappear, often right after a big Wi
 3. If sound broke after an update, right-click it, choose **Properties**, open the **Driver** tab and click **Roll Back Driver** if it's available.
 4. Otherwise right-click it and choose **Update driver**, then **Search automatically for drivers**.
 5. If that doesn't help, right-click it, choose **Uninstall device**, and restart the PC. Windows reinstalls the driver.
-6. For laptops and brand-name desktops, get the latest audio driver from your PC maker's support site or app. Check **Windows Update > Advanced options > Optional updates** too.
+6. For laptops and brand-name desktops, get the latest audio driver from your PC maker's support site or app. Check [**Windows Update > Advanced options > Optional updates**](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) too.
 
 ## 9. Turn off audio enhancements
 

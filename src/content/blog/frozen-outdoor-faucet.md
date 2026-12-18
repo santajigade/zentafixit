@@ -81,13 +81,13 @@ If water runs indoors, or the spout flow is weak while you hear water inside, th
 
 - Close the outdoor faucet right away. A frost-free faucet only leaks inside while it's open, because the split is behind the valve seat.
 - If water keeps leaking with the faucet closed, close the indoor shutoff for that faucet, or the main water shutoff if there isn't one.
-- Dry the area and check for wet insulation or drywall.
+- [Dry the area](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) and check for wet insulation or drywall.
 - The usual repair is to **replace the frost-free faucet** with one of the same length, measured from the outside face of the wall to the valve end inside. Installing it needs soldering, threading or other fittings depending on your pipe, so it's a common job to hand to a plumber.
 - When replaced, the new faucet should slope slightly down toward the outside so it drains.
 
 ## 4. A worn washer dripping from the spout
 
-A steady drip from the spout with the handle firmly closed means the rubber washer or the seat it presses on is worn. Freezing doesn't cause this, but winter is when you notice it.
+A steady drip from the spout with the handle firmly closed means the [rubber washer](https://www.epa.gov/watersense/fix-leak-week) or the seat it presses on is worn. Freezing doesn't cause this, but winter is when you notice it.
 
 **Fix:**
 

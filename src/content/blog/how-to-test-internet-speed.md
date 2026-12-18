@@ -37,7 +37,7 @@ faq:
 
 An internet speed test sends data between your device and a test server and times how fast it moves. You get four main numbers: **download speed**, **upload speed**, **ping** (also called latency) and often **jitter**. Download and upload are measured in **Mbps**, ping and jitter in **milliseconds (ms)**.
 
-A single test over Wi-Fi tells you very little. To get numbers you can trust, **test on a wired connection**, **pause everything else on the network**, **run it a few times at different times of day**, and **compare the results with the speed on your plan**.
+[A single test over Wi-Fi](https://www.fcc.gov/sites/default/files/fcc_speed_test_app_tip_sheet.pdf) tells you very little. To get numbers you can trust, **test on a wired connection**, **pause everything else on the network**, **run it a few times at different times of day**, and **compare the results with the speed on your plan**.
 
 <figure><img src="/images/posts/how-to-test-internet-speed-results.svg" alt="Four cards explaining speed test results: download in Mbps is data coming to you, upload in Mbps is data you send, ping in ms is the round trip time to the server, jitter in ms is how much ping varies. A note explains that 8 bits make 1 byte, so 100 Mbps is at most about 12.5 MB per second" width="640" height="400" loading="lazy" /><figcaption>Higher download and upload are better. Lower ping and jitter are better.</figcaption></figure>
 
@@ -95,11 +95,11 @@ Both are measured in **megabits per second (Mbps)**. Gigabit plans are often wri
 
 Upload is often much lower than download, especially on **cable** internet. That's normal for many plans, not a fault. **Fiber** plans more often offer matching download and upload speeds. Check your plan to see what upload speed it includes.
 
-How much speed you need depends on how many people and devices are online at once. A household with several people streaming and on video calls at the same time needs more than one person browsing. Streaming services and video call apps list their own recommended speeds in their help pages, and those are the best guide for your use.
+[How much speed you need](https://www.fcc.gov/consumers/guides/household-broadband-guide) depends on how many people and devices are online at once. A household with several people streaming and on video calls at the same time needs more than one person browsing. Streaming services and video call apps list their own recommended speeds in their help pages, and those are the best guide for your use.
 
 ## 5. What ping, latency and jitter mean
 
-**Ping** (or **latency**) is the time, in milliseconds, for a small piece of data to travel to the test server and back. Lower is better. You feel high ping as lag: a delay in online games, people talking over each other on calls, or pages that are slow to start loading even on a fast plan.
+**Ping** (or **latency**) is the time, in milliseconds, for a small piece of data to travel to the test server and back. Lower is better. [You feel high ping as lag](https://www.fcc.gov/broadbandlabels-glossary): a delay in online games, people talking over each other on calls, or pages that are slow to start loading even on a fast plan.
 
 **Jitter** is how much the ping changes from moment to moment. A steady ping matters for live things like calls and games. High jitter shows up as choppy audio, frozen video or rubber-banding in games.
 

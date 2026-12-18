@@ -71,7 +71,7 @@ Saved Wi-Fi settings can get stuck, especially after a router change or update. 
 
 ## 3. Check the band and the distance
 
-Most routers broadcast on two bands, and some newer ones on three. **2.4 GHz** reaches farther and goes through walls better, but it's slower and more crowded. **5 GHz** (and **6 GHz** on newer gear) is faster but has shorter range. If your router uses one network name for all bands, a device can get stuck on 2.4 GHz even when it's close enough for 5 GHz.
+Most routers broadcast on two bands, and some newer ones on three. **2.4 GHz** [reaches farther and goes through walls](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout) better, but it's slower and more crowded. **5 GHz** (and **6 GHz** on newer gear) is faster but has shorter range. If your router uses one network name for all bands, a device can get stuck on 2.4 GHz even when it's close enough for 5 GHz.
 
 **Fix:**
 
@@ -115,7 +115,7 @@ On Windows laptops, an old or buggy Wi-Fi driver is a common reason one machine 
 1. Right-click **Start** and open **Device Manager**.
 2. Expand **Network adapters**, right-click your Wi-Fi adapter and choose **Update driver**.
 3. Windows often says the best driver is already installed. Check your **laptop maker's support page** for a newer Wi-Fi driver for your model, too.
-4. Install any pending updates in **Windows Update**, including optional driver updates.
+4. Install any pending updates in **Windows Update**, including [optional driver updates](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers).
 5. Restart and test again.
 
 Our guide on [how to update drivers in Windows 11](/pc-laptops/update-drivers-windows-11/) walks through each method.
@@ -153,7 +153,7 @@ Many routers can limit single devices with speed caps, priority (QoS), parental 
 - Open your router's app or admin page and find the device list. Look for **speed limits**, **priority**, **parental controls** or **access control** set on that device.
 - Remove the limit, or give the device normal or high priority, and test again.
 - Check the device isn't on the **guest network**. Some routers limit guest speeds.
-- **Private or random MAC addresses:** phones, tablets and Windows PCs can use a different hardware address (MAC) per network, so the router may see a new device and your rule no longer matches. For your home network only, you can switch this off: on iPhone, tap the info button next to the network and change **Private Wi-Fi Address**; on Android, look for a **Privacy** or MAC option in the network's details; on Windows, look for **Random hardware addresses** in Wi-Fi settings.
+- **Private or random MAC addresses:** phones, tablets and Windows PCs can use a [different hardware address (MAC)](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/connect-to-a-wi-fi-network-in-windows) per network, so the router may see a new device and your rule no longer matches. For your home network only, you can switch this off: on iPhone, tap the info button next to the network and change **Private Wi-Fi Address**; on Android, look for a **Privacy** or MAC option in the network's details; on Windows, look for **Random hardware addresses** in Wi-Fi settings.
 
 ## Still slow right next to the router?
 

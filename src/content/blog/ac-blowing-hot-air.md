@@ -119,7 +119,7 @@ The outdoor coil releases the heat taken from your house. If it's covered in dir
 
 Refrigerant doesn't get used up. If it's low, there's a leak. Signs include weak cooling that gets worse over weeks, ice on the large copper line, and a hissing or bubbling sound.
 
-**Fix:** Turn the system OFF and call a licensed HVAC technician. They need to find and fix the leak, then recharge the system. Topping it up without fixing the leak only buys a short time, and in the US, handling refrigerant requires EPA certification.
+**Fix:** Turn the system OFF and call a licensed HVAC technician. They need to find and fix the leak, then recharge the system. Topping it up without fixing the leak only buys a short time, and in the US, [handling refrigerant requires EPA certification](https://www.epa.gov/section608/section-608-technician-certification-requirements).
 
 ## 8. Leaky ducts in a hot attic
 
@@ -129,7 +129,7 @@ If the ducts run through a hot attic or crawl space, a torn or disconnected duct
 
 - Make sure every supply vent in the warm rooms is open.
 - If you can safely get into the attic (watch your footing on the joists and avoid the heat of the day), look for ducts that have fallen apart or have torn insulation.
-- Small joints can be sealed with metal foil tape or duct mastic. Have an HVAC contractor repair crushed, disconnected or long runs of damaged duct.
+- Small joints can be sealed with [metal foil tape or duct mastic](https://www.energystar.gov/saveathome/heating-cooling/duct-sealing). Have an HVAC contractor repair crushed, disconnected or long runs of damaged duct.
 
 ## Heat pump heating when it should cool?
 

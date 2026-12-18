@@ -55,7 +55,7 @@ Warm air holds more moisture than cold air. When indoor air touches glass that's
 **Fix:**
 
 - Put a digital hygrometer in the main living area and the worst room.
-- Keep humidity within the EPA's recommended 30 to 50 percent, and stay near 30 to 40 percent when it's very cold outside.
+- Keep humidity within [the EPA's recommended 30 to 50 percent](https://www.epa.gov/mold/mold-course-chapter-2), and stay near 30 to 40 percent when it's very cold outside.
 - Turn down or switch off humidifiers until windows stay dry. Many whole-house humidifier controls should be lowered as outdoor temperatures drop. Follow the chart on your control or in its manual.
 
 ## 2. Bathroom and kitchen moisture
@@ -64,7 +64,7 @@ Showers and cooking release a lot of moisture at once. Without good ventilation,
 
 **Fix:**
 
-- Run the bathroom exhaust fan during every shower and for about 20 minutes after.
+- [Run the bathroom exhaust fan](https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality) during every shower and for about 20 minutes after.
 - Use the range hood when cooking, especially when boiling water. Make sure it vents outside, not back into the kitchen.
 - Clean fan grilles and check that air actually pulls through them. Hold a tissue up to the grille: it should be drawn toward the fan.
 - Keep lids on pots when you can.
@@ -114,7 +114,7 @@ Older single pane windows, aluminum frames and drafty sashes get much colder tha
 
 - Apply a **window insulation film kit** on the inside. It adds an air layer that keeps the room side of the window warmer.
 - Add **storm windows** or interior window inserts.
-- Replace worn weatherstripping and caulk gaps around trim to stop drafts.
+- Replace [worn weatherstripping and caulk gaps](https://www.energy.gov/energysaver/weatherize/air-sealing-your-home/weatherstripping) around trim to stop drafts.
 - If the frames are rotting or the glass is badly fogged, plan for replacement windows.
 
 ## Condensation between the panes

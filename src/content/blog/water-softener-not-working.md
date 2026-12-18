@@ -32,7 +32,7 @@ faq:
     a: "Resin often lasts many years, commonly 10 to 15, but chlorine in city water, iron and sediment can shorten its life. If the salt is used, the settings are right and the water is still hard, worn resin is a likely cause."
 ---
 
-A water softener removes calcium and magnesium (the minerals that make water "hard") using a tank of resin beads. Every so often it **regenerates**: it rinses the resin with salty brine from the salt tank, which recharges the beads. When that cycle stops working, hard water comes straight back: spots on dishes, scale on faucets, soap that won't lather.
+A water softener removes [calcium and magnesium](https://www.usgs.gov/water-science-school/science/hardness-water) (the minerals that make water "hard") using a tank of resin beads. Every so often it **regenerates**: it rinses the resin with salty brine from the salt tank, which recharges the beads. When that cycle stops working, hard water comes straight back: spots on dishes, scale on faucets, soap that won't lather.
 
 The usual causes are simple: **the salt ran out**, **a salt bridge is blocking the brine**, **the bypass valve was left open**, or **the clock is wrong after a power outage**. Here's how to find which one.
 
@@ -99,7 +99,7 @@ Many softeners regenerate in the early morning hours, when nobody uses water. Af
 
 ## 5. The hardness setting is too low
 
-Metered (demand) softeners decide when to regenerate based on your water hardness, usually entered in **grains per gallon (gpg)**. If the setting is lower than your real hardness, the resin runs out before the next regeneration, and hard water slips through near the end of each cycle.
+[Metered (demand) softeners](https://www.epa.gov/system/files/documents/2024-11/ws-products-home-water-treatment-guide_508.pdf) decide when to regenerate based on your water hardness, usually entered in **grains per gallon (gpg)**. If the setting is lower than your real hardness, the resin runs out before the next regeneration, and hard water slips through near the end of each cycle.
 
 **Fix:**
 

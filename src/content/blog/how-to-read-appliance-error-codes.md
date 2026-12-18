@@ -108,7 +108,7 @@ Many appliances come with a **technical sheet** (tech sheet or service sheet) me
 - **Dishwashers:** behind the lower kick plate or inside the door panel.
 - **Washers and dryers:** inside the control console, under the top panel or on the back.
 
-**How:** Unplug the appliance first. Remove only the panels that come off with a screwdriver or a gentle pull, take a photo of the sheet and put it back where you found it. Don't run service or diagnostic modes unless the sheet explains them clearly. Some tests run motors, pumps or heaters directly.
+**How:** [Unplug the appliance first](https://www.esfi.org/do-it-yourself-diy-electrical-safety/). Remove only the panels that come off with a screwdriver or a gentle pull, take a photo of the sheet and put it back where you found it. Don't run service or diagnostic modes unless the sheet explains them clearly. Some tests run motors, pumps or heaters directly.
 
 ## 5. Reset it with a power cycle
 
@@ -144,7 +144,7 @@ A code that returns after a reset means the fault is still there. Resetting agai
 - Note when it appears (same point in the cycle every time, or at random). Patterns help a technician.
 - Check whether the appliance is **still under warranty**. Opening sealed panels or replacing parts yourself can affect coverage, so check the warranty terms first.
 - Contact the **manufacturer's support line** with the model number, serial number and exact code. Some can tell you what it means and whether it's a known issue.
-- Check for **recalls** on the manufacturer's site or at the U.S. Consumer Product Safety Commission site, using your model number.
+- Check for **recalls** on the manufacturer's site or at the [U.S. Consumer Product Safety Commission](https://www.cpsc.gov/Recalls) site, using your model number.
 
 ## Can't find the code anywhere?
 

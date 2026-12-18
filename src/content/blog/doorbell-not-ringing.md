@@ -42,7 +42,7 @@ The usual causes are **a worn-out button**, **a loose wire**, **a sticky chime p
 
 <div class="key"><strong>Quick answer</strong><p>Remove the button and briefly touch its two wires together. If the chime rings, replace the button. If it doesn't, check the chime for loose wires and a sticky plunger, then test the transformer with a multimeter. A video doorbell may need its chime setting or a power kit set up correctly.</p></div>
 
-> **Safety first:** The button and chime wires are low voltage, but the transformer is wired to 120 V. Turn off the breaker for the transformer and confirm it's dead with a non-contact voltage tester before you touch its line side or replace it. If the transformer is inside the main panel, leave it to an electrician.
+> **Safety first:** The button and chime wires are low voltage, but the transformer is wired to 120 V. [Turn off the breaker](https://www.esfi.org/wp-content/uploads/2021/08/Indoor-Electrical-Safety-Check-Booklet-3FB3.pdf) for the transformer and confirm it's dead with a non-contact voltage tester before you touch its line side or replace it. If the transformer is inside the main panel, leave it to an electrician.
 
 ## How to tell what's causing it: quick test
 
@@ -120,7 +120,7 @@ When you replace a plain button with a video doorbell, it draws power through th
 
 - In the doorbell's app, look for a chime setting and choose the type you have: **mechanical** (the box on the wall with bars) or **digital** (plays a tune through a speaker), or **none**.
 - Many brands include a small power kit or chime kit that must be installed inside the chime box. Check that it's on the right terminals, following the brand's instructions.
-- Check that your transformer meets the doorbell's voltage and VA requirement. An undersized transformer causes a silent chime, constant reboots, or a doorbell that keeps going offline. See [video doorbell keeps going offline](/smart-home/video-doorbell-offline/).
+- Check that your transformer meets [the doorbell's voltage and VA requirement](https://ring.com/support/articles/utvz2/Guidelines-for-Hardwiring-Your-Ring-Video-Doorbell). An undersized transformer causes a silent chime, constant reboots, or a doorbell that keeps going offline. See [video doorbell keeps going offline](/smart-home/video-doorbell-offline/).
 - Some digital chimes aren't compatible with video doorbells. The doorbell maker's support pages usually list them.
 
 ## 7. Wireless doorbell: batteries, range or pairing

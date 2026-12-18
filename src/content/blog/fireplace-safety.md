@@ -20,7 +20,7 @@ symptoms:
   - { label: "I think the chimney is on fire", to: "signs-of-a-chimney-fire-and-what-to-do" }
 ---
 
-A wood fire is the one heat source in most homes that you build and run by hand, which is why most of its risk comes down to habits. The U.S. Fire Administration (USFA) says heating was still the second leading cause of home fires in 2021, with an estimated 32,200 home heating fires, 190 deaths, 625 injuries and $442 million in property loss.
+A wood fire is the one heat source in most homes that you build and run by hand, which is why most of its risk comes down to habits. The [U.S. Fire Administration](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/) (USFA) says heating was still the second leading cause of home fires in 2021, with an estimated 32,200 home heating fires, 190 deaths, 625 injuries and $442 million in property loss.
 
 Fireplaces and chimneys play a big part in that. In National Fire Protection Association (NFPA) figures for 2014 to 2018, quoted by Portland Fire & Rescue, the leading factor in home heating fires (25%) was "failure to clean, principally from solid-fueled heating equipment, primarily chimneys." The same figures show nearly half (48%) of home heating fires happen in December, January and February. In other words, right now.
 
@@ -30,7 +30,7 @@ This guide follows one heating season from start to finish, for both open firepl
 
 ## Before the first fire of the season
 
-Book the inspection before you need it. USFA's fireplace and wood stove safety card says: "Have your chimney inspected and cleaned each year by a professional." Portland Fire & Rescue asks for this before every heating season, by "a qualified mason or chimney sweep."
+Book the inspection before you need it. USFA's [fireplace and wood stove safety card](https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf) says: "Have your chimney inspected and cleaned each year by a professional." Portland Fire & Rescue asks for this before every heating season, by "a qualified mason or chimney sweep."
 
 The reason is creosote, a substance that forms when wood burns. Portland Fire & Rescue explains that it "builds up in chimneys and can cause a chimney fire if not removed through cleaning." An inspection also finds cracks in the flue or mortar joints, which, according to the same source, can let flames and hot gases into your walls or attic.
 
@@ -48,7 +48,7 @@ While you wait for the sweep, set up the room:
 
 Wet wood is the habit that causes the most trouble. Portland Fire & Rescue says dry hardwood "will prevent or slow the buildup of creosote in the chimney which is the cause of many chimney fires."
 
-The EPA's numbers: wood "burns best at a moisture content of less than 20 percent." Test it with a wood moisture meter before you burn it. Split, stack and cover firewood for six months if it is softwood and at least one year for hardwood, storing it off the ground with only the top covered, since covering the sides traps moisture. Without a meter, seasoned wood is "darker, weighs less, and sounds hollow when hit against another piece of wood."
+The [EPA's numbers](https://www.epa.gov/burnwise/best-wood-burning-practices): wood "burns best at a moisture content of less than 20 percent." Test it with a wood moisture meter before you burn it. Split, stack and cover firewood for six months if it is softwood and at least one year for hardwood, storing it off the ground with only the top covered, since covering the sides traps moisture. Without a meter, seasoned wood is "darker, weighs less, and sounds hollow when hit against another piece of wood."
 
 What goes in, and what never does:
 

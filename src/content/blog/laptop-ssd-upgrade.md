@@ -85,7 +85,7 @@ Even a smooth upgrade can go wrong, and with a fresh install your files stay beh
 
 1. **Back up your files** to an external drive or cloud storage. Check that the backup opens before you start.
 2. **Check for BitLocker or device encryption.** Many Windows 11 laptops turn on device encryption automatically. Look in **Settings > Privacy & security > Device encryption**, or search for **Manage BitLocker**.
-3. **Save the recovery key.** If encryption is on, it's usually stored in your Microsoft account online. You can also choose **Back up your recovery key** in Manage BitLocker. Write it down or save it somewhere off the laptop.
+3. **Save the recovery key.** If encryption is on, it's usually [stored in your Microsoft account](https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key) online. You can also choose **Back up your recovery key** in Manage BitLocker. Write it down or save it somewhere off the laptop.
 4. If you plan to clone, consider choosing **Suspend protection** in Manage BitLocker first, and check afterward that it's back on.
 
 Without that key, you may be locked out of the drive if the laptop asks for it after the swap.
@@ -100,7 +100,7 @@ Without that key, you may be locked out of the drive if the laptop asks for it a
 
 **Fresh install** puts a clean copy of Windows 11 on the new SSD.
 
-- Make a USB installer with the **Media Creation Tool** from Microsoft's Windows 11 download page. You'll need a USB flash drive of at least 8 GB.
+- Make a USB installer with the **Media Creation Tool** from Microsoft's Windows 11 download page. You'll need a [USB flash drive of at least 8 GB](https://support.microsoft.com/en-us/windows/deployment/install-upgrade/create-installation-media-for-windows).
 - Reinstall your apps and copy your files back from the backup.
 - Afterward, install drivers from Windows Update and your PC maker. See [how to update drivers in Windows 11 safely](/pc-laptops/update-drivers-windows-11/).
 

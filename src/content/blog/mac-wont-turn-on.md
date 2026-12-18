@@ -110,7 +110,7 @@ A faulty USB hub, dock, external drive or other accessory can stop a Mac from st
 
 ## 6. Repair the startup disk in macOS Recovery
 
-If the Mac turns on but shows a **folder with a flashing question mark**, it can't find a startup disk. If it starts and then stops or keeps restarting, the disk may need repair. macOS Recovery has tools for both. How you open it depends on your chip.
+If the Mac turns on but shows a **folder with a flashing question mark**, it [can't find a startup disk](https://support.apple.com/en-us/102601). If it starts and then stops or keeps restarting, the disk may need repair. macOS Recovery has tools for both. How you open it depends on your chip.
 
 <figure><img src="/images/posts/mac-wont-turn-on-chip-steps.svg" alt="Comparison chart of startup steps for Apple silicon and Intel Macs: force restart by holding the power button about 10 seconds applies to both; macOS Recovery opens by holding the power button until startup options appear on Apple silicon, or holding Command and R at startup on Intel; safe mode uses the startup options screen on Apple silicon or holding Shift on Intel; SMC and NVRAM resets apply to Intel only; a firmware revive needs a second Mac with Apple Configurator" width="640" height="480" loading="lazy" /><figcaption>The fix is often the same; only the keys you hold are different.</figcaption></figure>
 
@@ -125,7 +125,7 @@ If the Mac turns on but shows a **folder with a flashing question mark**, it can
 
 ## 7. Start up in safe mode
 
-If your Mac gets stuck on the Apple logo or a progress bar, or starts and then shuts off, safe mode starts it with only the essentials. It skips login items and some extensions, and checks the startup disk.
+If your Mac gets stuck on the Apple logo or a progress bar, or starts and then shuts off, [safe mode starts it](https://support.apple.com/en-us/116946) with only the essentials. It skips login items and some extensions, and checks the startup disk.
 
 **Fix:**
 
@@ -141,7 +141,7 @@ On Intel Macs, the System Management Controller (SMC) handles power, the battery
 
 - **SMC on an Intel desktop (iMac, Mac mini, Mac Pro):** shut down, unplug the power cord, wait 15 seconds, plug it back in, wait 5 seconds, then press the power button.
 - **SMC on an Intel MacBook:** the key combination depends on whether your model has the Apple T2 Security Chip and whether its battery is removable. See Apple's support guide for your model.
-- **NVRAM (Intel only):** shut down, then press the power button and immediately press and hold **Option, Command, P and R** together for about 20 seconds before releasing. Apple silicon Macs reset NVRAM automatically when needed.
+- **NVRAM (Intel only):** shut down, then press the power button and immediately [press and hold **Option, Command, P and R**](https://support.apple.com/en-us/102539) together for about 20 seconds before releasing. Apple silicon Macs reset NVRAM automatically when needed.
 
 ## 9. Revive the firmware with Apple Configurator
 

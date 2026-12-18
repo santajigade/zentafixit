@@ -42,7 +42,7 @@ Most of the time the cause is **an air conditioner that isn't removing moisture 
 
 ## How to tell what's causing it: quick test
 
-1. **Measure it.** Place a digital hygrometer in a central room for a few hours, then move it to the basement and to the room that feels worst. A reading above 60 percent is too high.
+1. **Measure it.** Place a digital hygrometer in a central room for a few hours, then move it to the basement and to the room that feels worst. A reading [above 60 percent is too high](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home).
 2. **Check the thermostat fan.** If it's set to ON instead of AUTO, switch it and check again after a day (cause 1).
 3. **Compare rooms.** If one room or the basement is much higher than the rest, the source is local: a leak, a damp foundation or a missing exhaust fan (causes 3, 4, 6).
 4. **Watch the AC.** If the whole house is humid and the AC runs only a few minutes at a time, the system itself is the likely problem (causes 2, 7).
@@ -110,13 +110,13 @@ If one room, closet or wall area is much more humid than the rest, look for a le
 **Fix:**
 
 - Look and feel for damp spots, stains, warped flooring or a musty smell.
-- Check the AC indoor unit's drain pan and condensate line. A clogged line can overflow and soak the area around it.
+- Check the AC indoor unit's drain pan and condensate line. A [clogged line can overflow](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) and soak the area around it.
 - Turn off all water fixtures and watch the water meter for 30 minutes. If it moves, water is going somewhere.
 - Repair leaks promptly. Hidden water damage gets more expensive the longer it goes.
 
 ## 7. Low airflow or a dirty coil
 
-A clogged air filter, closed vents or a dirty indoor coil reduce how much air crosses the coil. The system can cool less evenly and remove moisture less effectively.
+A clogged air filter, closed vents or a [dirty indoor coil](https://www.energy.gov/energysaver/maintaining-your-air-conditioner) reduce how much air crosses the coil. The system can cool less evenly and remove moisture less effectively.
 
 **Fix:**
 

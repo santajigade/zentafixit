@@ -74,7 +74,7 @@ A clogged filter chokes the airflow across the indoor coil. Less air means less 
 3. Note the size printed on the frame and the airflow arrow.
 4. Slide in a new filter with the arrow pointing toward the indoor unit.
 
-Check the filter monthly in summer. Many need replacing every 1 to 3 months.
+[Check the filter monthly](https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently) in summer. Many need replacing every 1 to 3 months.
 
 ## 3. Tripped breaker or outdoor disconnect
 
@@ -98,7 +98,7 @@ The outdoor unit gets rid of the heat taken from your house. When its fins are p
 **Fix:**
 
 1. Turn the thermostat to OFF and switch off the **disconnect** and the **breaker**.
-2. Clear leaves, weeds and debris from around the unit. Trim plants back so air can move freely, leaving a couple of feet of open space.
+2. Clear leaves, weeds and debris from around the unit. Trim plants back so air can move freely, [leaving a couple of feet of open space](https://www.energy.gov/energysaver/maintaining-your-air-conditioner).
 3. Rinse the fins with a **garden hose on a gentle setting**. Never use a pressure washer, which flattens the soft aluminum fins.
 4. Don't remove the top fan assembly or touch the wiring. Restore power when the unit has dripped dry on the outside.
 
@@ -116,7 +116,7 @@ The indoor coil can ice over when airflow is too low or refrigerant is low. Ice 
 
 ## 6. Clogged condensate drain or float switch
 
-Your AC pulls water out of the air. That water drips into a pan and runs out through a drain line. Many systems have a **float switch** that shuts cooling off when the pan or line backs up, to prevent a flood. On some systems the blower keeps running, so it looks like the AC is on but not cooling.
+Your AC pulls water out of the air. That water drips into a pan and runs out through a drain line. Many systems have a **float switch** that shuts cooling off when the pan or line backs up, to prevent a flood. On some systems the blower keeps running, so it looks like the AC is on but not cooling. [ENERGY STAR's maintenance checklist](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) includes inspecting the condensate drain.
 
 **Fix:**
 

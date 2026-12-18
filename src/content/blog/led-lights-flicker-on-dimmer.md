@@ -62,7 +62,7 @@ The cause is usually **non-dimmable bulbs**, an **old incandescent dimmer**, or 
 
 ## 1. The bulbs aren't dimmable
 
-Many LED bulbs, especially low-cost multipacks, are **non-dimmable**. On a dimmer they flicker, strobe, buzz and often fail early. Their internal driver isn't built to handle dimmed power.
+Many LED bulbs, especially low-cost multipacks, are [**non-dimmable**](https://www.energy.gov/energysaver/lighting-controls). On a dimmer they flicker, strobe, buzz and often fail early. Their internal driver isn't built to handle dimmed power.
 
 **Fix:**
 
@@ -105,7 +105,7 @@ Many LED dimmers have a small **trim dial** or a programming mode that sets the 
 
 ## 5. The bulb and dimmer aren't a tested match
 
-Even dimmable LEDs and LED-rated dimmers don't always get along. The major dimmer makers publish **compatibility lists** showing which bulbs they've tested, often with notes about performance at low levels.
+Even dimmable LEDs and LED-rated dimmers [don't always get along](https://www.energy.gov/eere/buildings/articles/doe-publishes-new-report-dimming-leds-phase-cut-dimmers). The major dimmer makers publish **compatibility lists** showing which bulbs they've tested, often with notes about performance at low levels.
 
 **Fix:**
 
@@ -140,7 +140,7 @@ If lights flicker in **several rooms**, including ones without dimmers, or they 
 
 Call a licensed electrician if:
 
-- The dimmer is **hot**, discolored, smells burnt or buzzes loudly.
+- The dimmer is [**hot**, discolored, smells burnt](https://www.esfi.org/home-wiring-safety-tips/) or buzzes loudly.
 - Lights flicker across multiple rooms or the whole house.
 - You need a dimmer that requires a **neutral wire** and there isn't one in the box.
 - You're not comfortable replacing a dimmer or working on a three-way (two-switch) circuit.

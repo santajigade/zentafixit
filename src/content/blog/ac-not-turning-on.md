@@ -131,7 +131,7 @@ If the thermostat is blank even with fresh batteries, and the board fuse is fine
 
 ## When to call an HVAC technician
 
-Call a licensed HVAC technician if:
+Call a [licensed HVAC technician](https://www.energystar.gov/saveathome/heating-cooling/10-tips-hiring) if:
 
 - The outdoor unit hums but won't start, or starts and stops repeatedly.
 - The breaker trips again after one reset.
@@ -139,4 +139,4 @@ Call a licensed HVAC technician if:
 - You've checked the thermostat, breakers, disconnect, door switch and drain, and the system still won't start.
 - The unit needs refrigerant or electrical work inside the cabinet.
 
-Yearly maintenance catches many of these problems early. Changing the filter regularly and keeping the condensate drain clear are the two jobs most worth doing yourself.
+[Yearly maintenance](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) catches many of these problems early. Changing the filter regularly and keeping the condensate drain clear are the two jobs most worth doing yourself.

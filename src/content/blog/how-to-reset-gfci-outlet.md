@@ -35,7 +35,7 @@ faq:
     a: "Yes. A failed GFCI can keep supplying power but stop protecting you. That's why manufacturers recommend pressing TEST regularly, usually once a month. If power doesn't cut off when you press TEST, replace the GFCI."
 ---
 
-A GFCI (ground-fault circuit interrupter) outlet shuts off power when it senses current leaking where it shouldn't, such as through water or a person. Once it trips, it stays off until someone presses **RESET**. That's often why a bathroom, kitchen or outdoor outlet suddenly goes dead.
+A GFCI (ground-fault circuit interrupter) outlet [shuts off power when it senses current leaking](https://esfi.org/ground-fault-circuit-interrupter) where it shouldn't, such as through water or a person. Once it trips, it stays off until someone presses **RESET**. That's often why a bathroom, kitchen or outdoor outlet suddenly goes dead.
 
 Resetting takes seconds once you find the right GFCI. The tricky parts are that **one GFCI can protect several other outlets**, so the dead outlet may have no buttons at all, and that **a GFCI won't reset without power** or while a fault is still there.
 
@@ -154,8 +154,8 @@ Call a licensed electrician if:
 
 - The GFCI won't reset even with power on, nothing plugged in and everything dry.
 - The breaker trips again as soon as you reset it.
-- You see **scorch marks**, feel **heat**, or smell **burning** at the outlet or panel.
+- You see **scorch marks**, [feel **heat**, or smell **burning**](https://www.esfi.org/home-wiring-safety-tips/) at the outlet or panel.
 - A newly installed GFCI has never worked, or you suspect it's wired wrong.
 - Outlets are dead and you can't find any tripped GFCI or breaker.
 
-Never replace a GFCI with a regular outlet to stop it from tripping. In places like bathrooms, kitchens, garages, outdoors and basements it's there to protect people from shock.
+Never replace a GFCI with a regular outlet to stop it from tripping. In places like bathrooms, kitchens, garages, outdoors and basements it's there to [protect people from shock](https://www.ul.com/insights/8-signs-you-may-have-problem-your-electrical-wiring).

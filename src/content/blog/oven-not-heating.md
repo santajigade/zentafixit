@@ -80,7 +80,7 @@ The **bake element** (bottom) does most of the work, and the **broil element** (
 
 **Fix:**
 
-1. Turn off the breaker (or unplug the range) and let the oven cool completely.
+1. [Turn off the breaker](https://www.esfi.org/do-it-yourself-diy-electrical-safety/) (or unplug the range) and let the oven cool completely.
 2. Inspect both elements with a flashlight for breaks, blisters or burn marks.
 3. If you want to confirm, remove the screws holding the element to the back wall, pull it forward gently and disconnect its two wires. Set a multimeter to resistance (ohms) and touch the probes to the two terminals. An open reading (OL on most meters) means the element is broken. Otherwise, compare your reading with the value in your service sheet or manual. If ohms are new to you, this explainer on [what electrical resistance is](https://www.instrumentationblog.in/what-is-resistance/) is a good primer.
 4. Replace the element with the part number for your model. Most simply screw in and plug onto the same wires.
@@ -140,7 +140,7 @@ The **control board** switches the elements or the igniter on through small rela
 
 If the display is blank and nothing works:
 
-- **Check power first.** Reset the range breaker fully (OFF, then ON). For a gas range, check that the 120 V cord is plugged in and the outlet works.
+- **Check power first.** Reset the range breaker fully (OFF, then ON). For a gas range, check that the 120 V cord is [plugged directly into the wall outlet](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical) and the outlet works.
 - **Check for a power outage or a tripped GFCI** if the gas range shares a kitchen circuit.
 - A dead display with power confirmed usually means the control board, a thermal fuse or the range's wiring. That's a technician job.
 

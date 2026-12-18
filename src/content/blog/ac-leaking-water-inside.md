@@ -32,7 +32,7 @@ faq:
     a: "Clearing a clogged drain line yourself costs little more than a shop vacuum and some vinegar. Replacing a condensate pump or a float switch is a moderate repair. A rusted primary pan that is built into the coil, or a refrigerant leak that freezes the coil, usually costs much more and needs an HVAC technician."
 ---
 
-An air conditioner makes water as it cools. Humid air passes over the cold indoor coil, moisture condenses on it, drips into a drain pan and flows away through a condensate drain line. When you see water inside the house, that water has found a different way out.
+An air conditioner makes water as it cools. Humid air passes over the cold indoor coil, moisture condenses on it, drips into a drain pan and flows away through [a condensate drain line](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist). When you see water inside the house, that water has found a different way out.
 
 Most indoor leaks come from **a clogged condensate drain line**, **a frozen evaporator coil** that floods the pan as it melts, a **cracked or rusted drain pan**, or a **failed condensate pump**. Less often, the line has come apart, the unit isn't level, or ducts are sweating in a hot attic.
 
@@ -124,7 +124,7 @@ Supply ducts carry very cold air. In a hot, humid attic or crawlspace, water can
 **Fix:**
 
 - Check attic ducts for missing, torn or wet insulation and gaps at the joints.
-- Seal duct joints with foil tape or mastic and replace damaged insulation.
+- [Seal duct joints](https://www.energystar.gov/saveathome/heating-cooling/duct-sealing) with foil tape or mastic and replace damaged insulation.
 - If vents themselves drip, it can point to high indoor humidity or low airflow. A technician can check both.
 
 ## 8. The unit isn't level
@@ -152,4 +152,4 @@ Call a pro if:
 - The leak continues after you've cleared the drain line and checked the pump.
 - A condensate pump or float switch is **wired into the AC controls**.
 
-A leaking AC is usually a plumbing problem, not a cooling problem. Clear the drain first, then call a technician for anything involving refrigerant, wiring or the coil itself.
+A leaking AC is usually a plumbing problem, not a cooling problem. Clear the drain first, then call a technician for [anything involving refrigerant](https://www.epa.gov/section608/section-608-technician-certification-requirements), wiring or the coil itself.

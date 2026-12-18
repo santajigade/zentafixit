@@ -27,13 +27,13 @@ The pattern behind those fires is remarkably consistent: **something that can bu
 
 ## December is candle season
 
-NFPA data for 2015 to 2019, as published by the Illinois Office of the State Fire Marshal, shows home candle fires **peak in December and January, with 11 percent of the year's candle fires in each month**. More candles burn when the evenings are long and the decorations are up, and decorations, wrapping paper and dried greenery are exactly the things that catch.
+NFPA data for 2015 to 2019, as published by the [Illinois Office of the State Fire Marshal](https://sfm.illinois.gov/currentfocus/candle-safety.html), shows home candle fires **peak in December and January, with 11 percent of the year's candle fires in each month**. More candles burn when the evenings are long and the decorations are up, and decorations, wrapping paper and dried greenery are exactly the things that catch.
 
 The same NFPA figures show that candles caused about 2 percent of reported home fires but 3 percent of home fire deaths and 6 percent of home fire injuries. They also point to the room that matters most:
 
 <figure><img src="/images/posts/candle-fire-safety-bedrooms.svg" alt="Bar chart of NFPA home candle fire data for 2015 to 2019: fires that started in bedrooms made up 37 percent of candle fires, 35 percent of candle fire deaths and 47 percent of candle fire injuries. Falling asleep was a factor in 10 percent of the fires and 12 percent of the deaths." width="640" height="340" loading="lazy" /><figcaption>The bedroom is where candle fires hurt people most. NFPA data, 2015 to 2019.</figcaption></figure>
 
-Roughly a third of home candle fires (37 percent) started in a bedroom, and those fires caused 35 percent of candle fire deaths and almost half (47 percent) of the injuries. Falling asleep was a factor in 10 percent of candle fires and 12 percent of the deaths. That is why the U.S. Fire Administration says plainly: "Don't use lit candles in bedrooms, bathrooms and sleeping areas."
+Roughly a third of home candle fires (37 percent) started in a bedroom, and those fires caused 35 percent of candle fire deaths and almost half (47 percent) of the injuries. Falling asleep was a factor in 10 percent of candle fires and 12 percent of the deaths. That is why the [U.S. Fire Administration](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/) says plainly: "Don't use lit candles in bedrooms, bathrooms and sleeping areas."
 
 ## Most candle fires come down to what is nearby
 
@@ -52,7 +52,7 @@ The same report noted that candles can hurt people without any fire at all. Of t
 
 Battery candles remove the fire risk, and the U.S. Fire Administration recommends them: "Consider using battery-operated flameless candles, which can look, smell and feel like real candles." They are the obvious choice for bedrooms, for homes with pets that jump onto tables, and for any spot you will walk away from.
 
-They are not hazard free, though. Many tea lights and small flameless candles run on **lithium coin batteries**. In a December 2016 release, the National Capital Poison Center reported that flameless candles accounted for **14 percent of swallowed lithium coin cells** in its national hotline data over the previous two years. A 20 mm lithium coin cell stuck in a young child's throat can burn through the esophagus in as little as two hours. The CPSC warns that swallowed coin batteries "can cause serious injuries, internal chemical burns, and death," and it still issues warnings in 2026 about flameless candle sets whose battery compartments children can open, which breaks the federal mandatory standard created under Reese's Law.
+They are not hazard free, though. Many tea lights and small flameless candles run on **lithium coin batteries**. In a December 2016 release, the National Capital Poison Center reported that flameless candles accounted for **14 percent of swallowed lithium coin cells** in its national hotline data over the previous two years. A 20 mm lithium coin cell stuck in a young child's throat can burn through the esophagus in as little as two hours. The CPSC warns that swallowed coin batteries "can cause serious injuries, internal chemical burns, and death," and it still issues [warnings in 2026 about flameless candle sets](https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Stop-Using-Jolnyus-LED-Flameless-Candle-Sets-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries) whose battery compartments children can open, which breaks the federal mandatory standard created under Reese's Law.
 
 | | Real candle | Flameless candle |
 | --- | --- | --- |

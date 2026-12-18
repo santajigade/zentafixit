@@ -32,7 +32,7 @@ faq:
     a: "Many Level 2 chargers and their apps show kWh delivered from the wall. The car's app usually shows kWh added to the battery, which is lower because of losses. Some utilities show hourly use online, which makes charging sessions easy to spot."
 ---
 
-The cost of charging an EV at home comes down to one sum: **kWh from the wall times your rate per kWh**. The kWh you need depends on **how far you drive**, **how efficient your car is** (miles per kWh), and a little extra for **charging losses**.
+The cost of charging an EV at home comes down to one sum: [**kWh from the wall times your rate per kWh**](https://fueleconomy.gov/feg/charging.shtml). The kWh you need depends on **how far you drive**, **how efficient your car is** (miles per kWh), and a little extra for **charging losses**.
 
 Most people get the rate wrong by using only the headline energy price. Below you'll find how to get the real figure from your bill, a worked example with clearly stated assumptions, and how **time-of-use rates** can cut the cost.
 
@@ -70,7 +70,7 @@ Your bill usually splits the price into **supply** (or generation) and **deliver
 Not every kWh from the wall ends up in the battery. Some is lost as heat in the charger, the car's onboard charger and the battery, and some powers the car's electronics and battery heating or cooling while it charges.
 
 - A common planning figure is **about 10 to 15% lost**, so efficiency of roughly 85 to 90%.
-- **Level 1** charging is often a bit less efficient, because the car's systems stay awake for many more hours. See [Level 1 vs Level 2 charging](/ev-charging/level-1-vs-level-2-charging/) for the other differences.
+- **Level 1** charging is often [a bit less efficient](https://www.energystar.gov/products/ev_chargers), because the car's systems stay awake for many more hours. See [Level 1 vs Level 2 charging](/ev-charging/level-1-vs-level-2-charging/) for the other differences.
 - **Cold weather** adds losses when the car warms the battery before or during charging.
 
 That's why the kWh shown in your car's app is usually lower than what your charger or utility meter records.
@@ -122,7 +122,7 @@ Many utilities offer **time-of-use (TOU)** or dedicated **EV rates**, where elec
 
 - **Solar panels:** charging during the day from your own solar can be much cheaper, depending on how your utility credits exported power.
 - **Free or workplace charging** lowers your home cost.
-- **Preconditioning** the cabin while plugged in uses home power, but saves battery range for the drive.
+- **Preconditioning** the cabin while plugged in uses home power, but [saves battery range](https://fueleconomy.gov/Feg/coldweather.shtml) for the drive.
 - **Battery charge limit:** charging to a lower everyday limit doesn't cost more per mile. It just means fewer kWh per session.
 
 ## Your bill went up more than expected?

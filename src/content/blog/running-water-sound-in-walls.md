@@ -50,7 +50,7 @@ Your water meter measures every drop entering the house, so it separates a real 
 
 1. **Stop all water use.** Turn off faucets, showers, the washer and dishwasher, irrigation timers and the ice maker. Ask everyone at home not to flush.
 2. **Find the meter.** It is usually in a covered box near the curb or sidewalk, or in a basement, garage or utility room where the line enters. Some lids need a screwdriver or meter key.
-3. **Watch the leak indicator for 15 minutes.** This is a small triangle, star or tiny dial that turns with very small flows. No indicator? Write down the reading, use no water for 1 to 2 hours, and compare. Some smart meters show a leak alert on the display or the utility's website.
+3. **Watch the leak indicator for 15 minutes.** This is a small triangle, star or tiny dial that turns with very small flows. No indicator? [Write down the reading](https://www.epa.gov/watersense/fix-leak-week), use no water for 1 to 2 hours, and compare. Some smart meters show a leak alert on the display or the utility's website.
 4. **If it moves, close the main shutoff valve** inside the house and watch again.
     - **Still moving?** The leak is between the meter and your valve, on the service line outside (or the valve itself is leaking through).
     - **Stopped?** The leak or the running fixture is inside the house. Work through causes 1 to 6.
@@ -60,7 +60,7 @@ Want to know what a small leak adds up to? This [water leak calculator](https://
 
 ## 1. A running toilet
 
-This is the number one culprit. A worn flapper lets water seep from the tank into the bowl. When the level drops, the fill valve tops it up for a few seconds, and you hear that refill through the pipe in the wall.
+This is the number one culprit. [A worn flapper](https://www.epa.gov/watersense/residential-toilets) lets water seep from the tank into the bowl. When the level drops, the fill valve tops it up for a few seconds, and you hear that refill through the pipe in the wall.
 
 **Fix:**
 
@@ -147,7 +147,7 @@ Act fast:
 
 1. **Close the main shutoff valve.** It is usually where the water line enters the house, often near the water heater, in a basement, crawlspace, garage or utility closet. In some warm-climate homes it is outside.
 2. **Open a faucet at the lowest point** of the house to relieve pressure in the pipes.
-3. **Turn off power** to the wet area at the breaker panel, but only if you can reach the panel while standing on a dry floor. If not, call an electrician or your utility.
+3. **Turn off power** to the wet area at the breaker panel, but only if you can reach the panel while [standing on a dry floor](https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html). If not, call an electrician or your utility.
 4. **Stay out from under** a sagging or bulging ceiling.
 5. Photograph the damage, move belongings, and call a plumber and your insurer.
 

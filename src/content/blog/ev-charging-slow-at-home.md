@@ -107,7 +107,7 @@ A cold battery can't safely take charge as quickly, so the car slows charging un
 **Fix:**
 
 - Plug in soon after you get home, while the battery is still warm from driving.
-- Park in a garage if you can. Even an unheated garage is usually warmer than outside.
+- [Park in a garage](https://fueleconomy.gov/Feg/coldweather.shtml) if you can. Even an unheated garage is usually warmer than outside.
 - Use scheduled charging or a departure time so charging finishes close to when you leave, with a warm battery and cabin.
 - Expect slower charging and less range on very cold days. It recovers when temperatures rise.
 
@@ -136,7 +136,7 @@ If the charger often stops completely, see our guide to a [home EV charger not c
 
 ## 8. You're on Level 1
 
-A standard 120 V outlet (Level 1) usually charges at about 12 A, roughly 1.4 kW. That adds only a few miles of range per hour. It's fine for short daily drives, but it can't refill a large battery overnight.
+A standard 120 V outlet (Level 1) usually charges at about 12 A, roughly 1.4 kW. That adds only [a few miles of range per hour](https://fueleconomy.gov/feg/charging.shtml). It's fine for short daily drives, but it can't refill a large battery overnight.
 
 **Fix:**
 
@@ -157,6 +157,6 @@ Call a licensed electrician if:
 - The outlet, plug or breaker gets hot, buzzes or smells like burning.
 - The breaker trips during charging.
 - Voltage drops much lower than normal while charging.
-- You want a faster charger and need to know if your panel and wiring can support a larger circuit.
+- You want a faster charger and need to know if your [panel and wiring can support](https://www.afdc.energy.gov/fuels/electricity-charging-home) a larger circuit.
 
 Don't change breaker sizes or charger settings beyond what the wiring is rated for. A larger breaker on wiring that can't carry the current is a fire risk.

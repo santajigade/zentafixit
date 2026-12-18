@@ -119,7 +119,7 @@ Installation usually means mounting the SPD in a spare breaker space or beside t
 
 ## 8. Is it required by code?
 
-Starting with the **2020 edition of the National Electrical Code (NEC)**, surge protection is required for services that supply dwelling units, including when a service is replaced, and the 2023 edition kept that requirement. The device must be Type 1 or Type 2.
+Starting with the [**2020 edition of the National Electrical Code (NEC)**](https://www.esfi.org/home-surge-protective-devices), surge protection is required for services that supply dwelling units, including when a service is replaced, and the 2023 edition kept that requirement. The device must be Type 1 or Type 2.
 
 But states and cities adopt NEC editions on their own schedules, and some change the rules. An existing home generally isn't required to add one unless you're doing work that triggers it, such as a service or panel replacement. **Check with your local building department or electrician** for what applies to you.
 
@@ -128,7 +128,7 @@ But states and cities adopt NEC editions on their own schedules, and some change
 - **Check the indicator lights** on your panel SPD and every plug-in protector. Replace any that show lost protection.
 - **Reset tripped breakers and GFCIs** and test outlets that went dead.
 - **Note what failed and when.** Contact your homeowner's insurance and any SPD warranty provider before throwing damaged equipment away.
-- If lights flicker, dim or get unusually bright, or appliances act strangely after a storm, call an electrician. That can mean a damaged neutral, which is a safety issue.
+- If [lights flicker, dim](https://www.esfi.org/home-wiring-safety-tips/) or get unusually bright, or appliances act strangely after a storm, call an electrician. That can mean a damaged neutral, which is a safety issue.
 
 ## When to call an electrician
 

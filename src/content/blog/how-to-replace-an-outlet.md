@@ -43,7 +43,7 @@ This guide covers a standard 120 V duplex outlet, plus the cases that trip peopl
 
 <div class="key"><strong>Quick answer</strong><p>Turn off the breaker, prove every wire in the box is dead with a tester you've checked on a live outlet, and photograph the old wiring. Move each wire to the same position on a new outlet with the same amp rating: hot (black) to brass, neutral (white) to silver, ground to green, hooked clockwise under each screw. Then restore power and test with a plug-in tester.</p></div>
 
-> **Safety first:** You'll be handling wires that carry 120 V. Always turn off the breaker and **prove the wires are dead** before you touch them. A box can hold wires from more than one circuit, so test every wire, not just the outlet. Work with dry hands and a dry floor. If you find **aluminum wiring**, **scorched or melted wires**, **brittle or crumbling insulation** or a **loose box**, stop and call a licensed electrician.
+> **Safety first:** You'll be handling wires that carry 120 V. Always turn off the breaker and [**prove the wires are dead**](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333) before you touch them. A box can hold wires from more than one circuit, so test every wire, not just the outlet. Work with dry hands and a dry floor. If you find **aluminum wiring**, **scorched or melted wires**, **brittle or crumbling insulation** or a **loose box**, stop and call a licensed electrician.
 
 ## Before you start: quick checklist
 
@@ -85,7 +85,7 @@ The new outlet must suit the circuit it's on. Getting this wrong can overheat wi
 - **Amp rating.** A 15 amp outlet has two straight slots. A 20 amp outlet has a T-shaped neutral slot. **Never** put a 20 amp outlet on a 15 amp circuit. Look at the number on the breaker handle.
 - **Wire size.** As a general guide, 14 gauge copper wire goes with 15 amp breakers, and thicker 12 gauge wire goes with 20 amp breakers. If the wire seems too thin for the breaker, or you can't tell, ask an electrician before going further.
 - **Tamper-resistant (TR).** TR outlets have internal shutters and are typical for homes today. Look for "TR" on the face.
-- **Location.** Outdoor and damp locations generally call for weather-resistant (WR) outlets, and bathrooms, kitchens, garages, basements and outdoors generally need GFCI protection. Some areas also require arc-fault (AFCI) protection when outlets are replaced. Check with your local building department or an electrician.
+- **Location.** Outdoor and damp locations generally call for weather-resistant (WR) outlets, and bathrooms, kitchens, garages, basements and outdoors generally need GFCI protection. Some areas also require [arc-fault (AFCI) protection](https://esfi.org/arc-fault-circuit-interrupters-afcis-prevent-fires) when outlets are replaced. Check with your local building department or an electrician.
 - **Like for like.** If the old outlet was a GFCI, replace it with a GFCI.
 
 Standard outlets usually cost a few dollars; GFCIs cost roughly $15 to $30.
@@ -169,7 +169,7 @@ Many older homes have two-slot outlets with no ground wire in the box. **Don't j
 **Options:**
 
 - Replace it with **another two-prong outlet**.
-- Fit a **GFCI outlet**, which protects people from shock without a ground. Label it **"No equipment ground"** (stickers usually come in the box). Outlets it protects downstream also get labels.
+- Fit a **GFCI outlet**, which [protects people from shock](https://esfi.org/ground-fault-circuit-interrupter) without a ground. Label it **"No equipment ground"** (stickers usually come in the box). Outlets it protects downstream also get labels.
 - Have an electrician check whether the box is grounded through metal conduit or armored cable, or **run a new ground**.
 
 Rules vary, so confirm with an electrician or your local building department.

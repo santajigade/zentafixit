@@ -57,7 +57,7 @@ Earbuds charge from the case, and the case charges from a cable or charging pad.
 **Fix:**
 
 - Put both earbuds in the case, close the lid and charge the case for at least 15 to 30 minutes.
-- Check the case light. On AirPods, green usually means charged and amber means less than a full charge. Other brands use different colors, so check your manual.
+- Check the case light. On AirPods, [green usually means charged](https://support.apple.com/en-us/119912) and amber means less than a full charge. Other brands use different colors, so check your manual.
 - If the light doesn't come on at all, try a different cable, charger and outlet. If you use a wireless charging pad, try a cable instead.
 - On iPhone, you can see battery levels by opening the lid next to the phone (a card pops up) or in the Batteries widget.
 
@@ -102,7 +102,7 @@ Your phone keeps a security key for every paired device. If the earbuds were res
 
 1. **iPhone:** go to **Settings > Bluetooth**, tap the **info (i)** button next to the earbuds and tap **Forget This Device**, then confirm.
 2. **Android:** in the Bluetooth or Connected devices screen, tap the **gear** or the earbuds' name and choose **Forget** or **Unpair**.
-3. Put the earbuds in **pairing mode**. For AirPods, open the lid next to the iPhone and follow the setup card. If no card appears, hold the case button until the light flashes white. For other brands, this is usually a long press on the case button or on both buds. Check the manual.
+3. Put the earbuds in **pairing mode**. For AirPods, open the lid next to the iPhone and follow the setup card. If no card appears, [hold the case button](https://support.apple.com/en-us/118576) until the light flashes white. For other brands, this is usually a long press on the case button or on both buds. Check the manual.
 4. Select the earbuds from your phone's Bluetooth list.
 
 ## 6. Reset the earbuds
@@ -115,7 +115,7 @@ If re-pairing doesn't work, reset the earbuds themselves. This clears their own 
 
 1. Put both AirPods in the case and close the lid. Wait about 30 seconds.
 2. On your iPhone, forget them (**Settings > Bluetooth**, tap **info (i)**, **Forget This Device**).
-3. Open the lid. Press and hold the button on the back of the case for about **15 seconds**, until the status light flashes **amber, then white**.
+3. Open the lid. [Press and hold the button](https://support.apple.com/en-us/118531) on the back of the case for about **15 seconds**, until the status light flashes **amber, then white**.
 4. With the lid open, hold the case next to your iPhone and follow the setup steps on screen.
 
 Some newer AirPods cases have no physical button and over-ear models work differently. Check Apple's support site for your exact model.

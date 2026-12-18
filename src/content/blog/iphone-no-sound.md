@@ -126,7 +126,7 @@ Pocket lint, makeup and dust can pack into the tiny speaker openings and make so
 **Fix:**
 
 1. Turn the phone off and remove the case. Some cases cover part of the speaker.
-2. Brush the bottom grilles and the earpiece gently with a **soft, dry brush** (a clean, new soft toothbrush works).
+2. [Brush the bottom grilles and the earpiece](https://support.apple.com/en-us/118432) gently with a **soft, dry brush** (a clean, new soft toothbrush works).
 3. Don't push pins, needles or toothpicks into the speaker holes, and don't use compressed air or liquids. You can push debris in or damage the speaker mesh.
 4. If the phone got wet, let it dry fully with the speaker facing down before you judge the sound.
 
@@ -137,10 +137,10 @@ A software glitch can stop audio until the phone restarts. Updates also fix know
 **Fix:**
 
 1. **Restart:** press and hold the side button and either volume button until the power off slider appears, then slide it. On iPhones with a Home button, hold the side or top button. Wait 30 seconds and turn it back on.
-2. **Update:** go to **Settings > General > Software Update** and install anything available. Plug in and use Wi-Fi first.
+2. **Update:** go to **Settings > General > Software Update** and [install anything available](https://support.apple.com/en-us/118575). Plug in and use Wi-Fi first.
 3. If sound broke right after an update, check for a newer one in the next few days. Apple often releases quick follow-up fixes.
 
-For exact button steps for your model, or a force restart if the screen is frozen, check Apple's support site.
+For exact button steps for your model, or [a force restart if the screen is frozen](https://support.apple.com/en-us/116940), check Apple's support site.
 
 ## Still no sound from the speaker at all?
 

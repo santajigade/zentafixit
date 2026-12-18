@@ -45,7 +45,7 @@ If those check out, the problem may be **a setting that turns the TV off or keep
 
 <div class="key"><strong>Quick answer</strong><p>Plug the TV straight into a wall outlet you know works, unplug it for about a minute, then press the power button on the TV itself, not the remote. If it still seems dead, check the standby light and do a flashlight test on the screen to see whether the TV is actually on with a dark picture.</p></div>
 
-> **Safety first:** Never take the back off a TV. The power supply inside uses capacitors that can hold a dangerous charge even after the TV is unplugged. If you smell burning, see smoke, or the cord or plug is scorched or damaged, unplug the TV and leave it unplugged. Don't keep pressing power on a TV that just made a pop or a spark.
+> **Safety first:** Never take the back off a TV. The power supply inside uses capacitors that can hold a dangerous charge even after the TV is unplugged. If you smell burning, see smoke, or [the cord or plug is scorched or damaged](https://www.cpsc.gov/s3fs-public/513.pdf), unplug the TV and leave it unplugged. Don't keep pressing power on a TV that just made a pop or a spark.
 
 ## How to tell what's causing it: quick test
 
@@ -169,4 +169,4 @@ Contact the manufacturer or a TV repair shop if:
 - The TV is completely dead on a working wall outlet after a full power cycle.
 - You smell burning, heard a pop, or see damage to the cord or plug.
 
-**Check your warranty first.** Many credit cards and retailer protection plans extend coverage. Outside warranty, repairs range from fairly cheap to a large share of the price of a new TV, so ask for a written quote. If it doesn't make sense, recycle the old set at a local e-waste drop-off.
+**Check your warranty first.** Many credit cards and retailer protection plans extend coverage. Outside warranty, repairs range from fairly cheap to a large share of the price of a new TV, so ask for a written quote. If it doesn't make sense, [recycle the old set](https://www.epa.gov/recycle/electronics-donation-and-recycling) at a local e-waste drop-off.

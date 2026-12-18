@@ -66,7 +66,7 @@ If you've changed your router, Wi-Fi name or Wi-Fi password, the printer is stil
 **Fix:**
 
 - Use the printer's **wireless setup wizard** on its screen, or the maker's app, to join the new network. Printers without a screen often use a WPS button or a setup mode. Check your manual for the exact steps.
-- Make sure the PC and printer are on the **same network**. A PC on a guest network or a separate mesh "IoT" network often can't see the printer.
+- Make sure the PC and printer are on the [**same network**](https://support.microsoft.com/en-us/windows/hardware/printer/troubleshooting-offline-printer-problems-in-windows). A PC on a guest network or a separate mesh "IoT" network often can't see the printer.
 - Many home printers only support the **2.4 GHz** band. If your router combines both bands under one name and the printer won't join, check your manual and router settings.
 
 If your PC itself has trouble staying online, sort that first with our guide to [Wi-Fi connected but no internet](/networking/wifi-connected-no-internet/).
@@ -108,7 +108,7 @@ Windows has a manual offline switch. If it's ticked, Windows holds every job in 
 
 ## 6. Restart the print spooler service
 
-The Print Spooler is the Windows service that manages print jobs. If a job gets stuck, the spooler can hang and every printer shows offline or "error".
+The Print Spooler is [the Windows service that manages print jobs](https://support.microsoft.com/en-us/windows/fix-print-job-stuck-in-queue-errors-in-windows-9ee21bad-4488-45b5-b497-2d8299bd74aa). If a job gets stuck, the spooler can hang and every printer shows offline or "error".
 
 **Fix:**
 
@@ -117,7 +117,7 @@ The Print Spooler is the Windows service that manages print jobs. If a job gets 
 3. If jobs are still stuck: stop the Print Spooler, open `C:\Windows\System32\spool\PRINTERS` (click Continue if asked for permission), delete the files inside that folder only, then start the spooler again.
 4. Try a test page.
 
-Only delete files inside the PRINTERS folder. Don't delete the folder itself or anything else in `spool`.
+Only [delete files inside the PRINTERS folder](https://support.microsoft.com/en-us/windows/fix-printer-connection-and-printing-problems-in-windows-fb830bff-7702-6349-33cd-9443fe987f73). Don't delete the folder itself or anything else in `spool`.
 
 ## 7. Remove and re-add the printer
 

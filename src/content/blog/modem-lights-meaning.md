@@ -93,7 +93,7 @@ Show a wired connection between the modem and your router or computer. There may
 
 - **Solid:** a device is connected and the link is up.
 - **Flickering:** data is moving. This is normal.
-- **Off:** no link. Check both ends of the Ethernet cable, try a different cable or port, and make sure the router or computer is powered on.
+- **Off:** no link. Check both ends of the Ethernet cable, [try a different cable](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows) or port, and make sure the router or computer is powered on.
 - **Different colors:** on some models, the color shows the link speed (for example, one color for gigabit and another for slower speeds). Check the manual.
 
 ## 6. Wi-Fi and WPS lights
@@ -135,7 +135,7 @@ Not every internet connection uses a cable modem.
 ## Online light off? What to do
 
 1. **Check power and wait.** Make sure all the lights have finished starting up, which can take a few minutes.
-2. **Restart the modem.** Unplug it for 30 seconds, plug it back in and wait for the lights to settle. Use the power plug, not the reset pinhole, which erases settings.
+2. **Restart the modem.** [Unplug it for 30 seconds](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows), plug it back in and wait for the lights to settle. Use the power plug, not the reset pinhole, which erases settings.
 3. **Check the coax cable.** It should be finger-tight at the modem and at the wall. Remove any extra splitters between the wall and the modem as a test.
 4. **Check for an outage** with your provider's app or website, using your phone on mobile data.
 5. **Check your account.** A new or replacement modem must be activated by your provider before it will go online.

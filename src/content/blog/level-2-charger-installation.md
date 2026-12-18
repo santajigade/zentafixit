@@ -41,7 +41,7 @@ This guide covers what to sort out before you buy, so the electrician's quote ma
 
 <div class="key"><strong>Quick answer</strong><p>Have a licensed electrician do a load calculation on your panel first. EV charging is a continuous load, so the circuit is sized at 125% of the charger's current (a 32 A charger usually needs a 40 A circuit). Expect a permit in most areas, and check your utility for rebates before you buy anything.</p></div>
 
-> **Safety first:** Adding a 240 V circuit means working inside your electrical panel, where some parts stay live even with the main breaker off. Leave panel work, wiring and breaker sizing to a licensed electrician, and use a charger that's safety-listed (look for a UL, ETL or similar certification mark).
+> **Safety first:** Adding a 240 V circuit means working inside your electrical panel, where some parts stay live even with the main breaker off. Leave panel work, wiring and breaker sizing to a licensed electrician, and use a charger that's [safety-listed](https://www.esfi.org/electric-vehicle-charging-safety/) (look for a UL, ETL or similar certification mark).
 
 ## Before you call an electrician
 
@@ -71,7 +71,7 @@ Wire size depends on the breaker, the wire type and how long the run is, so leav
 
 ## 3. Permits and inspection
 
-Most areas require an **electrical permit** for a new 240 V circuit, followed by an **inspection**. Your electrician usually pulls the permit. Skipping it can cause trouble with insurance, rebates and selling the house later.
+Most areas require an **electrical permit** for a new 240 V circuit, followed by an **inspection**. The EPA notes that [many areas require permits and safety inspections](https://www.epa.gov/greenvehicles/getting-started-home-ev-charging) for residential electrical work. Your electrician usually pulls the permit. Skipping it can cause trouble with insurance, rebates and selling the house later.
 
 - Ask whether the quote includes the permit fee.
 - In some areas the utility also wants to know about new EV charging, especially if you're applying for a rebate or EV rate.
@@ -112,7 +112,7 @@ Getting several quotes is the best way to know what's normal where you live.
 
 - **Utility rebates:** many utilities offer rebates on the charger or install, sometimes only for approved, network-connected models. Some require you to apply **before** installation.
 - **EV or time-of-use rates:** cheaper overnight electricity can cut your running cost a lot. Some utilities require a separate meter or an approved charger to qualify.
-- **State and local programs:** some states, cities and electric co-ops offer their own incentives.
+- **State and local programs:** some states, cities and electric co-ops offer their own incentives. The Alternative Fuels Data Center covers [state and utility incentives](https://afdc.energy.gov/fuels/electricity-charging-home) for home charging.
 - **Federal tax credits:** these rules have changed recently. Check IRS.gov or ask a tax professional for the current status rather than relying on older articles.
 
 Once you're charging, work out what it really costs with [how much it costs to charge an EV at home](/ev-charging/ev-home-charging-cost/).

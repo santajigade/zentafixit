@@ -32,7 +32,7 @@ Virginia Cooperative Extension's air sealing guide (publication 2908-9017) repro
 
 Two things stand out. First, ceilings, walls, floors and plumbing holes add up to 44%. DOE's air sealing fact sheet points to gaps "between an attic and the conditioned spaces below" and where "brick and wood siding or foundations and walls meet." Second, a fireplace accounts for 14% on its own, more than all the windows in the chart.
 
-That changes the order of work. Weatherstripping a door helps, but if your attic hatch, plumbing holes and fireplace are wide open, the drafts will keep coming. ENERGY STAR also links attic air leaks to ice dams, so if you have had those (see our guide to [ice dams on the roof](/home-safety/ice-dams-on-roof/)), the attic floor moves to the top of your list.
+[That changes the order of work](https://www.energy.gov/energysaver/do-it-yourself-savings-project-seal-air-leaks-caulk). Weatherstripping a door helps, but if your attic hatch, plumbing holes and fireplace are wide open, the drafts will keep coming. ENERGY STAR also links attic air leaks to ice dams, so if you have had those (see our guide to [ice dams on the roof](/home-safety/ice-dams-on-roof/)), the attic floor moves to the top of your list.
 
 Gaps add up faster than you'd think. Virginia Cooperative Extension gives the example of a pair of 6 foot 8 inch exterior doors with a 1/4 inch gap where they meet: "This ¼" gap adds up to a 20-square-inch opening to the outside." That is the same area as a 4 by 5 inch index card, open all winter.
 
@@ -48,7 +48,7 @@ While you are at it, walk outside and look at the window caulk. Virginia Coopera
 
 ## Matching the gap to the right sealer
 
-The rule from DOE's weatherstripping page is simple: weatherstripping is for "movable building components, such as doors or operable windows," and "for stationary components, caulk is the appropriate material." After that, gap size decides.
+The rule from [DOE's weatherstripping page](https://www.energy.gov/energysaver/weatherize/air-sealing-your-home/weatherstripping) is simple: weatherstripping is for "movable building components, such as doors or operable windows," and "for stationary components, caulk is the appropriate material." After that, gap size decides.
 
 <figure><img src="/images/posts/drafty-house-sealer-choice.svg" alt="Decision chart for choosing a sealer. If the part moves, like a door or opening window, use weatherstripping. If the part is fixed, use caulk for gaps up to a quarter inch, aerosol foam sealant for holes up to half an inch, and foam backer material plus caulk for larger gaps." width="640" height="380" loading="lazy" /><figcaption>Moving parts get weatherstripping; fixed gaps get caulk or foam, sized to the gap.</figcaption></figure>
 
@@ -78,7 +78,7 @@ ENERGY STAR also notes that a tighter home can trap pollutants such as radon, ca
 
 - Caulking a few windows and weatherstripping doors is everyday maintenance. Big projects, like sealing the whole attic floor, are where the risk grows.
 - Leave gaps around chimneys, furnace flues and water heater vents alone. DOE says high temperature silicone is the material for these spots but recommends a professional contractor for that work.
-- Make sure you have working carbon monoxide alarms. If one sounds after you seal, follow our [carbon monoxide alarm guide](/home-safety/carbon-monoxide-alarm-going-off/) and get out first.
+- Make sure you have [working carbon monoxide alarms](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms). If one sounds after you seal, follow our [carbon monoxide alarm guide](/home-safety/carbon-monoxide-alarm-going-off/) and get out first.
 
 If your drafts outlast the easy fixes, or you want to seal an attic, book a home energy assessment. DOE says assessors use "a blower door test and thermal (infrared) camera imaging" to find leaks you can't feel, and it names BPI Building Analyst and RESNET HERS Rater as certifications to look for. ENERGY STAR recommends a professional test combustion appliances before major sealing, so the assessment covers both jobs at once.
 

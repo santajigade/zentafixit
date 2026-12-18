@@ -44,7 +44,7 @@ One thing to check before you climb up: Hunter says there should be at least 30 
 
 Wobble is usually worst at the highest speed, so use high for every test. Hunter's own test is to run the fan counterclockwise on high for 10 to 20 seconds and watch.
 
-1. **Mounting bracket.** With the breaker off, lower or slide the canopy cover and tighten the screws that hold the bracket to the ceiling box.
+1. **Mounting bracket.** [With the breaker off](https://www.esfi.org/do-it-yourself-diy-electrical-safety/), lower or slide the canopy cover and tighten the screws that hold the bracket to the ceiling box.
 2. **Downrod.** Tighten the screws at both ends of the downrod, including the set screw. iFixit's guide says to turn them "hand tight."
 3. **Blades and blade irons.** Tighten the screws that hold each blade to its iron and each iron to the motor. Some fans hide these behind the light kit, so you may need to take that off first. iFixit warns: "Do not overtighten the screws."
 4. **Light kit.** Reattach it firmly. A loose glass shade rattles and can make a mild wobble look worse.
@@ -64,7 +64,7 @@ This step matters because, in Hunter's words, "Warped blades cannot be balanced.
 
 ## Balance it with the clip and weights
 
-If the screws are tight and the blades are straight, the last step is the balancing kit. Hunter says all of its fans ship with one. Number the blades with painter's tape, as Lowe's suggests, so you don't lose track.
+If the screws are tight and the blades are straight, the last step is [the balancing kit](https://basc.pnnl.gov/resource-guides/ceiling-fans-energy-star). Hunter says all of its fans ship with one. Number the blades with painter's tape, as Lowe's suggests, so you don't lose track.
 
 <figure><img src="/images/posts/ceiling-fan-wobbling-balance-steps.svg" alt="Four step diagram for using a fan balancing kit: clip on the back edge of one blade halfway out and test, move the clip to each blade to find the one that helps most, slide the clip in or out to find the least wobble, then stick the weight in line with the clip and remove it." width="640" height="360" loading="lazy" /><figcaption>The clip finds the spot; the weight makes it permanent.</figcaption></figure>
 
@@ -86,7 +86,7 @@ Stop and look closer if you notice any of these:
 | Clicking from one blade, uneven gaps or a blade that moves by hand | Blade attachment problem |
 | Smell of burning or a humming motor | See our guide to a [ceiling fan not working](/electrical/ceiling-fan-not-working/) |
 
-Blade attachments are worth taking seriously. In August 2026 the Consumer Product Safety Commission (CPSC) recalled about 9,460 Hampton Bay Halwin 52 inch fans after 11 reports of blades breaking or separating. In December 2020 it recalled about 182,000 Hampton Bay Mara fans after 47 reports of blades detaching, including two that hit people. If your fan has an odd gap or play at one blade, stop using it and search the CPSC recall list for your model.
+Blade attachments are worth taking seriously. In August 2026 the Consumer Product Safety Commission (CPSC) [recalled about 9,460 Hampton Bay Halwin 52 inch fans](https://www.cpsc.gov/Recalls/2026/Hampton-Bay-Halwin-52-Inch-Ceiling-Fans-Recalled-Due-to-Impact-and-Injury-Hazards-Manufactured-by-Youngo-Limited) after 11 reports of blades breaking or separating. In December 2020 it recalled about 182,000 Hampton Bay Mara fans after 47 reports of blades detaching, including two that hit people. If your fan has an odd gap or play at one blade, stop using it and search the CPSC recall list for your model.
 
 Your final checklist:
 

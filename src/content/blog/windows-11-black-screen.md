@@ -65,7 +65,7 @@ Sometimes the display doesn't wake properly from sleep, or the graphics driver s
 
 **Fix:**
 
-- Press **Windows key + Ctrl + Shift + B**. The screen flickers and you may hear a beep as the graphics driver restarts.
+- Press **Windows key + Ctrl + Shift + B**. The screen flickers and you may hear a beep as [the graphics driver restarts](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows).
 - If nothing happens, press and hold the power button for about 10 seconds to force the PC off, wait a moment, then turn it on again. Only do this when other fixes fail, as unsaved work will be lost.
 
 ## 3. Switch projection mode
@@ -94,7 +94,7 @@ A new or corrupted graphics driver is a very common cause, especially after a Wi
 
 1. **Get to the recovery screen.** Hold the power button to turn the PC off. Turn it on, and when the logo appears, hold power again to turn it off. After two or three tries, Windows shows **Preparing Automatic Repair**, then a blue screen with options.
 2. Choose **Advanced options**, then **Troubleshoot**, **Advanced options**, **Startup Settings**, **Restart**.
-3. Press **4** or **F4** for Safe Mode (5 or F5 for Safe Mode with Networking).
+3. Press **4** or **F4** for [Safe Mode](https://support.microsoft.com/en-us/windows/experience/startup-boot/windows-startup-settings) (5 or F5 for Safe Mode with Networking).
 4. In Safe Mode, right-click Start, open **Device Manager** and expand **Display adapters**.
 5. Right-click your graphics adapter, choose **Properties**, open the **Driver** tab and choose **Roll Back Driver** if it's available. If not, choose **Uninstall device**, then restart normally. Windows loads a basic driver so you get a picture back.
 6. Then install the latest driver from your PC maker or graphics card maker. Our guide on [updating drivers in Windows 11](/pc-laptops/update-drivers-windows-11/) shows how.
@@ -106,7 +106,7 @@ If the black screen started right after Windows Update, removing that update oft
 **Fix:**
 
 1. Open the recovery screen as in fix 5, then choose **Troubleshoot**, **Advanced options**, **Uninstall Updates**.
-2. Choose **Uninstall latest quality update** first. If that doesn't help, try **Uninstall latest feature update**.
+2. Choose [**Uninstall latest quality update**](https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows) first. If that doesn't help, try **Uninstall latest feature update**.
 3. If you have restore points, **System Restore** on the same menu can take Windows back to an earlier date without touching your personal files.
 
 If an update was still installing when it froze, see our guide to [Windows 11 update stuck](/pc-laptops/windows-11-update-stuck/).

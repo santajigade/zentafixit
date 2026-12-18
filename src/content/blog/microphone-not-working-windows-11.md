@@ -63,7 +63,7 @@ Many headsets have a **mute switch** on the earcup or an inline control on the c
 
 ## 2. Allow microphone access in privacy settings
 
-Windows 11 can block the microphone for every app, or only for some. This is the most common cause when no app can hear you.
+Windows 11 can [block the microphone](https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems) for every app, or only for some. This is the most common cause when no app can hear you.
 
 <figure><img src="/images/posts/microphone-not-working-windows-11-privacy.svg" alt="Windows 11 Settings path Privacy and security, Microphone, with three switches turned on: Microphone access, Let apps access your microphone, and Let desktop apps access your microphone" width="640" height="400" loading="lazy" /><figcaption>All three switches need to be on for desktop apps like Zoom and Teams.</figcaption></figure>
 
@@ -141,11 +141,11 @@ A corrupted or outdated driver can make the mic vanish or stay silent, especiall
 4. If that doesn't help, right-click it, choose **Uninstall device**, and restart the PC. Windows reinstalls it automatically.
 5. For built-in laptop mics, also check **Sound, video and game controllers**, and get the latest audio driver from your PC maker's support site or app.
 
-Check **Windows Update**, including **optional updates**, too. PC makers often deliver audio driver fixes there.
+Check **Windows Update**, including [**optional updates**](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers), too. PC makers often deliver audio driver fixes there.
 
 ## 9. Turn off exclusive mode and audio enhancements
 
-Two advanced settings can confuse some apps: **exclusive mode**, which lets one app take over the mic, and **audio enhancements** such as noise suppression from the PC maker.
+Two advanced settings can confuse some apps: **exclusive mode**, which lets one app take over the mic, and [**audio enhancements**](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows) such as noise suppression from the PC maker.
 
 **Fix:**
 

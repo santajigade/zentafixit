@@ -71,12 +71,12 @@ With the numbers in hand, most faults fall into one of three patterns.
 
 <figure><img src="/images/posts/baseboard-heater-not-working-flow.svg" alt="Diagnosis flowchart for a baseboard heater: breaker on and correct voltage, then thermostat set above room temperature, then limit reset or cooled, then element resistance test. Side notes list clearances of 6 inches from corners and 3 feet from furniture in front." width="640" height="440" loading="lazy" /><figcaption>Work from the panel to the element, checking the cheap things first.</figcaption></figure>
 
-Clearance matters for all three patterns. Cadet's baseboard manual calls for at least 6 inches from inside corners and adjacent surfaces and 3 feet from furniture directly in front. A couch pushed against a heater can trip the limit over and over.
+Clearance matters for all three patterns. Cadet's baseboard manual calls for at least 6 inches from inside corners and adjacent surfaces and 3 feet from furniture directly in front. A couch pushed against a heater can trip the limit over and over. The [U.S. Fire Administration](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating) also advises keeping anything that can burn at least 3 feet from heat sources.
 
 ## Fix it, replace it or rethink the room
 
 A shorted or open element, or a limit that will not hold, means a repair or a new heater. Before you replace one, it is worth thinking about how the room is heated.
 
-The U.S. Department of Energy notes that electric resistance heat turns all of its electricity into heat, but is "often more expensive" than other options, and that heat pumps "easily cut electricity use by 50%" where electricity is the only choice. It also says thermostats built into the heater "often don't sense the room temperature accurately," and recommends a separate thermostat on an interior wall. That one change can stop the "never shuts off" or "never warm enough" complaint.
+The [U.S. Department of Energy](https://www.energy.gov/energysaver/electric-resistance-heating) notes that electric resistance heat turns all of its electricity into heat, but is "often more expensive" than other options, and that heat pumps "easily cut electricity use by 50%" where electricity is the only choice. It also says thermostats built into the heater "often don't sense the room temperature accurately," and recommends a separate thermostat on an interior wall. That one change can stop the "never shuts off" or "never warm enough" complaint.
 
 If the breaker trips as soon as the heater comes on, that is a wiring or overload problem; our guide to a [breaker that keeps tripping](/electrical/breaker-keeps-tripping/) covers the next steps. Call a licensed electrician for any change to the circuit, the voltage or a wall thermostat.

@@ -91,7 +91,7 @@ When the plug clicks in firmly and doesn't wiggle, you're done. If the port look
 
 ## 4. Let the phone cool down
 
-Batteries don't like heat. When a phone gets warm, it slows charging or pauses it to protect the battery. Hot cars, direct sun, thick cases, charging under a pillow and gaming while plugged in all add heat.
+Batteries don't like heat. When a phone gets warm, it [slows charging or pauses it](https://support.apple.com/en-us/118431) to protect the battery. Hot cars, direct sun, thick cases, charging under a pillow and gaming while plugged in all add heat.
 
 **Fix:**
 
@@ -104,7 +104,7 @@ Batteries don't like heat. When a phone gets warm, it slows charging or pauses i
 
 Some slowdowns are on purpose. Phones charge fastest when the battery is low, then taper off as it fills, especially over roughly the last 20%. On top of that, battery-saving features can hold the charge near 80% for a while or cap it there:
 
-- **iPhone:** Optimized Battery Charging learns your routine and may wait at 80% until closer to when you usually unplug. Some newer iPhones also offer a charge limit.
+- **iPhone:** [Optimized Battery Charging](https://support.apple.com/en-us/108055) learns your routine and may wait at 80% until closer to when you usually unplug. Some newer iPhones also offer a charge limit.
 - **Android:** many phones have similar features, often called adaptive charging or battery protection, and some let you set a charge limit. Some Android phones also have a switch that turns fast charging on or off.
 
 **Fix:** Check your phone's battery settings and look for options with names like these. If you need a full charge fast, turn the feature off temporarily, or look for a notification that lets you charge now. These features are designed to reduce battery wear, so many people leave them on.
@@ -122,7 +122,7 @@ If you're streaming video, gaming, navigating or using the phone as a hotspot wh
 
 ## 7. Wireless charging is slower by design
 
-Wireless charging is convenient but is generally slower than a good cable, and some energy turns into heat. Speed drops further if the phone isn't centered on the coil.
+Wireless charging is convenient but is generally slower than a good cable, and some energy turns into heat. Speed drops further if the [phone isn't centered on the coil](https://support.google.com/pixelphone/answer/12816122?hl=en).
 
 **Fix:**
 

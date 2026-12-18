@@ -71,7 +71,7 @@ Call 911 or your fire department once you're outside, even if everyone feels fin
 
 ## 3. Get medical help for anyone with symptoms
 
-Early symptoms of CO poisoning can feel like the flu or a bad cold: **headache, dizziness, nausea, vomiting, weakness, confusion or shortness of breath**. A clue is that several people (or pets) feel ill at once, and feel better away from home.
+Early [symptoms of CO poisoning](https://www.cdc.gov/carbon-monoxide/about/index.html) can feel like the flu or a bad cold: **headache, dizziness, nausea, vomiting, weakness, confusion or shortness of breath**. A clue is that several people (or pets) feel ill at once, and feel better away from home.
 
 **Fix:**
 
@@ -146,7 +146,7 @@ Responders can clear the air and tell you when it's safe to go back in, but that
 
 Placement matters so the alarm wakes you in time.
 
-- Put a CO alarm **on every level** of the home, including the basement.
+- Put a CO alarm **on every level** of the home, including the basement, as the [EPA's CO alarm guidance](https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxide-alarms-protect-your-family-and-yourself-infographic) advises.
 - Put one **outside each sleeping area**, close enough to hear it with bedroom doors closed.
 - **Follow the manufacturer's instructions** for height and distance from fuel-burning appliances, kitchens, bathrooms and vents. They differ by model.
 - **Test monthly** with the test button and replace batteries as the label says.

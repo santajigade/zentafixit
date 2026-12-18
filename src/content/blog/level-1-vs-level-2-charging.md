@@ -32,7 +32,7 @@ faq:
     a: "Not in practice. What people call Level 3 is DC fast charging. It needs large, expensive equipment and a high-power supply, so it's found at public stations, not homes."
 ---
 
-There are two ways to charge an EV at home. **Level 1** uses a regular **120 V** household outlet and the portable cord many EVs come with. **Level 2** uses a **240 V** circuit, like a clothes dryer or range, and a wall-mounted or plug-in charger.
+There are [two ways to charge an EV at home](https://www.epa.gov/greenvehicles/plug-electric-vehicle-charging-basics). **Level 1** uses a regular **120 V** household outlet and the portable cord many EVs come with. **Level 2** uses a **240 V** circuit, like a clothes dryer or range, and a wall-mounted or plug-in charger.
 
 The difference that matters is **speed**: Level 1 adds a few miles of range per hour, Level 2 adds several times that. Whether you need Level 2 depends on **how far you drive each day** and **how long the car sits at home**.
 
@@ -77,7 +77,7 @@ Example: you drive 30 miles a day and park from 7 pm to 7 am (12 hours). At 3 to
 
 ## 4. Cost to buy, install and run
 
-**Running cost is about the same.** You pay for kWh either way, at the same home rate. Level 2 is often slightly more efficient because fewer hours of charging means less time running the car's electronics, but the difference is small. See [how much it costs to charge an EV at home](/ev-charging/ev-home-charging-cost/) to work out your own numbers.
+**Running cost is about the same.** You pay for kWh either way, at the same home rate. Level 2 is [often slightly more efficient](https://www.energystar.gov/products/ev_chargers) because fewer hours of charging means less time running the car's electronics, but the difference is small. See [how much it costs to charge an EV at home](/ev-charging/ev-home-charging-cost/) to work out your own numbers.
 
 **Upfront cost is where they differ:**
 
@@ -115,4 +115,4 @@ Choose Level 2 if:
 - You want the car full every morning, or you use time-of-use rates with a short cheap window.
 - You live somewhere cold, where charging is slower and range drops in winter.
 
-If you're adding a 240 V circuit, hire a licensed electrician. They'll check your panel's capacity, size the circuit correctly and pull any permit your area requires.
+If you're adding a 240 V circuit, hire a licensed electrician. They'll [check your panel's capacity](https://www.afdc.energy.gov/fuels/electricity-charging-home), size the circuit correctly and pull any permit your area requires.

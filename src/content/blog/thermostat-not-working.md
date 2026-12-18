@@ -52,7 +52,7 @@ The most common causes are **a wrong mode, setpoint or schedule**, **dead batter
 
 ## 1. Wrong mode, setpoint or schedule
 
-This is the most common cause. A thermostat in COOL won't heat, and a programmable or smart thermostat may follow its schedule, or an eco or away mode, and quietly undo your change.
+This is the most common cause. A thermostat in COOL won't heat, and a [programmable or smart thermostat](https://bsesc.energy.gov/energy-basics/hvac-programmable-thermostats) may follow its schedule, or an eco or away mode, and quietly undo your change.
 
 **Fix:**
 
@@ -101,7 +101,7 @@ An AC or high-efficiency furnace makes water that drains through a pan and a sma
 
 1. Turn off the service switch. Look for water in the **drain pan** under the indoor coil or furnace, and for a small switch clipped to the pan or the drain pipe.
 2. Remove standing water with a **wet/dry vacuum** or towels.
-3. Clear the drain line. Many lines have an access cap or a cleanout tee near the unit; you can vacuum the outdoor end of the line to pull out the clog.
+3. [Clear the drain line](https://www.energy.gov/energysaver/maintaining-your-air-conditioner). Many lines have an access cap or a cleanout tee near the unit; you can vacuum the outdoor end of the line to pull out the clog.
 4. Let the float drop back down, restore power and wait several minutes. If it trips again soon, the drain needs a professional cleaning or the pan may be cracked.
 
 ## 6. A blown low-voltage fuse on the control board
@@ -123,7 +123,7 @@ The thermostat connects to the system through thin wires: usually R (24 V power)
 1. Turn off the breaker or service switch, then remove the thermostat from its wall plate.
 2. Check that each wire is **firmly seated** in the correct terminal, with clean copper showing and no nicks or green corrosion. Take a photo before you touch anything.
 3. Do the same at the furnace control board terminals, with the power off.
-4. If you have a smart thermostat and no C wire, check the maker's instructions. Options include a spare wire in the cable, an adapter kit, or a new cable run by a pro. Our [thermostat wire colors guide](/hvac/thermostat-wire-colors/) explains what each wire does.
+4. If you have a [smart thermostat and no C wire](https://basc.pnnl.gov/resource-guides/thermostat-controls), check the maker's instructions. Options include a spare wire in the cable, an adapter kit, or a new cable run by a pro. Our [thermostat wire colors guide](/hvac/thermostat-wire-colors/) explains what each wire does.
 
 ## 8. A dirty or badly placed thermostat
 

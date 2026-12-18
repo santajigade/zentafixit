@@ -56,7 +56,7 @@ Most drops come down to **Wi-Fi problems** (interference, distance or a power-sa
 - **Wi-Fi icon disappears or shows no connection** during a drop: that's a Wi-Fi problem between the device and the router.
 - **Wi-Fi stays connected but nothing loads:** the router has lost the internet. If that's what you see, our guide to [Wi-Fi connected but no internet](/networking/wifi-connected-no-internet/) covers the restart order and settings.
 - **Wired and wireless drop together:** the modem or the line. Keep going with fix 2.
-- **Drops only in certain rooms:** Wi-Fi coverage. A better router position or mesh Wi-Fi is the fix, not your provider.
+- **Drops only in certain rooms:** Wi-Fi coverage. A better router position or [mesh Wi-Fi](https://www.wi-fi.org/discover-wi-fi/wi-fi-easymesh) is the fix, not your provider.
 
 ## 2. Watch the modem lights when it drops
 
@@ -132,7 +132,7 @@ If only Wi-Fi drops, interference from neighbors' networks and other devices is 
 - In the router's app or settings, try **auto channel** first, then restart the router.
 - On 2.4 GHz in the US, stick to **channels 1, 6 or 11**. These don't overlap with each other.
 - Connect devices to **5 GHz** when you can. It has more channels and less interference, though shorter range.
-- Move the router **away from microwaves, cordless phone bases and baby monitors**, and up off the floor into an open, central spot.
+- Move the router **away from [microwaves, cordless phone bases](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout) and baby monitors**, and up off the floor into an open, central spot.
 - Update the router's firmware, which often fixes Wi-Fi stability bugs.
 
 ## 8. Turn off power saving on the network adapter
@@ -143,7 +143,7 @@ When only one laptop drops, Windows may be turning off its Wi-Fi or Ethernet ada
 
 1. Right-click the **Start** button and open **Device Manager**.
 2. Expand **Network adapters**, right-click your Wi-Fi or Ethernet adapter and choose **Properties**.
-3. On the **Power Management** tab (if your adapter has one), untick **Allow the computer to turn off this device to save power**.
+3. On the **[Power Management](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows)** tab (if your adapter has one), untick **Allow the computer to turn off this device to save power**.
 4. Update the adapter driver from your laptop maker's support page.
 5. Plug the laptop in and test. If drops stop only on AC power, power saving was the cause.
 

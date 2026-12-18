@@ -80,7 +80,7 @@ Furnaces and vents get hot enough to make stored items **smell or scorch**. Comm
 
 **Fix:**
 
-- Keep a clear area around the furnace. Check your manual for the clearances it needs.
+- [Keep a clear area](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating) around the furnace. Check your manual for the clearances it needs.
 - Never store gasoline, paint thinner or other flammable liquids in the furnace room.
 - Lift off floor register covers and look inside with a flashlight. Remove anything that fell in, and vacuum out dust.
 - If the smell is at one vent only, a foreign object in that duct run is likely.
@@ -109,7 +109,7 @@ A burning rubber smell usually comes from the **blower motor** overheating, or o
 
 ## 6. Smoke or exhaust smell
 
-A smoky smell or the smell of exhaust can mean combustion gases aren't leaving through the flue or vent pipe. Causes include a **blocked or disconnected vent pipe**, a **blocked chimney**, or in rare cases a **cracked heat exchanger**. These can let carbon monoxide into the house.
+A smoky smell or the smell of exhaust can mean [combustion gases](https://www.energy.gov/node/374305) aren't leaving through the flue or vent pipe. Causes include a **blocked or disconnected vent pipe**, a **blocked chimney**, or in rare cases a **cracked heat exchanger**. These can let carbon monoxide into the house.
 
 **Fix:**
 
@@ -135,7 +135,7 @@ A newly installed furnace often smells for the first few days. Coatings and oils
 These are emergencies, not normal furnace smells.
 
 - **Rotten eggs or sulfur smell:** Leave the house right away. Don't flip switches, use the thermostat or start a car in an attached garage. Call your gas utility or 911 from outside.
-- **CO alarm sounding:** Get everyone and pets outside into fresh air and call 911 or the fire department. Don't go back in until responders say it's safe.
+- **CO alarm sounding:** Get everyone and pets outside into fresh air and [call 911 or the fire department](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers). Don't go back in until responders say it's safe.
 
 ## When to call an HVAC technician
 

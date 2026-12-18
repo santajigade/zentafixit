@@ -40,7 +40,7 @@ The most common causes are **a burned-out or loose bulb**, **a tripped breaker o
 
 <div class="key"><strong>Quick answer</strong><p>Swap in a bulb you know works, then check the breaker panel and any GFCI outlets that might feed the circuit. If only this light is dead, turn off the breaker, confirm the power is off with a non-contact tester, and check the switch for loose wires. A switch that feels loose, mushy or doesn't click usually just needs replacing.</p></div>
 
-> **Safety first:** Turn off the breaker for the circuit before you remove a switch cover, and confirm the wires are dead with a non-contact voltage tester. Switch boxes can hold wires from more than one circuit. If a switch is warm, buzzing, smells hot or shows scorch marks, leave the breaker off and call an electrician.
+> **Safety first:** Turn off the breaker for the circuit before you remove a switch cover, and [confirm the wires are dead](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333) with a non-contact voltage tester. Switch boxes can hold wires from more than one circuit. If a switch is warm, buzzing, smells hot or shows scorch marks, leave the breaker off and call an electrician.
 
 ## How to tell what's causing it: quick test
 
@@ -120,7 +120,7 @@ Dimmers, timers and motion sensor switches have electronics that fail more often
 
 - Check the slider or dial isn't turned all the way down. Some dimmers have a separate small on/off switch.
 - For motion switches, check the mode setting (auto, manual or off) and the sensitivity or time delay, as described in the instructions.
-- If LED bulbs flicker or won't turn on with a dimmer, the bulb and dimmer may not be compatible. See [LED lights flickering on a dimmer](/electrical/led-lights-flicker-on-dimmer/).
+- If LED bulbs flicker or won't turn on with a dimmer, the bulb and dimmer [may not be compatible](https://www.energy.gov/energysaver/lighting-controls). See [LED lights flickering on a dimmer](/electrical/led-lights-flicker-on-dimmer/).
 - If the dimmer still doesn't work with a known-good bulb, replace it.
 
 ## 8. A smart switch that's offline or miswired
@@ -137,7 +137,7 @@ Smart switches need a constant small amount of power to stay connected. Most nee
 ## Switch warm, buzzing or smells hot?
 
 - **A slightly warm dimmer** can be normal under load, but a standard switch shouldn't feel warm.
-- **Buzzing, crackling, a hot or burning smell, or brown marks** around the switch point to a loose connection that's arcing. Turn off the breaker and leave it off.
+- [**Buzzing, crackling, a hot or burning smell, or brown marks**](https://www.esfi.org/home-wiring-safety-tips/) around the switch point to a loose connection that's arcing. Turn off the breaker and leave it off.
 - **Don't keep using it.** Arcing connections can start a fire inside the wall. Call an electrician.
 
 ## When to call an electrician

@@ -59,7 +59,7 @@ Distance is the single most important safety step. Exhaust drifts toward the hou
 
 **Do this:**
 
-- Place the generator **outdoors, at least 20 feet** from doors, windows and vents, as the CDC advises. Point the exhaust away from the house and away from any neighbor's home.
+- Place the generator **outdoors, at least 20 feet** from doors, windows and vents, [as the CDC advises](https://www.cdc.gov/natural-disasters/psa-toolkit/use-a-generator-safely.html). Point the exhaust away from the house and away from any neighbor's home.
 - Never run it in a **garage, basement, crawl space, shed, carport or enclosed porch**, even with doors open. Opening a door or running a fan does not clear CO fast enough.
 - Keep it away from air intakes for your furnace or heat pump, and from windows that someone might open.
 - Keep children and pets away from it, and keep the area around it clear of snow, leaves and anything that can burn. The muffler gets very hot.
@@ -83,7 +83,7 @@ A CO alarm is your warning if exhaust finds its way inside anyway.
 
 **Do this:**
 
-- Have a **CO alarm on every level** of the home and **outside sleeping areas**. Follow the alarm's instructions for placement.
+- Have a [**CO alarm on every level**](https://www.cpsc.gov/Newsroom/News-Releases/2026/Winter-Storms-Arent-Over-CPSC-Warns-of-Deadly-Carbon-Monoxide-Risks-and-Fires-During-Power-Outages) of the home and **outside sleeping areas**. Follow the alarm's instructions for placement.
 - Use **battery-powered alarms or plug-in alarms with battery backup**, because hardwired alarms without a backup battery stop working in an outage.
 - Test them before every outage and replace any alarm past the end-of-life date printed on it.
 - If an alarm sounds, don't silence it and stay. Read our guide on [what to do when a CO alarm goes off](/home-safety/carbon-monoxide-alarm-going-off/).
@@ -122,7 +122,7 @@ If you want to run a furnace, well pump or hardwired circuits, the generator has
 **Do this:**
 
 - Never plug a generator into a wall outlet, dryer outlet or range outlet with a double-male cord. This **backfeeds** power onto the utility lines, where it can be stepped up and kill a line worker, and it can start a fire when utility power returns.
-- Have a licensed electrician install a **transfer switch** or a **panel interlock kit** with a generator inlet box. Most areas require a permit for this work.
+- Have a licensed electrician [install a **transfer switch**](https://www.osha.gov/Publications/OSHA3286.pdf) or a **panel interlock kit** with a generator inlet box. Most areas require a permit for this work.
 - Compare the two options in our guide to [transfer switches vs interlock kits](/electrical/generator-transfer-switch-explained/).
 - With a transfer switch or interlock, follow its switching order every time, usually main breaker off before generator power on.
 

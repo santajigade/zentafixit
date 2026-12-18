@@ -58,6 +58,7 @@ This is the most common "problem" and it isn't one. In winter the days are short
 
 - Compare against the **same month last year**, not last month.
 - Expect a clear summer day to beat a clear winter day by a wide margin.
+- NREL's [PVWatts calculator](https://pvwatts.nrel.gov) estimates the energy production of grid-connected solar systems.
 - To see what your system should make for your location, panel size and season, try this [solar output calculator](https://zentacalculator.com/ecology/solar-output/). If your real numbers are close to the estimate, the system is healthy.
 
 ## 2. Shading from trees, chimneys or new buildings
@@ -69,7 +70,7 @@ Even partial shade can cut output by more than you'd expect. On many string inve
 **Fix:**
 
 - Watch the panels at the hour output drops. A shadow that crosses at the same time each day is your answer.
-- Trees grow. Trimming branches that now shade the array often restores output. Use an arborist for anything near the roof or power lines.
+- [Trees grow](https://www.energy.gov/energysaver/planning-home-solar-electric-system). Trimming branches that now shade the array often restores output. Use an arborist for anything near the roof or power lines.
 - If a new obstruction can't be removed, ask your installer whether optimizers or microinverters would help.
 
 ## 3. Dirt, pollen, snow and bird droppings

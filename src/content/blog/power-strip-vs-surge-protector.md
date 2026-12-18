@@ -43,7 +43,7 @@ You can usually tell which one you have in a minute by reading the **label** and
 
 <div class="key"><strong>Quick answer</strong><p>A power strip adds outlets. A surge protector adds outlets and absorbs short voltage spikes. To tell them apart, look for "surge protector", a UL 1449 listing, a joule rating and a VPR on the label, plus a "protected" light. Use surge protectors for electronics, and plug heaters and other high-wattage appliances straight into the wall.</p></div>
 
-> **Safety first:** Power strips and surge protectors are a common cause of home fires when they're overloaded, damaged or covered. Never plug a **space heater** into either one. If a strip, cord or plug feels **hot**, looks **melted or discolored**, or smells like burning, unplug it (by the plug, with dry hands) and replace it.
+> **Safety first:** Power strips and surge protectors are a common cause of home fires when they're overloaded, damaged or covered. [Never plug a **space heater**](https://www.esfi.org/dont-overload-your-home/) into either one. If a strip, cord or plug feels **hot**, looks **melted or discolored**, or smells like burning, unplug it (by the plug, with dry hands) and replace it.
 
 ## How to tell them apart: quick check
 
@@ -124,7 +124,7 @@ A worn-out surge protector often keeps working as a plain power strip, so "it st
 
 ## 8. Safe use rules for both
 
-1. **Don't daisy chain.** Never plug a strip into another strip or into an extension cord. It's easy to overload the first one and the wall outlet behind it.
+1. **Don't daisy chain.** Never plug a strip into another strip or into an extension cord. It's [easy to overload the first one](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/) and the wall outlet behind it.
 2. **No space heaters or other high-wattage heaters.** Plug space heaters, portable heaters, toaster ovens and similar loads **directly into a wall outlet**.
 3. **Don't run cords under rugs**, carpets or furniture, or through doorways where they get pinched. Heat can't escape and damage goes unseen.
 4. **Check the amp rating** and add up what you plug in. Many household strips are rated **15 A**, but the wall circuit is shared with other outlets too.
@@ -135,7 +135,7 @@ A warm strip or plug is a warning sign; see [why an outlet feels warm or hot](/h
 
 ## 9. How it fits with whole-house surge protection
 
-A plug-in surge protector only protects what's plugged into it. A **whole-house surge protector** mounts at your electrical panel and handles larger surges coming in from the utility, including for hardwired loads like HVAC equipment that can't use a strip.
+A plug-in surge protector only protects what's plugged into it. A [**whole-house surge protector**](https://www.esfi.org/home-surge-protective-devices) mounts at your electrical panel and handles larger surges coming in from the utility, including for hardwired loads like HVAC equipment that can't use a strip.
 
 The two work best together: the panel device takes the big hits, and plug-in units catch what gets past it plus smaller surges created inside the home. Neither one can promise protection from a **direct lightning strike**, and neither keeps power on during an outage (that's a UPS). For the panel side, see [whole-house surge protectors explained](/electrical/whole-house-surge-protector/).
 

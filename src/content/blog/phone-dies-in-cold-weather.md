@@ -22,7 +22,7 @@ symptoms:
 
 You're at a bus stop or on a ski lift, the phone said 40 percent a minute ago, and now the screen is black. Back inside it turns on again and shows most of its charge. Nothing is broken. A lithium-ion battery simply can't deliver power the same way when it's cold, and phone makers build in protections that switch the phone off or pause charging when the battery is outside its range.
 
-Apple puts it plainly: using a device "in very cold conditions outside of its operating range might temporarily shorten battery life and could cause your device to turn off." The key word is temporarily. Here is what's going on and how to avoid it.
+[Apple puts it plainly](https://support.apple.com/en-us/118431): using a device "in very cold conditions outside of its operating range might temporarily shorten battery life and could cause your device to turn off." The key word is temporarily. Here is what's going on and how to avoid it.
 
 ## Why does a phone shut off in the cold with battery left?
 
@@ -66,13 +66,13 @@ Using a phone in the cold now and then: no. Apple says "battery life will return
 
 Repeated long exposure is a different story. Research at SLAC National Accelerator Laboratory found that storing some lithium-ion battery materials below freezing can crack particles in the cathode. Cells whose cathodes were stored below 0°C lost up to 5 percent more capacity after 100 charges than cells stored warmer. That was a lab study of battery materials, not phones, but it lines up with Samsung's advice not to store a device in below-zero temperatures. Leaving a phone in the car overnight all winter is the habit to break.
 
-If your phone shuts off in mild weather too, the battery may simply be worn. On an iPhone, open **Settings > Battery** and look at Battery Health. Our [iPhone won't turn on](/phones-tablets/iphone-wont-turn-on/) guide covers phones that stay dark even after warming up.
+If your phone shuts off in mild weather too, the battery may simply be worn. On an iPhone, open **Settings > Battery** and look at [Battery Health](https://support.apple.com/en-us/101575). Our [iPhone won't turn on](/phones-tablets/iphone-wont-turn-on/) guide covers phones that stay dark even after warming up.
 
 ## Cold weather phone checklist
 
 1. **Carry it close to your body,** in an inside chest pocket or a pants pocket rather than an outer coat pocket or a backpack side pouch.
 2. **Charge it fully before you head out.** A cold battery delivers less, so start with as much as you can.
-3. **Turn on Low Power Mode (iPhone) or Power saving (Android)** for long outdoor days to stretch a battery that's delivering less than usual.
+3. **Turn on [Low Power Mode](https://support.apple.com/en-us/101604) (iPhone) or Power saving (Android)** for long outdoor days to stretch a battery that's delivering less than usual.
 4. **Use it in short bursts.** Snap the photo, check the map, then put it back in a warm pocket.
 5. **Carry a small power bank in an inside pocket** so both stay warm. Plug in only once the phone has warmed up.
 6. **Don't leave it in the car overnight** in freezing weather, and never store it below -4°F (Apple's storage limit).

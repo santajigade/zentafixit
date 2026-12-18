@@ -85,7 +85,7 @@ Alarms can store a low-battery warning in memory and keep chirping even with a g
 
 ## 4. The alarm has reached end of life
 
-Smoke sensors wear out. **Most smoke alarms are meant to be replaced 10 years after the date of manufacture**, which is printed on the back. Many alarms give an end-of-life chirp when that time comes, and a new battery won't stop it. The end-of-life pattern varies by brand, so check the label.
+Smoke sensors wear out. **Most smoke alarms are [meant to be replaced 10 years](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/) after the date of manufacture**, which is printed on the back. Many alarms give an end-of-life chirp when that time comes, and a new battery won't stop it. The end-of-life pattern varies by brand, so check the label.
 
 **Fix:**
 
@@ -131,7 +131,7 @@ Chirps bounce off walls and ceilings, so the one you hear may not be the one you
 - Check **every** alarm, not just the one you changed.
 - Press the hush button for temporary quiet while you get a replacement, if your alarm has one.
 
-**Never just pull the battery or take the alarm down and leave it.** A missing or disabled alarm gives no warning in a fire. Replace it the same day if you can.
+**Never just pull the battery or take the alarm down and leave it.** A missing or disabled alarm [gives no warning in a fire](https://www.ready.gov/home-fires). Replace it the same day if you can.
 
 ## When to call a pro
 

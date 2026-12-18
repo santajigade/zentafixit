@@ -61,7 +61,7 @@ A restart clears a hung download or a background service that has stopped respon
 
 ## 2. Free up disk space
 
-Updates need room to download and unpack, and feature updates need a lot. Low space is one of the most common reasons an update stalls or fails.
+[Updates need room](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates) to download and unpack, and feature updates need a lot. Low space is one of the most common reasons an update stalls or fails.
 
 **Fix:**
 
@@ -72,7 +72,7 @@ Updates need room to download and unpack, and feature updates need a lot. Low sp
 
 ## 3. Disconnect peripherals and external drives
 
-External drives, USB sticks, SD cards, docks and some older accessories can confuse an update, especially a feature update that checks your hardware.
+External drives, USB sticks, SD cards, docks and some older accessories can [confuse an update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows), especially a feature update that checks your hardware.
 
 **Fix:**
 

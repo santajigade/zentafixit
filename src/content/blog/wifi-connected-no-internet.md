@@ -55,7 +55,7 @@ The **modem** connects your home to your internet provider. The **router** creat
 
 **Fix:**
 
-1. Unplug the power from both the modem and the router (or the single gateway).
+1. [Unplug the power from both](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows) the modem and the router (or the single gateway).
 2. Wait about **30 seconds**.
 3. Plug in **the modem only**. Wait until its online or internet light is steady. This can take a few minutes.
 4. Plug in the router and give it a minute or two to start up.
@@ -146,11 +146,11 @@ If one Windows PC still won't get online, a network reset reinstalls the network
 2. Click **Reset now** and confirm. The PC restarts.
 3. If it still fails, open **Device Manager**, expand **Network adapters**, and update the Wi-Fi driver, or download the latest one from your laptop maker's website using another device.
 
-Phones have a similar option. On iPhone it's **Settings > General > Transfer or Reset iPhone > Reset > Reset Network Settings**. Android's location varies by brand, usually under System or General management.
+Phones have a [similar option](https://support.apple.com/en-us/111786). On iPhone it's **Settings > General > Transfer or Reset iPhone > Reset > Reset Network Settings**. Android's location varies by brand, usually under System or General management.
 
 ## 9. Update the router firmware
 
-Old router firmware can cause dropped connections and problems with newer devices. Firmware updates also fix security holes.
+Old router firmware can cause dropped connections and problems with newer devices. [Firmware updates also fix security holes](https://www.cisa.gov/tips/st15-002).
 
 **Fix:**
 

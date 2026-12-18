@@ -80,7 +80,7 @@ Every outlet, cord and power strip has a limit. A space heater, hair dryer, toas
 
 **Fix:**
 
-- Plug high-wattage appliances directly into a wall outlet, one per outlet, never into a power strip or light-duty extension cord.
+- Plug high-wattage appliances directly into a wall outlet, one per outlet, never into a power strip or [light-duty extension cord](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/).
 - Check the label on cords and strips for their amp or watt rating and stay under it.
 - Never plug one power strip into another (daisy-chaining).
 - Replace any cord or strip that got hot, smells burnt or has melted spots.
@@ -109,7 +109,7 @@ The metal contacts inside a receptacle are springs that grip the plug blades. Af
 
 ## 5. Aluminum wiring
 
-Some homes built from roughly the mid-1960s to the mid-1970s used aluminum branch wiring. Aluminum expands and contracts more than copper and can oxidize at connections, so terminals can loosen and overheat. A standard receptacle connected to aluminum wire is a known fire risk.
+Some homes built from roughly the mid-1960s to the mid-1970s used aluminum branch wiring. Aluminum expands and contracts more than copper and can oxidize at connections, so terminals can loosen and overheat. A standard receptacle connected to aluminum wire is a [known fire risk](https://www.cpsc.gov/Newsroom/News-Releases/1974/CPSC-Safety-Recommendations-For-Aluminum-Wiring-In-Homes).
 
 **Fix:**
 
@@ -134,7 +134,7 @@ Arcing is electricity jumping a gap, for example at a loose connection, a nail t
 **Fix:**
 
 - Keep the breaker off and call an electrician. This isn't a DIY repair.
-- Ask whether your circuits have **AFCI (arc-fault circuit interrupter)** protection. AFCI breakers are designed to recognize dangerous arcing and cut power. Newer homes often have them on many circuits, and an electrician can tell you whether adding them makes sense in yours.
+- Ask whether your circuits have **AFCI (arc-fault circuit interrupter)** protection. AFCI breakers are designed to [recognize dangerous arcing and cut power](https://www.esfi.org/arc-fault-circuit-interrupter-afci-advanced-electrical-fire-protection-for-the-home/). Newer homes often have them on many circuits, and an electrician can tell you whether adding them makes sense in yours.
 
 ## 8. Lookalike smells (and one that isn't)
 

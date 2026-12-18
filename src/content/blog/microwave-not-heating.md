@@ -93,7 +93,7 @@ Microwaves draw a lot of current. On a loose outlet, a light-duty extension cord
 
 **Fix:**
 
-- Plug the microwave **directly into a wall outlet**. Avoid extension cords and power strips unless your manual says otherwise.
+- Plug the microwave **directly into a [wall outlet](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical)**. Avoid extension cords and power strips unless your manual says otherwise.
 - Test the outlet with another appliance or a plug-in outlet tester. If it's dead or loose, see our guide to an [outlet that's not working](/electrical/outlet-not-working/).
 - Don't run the microwave at the same time as a toaster, kettle or air fryer on the same circuit. If the breaker trips, see [why a breaker keeps tripping](/electrical/breaker-keeps-tripping/).
 - Over-the-range and built-in microwaves are often on their own circuit. If yours stopped working, check the breaker panel.
@@ -106,7 +106,7 @@ Microwaves have built-in protection that can shut them off if they overheat. Blo
 
 - Make sure the vents on the sides, top or back aren't blocked. Leave the clearance your manual asks for.
 - Let the microwave cool for 30 minutes if it stopped during a long cook, then try the water test again.
-- Use containers marked microwave-safe. Never use metal or dishes with metal trim, which can cause sparks.
+- Use containers marked microwave-safe. [Never use metal](https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens) or dishes with metal trim, which can cause sparks.
 
 ## 6. Failed high-voltage parts (magnetron, diode, capacitor)
 
@@ -145,6 +145,6 @@ Call a qualified technician, or replace the microwave, if:
 - It runs normally but the water test stays cold after you've ruled out demo mode and power level.
 - It hums or buzzes loudly, sparks, or smells of burning.
 - It won't start with the door firmly closed and a working outlet.
-- The door is damaged, bent or won't seal.
+- The door is [damaged, bent or won't seal](https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens).
 
 Never open the cabinet to test or replace the magnetron, capacitor, diode, transformer, fuse or door switches yourself.

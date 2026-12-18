@@ -86,7 +86,7 @@ A stuck browser tab, a sync app, an antivirus scan or an update can keep the pro
 1. Press **Ctrl + Shift + Esc** to open **Task Manager**.
 2. Click **More details** if you see a short list, then sort by the **CPU** column.
 3. If one app sits high for minutes, save your work and close it, or right-click it and choose **End task**.
-4. Check the **Startup apps** list and turn off anything you don't need at boot.
+4. Check the [**Startup apps** list](https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows) and turn off anything you don't need at boot.
 
 **Fix (Mac):**
 
@@ -123,7 +123,7 @@ Fans have bearings that wear out. A worn fan may grind, rattle, click or whine, 
 **Fix:**
 
 - Clean the fan first (cause 2). Dust on the blades can cause noise too.
-- Run the built-in hardware diagnostics if your laptop has them. Many makers offer a diagnostic tool at startup or in their support app, and Macs have **Apple Diagnostics**. Check your maker's support site for how to start it.
+- Run the built-in hardware diagnostics if your laptop has them. Many makers offer a diagnostic tool at startup or in their support app, and Macs have [**Apple Diagnostics**](https://support.apple.com/en-us/102550). Check your maker's support site for how to start it.
 - Note that some thin laptops, such as fanless MacBook Air models, have no fan at all, so silence is normal there.
 - A failed fan needs replacing. On many laptops it's a single part, but it means opening the case.
 

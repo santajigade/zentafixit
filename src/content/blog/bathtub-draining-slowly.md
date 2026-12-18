@@ -144,7 +144,7 @@ Hair doesn't always dissolve well, and caustic or acid drain cleaners can damage
 
 - **Never mix drain cleaners** with each other, or with bleach, ammonia or vinegar. Some combinations react violently or give off toxic fumes.
 - **Never plunge or snake after using one.** The chemical can splash up into your face and eyes.
-- Wear gloves and eye protection, keep the room ventilated, and keep kids and pets away.
+- Wear gloves and eye protection, keep the room ventilated, and keep kids and pets away. Store the product in its [original container, out of children's reach](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Poison-Prevention-Information-Center).
 - If it didn't work, don't add more. Tell the plumber exactly what product is in the drain before they start.
 
 ## Signs of a main line clog
@@ -166,6 +166,6 @@ Call a licensed plumber if:
 - More than one drain is slow, or water backs up into the tub from another fixture.
 - You smell sewer gas or suspect a blocked vent.
 - A drain cleaner is sitting in the pipe and the tub won't drain.
-- The stopper or overflow parts are stuck, broken or leaking behind the tub.
+- The stopper or overflow parts are stuck, broken or [leaking behind the tub](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home).
 
 Most single-tub clogs are a 15-minute job with gloves and a drain strip. Clean the hair catcher regularly and you may not have to do it again for a long time.

@@ -96,7 +96,7 @@ A ground fault is current escaping to ground, through a metal box, a grounding w
 
 ## 4. An AFCI breaker sensing an arc
 
-AFCI (arc-fault circuit interrupter) breakers have a **TEST button** and are common in bedrooms and living areas of newer homes. They trip when they detect the electrical signature of **arcing**: a damaged cord, a loose wire, a cord pinched under furniture or nailed through, or a loose connection in an outlet.
+AFCI (arc-fault circuit interrupter) breakers have a **TEST button** and are common in bedrooms and living areas of newer homes. They trip when they [detect the electrical signature](https://www.esfi.org/arc-fault-circuit-interrupter-afci-advanced-electrical-fire-protection-for-the-home/) of **arcing**: a damaged cord, a loose wire, a cord pinched under furniture or nailed through, or a loose connection in an outlet.
 
 **Fix:**
 
@@ -113,7 +113,7 @@ GFCI breakers also have a **TEST button** and protect bathrooms, kitchens, garag
 
 - Treat it like a tripping GFCI outlet: check for **moisture** and unplug appliances one at a time. Our guide to a [GFCI outlet that keeps tripping](/electrical/gfci-outlet-keeps-tripping/) walks through the same steps.
 - Motors and heating elements (pumps, refrigerators, washers, heaters) can develop small leaks as they age.
-- Press **TEST** once a month. If it doesn't trip, the breaker needs replacing.
+- Press **TEST** [once a month](https://www.esfi.org/ground-fault-circuit-interrupters-gfci/). If it doesn't trip, the breaker needs replacing.
 
 ## 6. A worn-out or loose breaker
 
@@ -143,4 +143,4 @@ Call a licensed electrician if:
 - An AFCI or GFCI breaker keeps tripping and you can't link it to a device or moisture.
 - You need more capacity in a room, or anything requires opening the panel.
 
-A tripping breaker is a warning, not an annoyance. Find the reason, and let a pro handle anything inside the panel or walls.
+[A tripping breaker is a warning](https://www.esfi.org/home-electrical-fires/), not an annoyance. Find the reason, and let a pro handle anything inside the panel or walls.

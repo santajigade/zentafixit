@@ -90,7 +90,7 @@ The igniter is the small white ceramic piece with a metal tip next to the burner
 
 **Fix:**
 
-- Unplug the range or switch off its breaker.
+- [Unplug the range or switch off its breaker](https://www.esfi.org/do-it-yourself-diy-electrical-safety/).
 - Gently clean the tip with a dry toothbrush or a cloth with a little rubbing alcohol. Let it dry.
 - Look for cracks or a loose igniter. A cracked igniter should be replaced with the part listed for your model. Many owners can do this with the manual, but if you would need to go under the cooktop near gas fittings, call a technician.
 
@@ -100,7 +100,7 @@ Gas burners need electricity to spark. If no burner clicks and the clock or disp
 
 **Fix:**
 
-- Make sure the range is plugged in firmly. Most gas ranges plug into a regular 120 V outlet behind or below the unit.
+- Make sure the range is plugged in firmly. Most gas ranges plug into a regular 120 V outlet behind or below the unit. [Plug major appliances directly](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical) into a wall outlet, never an extension cord.
 - Check your breaker panel and reset a tripped breaker by pushing it fully to OFF, then ON. If the outlet is GFCI protected, press its RESET button.
 - If the breaker trips again, stop and see our guide to a [breaker that keeps tripping](/electrical/breaker-keeps-tripping/).
 
@@ -134,7 +134,7 @@ A good flame is mostly blue, steady and even all the way around. A weak or patch
 
 - Clean the ports and reseat the cap (causes 2 and 3).
 - A quick orange flicker from dust or a humidifier nearby is usually harmless.
-- If the flame stays yellow or sooty after cleaning, stop using that burner and call a technician or your gas utility. Poor combustion can produce carbon monoxide, so make sure your CO alarm works. If it sounds, follow our [carbon monoxide alarm guide](/home-safety/carbon-monoxide-alarm-going-off/).
+- If the flame stays yellow or sooty after cleaning, stop using that burner and call a technician or your gas utility. Poor combustion can [produce carbon monoxide](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers), so make sure your CO alarm works. If it sounds, follow our [carbon monoxide alarm guide](/home-safety/carbon-monoxide-alarm-going-off/).
 - Air shutter adjustment and conversion between natural gas and propane are jobs for a pro.
 
 ## No burner will light at all?

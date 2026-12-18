@@ -35,7 +35,7 @@ faq:
     a: "An adapter kit or plug-in transformer is a small DIY purchase. Having an HVAC technician or electrician run new cable costs more and varies a lot with how easy it is to reach the furnace from the thermostat wall. Get a quote."
 ---
 
-Most smart thermostats need **constant 24 V power** to run their screen and Wi-Fi. That power comes from the transformer in your furnace or air handler through two wires: **R** (power) and **C** (common, the return path). Many older homes were wired without a C-wire because old thermostats ran on batteries or didn't need power at all.
+Most smart thermostats need **constant 24 V power** [to run their screen](https://basc.pnnl.gov/resource-guides/thermostat-controls) and Wi-Fi. That power comes from the transformer in your furnace or air handler through two wires: **R** (power) and **C** (common, the return path). Many older homes were wired without a C-wire because old thermostats ran on batteries or didn't need power at all.
 
 The good news: you usually have options. In order of what to try first, they are **an unused wire already in the wall**, **an adapter kit at the furnace**, **a plug-in transformer**, **new cable**, or **a thermostat that works without C**.
 
@@ -137,7 +137,7 @@ Some smart thermostats work without C, either by **power stealing** (drawing a s
 
 - **Power stealing** can cause the furnace or fan to **click, short cycle or turn on briefly** on some equipment, and the thermostat may drop Wi-Fi or reboot when its internal battery runs low. If you're already seeing that, see [smart thermostat not connecting to Wi-Fi](/smart-home/smart-thermostat-not-connecting-to-wifi/).
 - **Battery models** need fresh batteries regularly and may limit features to save power.
-- The maker's compatibility checker is the best guide. Don't assume a model works on your system without checking.
+- The maker's compatibility checker is the best guide. Don't assume a model [works on your system without checking](https://www.energystar.gov/products/smart_home_tips/smart_thermostats).
 
 ## Which option should you pick?
 
@@ -154,7 +154,7 @@ Some smart thermostats work without C, either by **power stealing** (drawing a s
 
 Not every thermostat circuit is a 24 V system, and none of these options apply if yours isn't.
 
-- **Thick wires or wire nuts at the thermostat** often mean a **line voltage** thermostat for electric baseboard heat at 120 or 240 V. A standard smart thermostat can't connect to these. You need one rated for line voltage.
+- **Thick wires or wire nuts at the thermostat** often mean a [**line voltage** thermostat](https://www.energy.gov/energysaver/electric-resistance-heating) for electric baseboard heat at 120 or 240 V. A standard smart thermostat can't connect to these. You need one rated for line voltage.
 - **Gas fireplaces and some wall furnaces** use **millivolt** systems with no transformer. They need a thermostat made for millivolt systems.
 - **Boilers and zone controls** may have the C terminal on a separate zone panel or transformer. Check the panel's labels and manual.
 

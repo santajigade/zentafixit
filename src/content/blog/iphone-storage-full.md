@@ -61,7 +61,7 @@ The iPhone Storage screen also shows **recommendations** near the top, such as o
 
 ## 2. Offload apps you rarely use
 
-**Offloading** removes the app but keeps its documents and data. The icon stays on your Home Screen with a small cloud symbol, and tapping it reinstalls the app.
+**Offloading** removes the app but [keeps its documents and data](https://support.apple.com/en-us/108429). The icon stays on your Home Screen with a small cloud symbol, and tapping it reinstalls the app.
 
 **Fix:**
 
@@ -152,7 +152,7 @@ If you've done everything above and still need room, move large files elsewhere.
 
 ## Not enough space for an iOS update?
 
-- Update from a computer using Finder (Mac) or the Apple Devices app or iTunes (Windows). This needs far less free space on the phone.
+- [Update from a computer](https://support.apple.com/en-us/108905) using Finder (Mac) or the Apple Devices app or iTunes (Windows). This needs far less free space on the phone.
 - Offload a few large apps temporarily (fix 2) and reinstall them after the update.
 - Some updates prompt you to remove apps temporarily and reinstall them afterward. Follow the prompt if it appears.
 

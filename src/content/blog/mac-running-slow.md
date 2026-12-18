@@ -93,7 +93,7 @@ Apps that launch at login slow down startup and keep using memory in the backgro
 
 **Fix:**
 
-1. Open **System Settings > General > Login Items** (called **Login Items & Extensions** on newer macOS versions).
+1. Open **System Settings > General > Login Items** (called [**Login Items & Extensions**](https://support.apple.com/guide/mac-help/remove-login-items-resolve-startup-problems-mh21210/mac) on newer macOS versions).
 2. Under **Open at Login**, select apps you don't need right away and click the **minus** button below the list.
 3. Under **Allow in the Background**, turn off items for apps you no longer use.
 4. Restart and see whether startup feels quicker.
@@ -128,7 +128,7 @@ Updates often fix bugs that cause slowdowns, heat and battery drain.
 
 **Fix:**
 
-- Open **System Settings > General > Software Update** and install what's available. Back up first with Time Machine or another method.
+- Open **System Settings > General > Software Update** and [install what's available](https://support.apple.com/en-us/108382). Back up first with Time Machine or another method.
 - Update your apps in the App Store, and update apps from other sources in their own menus.
 - An app built for an older Mac may run slowly on Apple silicon. Check the developer's website for a newer version.
 
@@ -156,7 +156,7 @@ Macs slow themselves down when they get too hot, to protect the chip. Older Macs
 
 ## Still slow after all that?
 
-- **Try Safe Mode.** It starts the Mac with only essential software. On Apple silicon, shut down, then press and hold the power button until startup options appear. Select your startup disk, hold **Shift** and click **Continue in Safe Mode**. On Intel Macs, hold **Shift** right after turning it on. If it's fast in Safe Mode, a login item or add-on is the cause.
+- **Try Safe Mode.** It [starts the Mac with only essential software](https://support.apple.com/en-us/116946). On Apple silicon, shut down, then press and hold the power button until startup options appear. Select your startup disk, hold **Shift** and click **Continue in Safe Mode**. On Intel Macs, hold **Shift** right after turning it on. If it's fast in Safe Mode, a login item or add-on is the cause.
 - **Try a new user account.** If a fresh account is fast, the problem is in your own settings or apps.
 - **Reinstall macOS** from macOS Recovery as a last resort. Back up first. Reinstalling normally keeps your files, but a backup protects you if anything goes wrong.
 

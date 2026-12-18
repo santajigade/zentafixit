@@ -70,7 +70,7 @@ Inside each slot are spring metal contacts that should grip the plug blade tight
 **Fix:**
 
 - Signs of a worn receptacle: plugs slide in with almost no resistance, droop or fall out, or the plug face is discolored.
-- Replace the receptacle. A standard outlet costs only a few dollars. Here's [how to replace an outlet](/electrical/how-to-replace-an-outlet/) step by step, with the breaker off and the power verified dead.
+- [Replace the receptacle](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/). A standard outlet costs only a few dollars. Here's [how to replace an outlet](/electrical/how-to-replace-an-outlet/) step by step, with the breaker off and the power verified dead.
 - Match the replacement to the circuit (15 A or 20 A) and to the type you're removing, such as GFCI or tamper-resistant. Check the label on the old one and on the breaker.
 
 ## 3. A damaged plug or cord
@@ -113,7 +113,7 @@ Space heaters, window air conditioners, microwaves and hair dryers pull a lot of
 **Fix:**
 
 - Plug high-draw appliances directly into a wall outlet, not a power strip or light-duty extension cord.
-- Run only one heating appliance per outlet, and switch it off before plugging in.
+- [Run only one heating appliance per outlet](https://www.esfi.org/dont-overload-your-home/), and switch it off before plugging in.
 - If an outlet sparks or warms up under these loads, replace it and check that the circuit isn't overloaded.
 
 ## 7. A short circuit in the device
@@ -144,7 +144,7 @@ Call a licensed electrician if:
 
 - The outlet sparks with **more than one device**, or sparks again after you switch devices off first.
 - You see **scorch marks, melting or discoloration** on the outlet, cover plate or plug blades.
-- You hear **buzzing or crackling**, or the outlet feels **warm**.
+- You hear [**buzzing or crackling**](https://www.esfi.org/home-wiring-safety-tips/), or the outlet feels **warm**.
 - You smell **burning or hot plastic**, even once.
 - The breaker trips when you plug something in, or several outlets have the same problem.
 - You find loose or damaged wires behind the outlet, or you're not comfortable replacing it yourself.

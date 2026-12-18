@@ -106,7 +106,7 @@ Most outlets on a circuit are **daisy-chained**: power passes through each outle
 
 ## 5. A worn-out outlet
 
-Old outlets lose their grip. If plugs **fall out**, feel loose, or devices work only when the plug is wiggled, the contacts inside are worn. Poor contact can also cause heat at the plug.
+Old outlets lose their grip. If [plugs **fall out**, feel loose](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/), or devices work only when the plug is wiggled, the contacts inside are worn. Poor contact can also cause heat at the plug.
 
 **Fix:**
 
@@ -115,7 +115,7 @@ Old outlets lose their grip. If plugs **fall out**, feel loose, or devices work 
 
 ## 6. A burnt or melted outlet
 
-A failed connection, a loose plug or an overloaded outlet can **overheat**. You may see brown or black marks, melted plastic, or smell burning. The outlet may have stopped working because the connection burned through.
+A failed connection, a loose plug or an [overloaded outlet can **overheat**](https://www.esfi.org/dont-overload-your-home/). You may see brown or black marks, melted plastic, or smell burning. The outlet may have stopped working because the connection burned through.
 
 **Fix:**
 
@@ -137,7 +137,7 @@ If no GFCI is tripped, no breaker is tripped, there's no switch, and you can't s
 Call a licensed electrician if:
 
 - You see **scorch marks**, melted plastic or smell burning at any outlet.
-- An outlet or cover plate feels **warm**.
+- An outlet or [cover plate feels **warm**](https://www.esfi.org/home-wiring-safety-tips/).
 - Several outlets are dead and no GFCI or breaker is tripped.
 - A breaker or GFCI won't reset or keeps tripping.
 - You're not comfortable working inside an outlet box.

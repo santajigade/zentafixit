@@ -23,9 +23,9 @@ The risk is not small. The U.S. Consumer Product Safety Commission (CPSC) has es
 
 Every listed cord has its ratings printed on the jacket or on a tag near the plug. Two parts matter most.
 
-**The gauge (AWG).** This is the wire size, and the number runs backward: a lower number means thicker wire that can carry more current. CPSC says household extension cords "should be at least 16 AWG, unless they are 18 AWG with fuse protection." The thin 18 gauge lamp cords many of us have in a drawer are for lamps and small electronics, not for anything that heats.
+**The gauge (AWG).** This is the wire size, and the number runs backward: a lower number means thicker wire that can carry more current. CPSC says [household extension cords](https://www.cpsc.gov/s3fs-public/5032.pdf) "should be at least 16 AWG, unless they are 18 AWG with fuse protection." The thin 18 gauge lamp cords many of us have in a drawer are for lamps and small electronics, not for anything that heats.
 
-**The letters.** ESFI publishes the code. The one to look for outdoors is **W**, which means rated for outdoor use. The others describe the build: S for general use, J for standard 300 volt insulation, T for vinyl thermoplastic, P for parallel wire, O for oil resistant and E for a TPE jacket. So a cord printed SJTW is a general use, 300 volt, vinyl jacketed cord rated for outdoors.
+**The letters.** ESFI publishes [the letter code](https://esfi.org/extension-cord-safety). The one to look for outdoors is **W**, which means rated for outdoor use. The others describe the build: S for general use, J for standard 300 volt insulation, T for vinyl thermoplastic, P for parallel wire, O for oil resistant and E for a TPE jacket. So a cord printed SJTW is a general use, 300 volt, vinyl jacketed cord rated for outdoors.
 
 <figure><img src="/images/posts/extension-cord-safety-jacket-code.svg" alt="Diagram of an extension cord jacket printed 16 AWG SJTW, with labels explaining that 16 AWG is the wire size and lower numbers are thicker, S means general use, J means 300 volt insulation, T means vinyl thermoplastic and W means rated for outdoor use." width="640" height="380" loading="lazy" /><figcaption>The W at the end is the one letter that matters for outdoor use.</figcaption></figure>
 
@@ -49,7 +49,7 @@ Two rules from the chart that are easy to forget. First, ESFI says to use a cord
 
 ## Space heaters skip the cord entirely
 
-Here is the case where the chart does not apply. A 1,500 watt heater at 12.5 amps fits inside a 25 ft 16 AWG cord's 13 amp row on paper, yet every safety agency says not to do it. Ready.gov: "Plug space heaters directly into wall outlets, don't use an extension cord or power strip." The U.S. Fire Administration and CPSC say the same, and CPSC adds that the heater plug should fit tightly in the wall outlet; if it doesn't, don't use that outlet.
+Here is the case where the chart does not apply. A 1,500 watt heater at 12.5 amps fits inside a 25 ft 16 AWG cord's 13 amp row on paper, yet every safety agency says not to do it. [Ready.gov](https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_portable-heater-fire-safety_flyer.pdf): "Plug space heaters directly into wall outlets, don't use an extension cord or power strip." The U.S. Fire Administration and CPSC say the same, and CPSC adds that the heater plug should fit tightly in the wall outlet; if it doesn't, don't use that outlet.
 
 The reason given by the Office of Congressional Workplace Rights is that space heaters "draw considerable electric current" and "can also overheat extension cords and power strips." If the heater's cord is too short to reach, move the heater, not the outlet. Our [space heater safety guide](/home-safety/space-heater-safety/) covers placement and clearances.
 

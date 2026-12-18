@@ -51,7 +51,7 @@ Sometimes there is no lid in reach, or flames have already spread past the rim. 
 
 **Baking soda or salt, for a small fire.** Illinois Extension says to "use salt or baking soda to extinguish small grease fires," and the CPSC recommends baking soda for food fires. Pour it on generously. This only works on a small fire, and it is not a substitute for the lid.
 
-**A fire extinguisher, if it is the right kind.** Illinois Extension says a kitchen extinguisher should be labeled "at least B or K," and warns that one with only a class A label "will not work on a grease fire." Use the PASS method from at least 6 feet back: pull the pin, aim low at the base of the fire, squeeze slowly, and sweep side to side. Our guide on [how to use a fire extinguisher](/home-safety/how-to-use-fire-extinguisher/) covers the classes and placement.
+**A fire extinguisher, if it is the right kind.** Illinois Extension says a kitchen extinguisher should be labeled "at least B or K," and warns that one with only a class A label "will not work on a grease fire." Use the [PASS method](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/) from at least 6 feet back: pull the pin, aim low at the base of the fire, squeeze slowly, and sweep side to side. Our guide on [how to use a fire extinguisher](/home-safety/how-to-use-fire-extinguisher/) covers the classes and placement.
 
 **Get out.** Illinois Extension's rule for extinguishers is short: "If the fire does not go out immediately, leave the area." Call the fire department once you are out, and call them even if you did put it out, as the same source advises any time you use an extinguisher.
 
@@ -90,7 +90,7 @@ A short checklist before the big meal:
 
 1. **Put a lid next to every pan of oil** before the oil goes on the heat, not in the cupboard.
 2. **Heat oil slowly.** Illinois Extension says that if oil smells or starts to smoke it is too hot, so turn the burner off and move the pan off the heat. Most cooking oils smoke at 350 to 450°F.
-3. **Stay with the stovetop.** USFA: "Stand by your pan. If you leave the kitchen, turn the burner off."
+3. [**Stay with the stovetop.**](https://www.ready.gov/home-fires) USFA: "Stand by your pan. If you leave the kitchen, turn the burner off."
 4. **Clear the area around the stove.** The NFPA says to keep oven mitts, wooden utensils and towels at least 3 feet from the cooking area, and to turn pot handles toward the back.
 5. **Check the extinguisher label** for B or K, and know where it is.
 6. **Test the smoke alarms.** The CPSC says to test them monthly. If one chirps, our guide to a [chirping smoke detector](/home-safety/smoke-detector-chirping/) explains why.

@@ -54,7 +54,7 @@ Most of these are quick to fix. The one exception is a **swollen battery**: if t
 
 ## 1. Charging while you use it
 
-Charging makes heat, and so does a busy processor. Doing both at once, such as gaming or streaming while plugged in, is the single most common reason a phone gets uncomfortably hot. Many phones will slow charging or pause it until they cool.
+Charging makes heat, and so does a busy processor. Doing both at once, such as [gaming or streaming while plugged in](https://support.google.com/pixelphone/answer/3333708?hl=en), is the single most common reason a phone gets uncomfortably hot. Many phones will slow charging or pause it until they cool.
 
 **Fix:**
 
@@ -98,7 +98,7 @@ Phones are built to work in normal room temperatures. A parked car in summer can
 
 ## 5. A rogue app running in the background
 
-If the phone gets hot while you're not using it, an app is often stuck doing something in the background: syncing, using location, or crashing and restarting. Android's battery usage screen shows which apps use the most power.
+If the phone gets hot while you're not using it, an app is often stuck doing something in the background: syncing, using location, or crashing and restarting. Android's [battery usage screen](https://support.google.com/pixelphone/answer/6090599?hl=en) shows which apps use the most power.
 
 **Fix:**
 
@@ -146,7 +146,7 @@ Lithium-ion batteries can swell as they age or after damage. Signs include a scr
 - **Stop charging and stop using it.** Power it off if you can do so without pressing on the bulge.
 - **Don't press, puncture or try to flatten it,** and don't try to pry the battery out yourself.
 - **Keep it on a hard, non-flammable surface,** away from heat, bedding and paper.
-- **Take it to the manufacturer or a reputable repair shop** for a battery replacement. Don't throw it in the trash. Ask the shop or your local recycling center how to dispose of it safely.
+- **Take it to the manufacturer or a reputable repair shop** for a battery replacement. [Don't throw it in the trash](https://www.epa.gov/recycle/used-lithium-ion-batteries). Ask the shop or your local recycling center how to dispose of it safely.
 
 ## When to call a pro
 

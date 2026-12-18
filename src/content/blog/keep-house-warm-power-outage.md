@@ -92,7 +92,7 @@ Your body is the best heater you have. Keeping it warm is just as important as k
 
 These are the heat sources that make winter outages deadly. They can release **carbon monoxide** or start fires, and opening a window or the garage door doesn't make them safe.
 
-- **Gas ovens and stovetops.** Don't leave them on or open the oven door to heat the room.
+- [**Gas ovens and stovetops.**](https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_heating-your-home_safely_flyer.pdf) Don't leave them on or open the oven door to heat the room.
 - **Charcoal or gas grills** and **camp stoves**, even in a garage or on a covered porch.
 - **Outdoor patio heaters** and other heaters not labeled for indoor use.
 - **Generators** inside the house, garage, basement, crawl space or shed.
@@ -104,7 +104,7 @@ If anyone gets a headache, dizziness, weakness, nausea or confusion, get everyon
 
 Some backup heat is safe when you use it the right way.
 
-- **Fireplace or wood stove:** Use it only if it's been inspected and is in good repair. Open the damper before lighting, keep a screen in place, never leave the fire unattended, and keep anything that can burn at least 3 feet away.
+- **Fireplace or wood stove:** Use it only if it's been inspected and is in good repair. Open the damper before lighting, keep a screen in place, never leave the fire unattended, and [keep anything that can burn](https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf) at least 3 feet away.
 - **Heaters labeled for indoor use:** Some propane and kerosene heaters are made for indoor use. Follow the manual exactly, including any ventilation it calls for, refuel only outdoors after it cools, and keep a CO alarm in the room.
 - **Electric heat on backup power:** A typical space heater draws a lot of power, so it runs only a short time on a portable power station. An **electric blanket** or heated throw uses much less. See [what size power station do I need](/solar-power/what-size-power-station-do-i-need/). If you do run a space heater on a generator, follow [space heater safety](/home-safety/space-heater-safety/) rules.
 
@@ -114,7 +114,7 @@ A gas or propane furnace usually needs only a modest amount of electricity for i
 
 - **Never backfeed** by plugging a generator into a wall outlet or dryer outlet with a double male cord. It can electrocute utility workers and start fires.
 - Use a **transfer switch** or **interlock kit** installed by a licensed electrician. See [transfer switch vs interlock](/electrical/generator-transfer-switch-explained/).
-- Run the generator **outdoors only**, at least 20 feet from the house, with the exhaust pointed away.
+- Run the generator [**outdoors only**](https://www.ready.gov/home-fires), at least 20 feet from the house, with the exhaust pointed away.
 - A heat pump or electric furnace needs much more power than a gas furnace. Check with an HVAC technician or electrician before trying to run one on a portable generator.
 
 ## 7. Protect your pipes

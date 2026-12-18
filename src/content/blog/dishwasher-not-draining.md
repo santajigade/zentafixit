@@ -95,7 +95,7 @@ If the dishwasher stopped draining **right after a new garbage disposal was inst
 
 ## 4. Clogged air gap
 
-Some kitchens have an **air gap**: a small chrome or plastic cap on the sink deck or countertop. It stops dirty sink water from siphoning back into the dishwasher. Food can clog it, so water spurts out of the cap when the dishwasher drains.
+Some kitchens have an **air gap**: a small chrome or plastic cap on the sink deck or countertop. It [stops dirty sink water](https://products.geappliances.com/appliance/gea-support-search-content?contentId=17895) from siphoning back into the dishwasher. Food can clog it, so water spurts out of the cap when the dishwasher drains.
 
 **Fix:**
 
@@ -112,7 +112,7 @@ The dishwasher drains into the same pipe as your kitchen sink. If the sink is sl
 
 - Run the disposal with cold water until it sounds clear, then start a drain again.
 - If the sink itself drains slowly, clear it first with a plunger (cover the other basin and the air gap) or a drain snake. Our guide to a [clogged sink drain](/plumbing/clogged-sink-drain/) covers it step by step.
-- Avoid chemical drain cleaners. They can damage the dishwasher and the disposal.
+- [Avoid chemical drain cleaners](https://products.geappliances.com/appliance/gea-support-search-content?contentId=16240). They can damage the dishwasher and the disposal.
 
 ## 6. Drain pump or check valve problem
 

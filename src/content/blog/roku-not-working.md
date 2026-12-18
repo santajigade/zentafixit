@@ -62,7 +62,7 @@ Streaming sticks are small computers and they can freeze. A full restart clears 
 1. **Unplug the stick's power cable** (not just the HDMI end) and the **TV's power cord**.
 2. Wait about **30 seconds**.
 3. Plug the TV in and turn it on, then plug the stick back in.
-4. If the menus respond, you can also restart from the settings menu next time. On Roku it's under **Settings > System** (on some models inside **Power**), and on Fire TV under **Settings > My Fire TV**.
+4. If the menus respond, you can also [restart from the settings menu](https://support.roku.com/en-us/article/29562302017815) next time. On Roku it's under **Settings > System** (on some models inside **Power**), and on Fire TV under **Settings > My Fire TV**.
 
 ## 2. Wrong input or a bad HDMI connection
 
@@ -109,7 +109,7 @@ If the menus work but nothing plays, or you see a "not connected" message, the s
 
 **Fix:**
 
-- Restart your **router and modem**: unplug them for 30 seconds, then wait for the internet light to come back.
+- Restart your **router and modem**: [unplug them for 30 seconds](https://help.netflix.com/en/node/230), then wait for the internet light to come back.
 - On the stick, open its **network settings** and run the connection check or select your network again. Re-enter the Wi-Fi password carefully.
 - Move the router closer or remove obstacles. A stick behind a TV gets weaker Wi-Fi. Some sticks support a USB or Ethernet adapter for a wired connection.
 - If shows start and then stall, see our guide to [streaming that keeps buffering](/tv-audio/streaming-keeps-buffering/).
@@ -160,7 +160,7 @@ A Roku TV is a normal TV with HDMI ports, so a Fire TV Stick or any other stream
 A factory reset erases everything and returns the stick to its out-of-the-box state. Use it as a last resort.
 
 - **From the menus:** both Roku and Fire TV have a factory reset option in their settings. Look under **System** (Roku) or **My Fire TV** (Fire TV).
-- **Roku reset button:** many Roku devices have a small reset button on the device. Press and hold it until the status light flashes. Check Roku's instructions for your model.
+- **Roku reset button:** many Roku devices have a small reset button on the device. Press and hold it until the status light flashes. Check [Roku's instructions](https://support.roku.com/en-us/article/208757008) for your model.
 - After the reset, you'll set up Wi-Fi, sign in to your account and reinstall apps.
 - If the stick still won't power on or show a picture on any port of any TV, it has probably failed.
 

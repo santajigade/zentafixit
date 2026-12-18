@@ -59,7 +59,7 @@ A big battery with a small inverter can run small things for a long time. A smal
 
 ## 2. List what you need to run
 
-Start with real essentials: food storage, light, communication, and any medical equipment. Find the watts on each device's nameplate, power adapter or manual. A plug-in watt meter (about $15 to $30) measures the real draw and is more accurate than any chart.
+Start with real essentials: food storage, light, communication, and any medical equipment. Find the watts on each device's nameplate, power adapter or manual. A plug-in watt meter (about $15 to $30) [measures the real draw](https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use) and is more accurate than any chart.
 
 The figures below are **typical approximate ranges only**. Your appliances may be very different, so always check the nameplate.
 
@@ -149,7 +149,7 @@ Long outages need a recharge plan. Most stations can charge from a wall outlet, 
 
 ## 9. Use it safely
 
-- **Never backfeed your house.** Don't plug a power station (or generator) into a wall outlet with a double-male cord. It can energize utility lines and injure line workers, and it bypasses your breakers.
+- **Never backfeed your house.** Don't plug a power station (or generator) into a wall outlet with a double-male cord. It can [energize utility lines and injure line workers](https://archive.cdc.gov/www_cdc_gov/disasters/poweroutage/workersafety.html), and it bypasses your breakers.
 - Run devices from the station's own outlets with properly rated extension cords. Don't chain several cords together.
 - Keep it dry and away from heat, and leave the vents clear.
 - Follow the manufacturer's charging temperature limits. Many lithium batteries shouldn't be charged below freezing.

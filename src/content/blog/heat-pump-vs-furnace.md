@@ -52,13 +52,13 @@ There's no single winner. The better choice depends mostly on **your climate**, 
 
 A **heat pump** works like an air conditioner in reverse. Refrigerant absorbs heat from the outdoor air (there is still usable heat in air well below freezing), a compressor concentrates it, and an indoor coil releases it into your ducts. In summer, a reversing valve flips the flow and it cools your home like a normal AC.
 
-A **gas furnace** burns natural gas (or propane) in a burner. The flame heats a metal heat exchanger, a blower pushes house air across it, and the combustion gases leave through a vent pipe or flue. Because a heat pump moves heat instead of making it, it can deliver more heat than the energy it uses. A furnace can't.
+A **gas furnace** burns natural gas (or propane) in a burner. The flame heats a metal heat exchanger, a blower pushes house air across it, and the combustion gases leave through a vent pipe or flue. Because a heat pump [moves heat instead of making it](https://www.energy.gov/energysaver/heat-pump-systems), it can deliver more heat than the energy it uses. A furnace can't.
 
 ## 2. Efficiency ratings: AFUE, HSPF2, SEER2 and COP
 
 The two systems use different ratings, so you can't compare the numbers directly.
 
-- **AFUE** (furnaces): the percentage of the fuel's energy that ends up as heat in your home over a season. High-efficiency condensing furnaces are rated 90% or higher.
+- **AFUE** (furnaces): the percentage of the fuel's energy that ends up as heat in your home over a season. [High-efficiency condensing furnaces](https://www.energy.gov/node/374305) are rated 90% or higher.
 - **HSPF2** (heat pump heating): how much heat a heat pump delivers per unit of electricity over a typical heating season. Higher is better.
 - **SEER2** (cooling): the same idea for cooling. It applies to heat pumps and central ACs.
 - **COP** (coefficient of performance): heat out divided by energy in at a given moment. A COP of 1 means one unit of heat for one unit of electricity. Heat pumps often run at a COP of roughly 2 to 4 in mild weather, and lower as it gets colder.
@@ -132,7 +132,7 @@ A **dual-fuel** or **hybrid** system pairs a heat pump with a gas furnace instea
 A **gas furnace is a combustion appliance**. A blocked flue, cracked heat exchanger or poor venting can let **carbon monoxide** (CO) into your home. CO has no smell or color.
 
 - Install **CO alarms** on every level and near sleeping areas, and follow your local code and the alarm maker's instructions.
-- Have the furnace inspected regularly by a qualified technician.
+- Have the furnace [inspected regularly by a qualified technician](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers).
 - If a CO alarm sounds, get everyone outside and call 911 or your gas utility. See [carbon monoxide alarm going off](/home-safety/carbon-monoxide-alarm-going-off/).
 
 A heat pump burns no fuel, so it produces no CO. You still need CO alarms if the home has any other fuel-burning appliance or an attached garage. Heat pumps and backup heat strips draw a lot of power at 240 V, so wiring work belongs with a licensed electrician or HVAC installer.

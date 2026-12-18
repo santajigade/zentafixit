@@ -56,7 +56,7 @@ The most common causes are a **half-tripped 240 V breaker**, a **clogged vent** 
 
 ## 1. Wrong cycle or settings
 
-Air-only cycles, a delicate setting with very low heat, or a damp-sensing cycle ending early can look like a heating failure.
+Air-only cycles, a delicate setting with very low heat, or a [damp-sensing cycle](https://www.energystar.gov/products/clothes_dryers) ending early can look like a heating failure.
 
 **Fix:** Run a timed cycle on the highest heat setting with a few damp towels. If that heats, the dryer is fine.
 
@@ -72,12 +72,12 @@ An electric dryer uses a **double-pole breaker** (two handles tied together). Th
 
 ## 3. Clogged lint screen or vent
 
-A dryer needs a lot of airflow. When the lint screen, the vent hose or the outside duct is blocked, heat builds up inside, safety thermostats shut the burner or element off, and drying takes far longer. Lint buildup is also a fire hazard.
+A dryer needs a lot of airflow. When the lint screen, the vent hose or the outside duct is blocked, heat builds up inside, safety thermostats shut the burner or element off, and drying takes far longer. [Lint buildup is also a fire hazard](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical).
 
 **Fix:**
 
 - Clean the lint screen and wash it with warm, soapy water if dryer sheets have left a film.
-- Pull the dryer out and check the hose behind it for kinks or crushing. Replace flimsy plastic or foil hose with semi-rigid or rigid metal duct.
+- Pull the dryer out and check the hose behind it for kinks or crushing. Replace flimsy plastic or foil hose with [semi-rigid or rigid metal duct](https://www.nps.gov/articles/p52-dryer-fires.htm).
 - Use a vent brush kit to clean the duct from both ends, and check the outside flap opens freely.
 
 ## 4. Blown thermal fuse

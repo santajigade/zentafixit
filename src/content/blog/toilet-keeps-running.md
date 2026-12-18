@@ -46,7 +46,7 @@ Almost every case comes down to **a flapper that doesn't seal, a chain that's th
 
 1. **Lift the tank lid** and set it somewhere safe. It's heavy porcelain and breaks easily.
 2. **Watch the overflow tube** (the open pipe in the middle). If water is spilling into the top of it, the water level is too high or the fill valve won't shut off. Go to steps 2 and 6.
-3. **If not, add a few drops of food coloring** or a dye tablet to the tank water. Don't flush.
+3. **If not, [add a few drops of food coloring](https://www.epa.gov/watersense/fix-leak-week)** or a dye tablet to the tank water. Don't flush.
 4. **Wait 15 to 30 minutes**, then look in the bowl.
     - **Colored water in the bowl?** Water is leaking past the flapper. Go to steps 1, 4 and 5.
     - **Bowl still clear?** The tank is sealing. Check the refill tube and fill valve (steps 3 and 6).
@@ -84,7 +84,7 @@ The small flexible tube from the fill valve sends some water into the overflow t
 
 ## 4. Replace the flapper
 
-The rubber flapper seals the hole at the bottom of the tank. Over time, chlorine and minerals make it stiff, warped or slimy, so water seeps past it into the bowl. This is the most common cause of a running toilet and of the "phantom flush" refill.
+The rubber flapper seals the hole at the bottom of the tank. Over time, chlorine and minerals make it stiff, warped or slimy, so water seeps past it into the bowl. This is [the most common cause of a running toilet](https://www.epa.gov/watersense/residential-toilets) and of the "phantom flush" refill.
 
 **Fix:**
 

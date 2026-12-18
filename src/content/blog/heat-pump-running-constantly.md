@@ -52,7 +52,7 @@ It becomes a problem when it runs nonstop in **mild weather**, can't reach the s
 
 ## 1. It's cold outside, and that's normal
 
-A heat pump moves heat from the outdoor air into your home. The colder it gets outside, the less heat it can move each hour, while your house loses heat faster. So on cold days it simply has to run longer. Many variable-speed (inverter) heat pumps are also designed to run almost all the time at low speed, which is quieter and more even than cycling on and off.
+A heat pump [moves heat from the outdoor air](https://www.energy.gov/energysaver/heat-pump-systems) into your home. The colder it gets outside, the less heat it can move each hour, while your house loses heat faster. So on cold days it simply has to run longer. Many variable-speed (inverter) heat pumps are also designed to run almost all the time at low speed, which is quieter and more even than cycling on and off.
 
 **Fix:**
 
@@ -72,7 +72,7 @@ If the thermostat is set higher than the heat pump can comfortably reach, or you
 
 ## 3. A dirty filter or blocked vents
 
-A clogged filter or closed vents cut airflow across the indoor coil. Less air means less heat delivered to your rooms, so the heat pump runs longer to make up for it. Poor airflow can also make the system shut down on a safety limit.
+A clogged filter or closed vents [cut airflow across the indoor coil](https://www.energy.gov/energysaver/air-source-heat-pumps). Less air means less heat delivered to your rooms, so the heat pump runs longer to make up for it. Poor airflow can also make the system shut down on a safety limit.
 
 **Fix:**
 
@@ -110,7 +110,7 @@ If your home loses heat quickly, any heat pump will run longer. Common culprits 
 **Fix:**
 
 - Feel for drafts around doors, windows and outlets on outside walls. Add weatherstripping and door sweeps.
-- Look at ducts you can reach. Seal loose joints with foil tape or duct mastic, not cloth duct tape.
+- Look at ducts you can reach. Seal loose joints with [foil tape or duct mastic](https://www.energystar.gov/saveathome/heating-cooling), not cloth duct tape.
 - Close the fireplace damper when you're not using it.
 - If the heat pump couldn't keep up even when it was new, ask an HVAC contractor about a load calculation to check the system size.
 

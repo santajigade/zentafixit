@@ -104,7 +104,7 @@ A full antivirus scan reads every file on the drive. Cloud sync apps like OneDri
 **Fix:**
 
 - In **Windows Security > Virus & threat protection**, see if a scan is running. Let it finish, or schedule scans for a time you're not using the PC.
-- Run only one antivirus program. Two real-time scanners fighting each other cause heavy disk use. If you installed another antivirus, Microsoft Defender normally turns its real-time protection off on its own.
+- Run only one antivirus program. Two real-time scanners fighting each other cause heavy disk use. If you installed another antivirus, [Microsoft Defender normally turns](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app) its real-time protection off on its own.
 - Pause cloud sync from its icon near the clock while you work, and let it catch up later.
 - If usage is high and you can't find a reason, run a full scan in Windows Security to rule out malware.
 
@@ -114,7 +114,7 @@ Every app that starts with Windows reads from the disk at the same moment. On a 
 
 **Fix:**
 
-- Open Task Manager and go to **Startup apps** (called the Startup tab in Windows 10).
+- [Open Task Manager](https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows) and go to **Startup apps** (called the Startup tab in Windows 10).
 - Disable apps you don't need right away: chat apps, updaters, launchers, helper tools. Leave security software and drivers for touchpads, audio or graphics alone.
 - Restart and compare.
 
@@ -159,7 +159,7 @@ If Task Manager's Performance tab says **HDD**, your PC has a spinning hard driv
 
 - Make sure Windows, your drivers and your BIOS are up to date from the PC maker's support page.
 - Try a **clean boot**: in `msconfig` on the Services tab, check **Hide all Microsoft services**, then disable the rest and restart. If the problem goes away, turn services back on a few at a time to find the culprit. Undo this when you're done.
-- As a last resort, back up your files and use **Settings > System > Recovery > Reset this PC**.
+- As a last resort, back up your files and [use **Settings > System > Recovery > Reset this PC**](https://support.microsoft.com/en-us/windows/experience/backup-recovery/reset-your-pc).
 
 ## When to call a pro
 

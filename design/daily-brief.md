@@ -5,7 +5,7 @@ Run this once per day. Work in the repo clone at /home/claude/zentafixit.
 ## 1. Set up
 1. `cd /home/claude/zentafixit && git pull && npm ci`
 2. Read `AUTHORING.md` and `design/batch2-brief.md` (the writing rules) in full, and two example posts: `src/content/blog/gfci-outlet-keeps-tripping.md` and `src/content/blog/breaker-keeps-tripping.md`.
-3. Verified external link lists: `design/calc-urls.txt` and `design/ib-urls.txt` (use these paths instead of the /home/claude/... paths mentioned in older briefs). Internal links: only to guides that exist in `src/content/blog/` (URL `/<category>/<slug>/`).
+3. Every guide needs 2 or 3 authority links (AUTHORING.md "Authority links"; checked URLs in `design/authority-urls.txt`, verify any new one with WebFetch and add it there). Verified own-site link lists: `design/calc-urls.txt` and `design/ib-urls.txt` (use these paths instead of the /home/claude/... paths mentioned in older briefs). Internal links: only to guides that exist in `src/content/blog/` (URL `/<category>/<slug>/`).
 
 ## 2. Pick today's topics (seasonal first)
 Santaji's decision (2026-11-30): put seasonal topics first so guides have a better chance in Google Discover.

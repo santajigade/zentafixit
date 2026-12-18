@@ -56,7 +56,7 @@ Cables wear out at the ends, often where the cable bends. Cheap uncertified cabl
 **Fix:**
 
 - Use the cable that came with the phone, or one from Apple or a reputable brand. For Lightning, look for Apple's **MFi ("Made for iPhone")** certification on the packaging.
-- Plug the adapter into a **wall outlet**, not a power strip, a car socket or a sleeping computer.
+- [Plug the adapter into a **wall outlet**](https://support.apple.com/en-us/108805), not a power strip, a car socket or a sleeping computer.
 - Check the cable for fraying, kinks or bent connectors, and the adapter for damaged prongs.
 - For faster charging, Apple recommends a USB-C power adapter rated **20 W or more**. A small 5 W cube works but is slow.
 
@@ -77,7 +77,7 @@ Pocket lint builds up in the port and gets packed down each time you plug in. Ev
 
 If your iPhone always stops at 80%, it's probably a battery-saving feature, not a fault.
 
-- **Optimized Battery Charging** learns your routine and holds the charge at 80% until shortly before you usually unplug, such as overnight. When it's holding, a Lock Screen notification usually lets you charge now.
+- **Optimized Battery Charging** learns your routine and [holds the charge at 80%](https://support.apple.com/en-us/108055) until shortly before you usually unplug, such as overnight. When it's holding, a Lock Screen notification usually lets you charge now.
 - **Charge limits:** iPhone 15 and later models can set a fixed charging limit, such as 80%.
 
 **Fix:** Open **Settings > Battery**, then **Charging** or **Battery Health & Charging**, depending on your model and iOS version. Turn off Optimized Battery Charging or raise the limit if you need a full charge today. Many people leave these on to slow battery wear.
@@ -118,7 +118,7 @@ Wireless (Qi) charging works on iPhone 8 and later. MagSafe is on most iPhone 12
 
 ## 7. Deal with a liquid detected alert
 
-Recent iPhones can detect liquid in the Lightning or USB-C port and show an alert that **charging is not available**. This protects the port and the phone from damage.
+Recent iPhones can [detect liquid in the Lightning or USB-C port](https://support.apple.com/en-ch/102643) and show an alert that **charging is not available**. This protects the port and the phone from damage.
 
 **Fix:**
 

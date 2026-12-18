@@ -73,14 +73,14 @@ Most space heaters are rated about 1,500 W, which draws about **12.5 amps** at 1
 
 **Do this:**
 
-- Plug the heater **directly into a wall outlet**, and push the plug all the way in.
+- Plug the heater [**directly into a wall outlet**](https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_portable-heater-fire-safety_flyer.pdf), and push the plug all the way in.
 - Don't run the cord under rugs, carpets or furniture, where heat builds up and damage goes unseen.
 - Don't share the outlet with another high-power appliance.
 - If the plug fits loosely or the outlet gets warm, use a different outlet and have that one checked. See [warm or hot outlet](/home-safety/outlet-warm-hot/).
 
 ## 3. Keep 3 feet clear on every side
 
-Most heater fires start when something that can burn is too close. Keep at least **3 feet** between the heater and curtains, bedding, sofas, chairs, clothes, paper, boxes and holiday decorations.
+Most heater fires start when something that can burn is too close. Keep [at least **3 feet**](https://www.ready.gov/sites/default/files/2023-12/ready-gov_winterready_heating-fire-safety-handout_0.pdf) between the heater and curtains, bedding, sofas, chairs, clothes, paper, boxes and holiday decorations.
 
 **Do this:**
 
@@ -99,7 +99,7 @@ A heater on a bed, a sofa cushion or a thick rug can tip over or block its own a
 
 ## 5. Turn it off when you leave or go to sleep
 
-Most safety groups advise turning a space heater off whenever you leave the room or go to sleep. Some models are designed for longer use, so check your manual, but the safest habit is simple: if no one is awake in the room, the heater is off.
+Most safety groups advise [turning a space heater off](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/) whenever you leave the room or go to sleep. Some models are designed for longer use, so check your manual, but the safest habit is simple: if no one is awake in the room, the heater is off.
 
 **Do this:**
 

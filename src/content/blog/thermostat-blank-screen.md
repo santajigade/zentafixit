@@ -108,7 +108,7 @@ If the pan keeps filling, or there's water on the ceiling or floor, call an HVAC
 
 ## 6. A blown fuse on the furnace control board
 
-Many furnace and air handler control boards have a small fuse, often an automotive-style blade fuse, that protects the 24-volt circuit. A short in the thermostat wiring, for example a wire nicked while hanging a picture or installing a new thermostat, can blow it.
+Many furnace and air handler [control boards have a small fuse](https://support.google.com/googlenest/answer/9233319), often an automotive-style blade fuse, that protects the 24-volt circuit. A short in the thermostat wiring, for example a wire nicked while hanging a picture or installing a new thermostat, can blow it.
 
 **Fix:**
 
@@ -140,7 +140,7 @@ If the thermostat has power at its terminals but stays blank, the thermostat its
 
 - **Check all the power points again:** breaker, service switch, furnace door and float switch.
 - **Look for blinking lights** on the furnace control board through the sight glass. No light at all usually means no power reaching the board.
-- **In cold weather,** keep pipes from freezing with safe space heaters and call for service, since the problem is likely at the furnace, not the thermostat.
+- **In cold weather,** keep pipes from freezing with [safe space heaters](https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters) and call for service, since the problem is likely at the furnace, not the thermostat.
 
 ## When to call an HVAC technician
 

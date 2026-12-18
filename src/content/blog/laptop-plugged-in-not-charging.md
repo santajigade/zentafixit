@@ -82,7 +82,7 @@ This clears temporary power-controller glitches.
 
 Some laptops have a tiny **battery reset pinhole** on the bottom. Check your manual.
 
-**Mac with an Intel chip:** reset the SMC (System Management Controller) using Apple's steps for your model. **Apple silicon Macs** (M1 and later): simply shut down, wait 30 seconds, and restart.
+**Mac with an Intel chip:** reset the SMC (System Management Controller) using Apple's steps for your model. [**Apple silicon Macs**](https://support.apple.com/en-us/116943) (M1 and later): simply shut down, wait 30 seconds, and restart.
 
 ## 6. Reinstall the battery driver (Windows)
 
@@ -99,7 +99,7 @@ Laptop batteries stop charging when they're too hot, to protect themselves. If t
 
 ## 8. Update BIOS and power software
 
-Laptop makers regularly fix charging bugs through BIOS/firmware updates. Run **Lenovo Vantage, Dell SupportAssist, HP Support Assistant, MyASUS**, or **Windows Update** (including optional updates). On a Mac, install the latest macOS from **System Settings → General → Software Update**.
+Laptop makers regularly fix charging bugs through BIOS/firmware updates. Run **Lenovo Vantage, Dell SupportAssist, HP Support Assistant, MyASUS**, or **Windows Update** (including optional updates). On a Mac, [install the latest macOS](https://support.apple.com/en-us/108382) from **System Settings → General → Software Update**.
 
 ## 9. Check battery health
 

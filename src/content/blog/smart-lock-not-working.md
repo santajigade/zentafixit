@@ -92,7 +92,7 @@ Many smart locks talk to your phone over **Bluetooth**, which only reaches a sho
 **Fix:**
 
 - Stand close to the door with Bluetooth turned on and the lock's app allowed to use it. If it works up close, range is the issue.
-- Plug the bridge or hub into an outlet closer to the lock, ideally in the same room or the next room, and check that its light shows it's online.
+- Plug the bridge or hub [into an outlet closer to the lock](https://support.google.com/googlenest/answer/9210317), ideally in the same room or the next room, and check that its light shows it's online.
 - Check that the bridge or Wi-Fi lock is on a network it supports. Many use 2.4 GHz only. If you changed your router or password, reconnect it in the app.
 - A metal door or thick walls between the bridge and the lock cut the range. Try a different outlet.
 - If the bridge keeps dropping, see our guide to [mesh Wi-Fi placement](/networking/mesh-wifi-placement/) to strengthen the signal near the door.
@@ -136,7 +136,7 @@ Lock makers fix bugs, battery reporting and connection problems through updates.
 **Fix:**
 
 - Update the lock's app on your phone.
-- In the app, check for a firmware update for the lock and bridge. Keep your phone close to the lock during the update and don't interrupt it.
+- In the app, [check for a firmware update](https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home) for the lock and bridge. Keep your phone close to the lock during the update and don't interrupt it.
 - Put in fresh batteries before a firmware update so the lock doesn't lose power partway through.
 
 ## Locked out with a dead lock?

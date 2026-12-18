@@ -1,0 +1,363 @@
+# Verified authority URLs (opened and checked, Dec 18, 2026)
+# One URL per line, grouped by site. Comment after # = guides that use it.
+# Add new URLs only after opening them with WebFetch and checking they support the sentence.
+
+## support.microsoft.com
+https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows  # ethernet-not-working, modem-lights-meaning, powerline-adapter-not-working
+https://support.microsoft.com/en-us/windows/experience/connectivity-networking/essential-network-settings-and-tasks-in-windows  # ethernet-not-working
+https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout  # internet-keeps-disconnecting, mesh-wifi-placement, wifi-extender-vs-mesh, wifi-not-showing-windows-11, wifi-slow-on-one-device
+https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows  # internet-keeps-disconnecting, modem-lights-meaning, wifi-connected-no-internet, wifi-not-showing-windows-11
+https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers  # external-drive-not-showing-up, keyboard-not-working, microphone-not-working-windows-11, screen-flickering, update-drivers-windows-11, usb-not-recognized
+https://support.microsoft.com/en-us/windows/experience/connectivity-networking/connect-to-a-wi-fi-network-in-windows  # wifi-slow-on-one-device
+https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app  # 100-percent-disk-usage, computer-running-slow-windows
+https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows  # 100-percent-disk-usage, how-to-add-ram-to-laptop, laptop-overheating
+https://support.microsoft.com/en-us/windows/experience/backup-recovery/reset-your-pc  # 100-percent-disk-usage
+https://support.microsoft.com/en-us/windows/windows-blue-screen-errors-60b01860-58f2-be66-7516-5c45a66ae3c6  # blue-screen-of-death
+https://support.microsoft.com/en-us/windows/experience/startup-boot/windows-startup-settings  # blue-screen-of-death, windows-11-black-screen
+https://support.microsoft.com/en-us/windows/experience/startup-boot/startup-repair  # blue-screen-of-death
+https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows  # computer-running-slow-windows
+https://support.microsoft.com/en-us/windows/experience/compatibility/windows-11-system-requirements  # computer-running-slow-windows
+https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-computer-memory  # how-to-add-ram-to-laptop
+https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key  # laptop-ssd-upgrade
+https://support.microsoft.com/en-us/windows/deployment/install-upgrade/create-installation-media-for-windows  # laptop-ssd-upgrade
+https://support.microsoft.com/en-us/windows/experience/backup-recovery/system-restore  # update-drivers-windows-11
+https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows  # monitor-no-signal, update-drivers-windows-11, windows-11-black-screen
+https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows  # windows-11-black-screen
+https://support.microsoft.com/en-us/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows  # controller-not-connecting-to-pc, controller-stick-drift, windows-11-no-sound
+https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows  # microphone-not-working-windows-11, windows-11-no-sound
+https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates  # windows-11-update-stuck
+https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows  # windows-11-update-stuck
+https://support.microsoft.com/en-US/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242  # bluetooth-speaker-not-connecting, controller-not-connecting-to-pc, keyboard-not-working, mouse-not-working
+https://support.microsoft.com/en-us/windows/help-in-disk-management-ad88ba19-f0d3-0809-7889-830f63e94405  # external-drive-not-showing-up
+https://support.microsoft.com/windows/10733da7-fa82-88be-0672-f123d4b3dcfe  # keyboard-not-working, mouse-not-working
+https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems  # microphone-not-working-windows-11
+https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows  # monitor-no-signal, second-monitor-not-detected
+https://support.microsoft.com/en-us/windows/fix-print-job-stuck-in-queue-errors-in-windows-9ee21bad-4488-45b5-b497-2d8299bd74aa  # printer-not-printing, printer-offline
+https://support.microsoft.com/en-us/windows/fix-printer-connection-and-printing-problems-in-windows-fb830bff-7702-6349-33cd-9443fe987f73  # printer-not-printing, printer-offline
+https://support.microsoft.com/en-us/windows/hardware/printer/troubleshooting-offline-printer-problems-in-windows  # printer-offline
+https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-screen-flickering-in-windows  # screen-flickering
+https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows  # second-monitor-not-detected, usb-not-recognized
+
+## support.apple.com
+https://support.apple.com/en-us/102766  # secure-home-wifi-router, unknown-devices-on-wifi
+https://support.apple.com/en-us/102509  # unknown-devices-on-wifi
+https://support.apple.com/en-us/111786  # wifi-connected-no-internet
+https://support.apple.com/en-us/102319  # wifi-extender-vs-mesh
+https://support.apple.com/en-us/102550  # laptop-overheating
+https://support.apple.com/en-us/116943  # laptop-plugged-in-not-charging
+https://support.apple.com/en-us/108382  # laptop-plugged-in-not-charging, mac-running-slow
+https://support.apple.com/guide/mac-help/remove-login-items-resolve-startup-problems-mh21210/mac  # mac-running-slow
+https://support.apple.com/en-us/116946  # mac-running-slow, mac-wont-turn-on
+https://support.apple.com/en-us/102601  # mac-wont-turn-on
+https://support.apple.com/en-us/102539  # mac-wont-turn-on
+https://support.apple.com/en-us/119912  # airpods-not-connecting
+https://support.apple.com/en-us/118576  # airpods-not-connecting
+https://support.apple.com/en-us/118531  # airpods-not-connecting
+https://support.apple.com/en-us/118575  # bluetooth-wont-connect, iphone-no-sound, iphone-overheating
+https://support.apple.com/en-us/118432  # iphone-no-sound
+https://support.apple.com/en-us/116940  # iphone-no-sound, iphone-wont-turn-on
+https://support.apple.com/en-us/108805  # iphone-not-charging
+https://support.apple.com/en-us/108055  # iphone-not-charging, iphone-overheating, phone-charging-slowly
+https://support.apple.com/en-ch/102643  # iphone-not-charging
+https://support.apple.com/en-us/118431  # iphone-overheating, iphone-wont-turn-on, phone-charging-slowly, phone-dies-in-cold-weather
+https://support.apple.com/en-us/108429  # iphone-storage-full
+https://support.apple.com/en-us/108905  # iphone-storage-full
+https://support.apple.com/en-us/118430  # iphone-wont-turn-on
+https://support.apple.com/en-us/101575  # phone-dies-in-cold-weather
+https://support.apple.com/en-us/101604  # phone-dies-in-cold-weather
+https://support.apple.com/102078  # matter-device-wont-pair
+https://support.apple.com/guide/platform-support/troubleshoot-bluetooth-connections-supb8bdd380d/web  # bluetooth-speaker-not-connecting
+https://support.apple.com/en-gb/guide/platform-support/sup9e89abfd4/26/web/26  # external-drive-not-showing-up
+https://support.apple.com/en-us/102501  # second-monitor-not-detected
+
+## cpsc.gov
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers  # furnace-blinking-light-codes, furnace-not-turning-on, furnace-short-cycling, furnace-smells-like-burning, gas-stove-burner-not-lighting, heat-pump-vs-furnace
+https://www.cpsc.gov/Recalls  # how-to-read-appliance-error-codes
+https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf  # tankless-water-heater-not-heating, water-heater-leaking, water-heater-not-hot-enough
+https://cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet  # water-heater-not-hot-enough, water-heater-pilot-light-out
+https://www.cpsc.gov/s3fs-public/5133(1).pdf  # breaker-panel-labels, breaker-wont-reset
+https://www.cpsc.gov/Newsroom/News-Releases/2026/CPSC-Warns-of-Generator-Carbon-Monoxide-and-Fire-Hazards-Ahead-of-Hurricane-Season  # breaker-wont-reset
+https://cpsc.gov/content/put-safety-at-the-top-of-your-list-when-decorating-this-holiday-season  # christmas-lights-not-working
+https://www.cpsc.gov/Newsroom/News-Releases/2024/Stay-Safe-While-Staying-Warm-This-Winter-CPSC-Warns-Consumers-to-be-Cautious-When-Using-Generators-Furnaces-and-Space-Heaters  # generator-transfer-switch-explained
+https://www.cpsc.gov/Newsroom/News-Releases/2026/Winter-Storms-Arent-Over-CPSC-Warns-of-Deadly-Carbon-Monoxide-Risks-and-Fires-During-Power-Outages  # portable-generator-safety, portable-generator-wont-start
+https://www.cpsc.gov/Safety-Education/Safety-Guides/home-indoors/carbon-monoxide  # portable-generator-wont-start
+https://www.cpsc.gov/Newsroom/News-Releases/1974/CPSC-Safety-Recommendations-For-Aluminum-Wiring-In-Homes  # burning-smell-from-outlet
+https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Stop-Using-Jolnyus-LED-Flameless-Candle-Sets-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violates-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries  # candle-fire-safety
+https://www.cpsc.gov/Newsroom/News-Releases/2009/CPSC-Releases-Dos-and-Donts-of-Holiday-Decorating  # christmas-tree-fire-safety
+https://www.cpsc.gov/Recalls/2026/JKMAX-Recalls-Heated-Blankets-and-Heating-Pads-Due-to-Fire-and-Burn-Hazards  # electric-blanket-safety
+https://www.cpsc.gov/s3fs-public/5032.pdf  # extension-cord-safety
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms  # drafty-house, furnace-leaking-water, furnace-maintenance-checklist
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Home-Heating-Equipment  # radiator-not-heating
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Poison-Prevention-Information-Center  # bathtub-draining-slowly, clogged-sink-drain
+https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters  # cost-to-run-space-heater, electric-bill-suddenly-high, thermostat-blank-screen, ups-beeping
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Holiday-Safety  # cost-to-run-christmas-lights
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center  # ups-for-wifi-router
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Micromobility-Information-Center  # drill-battery-not-charging
+https://www.cpsc.gov/s3fs-public/099_0.pdf  # homeowner-tool-kit, how-to-test-an-outlet-with-a-multimeter
+https://www.cpsc.gov/s3fs-public/513.pdf  # how-to-test-an-outlet-with-a-multimeter, non-contact-voltage-tester, tv-wont-turn-on
+https://www.cpsc.gov/ko/node/20149  # non-contact-voltage-tester
+https://www.cpsc.gov/Newsroom/News-Releases/2023/Cozy-Up-to-Winter-with-These-CPSC-Safety-Tips-for-Outdoor-Activities  # snow-blower-wont-start
+https://www.cpsc.gov/Newsroom/News-Releases/1992/Using-A-Snow-Thrower-Could-Cause-Serious-Injuries  # snow-blower-wont-start
+https://www.cpsc.gov/Recalls/2026/Hampton-Bay-Halwin-52-Inch-Ceiling-Fans-Recalled-Due-to-Impact-and-Injury-Hazards-Manufactured-by-Youngo-Limited  # ceiling-fan-wobbling
+
+## epa.gov
+https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home  # bathtub-draining-slowly, burst-pipe-what-to-do, dishwasher-leaking, frozen-outdoor-faucet, frozen-pipes, house-too-dry-in-winter
+https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens  # microwave-not-heating, microwave-sparking
+https://www.epa.gov/section608/section-608-technician-certification-requirements  # ac-blowing-hot-air, ac-leaking-water-inside, ac-maintenance-checklist, ac-making-noise, refrigerator-not-cooling-at-all, refrigerator-not-cooling-freezer-works
+https://www.epa.gov/greenvehicles/plug-electric-vehicle-charging-basics  # level-1-vs-level-2-charging
+https://www.epa.gov/greenvehicles/getting-started-home-ev-charging  # level-2-charger-installation
+https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxide-alarms-protect-your-family-and-yourself-infographic  # carbon-monoxide-alarm-going-off
+https://www.epa.gov/burnwise/best-wood-burning-practices  # fireplace-safety
+https://www.epa.gov/mold/mold-course-chapter-2  # condensation-on-windows
+https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality  # condensation-on-windows
+https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers  # house-too-dry-in-winter, humidifier-not-working
+https://www.epa.gov/indoor-air-quality-iaq/what-merv-rating  # how-often-change-furnace-filter
+https://www.epa.gov/recycle/used-lithium-ion-batteries  # android-not-charging, android-phone-overheating, drill-battery-not-charging
+https://www.epa.gov/emergencies-iaq/text-version-flooded-home  # burst-pipe-what-to-do
+https://www.epa.gov/watersense/home-maintenance  # clogged-sink-drain, frozen-pipes
+https://www.epa.gov/watersense/fix-leak-week  # frozen-outdoor-faucet, how-to-shut-off-water-to-house, leaking-shower-faucet, leaky-faucet, low-water-pressure, running-water-sound-in-walls
+https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality  # frozen-pipes
+https://www.epa.gov/watersense/bathroom-faucets  # leaky-faucet
+https://www.epa.gov/system/files/documents/2024-11/ws-products-home-water-treatment-guide_508.pdf  # low-water-pressure, water-softener-not-working
+https://www.epa.gov/watersense/showerheads  # low-water-pressure-shower
+https://www.epa.gov/system/files/documents/2025-08/choose-the-water-filter-thats-right-for-you.pdf  # refrigerator-water-filter
+https://www.epa.gov/system/files/documents/2024-04/water-filter-fact-sheet.pdf  # refrigerator-water-filter
+https://www.epa.gov/watersense/residential-toilets  # running-water-sound-in-walls, toilet-keeps-running, toilet-leaking-at-base, toilet-wont-flush
+https://www.epa.gov/recycle/used-household-batteries  # ups-beeping
+https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries  # drill-battery-not-charging
+https://www.epa.gov/recycle/electronics-donation-and-recycling  # tv-has-sound-but-no-picture, tv-wont-turn-on
+
+## energy.gov
+https://www.energy.gov/node/3520390  # dishwasher-not-cleaning, no-hot-water
+https://www.energy.gov/energysaver/articles/fans-cooling  # ceiling-fan-not-working
+https://www.energy.gov/energysaver/lighting-controls  # led-lights-flicker-on-dimmer, light-switch-not-working
+https://www.energy.gov/eere/buildings/articles/doe-publishes-new-report-dimming-leds-phase-cut-dimmers  # led-lights-flicker-on-dimmer
+https://www.energy.gov/energysaver/articles/ev-charging-home  # home-ev-charger-not-charging
+https://www.energy.gov/sites/prod/files/2016/06/f32/NFPA_DryerWasherSafetyTips.pdf  # dryer-vent-cleaning
+https://www.energy.gov/energysaver/maintaining-your-air-conditioner  # ac-running-not-cooling, ac-unit-freezing-up, furnace-leaking-water, house-too-humid, how-often-change-furnace-filter, thermostat-not-working
+https://www.energy.gov/energysaver/electric-resistance-heating  # baseboard-heater-not-working, thermostat-c-wire-adapter, thermostat-wire-colors
+https://www.energy.gov/es/energysaver/thermostats  # best-thermostat-setting-winter, heat-pump-blowing-cold-air, heat-pump-emergency-heat
+https://www.energy.gov/energysaver/weatherize/air-sealing-your-home/weatherstripping  # condensation-on-windows, drafty-house
+https://www.energy.gov/energysaver/do-it-yourself-savings-project-seal-air-leaks-caulk  # drafty-house, house-too-dry-in-winter, humidifier-not-working
+https://www.energy.gov/node/374305  # furnace-blinking-light-codes, furnace-maintenance-checklist, furnace-making-noise, furnace-smells-like-burning, heat-pump-vs-furnace, radiator-not-heating
+https://www.energy.gov/energysaver/articles/tips-air-ducts  # furnace-blowing-cold-air, furnace-making-noise, furnace-short-cycling
+https://www.energy.gov/energysaver/air-source-heat-pumps  # heat-pump-blowing-cold-air, heat-pump-iced-over, heat-pump-not-heating, heat-pump-running-constantly, thermostat-wire-colors
+https://www.energy.gov/energysaver/heat-pump-systems  # heat-pump-running-constantly, heat-pump-vs-furnace
+https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use  # cost-to-run-christmas-lights, electric-bill-suddenly-high, home-battery-backup-runtime, phantom-power-standby, ups-for-wifi-router, what-size-power-station-do-i-need
+https://www.energy.gov/energysaver/small-space-heaters  # cost-to-run-space-heater
+https://www.energy.gov/node/483433  # phantom-power-standby
+https://www.energy.gov/energysaver/planning-home-solar-electric-system  # solar-panels-low-output
+
+## support.google.com
+https://support.google.com/pixelphone/answer/6090599?hl=en  # android-battery-draining-fast, android-phone-overheating
+https://support.google.com/pixelphone/answer/14116080?hl=en  # android-battery-draining-fast
+https://support.google.com/pixelphone/answer/7167687?hl=en  # android-not-charging
+https://support.google.com/pixelphone/answer/12816122?hl=en  # android-not-charging, phone-charging-slowly
+https://support.google.com/pixelphone/answer/3333708?hl=en  # android-phone-overheating
+https://support.google.com/android/answer/9769184?hl=en  # bluetooth-wont-connect
+https://support.google.com/pixelphone/answer/7334382?hl=en  # bluetooth-wont-connect
+https://support.google.com/googlehome/answer/7212130?hl=en  # google-home-not-responding
+https://support.google.com/googlenest/answer/10248641?hl=en-GB  # google-home-not-responding
+https://support.google.com/googlehome/answer/7073477?hl=en  # google-home-not-responding
+https://support.google.com/googlehome/answer/13127223?hl=en  # matter-device-wont-pair
+https://support.google.com/googlehome/answer/12391458  # matter-device-wont-pair
+https://support.google.com/googlenest/answer/9893532  # smart-bulb-not-connecting, smart-plug-wont-connect
+https://support.google.com/googlenest/answer/9159862  # smart-home-routines-not-working
+https://support.google.com/googlenest/answer/9210317  # smart-lock-not-working
+https://support.google.com/googlenest/answer/9233319  # smart-thermostat-not-connecting-to-wifi, thermostat-blank-screen
+https://support.google.com/googlenest/answer/9247327  # video-doorbell-offline
+
+## energystar.gov
+https://www.energystar.gov/products/dishwashers  # dishwasher-not-cleaning
+https://www.energystar.gov/products/clothes_dryers  # dryer-not-heating, dryer-takes-too-long
+https://www.energystar.gov/products/refrigerators  # electric-bill-suddenly-high, freezer-not-freezing, garage-refrigerator-cold-weather, refrigerator-leaking-water, refrigerator-making-noise
+https://www.energystar.gov/products/whole_home_tankless_gas_water_heaters/how-it-works  # tankless-water-heater-not-heating
+https://www.energystar.gov/products/clothes_washers  # washer-not-spinning, washer-smells-bad
+https://www.energystar.gov/products/ev_chargers  # ev-home-charging-cost, level-1-vs-level-2-charging
+https://www.energystar.gov/saveathome/seal_insulate/attic-insulation-project  # ice-dams-on-roof
+https://www.energystar.gov/saveathome/heating-cooling/duct-sealing  # ac-blowing-hot-air, ac-leaking-water-inside
+https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist  # ac-leaking-water-inside, ac-maintenance-checklist, ac-making-noise, ac-not-turning-on, ac-running-not-cooling, ac-unit-freezing-up
+https://www.energystar.gov/saveathome/heating-cooling/10-tips-hiring  # ac-maintenance-checklist, ac-not-turning-on
+https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently  # ac-running-not-cooling, ac-unit-freezing-up, furnace-blowing-cold-air, furnace-not-turning-on
+https://www.energystar.gov/products/air_source_heat_pumps  # cost-to-run-space-heater, heat-pump-emergency-heat, heat-pump-iced-over, heat-pump-not-heating
+https://www.energystar.gov/saveathome/heating-cooling  # heat-pump-running-constantly, how-often-change-furnace-filter
+https://www.energystar.gov/products/smart_home_tips/smart_thermostats  # thermostat-c-wire-adapter
+https://www.energystar.gov/products/smart_thermostats  # smart-thermostat-not-connecting-to-wifi
+https://www.energystar.gov/products/decorative_light_strings  # cost-to-run-christmas-lights
+
+## esfi.org
+https://www.esfi.org/program/ground-fault-circuit-interrupters/  # dishwasher-wont-start
+https://www.esfi.org/do-it-yourself-diy-electrical-safety/  # ceiling-fan-wobbling, gas-stove-burner-not-lighting, how-to-read-appliance-error-codes, no-hot-water, oven-not-heating
+https://www.esfi.org/home-electrical-fires/  # breaker-keeps-tripping, breaker-wont-reset, ceiling-fan-not-working, washer-not-spinning, washer-wont-drain
+https://www.esfi.org/arc-fault-circuit-interrupter-afci-advanced-electrical-fire-protection-for-the-home/  # breaker-keeps-tripping, breaker-panel-labels, burning-smell-from-outlet, gfci-afci-requirements
+https://www.esfi.org/ground-fault-circuit-interrupters-gfci/  # breaker-keeps-tripping, garbage-disposal-not-working, gfci-afci-requirements, sump-pump-not-turning-on
+https://www.esfi.org/5-easy-steps-to-a-safer-home/  # gfci-afci-requirements
+https://www.esfi.org/home-wiring-safety-tips/  # gfci-outlet-keeps-tripping, home-ev-charger-not-charging, how-to-reset-gfci-outlet, how-to-wire-a-3-way-switch, led-lights-flicker-on-dimmer, light-switch-not-working
+https://esfi.org/ground-fault-circuit-interrupter  # gfci-outlet-keeps-tripping, how-to-replace-an-outlet, how-to-reset-gfci-outlet
+https://esfi.org/arc-fault-circuit-interrupters-afcis-prevent-fires  # how-to-replace-an-outlet
+https://www.esfi.org/dont-overload-your-home/  # outlet-not-working, outlet-sparks-when-plugging-in, power-strip-vs-surge-protector
+https://www.esfi.org/home-surge-protective-devices  # power-strip-vs-surge-protector, whole-house-surge-protector
+https://www.esfi.org/electric-vehicle-charging-safety/  # level-2-charger-installation, nema-14-50-vs-hardwired
+https://www.esfi.org/indoor-lights-and-electrical-decorations-safety-tips/  # christmas-tree-fire-safety
+https://www.esfi.org/heating-pads-and-electric-blankets/  # electric-blanket-safety
+https://esfi.org/extension-cord-safety  # extension-cord-safety
+https://www.esfi.org/wp-content/uploads/2021/08/Indoor-Electrical-Safety-Check-Booklet-3FB3.pdf  # doorbell-not-ringing
+
+## usfa.fema.gov
+https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical  # dryer-making-noise, dryer-not-heating, dryer-vent-cleaning, gas-stove-burner-not-lighting, microwave-not-heating, outlet-warm-hot
+https://www.usfa.fema.gov/downloads/pdf/publications/clothes_dryer_fire_safety_flyer.pdf  # dryer-making-noise, dryer-takes-too-long, dryer-vent-cleaning
+https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/  # burning-smell-from-outlet, outlet-not-working, outlet-sparks-when-plugging-in, power-strip-vs-surge-protector
+https://www.usfa.fema.gov/prevention/vehicle-fires/electric-vehicles/  # nema-14-50-vs-hardwired
+https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/  # candle-fire-safety
+https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/  # fireplace-safety, space-heater-safety
+https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf  # fireplace-safety, keep-house-warm-power-outage
+https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/  # how-to-put-out-a-grease-fire, how-to-use-fire-extinguisher
+https://www.usfa.fema.gov/downloads/pdf/publications/electrical-fire-safety-infographic.pdf  # outlet-warm-hot
+https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/  # smoke-detector-chirping
+https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating  # baseboard-heater-not-working, furnace-smells-like-burning
+
+## basc.pnnl.gov
+https://basc.pnnl.gov/diy-guides/check-water-heater-temperature  # dishwasher-not-cleaning, no-hot-water, water-heater-leaking, water-heater-not-hot-enough, water-heater-pilot-light-out
+https://basc.pnnl.gov/diy-guides/check-refrigerator-temperature  # refrigerator-not-cooling-at-all, refrigerator-not-cooling-freezer-works
+https://basc.pnnl.gov/resource-guides/gas-fired-tankless-water-heaters  # tankless-water-heater-not-heating
+https://basc.pnnl.gov/resource-guides/clothes-washers  # washer-not-spinning, washer-smells-bad, washer-wont-drain, washing-machine-shaking
+https://basc.pnnl.gov/resource-guides/ceiling-fans-energy-star  # ceiling-fan-wobbling
+https://basc.pnnl.gov/information/generators-back-power-during-outages  # generator-transfer-switch-explained
+https://basc.pnnl.gov/resource-guides/managing-snow-loads-roofs-and-decks  # how-much-snow-can-a-roof-hold
+https://basc.pnnl.gov/resource-guides/construct-roofs-and-attics-ice-dam-prevention  # ice-dams-on-roof
+https://basc.pnnl.gov/resource-guides/thermostat-controls  # best-thermostat-setting-winter, heat-pump-not-heating, thermostat-c-wire-adapter, thermostat-not-working, thermostat-wire-colors
+
+## products.geappliances.com
+https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910  # dishwasher-leaking
+https://products.geappliances.com/appliance/gea-support-search-content?contentId=38903  # dishwasher-leaking
+https://products.geappliances.com/appliance/gea-support-search-content?contentId=17895  # dishwasher-not-draining
+https://products.geappliances.com/appliance/gea-support-search-content?contentId=16240  # dishwasher-not-draining
+https://products.geappliances.com/appliance/gea-support-search-content?contentId=18900  # dishwasher-wont-start
+https://products.geappliances.com/appliance/gea-support-search-content?contentId=17397  # dishwasher-wont-start
+https://products.geappliances.com/appliance/gea-support-search-content?contentId=17446  # washing-machine-shaking
+
+## ready.gov
+https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_portable-heater-fire-safety_flyer.pdf  # extension-cord-safety, outlet-warm-hot, space-heater-safety
+https://www.ready.gov/home-fires  # how-to-put-out-a-grease-fire, how-to-use-fire-extinguisher, keep-house-warm-power-outage, power-outage-checklist, smoke-detector-chirping
+https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_heating-your-home_safely_flyer.pdf  # keep-house-warm-power-outage, power-outage-checklist
+https://www.ready.gov/sites/default/files/2023-12/ready-gov_winterready_heating-fire-safety-handout_0.pdf  # space-heater-safety
+
+## consumer.ftc.gov
+https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network  # how-to-reset-router, router-not-working, secure-home-wifi-router, smart-tv-wont-connect-wifi, unknown-devices-on-wifi
+https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home  # alexa-not-responding, smart-bulb-not-connecting, smart-home-routines-not-working, smart-lock-not-working, smart-plug-wont-connect, smart-thermostat-not-connecting-to-wifi
+https://consumer.ftc.gov/articles/how-secure-your-voice-assistant-protect-your-privacy  # alexa-not-responding
+
+## fcc.gov
+https://www.fcc.gov/sites/default/files/fcc_speed_test_app_tip_sheet.pdf  # how-to-test-internet-speed
+https://www.fcc.gov/consumers/guides/household-broadband-guide  # how-to-test-internet-speed, streaming-keeps-buffering
+https://www.fcc.gov/broadbandlabels-glossary  # how-to-test-internet-speed
+
+## hdmi.org
+https://www.hdmi.org/spec2sub/enhancedaudioreturnchannel  # hdmi-arc-vs-earc, soundbar-no-sound
+https://www.hdmi.org/resource/cables  # hdmi-arc-vs-earc, monitor-no-signal, screen-flickering, soundbar-no-sound, tv-has-sound-but-no-picture, tv-no-signal-hdmi
+https://www.hdmi.org/spec2sub/ultrahdmicables  # tv-no-signal-hdmi
+
+## osha.gov
+https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333  # how-to-replace-an-outlet, how-to-wire-a-3-way-switch, light-switch-not-working
+https://www.osha.gov/Publications/OSHA3286.pdf  # portable-generator-safety, portable-generator-wont-start
+https://www.osha.gov/eye-face-protection/standards  # homeowner-tool-kit
+
+## ul.com
+https://www.ul.com/insights/8-signs-you-may-have-problem-your-electrical-wiring  # how-to-reset-gfci-outlet, lights-flickering-whole-house
+https://ul.com/insights/electric-blankets-are-cozy-are-they-safe  # electric-blanket-safety
+https://www.ul.com/insights/guide-power-strips-and-surge-protectors  # powerline-adapter-not-working
+
+## afdc.energy.gov
+https://www.afdc.energy.gov/fuels/electricity-charging-home  # ev-charging-slow-at-home, home-ev-charger-not-charging, level-1-vs-level-2-charging
+https://afdc.energy.gov/fuels/electricity-charging-home  # level-2-charger-installation, nema-14-50-vs-hardwired
+
+## cdc.gov
+https://www.cdc.gov/natural-disasters/psa-toolkit/use-a-generator-safely.html  # portable-generator-safety
+https://www.cdc.gov/carbon-monoxide/about/index.html  # carbon-monoxide-alarm-going-off, furnace-making-noise, furnace-short-cycling
+
+## fda.gov
+https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety  # freezer-not-freezing, garage-refrigerator-cold-weather, ice-maker-not-working, refrigerator-making-noise, refrigerator-not-cooling-at-all, refrigerator-not-cooling-freezer-works
+https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens  # microwave-not-heating, microwave-sparking
+
+## fema.gov
+https://www.fema.gov/pdf/hazard/flood/2010/1935/Basement_Flood_Mitigation.pdf  # sump-pump-not-turning-on, sump-pump-running-constantly
+https://www.fema.gov/press-release/20230425/fact-sheet-be-flood-smart-protect-your-property  # sump-pump-running-constantly
+
+## fueleconomy.gov
+https://fueleconomy.gov/Feg/coldweather.shtml  # ev-charging-slow-at-home, ev-home-charging-cost, ev-range-cold-weather
+https://fueleconomy.gov/feg/charging.shtml  # ev-charging-slow-at-home, ev-home-charging-cost
+
+## help.netflix.com
+https://help.netflix.com/en/node/230  # netflix-not-working-on-tv, roku-not-working, smart-tv-wont-connect-wifi, streaming-keeps-buffering
+https://help.netflix.com/en/node/306  # streaming-keeps-buffering
+
+## nps.gov
+https://www.nps.gov/articles/p52-dryer-fires.htm  # dryer-making-noise, dryer-not-heating, dryer-takes-too-long
+https://www.nps.gov/articles/p52-deck-the-halls-safely.htm  # christmas-lights-not-working
+
+## sfm.illinois.gov
+https://sfm.illinois.gov/currentfocus/winter-holiday-safety.html  # christmas-lights-not-working
+https://sfm.illinois.gov/currentfocus/candle-safety.html  # candle-fire-safety
+
+## support.roku.com
+https://support.roku.com/en-us/article/29562302017815  # netflix-not-working-on-tv, roku-not-working, tv-sound-out-of-sync
+https://support.roku.com/en-us/article/208757008  # roku-not-working
+
+## wi-fi.org
+https://www.wi-fi.org/discover-wi-fi/wi-fi-easymesh  # internet-keeps-disconnecting, mesh-wifi-placement
+https://wi-fi.org/discover-wi-fi/wi-fi-easymesh  # wifi-extender-vs-mesh
+
+## archive.cdc.gov
+https://archive.cdc.gov/www_cdc_gov/disasters/poweroutage/workersafety.html  # home-battery-backup-runtime, what-size-power-station-do-i-need
+
+## bsesc.energy.gov
+https://bsesc.energy.gov/energy-basics/hvac-programmable-thermostats  # thermostat-not-working
+
+## cisa.gov
+https://www.cisa.gov/tips/st15-002  # how-to-reset-router, router-not-working, secure-home-wifi-router, wifi-connected-no-internet
+
+## datcp.wi.gov
+https://datcp.wi.gov/Pages/Publications/Generators231.aspx  # generator-transfer-switch-explained
+
+
+## en-americas-support.nintendo.com
+https://en-americas-support.nintendo.com/app/answers/detail/a_id/22340/~/how-to-calibrate-the-controllers  # controller-stick-drift
+
+## foodsafety.gov
+https://www.foodsafety.gov/blog/avoid-foodborne-illness-during-temporary-power-outages  # breaker-panel-labels
+
+## govinfo.gov
+https://www.govinfo.gov/content/pkg/GOVPUB-HS5_100-PURL-gpo59955/pdf/GOVPUB-HS5_100-PURL-gpo59955.pdf  # how-much-snow-can-a-roof-hold
+
+## media.defense.gov
+https://media.defense.gov/2023/Feb/22/2003165170/-1/-1/0/CSI_BEST_PRACTICS_FOR_SECURING_YOUR_HOME_NETWORK.PDF  # how-to-reset-router, router-not-working
+
+## medlineplus.gov
+https://medlineplus.gov/ency/article/002779.htm  # garbage-disposal-not-working, shower-drain-clogged, toilet-wont-flush
+
+## nist.gov
+https://www.nist.gov/fire/holiday-fire-safety  # christmas-tree-fire-safety
+
+## playstation.com
+https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/  # controller-not-connecting-to-pc
+
+## producthelp.whirlpool.com
+https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Washer_is_Vibrating%2C_Walking_or_Moving  # washing-machine-shaking
+
+## pvwatts.nrel.gov
+https://pvwatts.nrel.gov  # solar-panels-low-output
+
+## redcross.org
+https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html  # how-to-shut-off-water-to-house, running-water-sound-in-walls, sump-pump-not-turning-on, sump-pump-running-constantly, toilet-wont-flush
+
+## ring.com
+https://ring.com/support/articles/utvz2/Guidelines-for-Hardwiring-Your-Ring-Video-Doorbell  # doorbell-not-ringing
+
+## standby.lbl.gov
+https://standby.lbl.gov/frequently-asked-questions  # phantom-power-standby
+
+## usgs.gov
+https://www.usgs.gov/water-science-school/science/hardness-water  # leaking-shower-faucet, low-water-pressure, low-water-pressure-shower, shower-drain-clogged, water-softener-not-working
+
+## vms.taps.anl.gov
+https://vms.taps.anl.gov/research-highlights/vehicle-technologies/bev-xtreme-weather/  # ev-range-cold-weather

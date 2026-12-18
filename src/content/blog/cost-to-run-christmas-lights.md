@@ -41,14 +41,14 @@ A light set's total wattage is just the number of bulbs times the watts each one
 
 That spread is why the table looks the way it does. An incandescent C7 uses 75 times the power of an LED C7. ENERGY STAR makes the same point another way: the electricity used by "just one 7-watt incandescent bulb could power 140 LEDs," enough for two 24-foot strings.
 
-If you are shopping, ENERGY STAR certified light strings must use "no more than 0.2W per bulb," carry a warranty of at least three years, and are independently tested. ENERGY STAR says they can last up to 10 times longer than incandescent strands and are "cool to the touch, reducing the risk of fire." WAPA adds that incandescent sets are usually replaced every one to two years, which is part of the running cost too.
+If you are shopping, [ENERGY STAR certified light strings](https://www.energystar.gov/products/decorative_light_strings) must use "no more than 0.2W per bulb," carry a warranty of at least three years, and are independently tested. ENERGY STAR says they can last up to 10 times longer than incandescent strands and are "cool to the touch, reducing the risk of fire." WAPA adds that incandescent sets are usually replaced every one to two years, which is part of the running cost too.
 
 ## Price your own display in three steps
 
 You do not need a meter. The wattage or amps is usually printed on the tag near the plug or on the box.
 
 1. **Add up the watts.** Write down the wattage of each set you plug in. If the tag only lists amps, multiply amps by 120 to get watts; our [amps to watts calculator](https://zentacalculator.com/electrical/amps-to-watts/) does it for you.
-2. **Multiply by hours.** Total watts times hours per night times nights, divided by 1,000, gives kilowatt-hours.
+2. **Multiply by hours.** Total watts times hours per night times nights, [divided by 1,000, gives kilowatt-hours](https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use).
 3. **Multiply by your rate.** Your bill shows the price per kWh. Use the total price including delivery charges, not just the supply line.
 
 <figure><img src="/images/posts/cost-to-run-christmas-lights-formula.svg" alt="Worked example: ten 100-bulb incandescent mini light strands at 48 watts each total 480 watts. 480 watts times 6 hours times 45 nights divided by 1,000 is 129.6 kWh, which at 18.17 cents is about $23.55. The same display in LED C7 style bulbs at 0.08 watts each, 1,000 bulbs, is 80 watts and about $3.92." width="640" height="400" loading="lazy" /><figcaption>Watts times hours, divided by 1,000, times your rate. That is the whole formula.</figcaption></figure>
@@ -58,7 +58,7 @@ You do not need a meter. The wattage or amps is usually printed on the tag near 
 Two checks while you have the tags out:
 
 - **Circuit load.** Watts divided by 120 gives amps. Ten incandescent C7 strands of 25 bulbs each would be 1,500 watts, or 12.5 amps, most of what a 15 amp circuit can carry before anything else on it is turned on. The same 250 bulbs as LED C7s would draw about 20 watts.
-- **End-to-end limits.** Each set's tag says how many sets, or how many watts, can be connected end to end. If lights die partway down a run, our guide to [Christmas lights not working](/electrical/christmas-lights-not-working/) walks through fuses and overloads.
+- **End-to-end limits.** Each set's tag says how many sets, or how many watts, can be [connected end to end](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Holiday-Safety). If lights die partway down a run, our guide to [Christmas lights not working](/electrical/christmas-lights-not-working/) walks through fuses and overloads.
 
 ## Swap, keep or just add a timer
 

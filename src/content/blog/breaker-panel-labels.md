@@ -43,7 +43,7 @@ Mapping your panel is a safe, no-tools-inside job. You **switch off one breaker 
 
 <div class="key"><strong>Quick answer</strong><p>Sketch every room, number every breaker space the way your panel does, then turn off one breaker at a time and test every outlet half, light and hardwired appliance. Mark 240 V and GFCI or AFCI breakers, then write a directory that names the room and the exact items, not just "kitchen".</p></div>
 
-> **Safety first:** You only touch the **breaker handles**. Keep the inner metal cover (the **dead front**) on at all times, and never remove it or reach inside the panel. Work with **dry hands** on a **dry floor**, and stand to one side of the panel as you switch. If the panel is wet, rusty, scorched, warm, buzzing or smells burnt, stop and call a licensed electrician.
+> **Safety first:** You only touch the **breaker handles**. Keep the inner metal cover (the **dead front**) on at all times, and [never remove it or reach inside the panel](https://www.cpsc.gov/s3fs-public/5133(1).pdf). Work with **dry hands** on a **dry floor**, and stand to one side of the panel as you switch. If the panel is wet, rusty, scorched, warm, buzzing or smells burnt, stop and call a licensed electrician.
 
 ## Why accurate labels matter
 
@@ -64,7 +64,7 @@ Mapping your panel is a safe, no-tools-inside job. You **switch off one breaker 
 
 Turning off a breaker cuts everything on it, so plan for these first:
 
-- **Refrigerators and freezers:** keep the doors shut. A short outage is fine, but don't leave them off longer than you need.
+- **Refrigerators and freezers:** [keep the doors shut](https://www.foodsafety.gov/blog/avoid-foodborne-illness-during-temporary-power-outages). A short outage is fine, but don't leave them off longer than you need.
 - **Sump pumps:** don't switch one off during rain or if water is rising. Map it on a dry day and turn it straight back on.
 - **Medical devices:** oxygen concentrators, CPAP machines and any home medical equipment must stay powered. Know their circuit before you begin, or run them from a battery backup the device maker approves.
 - **Computers and network gear:** save your work and shut down desktop PCs, and expect the Wi-Fi and internet to drop. Tell everyone at home before you start.
@@ -122,7 +122,7 @@ A **double-pole breaker** is twice as wide, takes **two spaces** and has one wid
 
 ## 7. Mark GFCI and AFCI breakers
 
-Breakers with a **TEST button** are usually **GFCI**, **AFCI** or **dual-function** breakers. They protect the whole circuit, so an outlet on them may have no buttons of its own.
+Breakers with a **TEST button** are usually **GFCI**, [**AFCI**](https://www.esfi.org/arc-fault-circuit-interrupter-afci-advanced-electrical-fire-protection-for-the-home/) or **dual-function** breakers. They protect the whole circuit, so an outlet on them may have no buttons of its own.
 
 **How:** add "GFCI", "AFCI" or "dual" to the label. That tells anyone resetting a dead bathroom or bedroom outlet to look at the panel, not just the outlet. Read the breaker's own label to see which type it is. For where each kind of protection is usually expected, see [where GFCI and AFCI are required](/electrical/gfci-afci-requirements/).
 

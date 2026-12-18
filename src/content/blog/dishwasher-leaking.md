@@ -57,7 +57,7 @@ The most common causes are **too many suds from the wrong detergent, a worn or d
 
 ## 1. Wrong detergent or too many suds
 
-Regular dish soap, laundry detergent or too much rinse aid can make far more foam than a dishwasher is built for. The suds push past the door seal and spill onto the floor. Even a small squirt of hand soap on pre-rinsed dishes can do it.
+Regular dish soap, laundry detergent or [too much rinse aid](https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910) can make far more foam than a dishwasher is built for. The suds push past the door seal and spill onto the floor. Even a small squirt of hand soap on pre-rinsed dishes can do it.
 
 **Fix:**
 
@@ -67,7 +67,7 @@ Regular dish soap, laundry detergent or too much rinse aid can make far more foa
 
 ## 2. Worn or dirty door gasket
 
-The rubber gasket around the door or tub opening seals in the water. Food bits and grease stop it from sealing, and an old gasket can harden, crack or pull loose.
+The [rubber gasket around the door](https://products.geappliances.com/appliance/gea-support-search-content?contentId=38903) or tub opening seals in the water. Food bits and grease stop it from sealing, and an old gasket can harden, crack or pull loose.
 
 **Fix:**
 
@@ -142,7 +142,7 @@ A crack or rust hole in the tub, or a fill that doesn't stop (for example, a stu
 - Check for soft flooring, swollen cabinet panels or stains on the ceiling below if your kitchen is above a finished room.
 - Some newer dishwashers have a leak sensor in the base that stops the cycle or shows an error. Check your manual for what that error means for your model.
 
-Water left under a floor can lead to rot and mold, so act quickly and have the damage looked at if you can't dry it fully.
+Water left under a floor can [lead to rot and mold](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home), so act quickly and have the damage looked at if you can't dry it fully.
 
 ## When to call a pro
 

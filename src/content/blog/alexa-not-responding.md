@@ -57,7 +57,7 @@ The most common causes are **the microphone switched off (red light)**, **Wi-Fi 
 
 ## 1. Turn the microphone back on
 
-Every Echo has a **microphone off button**, and it's easy to press by accident while dusting or adjusting volume. When the mic is off, the light ring or light bar shows **solid red** and Alexa can't hear anything.
+Every Echo has a [**microphone off button**](https://consumer.ftc.gov/articles/how-secure-your-voice-assistant-protect-your-privacy), and it's easy to press by accident while dusting or adjusting volume. When the mic is off, the light ring or light bar shows **solid red** and Alexa can't hear anything.
 
 **Fix:**
 
@@ -137,7 +137,7 @@ If Alexa answers questions but says a device "isn't responding" or can't find it
 
 ## 8. Update the software and check the power adapter
 
-Echo devices update themselves over Wi-Fi, usually when they're idle. An Echo that has been offline may miss an update that fixes bugs. A low-power phone charger used instead of the original adapter can also cause random restarts and missed wake words.
+Echo devices update themselves over Wi-Fi, usually when they're idle. An Echo that has been offline may [miss an update that fixes bugs](https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home). A low-power phone charger used instead of the original adapter can also cause random restarts and missed wake words.
 
 **Fix:**
 

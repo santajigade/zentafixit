@@ -124,13 +124,13 @@ Photos taken before cleanup make an insurance claim much easier.
 
 ## 7. Dry everything out fast
 
-Water left in floors, walls and insulation leads to mold and rot. The EPA advises drying wet materials within **24 to 48 hours**.
+Water left in floors, walls and insulation leads to mold and rot. The EPA advises [drying wet materials](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) within **24 to 48 hours**.
 
 **Do this:**
 
 - Remove standing water with a wet/dry vacuum, mops and towels.
 - Move furniture, rugs and boxes out of wet areas. Prop wet furniture on blocks.
-- Run fans and a dehumidifier, and open windows if the outside air is dry and not freezing.
+- [Run fans and a dehumidifier](https://www.epa.gov/emergencies-iaq/text-version-flooded-home), and open windows if the outside air is dry and not freezing.
 - Pull up wet rugs and padding. Soaked carpet pad and drywall often need to be replaced.
 - If a lot of water got into walls, ceilings or carpet, call a water damage restoration company. They can measure moisture inside walls and dry them properly.
 

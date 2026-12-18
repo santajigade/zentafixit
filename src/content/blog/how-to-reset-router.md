@@ -73,7 +73,7 @@ Many routers can restart without unplugging, which is handy if the router is har
 2. Look for an option named Reboot, Restart or Power, often under a System, Maintenance or Advanced menu. Menu names vary by brand.
 3. Confirm and wait a few minutes.
 
-Some routers let you schedule an automatic weekly reboot in the same menu.
+Some routers let you [schedule an automatic weekly reboot](https://media.defense.gov/2023/Feb/22/2003165170/-1/-1/0/CSI_BEST_PRACTICS_FOR_SECURING_YOUR_HOME_NETWORK.PDF) in the same menu.
 
 ## 3. Before a factory reset: what you will lose
 
@@ -101,7 +101,7 @@ A quick tap usually restarts the router instead of resetting it. On some ISP gat
 
 1. Connect to the default Wi-Fi name on the label, or plug a computer into a LAN port with an Ethernet cable.
 2. Open the router's app or admin page and sign in with the default login on the label.
-3. **Change the admin password** straight away to something only you know.
+3. **[Change the admin password](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network)** straight away to something only you know.
 4. Set your Wi-Fi name and password. Using the same ones as before saves you reconnecting every device.
 5. Re-enter your ISP login if needed, and set up port forwarding or parental controls again.
 6. Check for a firmware update and turn on automatic updates if offered. Our [router security guide](/networking/secure-home-wifi-router/) covers the other settings worth changing.
@@ -117,7 +117,7 @@ There's no fixed rule. Restart it whenever the connection feels slow or stuck, a
 If you find yourself restarting it every few days, that's a sign of a deeper problem rather than normal behavior. Common reasons include:
 
 - **Overheating:** the router is in a closed cabinet, on top of other electronics or in direct sun. Move it somewhere open with airflow around it.
-- **Old firmware:** check for an update in the app or admin page.
+- **Old firmware:** [check for an update](https://www.cisa.gov/tips/st15-002) in the app or admin page.
 - **An aging router:** older models can struggle with the number of phones, TVs and smart home devices in a modern home. If it's several years old and still drops out after these steps, a newer router or a mesh system may be the real fix.
 
 ## Reset didn't fix the problem?

@@ -40,7 +40,7 @@ The best fit for most homes is a **small UPS** or a **DC mini UPS** for short ou
 
 <div class="key"><strong>Quick answer</strong><p>Plug your modem or ONT, router and mesh nodes into a battery backup. Add up their watts from the adapter labels or a plug-in meter, then estimate runtime as battery Wh times efficiency divided by load watts. A small UPS covers short outages, a power station covers longer ones.</p></div>
 
-> **Safety first:** Use batteries and power stations as the maker intends and keep them dry and ventilated. Don't plug a UPS into a power strip or another UPS, and don't wire anything into your home's circuits yourself. Run gas generators outdoors only, well away from windows and doors.
+> **Safety first:** Use batteries and power stations as the maker intends and keep them dry and ventilated. Don't plug a UPS into a power strip or another UPS, and don't wire anything into your home's circuits yourself. [Run gas generators outdoors only](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center), well away from windows and doors.
 
 ## What needs power to keep Wi-Fi on
 
@@ -62,7 +62,7 @@ Every power adapter has a label. Look for the **output** line, written like "12V
 
 - Write down the output watts for each box and add them up. That's your worst-case load.
 - Real draw is usually lower than the label maximum. Small routers are often in the range of about 10 to 20 W, but check your own.
-- For a real number, plug the adapters into a **plug-in power meter** for a few minutes during normal use and note the watts.
+- For a real number, plug the adapters into a **[plug-in power meter](https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use)** for a few minutes during normal use and note the watts.
 - Gear powered over PoE counts too. Measure at the PoE switch or injector, which includes the devices it feeds.
 
 ## 2. Small UPS (standby or line-interactive)

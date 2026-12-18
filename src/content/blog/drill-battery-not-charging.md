@@ -121,7 +121,7 @@ If two batteries won't charge on the same charger, the charger or its power supp
 - Plug the charger **directly into a wall outlet**, not a long extension cord or a power strip that's switched off.
 - Look for a damaged cord, a cracked case or a burning smell. Stop using a charger with any of these.
 - Unplug it for a few minutes to let it reset, then try again.
-- If a known-good battery still won't charge, replace the charger with the model made for your battery platform.
+- If a known-good battery still won't charge, replace the charger with [the model made for your battery platform](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Micromobility-Information-Center).
 
 ## 7. Wrong charger or a poor fit
 
@@ -150,7 +150,7 @@ If the charger shows a full charge but the drill does nothing, the problem may b
 
 - Move it outside or onto a nonflammable surface, away from other packs, until you can get rid of it.
 - If it's hot, smoking or hissing, keep away from it and call 911 if it catches fire.
-- Tape over the terminals with electrical tape.
+- [Tape over the terminals](https://www.epa.gov/recycle/used-lithium-ion-batteries) with electrical tape.
 - Take it to a **battery recycling drop-off**. Many home improvement stores and local waste programs accept lithium-ion tool batteries.
 
 ## When to call a pro
@@ -162,4 +162,4 @@ For tool batteries, "a pro" usually means the **manufacturer's service center** 
 - A pack or charger got hot, smelled burnt or shows melted plastic.
 - You're not sure whether a replacement battery is compatible with your tool.
 
-Don't send a swollen or leaking pack by mail without asking first. Damaged lithium-ion batteries have special shipping rules, so the maker or a recycling drop-off will tell you what to do.
+Don't send a swollen or leaking pack by mail without asking first. Damaged lithium-ion batteries have special shipping rules, so [the maker or a recycling drop-off](https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries) will tell you what to do.

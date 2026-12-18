@@ -67,7 +67,7 @@ Cables cause a lot of "not recognized" errors. A worn cable can pass enough powe
 
 **Fix:**
 
-- Use the cable that came with the device, or another cable you know carries data (one that works for syncing a phone, for example).
+- Use [the cable that came with the device](https://support.microsoft.com/en-us/windows/hardware/usb/fix-usb-c-problems-in-windows), or another cable you know carries data (one that works for syncing a phone, for example).
 - Remove any extension cable, hub, dock or adapter, and plug in directly.
 - If the device only works directly, the hub or dock is the weak link. Try the hub's own power adapter, if it has one, or replace it.
 - Push plugs in fully. USB 3 Micro-B plugs (the wide, two-part plug on many older portable drives) are easy to leave half-seated.
@@ -124,7 +124,7 @@ The USB ports themselves need drivers, which usually come with your PC's chipset
 
 **Fix:**
 
-- Run **Windows Update** and install everything, including any optional driver updates.
+- Run **Windows Update** and install everything, including [any optional driver updates](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers).
 - Get the latest **chipset** and **USB** drivers from your PC maker's support page for your exact model, or from the motherboard maker for a custom desktop.
 - If the device needs its own driver (some printers, audio interfaces and capture devices do), install it from the device maker's site.
 

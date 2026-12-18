@@ -106,7 +106,7 @@ The solenoid valve is an electric water valve that opens when the humidistat sen
 
 ## 6. Scaled-up water panel
 
-Bypass and fan-powered units use a **water panel** (also called an evaporator pad) that air passes through. Over a season, minerals from the water build up until it's stiff, white and crusty, and air can't pick up much moisture from it. Most manufacturers recommend replacing the panel at least once per heating season, and more often with hard water.
+Bypass and fan-powered units use a **water panel** (also called an evaporator pad) that air passes through. Over a season, [minerals from the water build up](https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers) until it's stiff, white and crusty, and air can't pick up much moisture from it. Most manufacturers recommend replacing the panel at least once per heating season, and more often with hard water.
 
 **Fix:**
 
@@ -154,7 +154,7 @@ Steam humidifiers boil water in a canister using electrodes or a heating element
 If water flows to the drain and the pad looks good, the humidifier may simply be outmatched.
 
 - **Mild weather** means short furnace cycles, so the humidifier runs less.
-- **Air leaks** around doors, windows and the attic let dry outdoor air replace the moist air. Sealing drafts often helps more than turning the humidifier up.
+- **Air leaks** [around doors, windows](https://www.energy.gov/energysaver/do-it-yourself-savings-project-seal-air-leaks-caulk) and the attic let dry outdoor air replace the moist air. Sealing drafts often helps more than turning the humidifier up.
 - **Leaky ductwork** in an attic or crawlspace can pull in outside air.
 - **Your hygrometer** may be off by a few percent. Compare two if readings look odd.
 - **The unit may be undersized** for the house.
@@ -171,4 +171,4 @@ Call a licensed HVAC technician if:
 - A steam unit shows a fault you can't clear with a new canister.
 - The saddle valve leaks or stays clogged. A plumber can fit a proper shutoff valve.
 
-Keep humidity within 30 to 50 percent, and lower it on very cold days. Too much moisture in winter can lead to wet windows and mold inside cold walls.
+Keep humidity [within 30 to 50 percent](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home), and lower it on very cold days. Too much moisture in winter can lead to wet windows and mold inside cold walls.

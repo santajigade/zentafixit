@@ -80,7 +80,7 @@ Each entry usually shows a **device name** (if the device shares one), an **IP a
 
 ## 3. Rule out private Wi-Fi addresses on your own phones
 
-This is the most common reason a family phone looks like a stranger. Modern **iPhones, iPads, Android phones and Windows laptops** can use a **private (randomized) MAC address** for each Wi-Fi network. The router sees an address that doesn't match the phone's hardware address, and it usually can't show a maker.
+This is the most common reason a family phone looks like a stranger. Modern **iPhones, iPads, Android phones and Windows laptops** can use a [**private (randomized) MAC address**](https://support.apple.com/en-us/102509) for each Wi-Fi network. The router sees an address that doesn't match the phone's hardware address, and it usually can't show a maker.
 
 **How:**
 
@@ -111,7 +111,7 @@ If you've checked everything and one device is still unexplained, block it right
 1. In the router app or admin page, open the device's entry. Look for an option like **Block**, **Pause**, **Remove** or **Deny access**.
 2. Some routers only offer **MAC filtering** or an **access control** list. Add the unknown MAC address to the blocked list and save.
 3. Refresh the list to confirm the device is gone.
-4. Remember that **blocking by MAC address is not a lock**. MAC addresses can be changed, so a determined person can rejoin. Treat the block as a stopgap and go straight to step 6.
+4. Remember that **blocking by MAC address is not a lock**. [MAC addresses can be changed](https://support.apple.com/en-us/102766), so a determined person can rejoin. Treat the block as a stopgap and go straight to step 6.
 
 ## 6. Change your Wi-Fi password the right way
 
@@ -145,7 +145,7 @@ A guest network gives visitors internet access without putting them on the same 
 **How:**
 
 1. Look for **Guest Network** in the router app or admin page and turn it on.
-2. Give it its own name and a separate strong password.
+2. Give it [its own name and a separate strong password](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network).
 3. If your router offers it, turn on the option that **stops guests from reaching your local network** or other devices.
 4. Share the guest password with visitors. Change it now and then, especially after a party or a long stay.
 5. Some people also put smart plugs, bulbs and cameras on the guest network so a weak gadget can't reach their laptops. Check that the devices still work there, as some need to be on the same network as your phone during setup.

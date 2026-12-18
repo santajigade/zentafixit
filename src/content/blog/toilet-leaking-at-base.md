@@ -36,7 +36,7 @@ faq:
 
 Water around the base of a toilet can come from a few different places. It might seep out from under the toilet itself, or it might start higher up and run down the porcelain before it pools on the floor.
 
-The usual suspects are **a failed wax ring, a loose toilet, condensation on the tank, a leaking supply line, or loose tank-to-bowl bolts**. A few minutes with towels and food coloring will usually tell you which one you have.
+The usual suspects are **a failed wax ring, a loose toilet, condensation on the tank, a leaking supply line, or loose tank-to-bowl bolts**. A few minutes with towels and [food coloring](https://www.epa.gov/watersense/fix-leak-week) will usually tell you which one you have.
 
 <figure><img src="/images/posts/toilet-leaking-at-base-leak-points.svg" alt="Side view of a toilet showing where it can leak: the tank, the tank-to-bowl bolts and gasket, the supply line and its nuts, the shut-off valve, the closet bolt that holds the toilet down, and the wax ring and flange under the base" width="640" height="470" loading="lazy" /><figcaption>Water from any of these spots can end up at the base.</figcaption></figure>
 
@@ -120,7 +120,7 @@ If you caulk around the base afterward, many plumbers leave a small gap at the b
 
 A hairline crack in the porcelain can let water seep out slowly. Cracks can be hard to see, so look closely with a flashlight, especially if the tank, bolts, supply line and base all test dry but water keeps appearing.
 
-**Fix:** A crack in the tank or bowl can't be reliably repaired. Replace the cracked part or the whole toilet. A crack below the water line can get worse suddenly, so shut off the water and don't use the toilet until it's replaced.
+**Fix:** A crack in the tank or bowl can't be reliably repaired. Replace the cracked part or the whole toilet. If you replace the toilet, a [WaterSense labeled toilet](https://www.epa.gov/watersense/residential-toilets) uses 1.28 gallons per flush or less. A crack below the water line can get worse suddenly, so shut off the water and don't use the toilet until it's replaced.
 
 ## Floor soft or stained around the toilet?
 

@@ -76,7 +76,7 @@ Only one HDMI port on most TVs can send audio out to a soundbar. It's labeled **
 1. Turn off both devices.
 2. Move the HDMI cable to the **ARC or eARC port** on the TV and the **ARC, eARC or TV port** on the soundbar.
 3. Push each plug in fully. Wall-mounted TVs often have loose plugs.
-4. Use a **High Speed HDMI cable with Ethernet** or an **Ultra High Speed** cable. eARC works best with Ultra High Speed. Older or very cheap cables can fail.
+4. Use a **High Speed HDMI cable with Ethernet** or an [**Ultra High Speed** cable](https://www.hdmi.org/resource/cables). eARC works best with Ultra High Speed. Older or very cheap cables can fail.
 5. Turn on the TV first, then the soundbar.
 
 For the difference between the two, see [HDMI ARC vs eARC](/tv-audio/hdmi-arc-vs-earc/).
@@ -90,7 +90,7 @@ HDMI ARC relies on **HDMI-CEC**, a feature that lets devices control each other 
 - Find CEC in the TV's settings, usually under **general**, **external devices**, **connections** or **inputs**.
 - TV makers often use their own name for it, for example **Anynet+** (Samsung), **SIMPLINK** (LG) or **BRAVIA Sync** (Sony). Others simply call it HDMI-CEC or HDMI control. Check your manual if you can't find it.
 - Some soundbars also have a CEC or **HDMI control** setting. Turn it on there too.
-- If the TV has an **eARC** setting, set it to **auto** or **on** if your soundbar supports eARC.
+- If the TV has an **eARC** setting, set it to **auto** or **on** if [your soundbar supports eARC](https://www.hdmi.org/spec2sub/enhancedaudioreturnchannel).
 
 <figure><img src="/images/posts/soundbar-no-sound-flow.svg" alt="Flowchart: is the soundbar on and showing the right input? If not, select HDMI ARC or optical. Then is sound still coming from the TV speakers? If yes, set TV audio output to the soundbar. With HDMI, check the ARC port and turn on CEC. With optical, set the format to PCM and check the cable caps. Finally, power cycle both" width="640" height="440" loading="lazy" /><figcaption>Work down the list in order. Most fixes take a minute.</figcaption></figure>
 

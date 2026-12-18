@@ -74,7 +74,7 @@ One app stuck in a loop, constantly syncing or using location can drain a batter
 
 **Fix:**
 
-1. In the battery usage list, tap the app that's using the most.
+1. In the [battery usage list](https://support.google.com/pixelphone/answer/6090599?hl=en), tap the app that's using the most.
 2. Choose a more restrictive battery option. Names vary, such as "Restricted", "Optimized" or putting the app in "Sleeping apps".
 3. Check the Play Store for an update to that app. Developers often fix battery bugs.
 4. If it keeps draining, clear its cache (Settings, Apps, the app, Storage), or uninstall and reinstall it.
@@ -86,7 +86,7 @@ When signal is weak, the phone boosts its radio power and keeps searching for a 
 
 **Fix:**
 
-- If you're on Wi-Fi with weak cell signal, turn on **Wi-Fi calling** in your phone or carrier settings if your carrier supports it.
+- If you're on Wi-Fi with weak cell signal, turn on **Wi-Fi calling** in your [phone or carrier settings](https://support.google.com/pixelphone/answer/14116080?hl=en) if your carrier supports it.
 - In places with no coverage at all, turn on **airplane mode** and switch Wi-Fi back on if you need it.
 - If 5G is patchy where you live, try a setting that prefers LTE or uses 5G only when needed. Not all phones and carriers offer this.
 

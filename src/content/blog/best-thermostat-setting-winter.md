@@ -26,7 +26,7 @@ Below are DOE's own numbers, why the "it costs more to reheat" belief is wrong, 
 
 ## The starting point is 68°F to 70°F
 
-DOE's Energy Saver guidance on thermostats says to set the thermostat "to around 68°F to 70°F while you're awake and setting it lower while you're asleep or away from home." A DOE bulletin from February 2024 frames it the same way: set it "as low as is comfortable when you are at home," starting around 68°F to 70°F and adjusting from there.
+[DOE's Energy Saver guidance on thermostats](https://www.energy.gov/es/energysaver/thermostats) says to set the thermostat "to around 68°F to 70°F while you're awake and setting it lower while you're asleep or away from home." A DOE bulletin from February 2024 frames it the same way: set it "as low as is comfortable when you are at home," starting around 68°F to 70°F and adjusting from there.
 
 Two details in that wording matter:
 
@@ -37,7 +37,7 @@ Where the thermostat sits also changes what "68°F" means. DOE says a thermostat
 
 ## What a setback saves, and what it doesn't
 
-DOE's number: you can save "as much as 10% a year on heating and cooling by simply turning your thermostat back 7°-10°F for 8 hours a day from its normal setting." The Pacific Northwest National Laboratory's building science guide repeats the same figure. A separate DOE Energy Saver article puts it another way: you "can save about 1% on your energy bill per degree Fahrenheit" when you turn the thermostat down, especially while you're out or asleep.
+DOE's number: you can save "as much as 10% a year on heating and cooling by simply turning your thermostat back 7°-10°F for 8 hours a day from its normal setting." The [Pacific Northwest National Laboratory's building science guide](https://basc.pnnl.gov/resource-guides/thermostat-controls) repeats the same figure. A separate DOE Energy Saver article puts it another way: you "can save about 1% on your energy bill per degree Fahrenheit" when you turn the thermostat down, especially while you're out or asleep.
 
 <figure><img src="/images/posts/best-thermostat-setting-winter-schedule.svg" alt="A 24 hour chart of a winter thermostat schedule. The setpoint sits at 68 degrees while people are home and awake, drops 7 to 10 degrees for about 8 hours overnight, and returns to 68 before waking. A second shorter dip covers a workday when the house is empty for 4 hours or more." width="640" height="380" loading="lazy" /><figcaption>An example schedule built from DOE's numbers: a 7°F to 10°F setback for about 8 hours.</figcaption></figure>
 

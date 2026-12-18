@@ -24,7 +24,7 @@ The first real storm of the year is the worst time to find out the snow blower w
 
 Briggs & Stratton says a snow blower "should start within three pulls of the starter rope." If yours doesn't, the cause is almost always one of a few things, and most of them take minutes to check. Go through the questions below in order: the first ones are the most common and the quickest.
 
-> **Safety first:** Never run a gas snow blower in a closed garage or shed. The U.S. Consumer Product Safety Commission (CPSC) warns that its exhaust carbon monoxide "can kill in minutes." Add fuel outdoors, never to a running or hot engine, and never clear a jammed chute with your hands (more on that below).
+> **Safety first:** Never run a gas snow blower in a closed garage or shed. The [U.S. Consumer Product Safety Commission (CPSC)](https://www.cpsc.gov/Newsroom/News-Releases/2023/Cozy-Up-to-Winter-with-These-CPSC-Safety-Tips-for-Outdoor-Activities) warns that its exhaust carbon monoxide "can kill in minutes." Add fuel outdoors, never to a running or hot engine, and never clear a jammed chute with your hands (more on that below).
 
 ## Is everything set to start?
 
@@ -89,4 +89,4 @@ Most no-starts are set up in spring, when the machine is parked with old fuel in
 4. **Replace the spark plug if in doubt** and make sure the wire clips on firmly.
 5. **Test start it before the first storm,** not on the morning you need it.
 
-And whenever it is running, treat the chute with respect. CPSC says to stop the engine before clearing snow or debris from any part of the machine and to use a long stick or the clean-out tool, never your hands. CPSC counted over 4,700 snow blower injuries treated in emergency rooms, with 36 percent of them to the wrist, hand or fingers, and says clearing the chute by hand "is when most snow blower injuries happen." If a [carbon monoxide alarm goes off](/home-safety/carbon-monoxide-alarm-going-off/) while you are working near an open garage, get everyone outside first.
+And whenever it is running, treat the chute with respect. CPSC says to [stop the engine before clearing snow](https://www.cpsc.gov/Newsroom/News-Releases/1992/Using-A-Snow-Thrower-Could-Cause-Serious-Injuries) or debris from any part of the machine and to use a long stick or the clean-out tool, never your hands. CPSC counted over 4,700 snow blower injuries treated in emergency rooms, with 36 percent of them to the wrist, hand or fingers, and says clearing the chute by hand "is when most snow blower injuries happen." If a [carbon monoxide alarm goes off](/home-safety/carbon-monoxide-alarm-going-off/) while you are working near an open garage, get everyone outside first.

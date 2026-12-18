@@ -63,7 +63,7 @@ A fresh tree holds more moisture, so it resists fire better and stays green long
 - Choose a tree with **green needles** that bend rather than snap.
 - Run your hand along a branch. The needles should **stay on**, not shower down.
 - Lift the tree a little and tap the trunk on the ground. A few brown needles from inside are normal. A lot of green needles falling is a bad sign.
-- Avoid trees with a dull, gray or brown look, or sticky, cracked trunk ends.
+- Avoid trees with a dull, gray or brown look, or a dry, cracked trunk end. On a fresh tree the cut end feels sticky with resin.
 
 ## 2. Make a fresh cut before it goes in the stand
 
@@ -88,7 +88,7 @@ Heat dries a tree out quickly and can ignite it directly. Placement also matters
 
 ## 4. Water it every day
 
-Watering is the single most important habit for a real tree. A well-watered tree is far harder to ignite than a dry one.
+Watering is the single most important habit for a real tree. A well-watered tree is [far harder to ignite](https://www.nist.gov/fire/holiday-fire-safety) than a dry one.
 
 **How:**
 
@@ -105,7 +105,7 @@ Damaged or poor-quality lights are a common way a tree catches fire.
 
 **How:**
 
-- Use lights with a **UL, ETL or CSA label**. These marks mean the product was tested by a recognized lab.
+- Use lights with a **UL, ETL or CSA label**. These marks mean the product was [tested by a recognized lab](https://www.esfi.org/indoor-lights-and-electrical-decorations-safety-tips/).
 - Use **indoor lights indoors** and lights marked for outdoor use outside.
 - **Before hanging each strand,** check it under good light. Throw out any strand with **frayed or cracked cords, broken sockets, loose bulbs** or signs of melting or scorching.
 - LED lights run much cooler than old incandescent minis, which makes them a good choice for a tree.
@@ -144,7 +144,7 @@ Artificial trees don't dry out, but they can still burn, and some give off thick
 - Buy a tree **labeled fire resistant**. This means it resists catching fire, **not** that it can't burn.
 - Keep it **3 feet from heat** just like a real tree.
 - Follow the same light rules: tested lights, no damaged strands, no candles.
-- **Never put electric lights on a metal tree.** A damaged cord can energize the whole tree and give someone a shock.
+- **Never put [electric lights on a metal tree](https://www.cpsc.gov/Newsroom/News-Releases/2009/CPSC-Releases-Dos-and-Donts-of-Holiday-Decorating).** A damaged cord can energize the whole tree and give someone a shock.
 
 ## 9. Get rid of the tree promptly after the holidays
 

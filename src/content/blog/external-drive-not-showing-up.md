@@ -81,7 +81,7 @@ If Windows doesn't list the drive in Disk Management, check whether it sees the 
 1. Right-click Start and open **Device Manager**.
 2. Expand **Disk drives** and **Universal Serial Bus controllers**. Look for a yellow warning icon.
 3. Right-click a warning entry and choose **Uninstall device**, then unplug the drive, restart and plug it back in. Windows reinstalls the driver.
-4. Check that Windows is up to date. For more help with drivers, see our guide to [updating drivers in Windows 11](/pc-laptops/update-drivers-windows-11/).
+4. Check that [Windows is up to date](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers). For more help with drivers, see our guide to [updating drivers in Windows 11](/pc-laptops/update-drivers-windows-11/).
 
 ## 4. Give it a drive letter in Disk Management
 
@@ -124,7 +124,7 @@ Mac and Windows use different file systems, and each can't fully use the other's
 **Fix:**
 
 - Copy the files off on the computer that **can** read the drive.
-- Then reformat it as **exFAT** if you need it to work on both. Formatting erases the drive, so only do it after the files are safely copied elsewhere.
+- Then reformat it as **exFAT** if you need it to work on both. [Formatting erases the drive](https://support.microsoft.com/en-us/windows/help-in-disk-management-ad88ba19-f0d3-0809-7889-830f63e94405), so only do it after the files are safely copied elsewhere.
 
 ## 7. Mac: check Disk Utility and Finder settings
 
@@ -132,7 +132,7 @@ On a Mac, the drive may be connected but not mounted, or hidden from the Finder 
 
 **Fix:**
 
-- In **Disk Utility**, choose View > **Show All Devices**. If the drive's volume is greyed out, select it and click **Mount**.
+- In **Disk Utility**, choose View > **Show All Devices**. If the drive's volume is greyed out, [select it and click **Mount**](https://support.apple.com/en-gb/guide/platform-support/sup9e89abfd4/26/web/26).
 - In Finder settings, under General and Sidebar, make sure **External disks** is ticked.
 - If macOS asks you to allow an accessory to connect, choose Allow.
 

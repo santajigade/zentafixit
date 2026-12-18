@@ -32,7 +32,7 @@ faq:
     a: "Windows has no previous driver saved for that device. You can uninstall the device and restart so Windows reinstalls a default driver, install an older version from your PC maker's site, or use a restore point made before the update."
 ---
 
-Drivers are small programs that let Windows talk to your hardware: the graphics chip, Wi-Fi, audio, touchpad, printer and more. Most of the time Windows 11 keeps them current on its own, and you never need to think about them.
+Drivers are small programs that let Windows talk to your hardware: the graphics chip, Wi-Fi, audio, touchpad, printer and more. Most of the time [Windows 11 keeps them current](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) on its own, and you never need to think about them.
 
 When you do need a new driver, the safest sources are **Windows Update**, **your PC maker's support app or website**, and **the chip maker itself** for graphics cards. Here's how to use each one, and how to undo an update that causes trouble.
 
@@ -50,7 +50,7 @@ When you do need a new driver, the safest sources are **Windows Update**, **your
 
 ## Before you start: create a restore point
 
-A restore point is a snapshot of system files, drivers and settings. If a driver update leaves your PC unstable, you can go back to it without losing your documents.
+A [restore point is a snapshot](https://support.microsoft.com/en-us/windows/experience/backup-recovery/system-restore) of system files, drivers and settings. If a driver update leaves your PC unstable, you can go back to it without losing your documents.
 
 **How:**
 
@@ -144,7 +144,7 @@ Windows Update may offer the same driver again later. If it keeps causing proble
 
 If the PC crashes, shows a black screen or won't reach the desktop after a driver install:
 
-- **Black screen but the PC is on:** press **Windows + Ctrl + Shift + B**. This restarts the graphics driver and often brings the picture back.
+- **Black screen but the PC is on:** press **Windows + Ctrl + Shift + B**. This [restarts the graphics driver](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) and often brings the picture back.
 - **Use System Restore:** search for **Create a restore point**, click **System Restore**, and pick the point you made before the update.
 - **Can't reach the desktop:** if Windows fails to start a few times in a row, it opens the recovery screen. Choose **Troubleshoot > Advanced options > System Restore**, or **Startup Settings** to start in Safe Mode and roll back the driver from there.
 

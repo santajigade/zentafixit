@@ -59,7 +59,7 @@ It sounds obvious, but it happens a lot: someone switched off the wall switch to
 
 - Turn the wall switch on and leave it on if you use a remote.
 - Check the breaker panel. A tripped breaker often sits in the middle position: push it firmly to OFF, then ON.
-- If the breaker trips again when the fan starts, stop and call an electrician.
+- If the breaker [trips again when the fan starts](https://www.esfi.org/home-electrical-fires/), stop and call an electrician.
 
 ## 2. The pull chain is on OFF
 
@@ -83,7 +83,7 @@ Remote-controlled fans have a **receiver** hidden in the canopy or the switch ho
 
 ## 4. The reverse switch is stuck in the middle
 
-Most fans have a small **direction switch** on the motor housing for summer and winter rotation. If it's left halfway between positions, the motor gets confused signals and may not run, or just hums.
+Most fans have a small **direction switch** on the motor housing for [summer and winter rotation](https://www.energy.gov/energysaver/articles/fans-cooling). If it's left halfway between positions, the motor gets confused signals and may not run, or just hums.
 
 **Fix:**
 

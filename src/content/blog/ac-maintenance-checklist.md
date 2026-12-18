@@ -148,9 +148,9 @@ If the outdoor unit stays silent, hums without the fan spinning, or the air isn'
 
 ## 8. Schedule a professional tune-up
 
-Some checks need gauges, meters and training. A yearly tune-up, ideally in spring before the summer rush, usually covers:
+Some checks need gauges, meters and training. [A yearly tune-up](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist), ideally in spring before the summer rush, usually covers:
 
-- **Refrigerant charge** and checking for leaks. Under EPA rules, refrigerant work requires a certified technician.
+- **Refrigerant charge** and checking for leaks. Under EPA rules, [refrigerant work requires a certified technician](https://www.epa.gov/section608/section-608-technician-certification-requirements).
 - **Electrical connections, contactor and capacitor** in the outdoor unit.
 - **Motors and fan blades** in the indoor and outdoor units.
 - **Indoor coil and blower** cleaning where needed.
@@ -169,7 +169,7 @@ Ask what's included before you book, since tune-up packages vary. If your equipm
 
 ## When to call an HVAC technician
 
-Call a licensed HVAC technician if:
+Call a [licensed HVAC technician](https://www.energystar.gov/saveathome/heating-cooling/10-tips-hiring) if:
 
 - The outdoor unit won't start, hums without the fan spinning, or the breaker trips.
 - You see ice on the copper lines or indoor coil.

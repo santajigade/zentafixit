@@ -32,7 +32,7 @@ faq:
     a: "Codes differ between brands and even between models, so look up the exact code in your manual or on the label inside the cover. Many units also show a short description or let you scroll recent codes."
 ---
 
-A tankless water heater only fires when it senses water moving through it, then heats that water on the way past. If anything stops it from sensing flow, getting fuel or power, or moving heat into the water, you get cold or lukewarm water.
+A tankless water heater only fires when it [senses water moving through it](https://www.energystar.gov/products/whole_home_tankless_gas_water_heaters/how-it-works), then heats that water on the way past. If anything stops it from sensing flow, getting fuel or power, or moving heat into the water, you get cold or lukewarm water.
 
 The most common causes are **water flow too low to switch the unit on, too many taps running at once, scale buildup, and a gas or power supply problem**. This guide covers both gas and electric tankless units.
 
@@ -78,11 +78,11 @@ A short burst of cold between hot water (when you turn a tap off and back on) is
 
 The setpoint may have been turned down, reset after a power cut, or limited by a separate remote controller.
 
-**Fix:** Check the setpoint on the unit and on any wall controller. Raise it a few degrees at a time. Many homes use about 120°F; going higher increases scald risk, especially with children or older adults in the house.
+**Fix:** Check the setpoint on the unit and on any wall controller. Raise it a few degrees at a time. Many homes use about 120°F; [going higher increases scald risk](https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf), especially with children or older adults in the house.
 
 ## 4. Scale buildup in the heat exchanger
 
-Hard water leaves minerals inside the heat exchanger (gas) or on the elements (electric). Scale insulates the water from the heat, so output drops slowly over months. Some units show a scale or maintenance warning.
+Hard water leaves minerals inside the heat exchanger (gas) or on the elements (electric). [Scale insulates the water from the heat](https://basc.pnnl.gov/resource-guides/gas-fired-tankless-water-heaters), so output drops slowly over months. Some units show a scale or maintenance warning.
 
 <figure><img src="/images/posts/tankless-water-heater-not-heating-flush-setup.svg" alt="Descaling setup: the cold and hot isolation valves to the house are closed, a pump in a bucket pushes descaling solution into the cold service port, and it returns from the hot service port back to the bucket" width="640" height="440" loading="lazy" /><figcaption>Most kits pump solution in on the cold side and return it from the hot side.</figcaption></figure>
 

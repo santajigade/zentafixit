@@ -80,7 +80,7 @@ Router ports can fail, especially after a power surge or a storm. Restarting the
 
 **Fix:**
 
-- Move the cable to **another numbered LAN port** on the router. Don't use the port labeled **WAN** or **Internet**, which is meant for the modem.
+- Move the cable to **another numbered LAN port** on the router. Don't use the port labeled **WAN** or **Internet**, [which is meant for the modem](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows).
 - Restart the router by unplugging its power for about 30 seconds.
 - If you have a separate **network switch** between the router and your device, make sure it has power, then try plugging the device straight into the router to rule the switch out.
 - If one port never lights up with any cable or device, that port is likely dead. Use another one, or replace the router if several are dead.
@@ -127,7 +127,7 @@ Your device needs an address from the router, handed out automatically by a feat
 
 1. Open **Command Prompt** and run `ipconfig`. Look at the Ethernet adapter's IPv4 address.
 2. An address starting with **169.254** means the device didn't get one from the router. Restart the router and the device.
-3. To check for a static address in Windows 11, go to **Settings > Network & internet > Ethernet**, find **IP assignment** and choose **Edit**. Set it to **Automatic (DHCP)**. Do the same for **DNS server assignment** unless you set a custom DNS on purpose.
+3. To check for a static address in Windows 11, go to **Settings > Network & internet > Ethernet**, find [**IP assignment**](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/essential-network-settings-and-tasks-in-windows) and choose **Edit**. Set it to **Automatic (DHCP)**. Do the same for **DNS server assignment** unless you set a custom DNS on purpose.
 4. Then, in an admin Command Prompt, run `ipconfig /release`, `ipconfig /renew` and `ipconfig /flushdns`.
 
 **Fix on a Mac:** in **System Settings > Network > Ethernet > Details > TCP/IP**, set Configure IPv4 to **Using DHCP**, then click **Renew DHCP Lease**.

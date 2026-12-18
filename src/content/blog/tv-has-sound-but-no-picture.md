@@ -79,7 +79,7 @@ A cable that's loose, bent or too slow for 4K HDR can carry sound while the vide
 
 1. Unplug the HDMI cable at both ends and push it back in firmly.
 2. Try a **different HDMI port** on the TV, then change the input to match.
-3. Swap in a **known-good cable**. For 4K at 60Hz with HDR, use one labeled Premium High Speed or Ultra High Speed.
+3. Swap in a **known-good cable**. For 4K at 60Hz with HDR, use one labeled [Premium High Speed or Ultra High Speed](https://www.hdmi.org/resource/cables).
 4. Connect the device **straight to the TV**, skipping any soundbar, receiver or splitter, to see if one of them is the weak link.
 
 ## 4. Power cycle the TV properly
@@ -164,4 +164,4 @@ Contact the TV maker or a TV repair shop if:
 - The standby light blinks a pattern your manual lists as a fault.
 - The screen is cracked, or the problem started with a pop, smell or storm.
 
-**Check your warranty first,** including any extended cover from your credit card or retailer. Outside warranty, ask for a written quote. Backlight and board repairs can cost a good share of a new TV, so compare before you decide, and recycle the old set at an e-waste drop-off if repair doesn't make sense.
+**Check your warranty first,** including any extended cover from your credit card or retailer. Outside warranty, ask for a written quote. Backlight and board repairs can cost a good share of a new TV, so compare before you decide, and [recycle the old set](https://www.epa.gov/recycle/electronics-donation-and-recycling) at an e-waste drop-off if repair doesn't make sense.

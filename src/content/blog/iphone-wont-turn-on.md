@@ -51,7 +51,7 @@ The most common causes are **a dead battery or a bad cable**, **a frozen iPhone 
 
 ## 1. Charge it for up to an hour
 
-A battery that's completely empty can't power the screen, and some phones take a while to show anything after you plug them in. Apple suggests letting it charge for up to an hour.
+A battery that's completely empty can't power the screen, and some phones take a while to show anything after you plug them in. Apple suggests [letting it charge for up to an hour](https://support.apple.com/en-us/116940).
 
 **Fix:**
 
@@ -76,7 +76,7 @@ Holding the last button can take 10 seconds or more. Keep holding until the logo
 
 ## 3. Let it warm up or cool down
 
-iPhones are designed to work in roughly 32 °F to 95 °F, according to Apple. In freezing weather the battery may shut the phone down even with charge left, and in heat it may show a temperature warning or refuse to start.
+iPhones are designed to work in [roughly 32 °F to 95 °F](https://support.apple.com/en-us/118431), according to Apple. In freezing weather the battery may shut the phone down even with charge left, and in heat it may show a temperature warning or refuse to start.
 
 **Fix:**
 
@@ -105,7 +105,7 @@ Older batteries lose capacity and can shut the phone off suddenly, especially wh
 
 ## 6. Update or restore with recovery mode
 
-If the phone shows the **Apple logo and then goes black again**, or stays on the logo for a long time, iOS may be damaged, often after an interrupted update. Recovery mode lets a computer reinstall iOS.
+If the phone shows the **Apple logo and then goes black again**, or stays on the logo for a long time, iOS may be damaged, often after an interrupted update. [Recovery mode lets a computer reinstall iOS](https://support.apple.com/en-us/118430).
 
 **Fix:**
 

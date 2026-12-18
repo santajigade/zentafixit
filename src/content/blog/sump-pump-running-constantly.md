@@ -66,7 +66,7 @@ The float rises with the water and turns the pump on, then drops and turns it of
 
 ## 2. A failed check valve
 
-The check valve on the discharge pipe lets water out but stops it from flowing back. If it fails, the water in the pipe pours back into the pit each time the pump stops, so the pump turns on again within a short time and keeps cycling.
+[The check valve](https://www.fema.gov/pdf/hazard/flood/2010/1935/Basement_Flood_Mitigation.pdf) on the discharge pipe lets water out but stops it from flowing back. If it fails, the water in the pipe pours back into the pit each time the pump stops, so the pump turns on again within a short time and keeps cycling.
 
 **Fix:**
 
@@ -116,7 +116,7 @@ After heavy rain, spring snowmelt or in areas with a high water table, groundwat
 
 - Keep gutters clean and downspouts directed several feet away from the house to reduce how much water reaches the pit.
 - Make sure soil around the foundation slopes away from the house.
-- Consider a battery backup pump and a high water alarm. If the main pump fails or the power goes out during a storm, they give you a safety net. See our [power outage checklist](/home-safety/power-outage-checklist/) for storm prep.
+- Consider [a battery backup pump](https://www.fema.gov/press-release/20230425/fact-sheet-be-flood-smart-protect-your-property) and a high water alarm. If the main pump fails or the power goes out during a storm, they give you a safety net. See our [power outage checklist](/home-safety/power-outage-checklist/) for storm prep.
 
 ## 7. Water from a plumbing leak
 
@@ -130,7 +130,7 @@ If the pit keeps filling in dry weather and the water looks clear, it may be com
 
 ## Basement water rising right now?
 
-- **Don't step into standing water** if there's any chance the outlet, cord or an appliance is wet. Call an electrician or your utility to cut power safely.
+- **Don't step into standing water** if there's any chance the outlet, cord or an appliance is wet. [Call an electrician](https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html) or your utility to cut power safely.
 - If the pump runs but can't keep up, check the discharge line outside for a blockage first. It's the fastest fix.
 - A second submersible utility pump with a hose run outside can buy time.
 - Move valuables and electronics up and out of the basement.

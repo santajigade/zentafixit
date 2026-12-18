@@ -47,7 +47,14 @@ Do NOT add `reviewedBy` or `reviewedDate`. Those are added only after the human 
 9. `## When to call a pro` (or "an electrician", "an HVAC technician", "a plumber").
 Length: 1,200 to 1,800 words. Tables are welcome for brand or model comparisons.
 
-## Links (only when genuinely relevant, 0 to 3 per post, in normal sentences)
+## Authority links (required: 2 or 3 per post, since 2026-12-18)
+Every guide cites 2 or 3 high-authority sources in the body, each placed on 2 to 6 natural words of a sentence that the linked page backs up (a fact, a rule or a safety point). Not two in the same paragraph.
+- Allowed: US government sites (energy.gov, energystar.gov, epa.gov, cpsc.gov, usfa.fema.gov, ready.gov, osha.gov, fcc.gov, afdc.energy.gov, nrel.gov, nist.gov, cdc.gov and other .gov), standards and safety bodies (nfpa.org, ulse.org or ul.com, esfi.org, redcross.org, ashrae.org, wi-fi.org, hdmi.org, usb.org, bluetooth.com), and manufacturers' own support pages for their products.
+- Never: Wikipedia, forums, Reddit, YouTube, retailers, blogs, news, other DIY or repair sites.
+- Start with `design/authority-urls.txt` (URLs already checked). Any new URL must be opened with WebFetch first and must really support the sentence; never guess a URL. Add new verified URLs to that file.
+- Only in normal Markdown paragraphs or list items, never in frontmatter, raw HTML blocks, headings or image lines.
+
+## Own-site links (only when genuinely relevant, 0 to 3 per post, in normal sentences)
 Use ONLY URLs from these verified lists, never invent or guess one:
 - `design/calc-urls.txt` (zentacalculator.com calculators)
 - `design/ib-urls.txt` (instrumentationblog.in articles)

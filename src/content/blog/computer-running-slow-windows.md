@@ -95,7 +95,7 @@ Windows needs free space for updates, temporary files and its page file. When th
 1. Open **Settings > System > Storage**.
 2. Click **Temporary files** and remove what you don't need. Check the Downloads folder before you tick it.
 3. Open **Cleanup recommendations** for large or unused files and apps.
-4. Turn on **Storage Sense** to clear temporary files automatically.
+4. Turn on [**Storage Sense**](https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows) to clear temporary files automatically.
 5. Uninstall apps you no longer use in **Settings > Apps > Installed apps**.
 6. Move photos and videos to an external drive or cloud storage.
 
@@ -108,7 +108,7 @@ Malware, adware and crypto-mining programs can use CPU and disk constantly while
 1. Open **Start > Windows Security > Virus & threat protection**.
 2. Click **Quick scan**.
 3. If it finds anything, follow the steps to remove it, then go to **Scan options** and run a **Full scan**.
-4. For stubborn infections, choose **Microsoft Defender Offline scan** in Scan options. The PC will restart and scan before Windows loads.
+4. For stubborn infections, choose **Microsoft Defender Offline scan** in Scan options. The PC will [restart and scan before Windows loads](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app).
 5. Uninstall programs you don't recognize, and remove unknown browser extensions.
 
 Run only one real-time antivirus program. Two at once can slow the PC badly.
@@ -160,7 +160,7 @@ When memory is full, Windows moves data to the drive, which is much slower, espe
 1. In Task Manager, open **Performance > Memory**. Check the total installed and how much is **In use**.
 2. If it's often near the top with just your usual apps open, you're short on memory.
 3. Run fewer apps and tabs at once, and turn off startup apps (cause 3).
-4. Windows 11 needs at least 4 GB. Many people find 8 GB fine for light use and 16 GB more comfortable for heavy multitasking.
+4. [Windows 11 needs at least 4 GB](https://support.microsoft.com/en-us/windows/experience/compatibility/windows-11-system-requirements). Many people find 8 GB fine for light use and 16 GB more comfortable for heavy multitasking.
 5. Many desktops and some laptops have RAM slots you can upgrade. Many thin laptops have memory soldered in. Check your PC's manual or the maker's specifications first.
 
 ## Still slow after all that?

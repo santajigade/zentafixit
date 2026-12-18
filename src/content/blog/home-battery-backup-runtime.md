@@ -41,7 +41,7 @@ So the honest answer to "how long?" is: it depends on **what you choose to run**
 
 <div class="key"><strong>Quick answer</strong><p>Runtime in hours equals usable battery kWh divided by the average kW your backed-up loads draw. Essentials only often use 3 to 5 kWh a day, so about 10 kWh usable can last around two days. Central AC, electric heat or a well pump can cut that to hours.</p></div>
 
-> **Safety note:** Home batteries connect to your electrical panel and must be installed by a licensed electrician or certified installer, with the right permits. Never try to power your house by plugging a battery or generator into a wall outlet. Backfeeding can injure utility line workers and damage your wiring.
+> **Safety note:** Home batteries connect to your electrical panel and must be installed by a licensed electrician or certified installer, with the right permits. Never try to power your house by plugging a battery or generator into a wall outlet. [Backfeeding can injure utility line workers](https://archive.cdc.gov/www_cdc_gov/disasters/poweroutage/workersafety.html) and damage your wiring.
 
 ## How to estimate runtime: the short version
 
@@ -83,7 +83,7 @@ Whole-home backup sounds best, but the more you back up, the faster the battery 
 
 Some newer systems back up the whole main panel and use **smart load control** to switch off big loads like the water heater or AC when the battery runs low. Either way, decide your list before you size anything.
 
-To estimate each load's daily kWh, use **watts × hours used per day ÷ 1,000**. For a fridge, take the yearly kWh on its EnergyGuide label and divide by 365.
+To [estimate each load's daily kWh](https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use), use **watts × hours used per day ÷ 1,000**. For a fridge, take the yearly kWh on its EnergyGuide label and divide by 365.
 
 ## 4. Work through an example
 

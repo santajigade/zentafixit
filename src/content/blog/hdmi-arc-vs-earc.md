@@ -38,7 +38,7 @@ faq:
 
 HDMI ARC (Audio Return Channel) lets your TV send its sound **back down the same HDMI cable** to a soundbar or AV receiver. One cable carries the picture into the TV and the sound out of it, and your TV remote can usually control the soundbar's volume too.
 
-**eARC** (enhanced ARC) is the newer version. The setup is the same, but eARC has **far more bandwidth**, so it can carry **lossless surround sound and lossless Dolby Atmos** that regular ARC can't. Both ends must support eARC to get those extras.
+**eARC** (enhanced ARC) is the newer version. The setup is the same, but eARC has **far more bandwidth**, so it can carry [**lossless surround sound and lossless Dolby Atmos**](https://www.hdmi.org/spec2sub/enhancedaudioreturnchannel) that regular ARC can't. Both ends must support eARC to get those extras.
 
 <figure><img src="/images/posts/hdmi-arc-vs-earc-connection.svg" alt="Connection diagram: a streaming box plugs into HDMI 1 on the TV, and an HDMI cable runs from the TV's HDMI 3 eARC port to the soundbar's HDMI OUT TV ARC or eARC port, with sound flowing back to the soundbar. A dashed optical cable is shown as a fallback." width="640" height="400" loading="lazy" /><figcaption>Video goes into the TV, and sound comes back out on the ARC or eARC cable.</figcaption></figure>
 
@@ -100,7 +100,7 @@ Any HDMI cable can work for basic ARC, but very old or damaged cables cause drop
 
 **How:**
 
-- For **eARC**, use an **Ultra High Speed HDMI cable** or a **High Speed HDMI cable with Ethernet**. eARC relies on wires that older Standard HDMI cables may not include.
+- For **eARC**, use an [**Ultra High Speed HDMI cable**](https://www.hdmi.org/resource/cables) or a **High Speed HDMI cable with Ethernet**. eARC relies on wires that older Standard HDMI cables may not include.
 - Keep the run reasonably short and avoid sharp bends behind wall mounts.
 - If sound drops out, swap in a known-good cable before changing settings.
 

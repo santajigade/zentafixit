@@ -66,7 +66,7 @@ When you light the pilot, the thermocouple has to heat up before it makes enough
 - If it goes out, turn the knob to OFF and wait the time the label gives before trying again. Don't keep clicking the igniter with gas flowing.
 - If it goes out every time after a proper hold, move on to causes 2 and 3.
 
-Once it holds, turn the knob from PILOT to ON and set the temperature dial. For other reasons a tank runs cold, see our [no hot water troubleshooting guide](/appliances/no-hot-water/).
+Once it holds, turn the knob from PILOT to ON and [set the temperature dial](https://basc.pnnl.gov/diy-guides/check-water-heater-temperature). For other reasons a tank runs cold, see our [no hot water troubleshooting guide](/appliances/no-hot-water/).
 
 ## 2. A weak or dirty pilot flame
 
@@ -119,7 +119,7 @@ A gas heater needs a steady supply of combustion air and a vent that carries exh
 - Check that the vent pipe on top of the heater is connected, sloped upward and not rusted through, and that the vent cap outside is in place (look from the ground).
 - If you have a draft hood (the metal collar on top of the tank), a pro can check whether exhaust is being pulled up the vent or spilling into the room.
 
-**Venting problems are a carbon monoxide risk**, not just a nuisance. If your CO alarm sounds, follow our guide on [what to do when a carbon monoxide alarm goes off](/home-safety/carbon-monoxide-alarm-going-off/) and have the heater checked before using it again.
+**Venting problems are a [carbon monoxide risk](https://cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet)**, not just a nuisance. If your CO alarm sounds, follow our guide on [what to do when a carbon monoxide alarm goes off](/home-safety/carbon-monoxide-alarm-going-off/) and have the heater checked before using it again.
 
 ## 7. Gas supply problems
 

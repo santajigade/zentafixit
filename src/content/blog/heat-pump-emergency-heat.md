@@ -55,7 +55,7 @@ In short: **aux heat comes on by itself** to help the heat pump, while **emergen
 
 ## 1. What emergency heat actually is
 
-A heat pump doesn't make heat. It moves heat from the outdoor air into your home using refrigerant, which is why it's so efficient. Because heat pumps lose output as it gets colder, nearly every system has a **backup heat source** inside the house.
+A heat pump doesn't make heat. It [moves heat from the outdoor air](https://www.energystar.gov/products/air_source_heat_pumps) into your home using refrigerant, which is why it's so efficient. Because heat pumps lose output as it gets colder, nearly every system has a **backup heat source** inside the house.
 
 - In an all-electric system, the backup is a set of **electric heat strips** (resistance coils) in the indoor air handler.
 - In a **dual fuel** system, the backup is a **gas or propane furnace** paired with the heat pump.
@@ -115,7 +115,7 @@ Electric heat strips turn electricity straight into heat. A heat pump moves heat
 **Tips to keep costs down:**
 
 - Switch back to Heat as soon as the outdoor unit is repaired.
-- Keep the thermostat at a steady setting instead of large setbacks, which can trigger aux heat when you turn it back up.
+- Keep the thermostat at [a steady setting](https://www.energy.gov/es/energysaver/thermostats) instead of large setbacks, which can trigger aux heat when you turn it back up.
 - Check what you're paying per kilowatt hour on your bill, then estimate the cost of running the heat strips with an [electricity cost calculator](https://zentacalculator.com/everyday-life/electricity-cost/). The heat strip size is usually on the air handler label, in kW.
 - On dual fuel systems, the cost depends on your gas or propane price instead.
 

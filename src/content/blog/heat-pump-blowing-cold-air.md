@@ -67,7 +67,7 @@ A gas furnace blows short bursts of **very hot air**. A heat pump delivers **war
 **Fix:**
 
 - Use the thermometer test above. If supply air is clearly warmer than return air and the house is slowly reaching the set point, it's working normally.
-- Avoid big jumps in temperature. Set it and leave it. Large changes can bring on the costly aux heat.
+- Avoid big jumps in temperature. [Set it and leave it](https://www.energy.gov/es/energysaver/thermostats). Large changes can bring on the costly aux heat.
 - Keep doors to heated rooms open and supply vents uncovered.
 
 ## 3. Thermostat mode and settings
@@ -130,7 +130,7 @@ If the indoor blower runs but the outdoor unit is silent, the heat pump isn't he
 
 ## 8. Reversing valve or refrigerant problem (pro only)
 
-The **reversing valve** switches the heat pump between heating and cooling. If it sticks in cooling, the system blows cold air in heat mode even with correct settings. **Low refrigerant** from a leak causes weak heating and often icing.
+The **reversing valve** switches the heat pump between heating and cooling. If it sticks in cooling, the system blows cold air in heat mode even with correct settings. **Low refrigerant** from a leak causes [weak heating](https://www.energy.gov/energysaver/air-source-heat-pumps) and often icing.
 
 **Fix:** These need a licensed HVAC technician. Refrigerant work requires EPA certification, and diagnosing the valve needs gauges and electrical tests.
 
@@ -153,4 +153,4 @@ Call a licensed technician if:
 - The outdoor unit **hums, buzzes or clicks** but doesn't start.
 - You suspect a refrigerant leak (hissing, oily spots on the lines, weak heating and icing).
 
-Annual maintenance before heating season helps catch weak parts and low refrigerant before a cold snap does.
+[Annual maintenance](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) before heating season helps catch weak parts and low refrigerant before a cold snap does.

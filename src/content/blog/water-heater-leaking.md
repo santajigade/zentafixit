@@ -42,7 +42,7 @@ The most common sources are **loose pipe connections at the top, the temperature
 
 <div class="key"><strong>Quick answer</strong><p>Turn off the power or gas, close the cold water valve, and dry the area. Then trace the water to its highest wet point. Leaks at fittings, the drain valve or the relief valve can usually be fixed. Water coming from the tank body or seeping from under the jacket means the heater needs replacing.</p></div>
 
-> **Safety first:** Water in a tank heater can be hot enough to scald. Turn off the breaker (electric) or set the gas control to OFF or PILOT (gas) before you touch anything, and keep power off while the tank is low or empty, since an electric element can burn out in seconds without water around it. If you smell gas, leave the house and call your gas company or 911 from outside. Keep water away from the heater's wiring and burner.
+> **Safety first:** Water in a tank heater can be [hot enough to scald](https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf). Turn off the breaker (electric) or set the gas control to OFF or PILOT (gas) before you touch anything, and keep power off while the tank is low or empty, since an electric element can burn out in seconds without water around it. If you smell gas, leave the house and call your gas company or 911 from outside. Keep water away from the heater's wiring and burner.
 
 ## How to tell what's causing it: quick test
 
@@ -73,7 +73,7 @@ The **T&P relief valve** is a safety device near the top of the tank with a pipe
 
 **Fix:**
 
-- Check the thermostat. Many households are comfortable at about 120°F, which also lowers scald risk and energy use.
+- Check the thermostat. Many households are comfortable at about 120°F, which also [lowers scald risk and energy use](https://basc.pnnl.gov/diy-guides/check-water-heater-temperature).
 - Test your water pressure with a gauge that screws onto an outdoor hose spigot (about $10 to $20). Most homes run roughly 40 to 80 psi. Higher readings need a plumber to check or install a pressure reducing valve.
 - If your home has a check valve or pressure reducing valve, heated water has nowhere to expand. An **expansion tank** on the cold line solves this. Plumbers install them often.
 - If pressure and temperature are normal and it still drips, the valve itself is worn. Replace it with one of the same rating. This is a common plumber job.

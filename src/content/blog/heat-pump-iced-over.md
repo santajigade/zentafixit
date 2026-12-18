@@ -32,7 +32,7 @@ faq:
     a: "Running it fully iced makes it work hard while moving little heat, and ice can bend fan blades. Switch to emergency heat, which uses your backup heat source, until you clear the ice or a technician checks it."
 ---
 
-On a cold, damp morning your heat pump's outdoor unit can look like it came out of a freezer. Some of that is expected. A heat pump pulls heat from outdoor air, which makes its outdoor coil colder than the air around it, so moisture in the air turns to **frost** on the coil, much like frost on a car windshield.
+On a cold, damp morning your heat pump's outdoor unit can look like it came out of a freezer. Some of that is expected. A heat pump [pulls heat from outdoor air](https://www.energystar.gov/products/air_source_heat_pumps), which makes its outdoor coil colder than the air around it, so moisture in the air turns to **frost** on the coil, much like frost on a car windshield.
 
 The question is how much ice and where. **Light frost** that clears every so often is normal. A unit **encased in ice**, ice on the **top or fan**, or frost that **never clears** points to a problem: **snow packed around it**, **water dripping from a roof or gutter**, a **failed outdoor fan**, a **defrost control fault**, or **low refrigerant**.
 
@@ -105,7 +105,7 @@ Defrost is managed by a control board and one or more temperature sensors on the
 
 ## 6. Low refrigerant
 
-A refrigerant leak makes the outdoor coil run colder than designed. You may see **frost on only part of the coil**, often in a band, or ice on the small copper line at the unit. Heating output drops and bills rise.
+A refrigerant leak makes the outdoor coil run colder than designed. You may see **frost on only part of the coil**, often in a band, or ice on the small copper line at the unit. [Heating output drops](https://www.energy.gov/energysaver/air-source-heat-pumps) and bills rise.
 
 **Fix:** Refrigerant work needs an EPA-certified technician. Topping it up without finding the leak is a temporary fix, so ask them to find and repair the leak.
 

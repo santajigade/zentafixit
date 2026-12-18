@@ -29,7 +29,7 @@ The good news is that the loss is predictable, it comes back in spring, and some
 Three separate groups have put electric cars on a dynamometer (a rolling road inside a climate chamber), held the cabin at a comfortable temperature, and measured how far they went.
 
 - **AAA, 2019:** five EVs, each rated for at least 100 miles. At 20°F with the heater running, average range fell 41% compared with 75°F. In AAA's words, 100 miles of range "would be reduced to 59 miles."
-- **Argonne National Laboratory (U.S. Department of Energy), 2025:** cabin held at 72°F. Compared with a 72°F day, range fell 14% at 95°F, 41% at 20°F and 54% at 0°F.
+- **[Argonne National Laboratory](https://vms.taps.anl.gov/research-highlights/vehicle-technologies/bev-xtreme-weather/) (U.S. Department of Energy), 2025:** cabin held at 72°F. Compared with a 72°F day, range fell 14% at 95°F, 41% at 20°F and 54% at 0°F.
 - **AAA, 2026:** three EVs and three hybrids, cabin at 72°F. At 20°F the EVs lost 39.0% of their calculated range. The hybrids lost 22.8% of their fuel economy.
 
 Percentages are hard to feel, so we applied Argonne's averages to an EV rated at 250 miles on a mild day.
@@ -40,7 +40,7 @@ That is our arithmetic, not a promise for your car. Model, speed, wind, snow on 
 
 ## Where the missing miles go
 
-A gas engine throws off waste heat that warms the cabin for free. An electric motor is so efficient that there is very little waste heat, so the car has to spend battery energy to keep you warm. That is the biggest single reason for the drop. The federal fuel economy site, fueleconomy.gov, says "about two-thirds of the extra energy consumed is used to heat the cabin."
+A gas engine throws off waste heat that warms the cabin for free. An electric motor is so efficient that there is very little waste heat, so the car has to spend battery energy to keep you warm. That is the biggest single reason for the drop. The federal fuel economy site, [fueleconomy.gov](https://fueleconomy.gov/Feg/coldweather.shtml), says "about two-thirds of the extra energy consumed is used to heat the cabin."
 
 <figure><img src="/images/posts/ev-range-cold-weather-heater-effect.svg" alt="Bar chart of 100 miles of mild weather range compared with 20 degree weather. With the cabin heater off, about 88 miles remain. With the heater on, about 59 miles remain." width="640" height="300" loading="lazy" /><figcaption>Cold alone costs about 12% of range; cold plus the heater costs about 41%.</figcaption></figure>
 

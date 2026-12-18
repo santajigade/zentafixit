@@ -60,13 +60,13 @@ A bucket test turns "it feels weak" into a number you can compare.
 2. Hold a 1-gallon container under the head and time how many **seconds** it takes to fill.
 3. Divide 60 by that number to get **gallons per minute (gpm)**. For example, 30 seconds gives 60 / 30 = 2 gpm, and 60 seconds gives 1 gpm.
 
-Compare the result with the flow rating printed on the showerhead. New showerheads in the US are limited by federal rules to a maximum of **2.5 gpm at 80 psi**, and some states set lower limits. So a reading well below the head's own rating means something is restricting it. If you want the number in liters per minute, use this [flow rate converter](https://zentacalculator.com/conversion/flow-rate-converter/).
+Compare the result with the flow rating printed on the showerhead. [New showerheads in the US](https://www.epa.gov/watersense/showerheads) are limited by federal rules to a maximum of **2.5 gpm at 80 psi**, and some states set lower limits. So a reading well below the head's own rating means something is restricting it. If you want the number in liters per minute, use this [flow rate converter](https://zentacalculator.com/conversion/flow-rate-converter/).
 
 Repeat the test with the showerhead removed. A big jump in flow confirms the head is the restriction.
 
 ## 1. A clogged showerhead
 
-Hard water leaves mineral scale in the nozzles, and some block completely. The spray turns weak and uneven, with jets shooting sideways.
+[Hard water](https://www.usgs.gov/water-science-school/science/hardness-water) leaves mineral scale in the nozzles, and some block completely. The spray turns weak and uneven, with jets shooting sideways.
 
 **Fix:**
 

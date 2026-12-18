@@ -79,7 +79,7 @@ Bluetooth connections can drop after an update, after the mouse was paired with 
 
 1. Open **Settings > Bluetooth & devices** and make sure Bluetooth is on.
 2. Find the mouse, choose **Remove device**, and confirm.
-3. Put the mouse in pairing mode. This is usually done by holding a pairing or connect button until a light blinks. Check the manual for your model.
+3. Put the mouse in [pairing mode](https://support.microsoft.com/en-US/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242). This is usually done by holding a pairing or connect button until a light blinks. Check the manual for your model.
 4. Choose **Add device > Bluetooth** and select the mouse.
 
 If Bluetooth itself is missing or keeps dropping, see our guide on [Bluetooth that won't connect](/phones-tablets/bluetooth-wont-connect/).
@@ -143,7 +143,7 @@ Mouse switches wear out. Common signs are single clicks that register as double 
 
 - **Laptop users:** use the touchpad, or turn it back on if it was disabled. Many laptops have a function key for this. Check the manual.
 - **Use the keyboard** to get around: Windows key to search, Tab and arrows to move, Enter to select.
-- **Turn on Mouse Keys** with Left Alt + Left Shift + Num Lock to move the cursor with the number pad until you sort it out.
+- [**Turn on Mouse Keys**](https://support.microsoft.com/windows/10733da7-fa82-88be-0672-f123d4b3dcfe) with Left Alt + Left Shift + Num Lock to move the cursor with the number pad until you sort it out.
 - **Try a different mouse.** If a new mouse works fine, the old one has failed.
 
 ## When to call a pro

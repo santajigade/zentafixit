@@ -37,7 +37,7 @@ faq:
 
 Your furnace filter catches dust, lint and pet hair before they reach the blower, the heat exchanger and the AC coil. When it clogs, the whole system struggles for air. How often you change it depends mostly on **how thick the filter is**, **how dusty your home is** and **whether you have pets or allergies**.
 
-There's no single interval that fits every house. The reliable habit is to **check the filter monthly**, follow the interval printed on the filter, and replace it sooner when it looks gray and packed.
+There's no single interval that fits every house. The reliable habit is to **[check the filter monthly](https://www.energystar.gov/saveathome/heating-cooling)**, follow the interval printed on the filter, and replace it sooner when it looks gray and packed.
 
 <figure><img src="/images/posts/how-often-change-furnace-filter-intervals.svg" alt="Chart of typical furnace filter change intervals by thickness: 1-inch filters about 1 to 3 months, 2-inch about 2 to 3 months, 4-inch about 6 months, 5-inch media filters about 6 to 12 months, with a note to check monthly and change sooner with pets or allergies" width="640" height="400" loading="lazy" /><figcaption>Thicker filters hold more dust, so they last longer. Always check the label.</figcaption></figure>
 
@@ -85,7 +85,7 @@ Thin fiberglass filters (the see-through blue or green kind) are mostly there to
 
 ## 3. Change it sooner with pets, allergies or dust
 
-Some homes load filters much faster than others. Check monthly and replace sooner if any of these apply:
+Some homes [load filters much faster](https://www.energy.gov/energysaver/maintaining-your-air-conditioner) than others. Check monthly and replace sooner if any of these apply:
 
 - **Pets**, especially dogs or cats that shed heavily.
 - **Allergies or asthma** in the household. A fresh filter does its job best.
@@ -97,7 +97,7 @@ During construction work, cover nearby return grilles if you can and check the f
 
 ## 4. Choose a sensible MERV rating
 
-**MERV** (Minimum Efficiency Reporting Value) is a standard scale for how well a filter catches particles of different sizes. Residential filters usually fall between **MERV 1 and 16**. The higher the number, the smaller the particles it can trap.
+**MERV** (Minimum Efficiency Reporting Value) is a [standard scale for how well a filter catches particles](https://www.epa.gov/indoor-air-quality-iaq/what-merv-rating) of different sizes. Residential filters usually fall between **MERV 1 and 16**. The higher the number, the smaller the particles it can trap.
 
 <figure><img src="/images/posts/how-often-change-furnace-filter-merv.svg" alt="MERV scale from 1 to 16 in four bands: MERV 1 to 4 basic fiberglass for large dust and lint; MERV 5 to 8 standard pleated for dust, pollen and mold spores; MERV 9 to 12 better pleated for finer dust and pet dander; MERV 13 to 16 high efficiency for smaller particles including some smoke, which may restrict airflow on some systems" width="640" height="400" loading="lazy" /><figcaption>Higher MERV catches smaller particles, but your system has to be able to push air through it.</figcaption></figure>
 

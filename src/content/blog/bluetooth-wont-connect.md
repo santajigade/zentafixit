@@ -62,7 +62,7 @@ Bluetooth on the phone can get stuck after sleep, an update or a lot of switchin
 
 ## 2. Put the accessory in pairing mode
 
-A Bluetooth accessory only shows up to a new phone when it's in **pairing mode** (also called discoverable mode). Turning it on isn't always enough, especially if it remembers another device.
+A Bluetooth accessory only shows up to a new phone when it's [in **pairing mode**](https://support.google.com/android/answer/9769184?hl=en) (also called discoverable mode). Turning it on isn't always enough, especially if it remembers another device.
 
 **Fix:**
 
@@ -90,7 +90,7 @@ The saved pairing on your phone holds a security key. If the accessory was reset
 **Fix:**
 
 1. **iPhone:** go to **Settings > Bluetooth**, tap the **info (i)** button next to the device and tap **Forget This Device**.
-2. **Android:** in the Bluetooth or Connected devices screen, tap the **gear** or the device name and choose **Forget** or **Unpair**.
+2. **Android:** in the Bluetooth or Connected devices screen, tap the **gear** or the device name and choose [**Forget** or **Unpair**](https://support.google.com/pixelphone/answer/7334382?hl=en).
 3. If the accessory has a reset option (often a long press of a button, see the manual), reset it too.
 4. Put the accessory in pairing mode and select it from the list on your phone.
 
@@ -121,7 +121,7 @@ Software bugs can cause pairing problems that updates fix, on either side.
 
 **Fix:**
 
-- **iPhone:** **Settings > General > Software Update**.
+- **iPhone:** [**Settings > General > Software Update**](https://support.apple.com/en-us/118575).
 - **Android:** look in **Settings** for **System update** or **Software update** (the location varies by brand).
 - Many headphones, earbuds, speakers and cars get firmware updates through the maker's companion app or website. Check the manual.
 

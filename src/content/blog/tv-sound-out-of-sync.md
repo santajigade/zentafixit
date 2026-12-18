@@ -66,7 +66,7 @@ TVs, streaming sticks and soundbars are small computers. After days of standby t
 **Fix:**
 
 1. Close the app and reopen it.
-2. Unplug the TV, the streaming device and the soundbar or receiver from the wall for 60 seconds. A remote "off" is often just standby.
+2. Unplug the TV, [the streaming device](https://support.roku.com/en-us/article/29562302017815) and the soundbar or receiver from the wall for 60 seconds. A remote "off" is often just standby.
 3. Plug the soundbar or receiver in first, then the TV, then the streaming device, and test again.
 
 ## 3. Picture processing is delaying the video
@@ -135,7 +135,7 @@ A cable doesn't add delay on its own, but a poor connection can cause dropouts, 
 
 - With the devices turned off, unplug and firmly reseat both ends of each HDMI cable.
 - Remove adapters, switches or extension cables between devices and test with a direct connection.
-- Try a known good cable. For eARC, use an Ultra High Speed HDMI cable or a High Speed HDMI cable with Ethernet.
+- Try a known good cable. For eARC, use an [Ultra High Speed HDMI cable](https://www.hdmi.org/resource/cables) or a High Speed HDMI cable with Ethernet.
 - Try a different HDMI input on the TV for your streaming device.
 
 ## 9. Outdated firmware

@@ -101,7 +101,7 @@ Your appliance, the room temperature and how full it is all make a difference, s
 
 Portable generators produce **carbon monoxide** fast. It has no color or smell.
 
-- **Outdoors only.** Never in a home, garage, basement, crawl space or shed, even with doors or windows open.
+- [**Outdoors only.**](https://www.ready.gov/home-fires) Never in a home, garage, basement, crawl space or shed, even with doors or windows open.
 - **Keep it well away from the house.** The CDC advises **at least 20 feet** from doors, windows and vents, with the exhaust pointed away from the home.
 - **Have battery-powered or battery-backup CO alarms** working on every level and near bedrooms.
 - **If anyone feels dizzy, sick, weak or headachy**, get everyone into fresh air right away and call 911.
@@ -114,7 +114,7 @@ Portable generators produce **carbon monoxide** fast. It has no color or smell.
 - **Unplug** computers, TVs, consoles, microwaves and anything with a circuit board. Power can come back with a surge or flicker on and off.
 - **Leave one lamp switched on** so you notice when power returns.
 - **Use flashlights instead of candles.** If you use candles, keep them away from curtains, kids and pets and never leave them burning unattended.
-- **Don't heat the home with a gas oven, stove or outdoor heater.** In cold weather, layer clothing, close off unused rooms and gather in one room.
+- **Don't heat the home with a [gas oven](https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_heating-your-home_safely_flyer.pdf), stove or outdoor heater.** In cold weather, layer clothing, close off unused rooms and gather in one room.
 - **In hot weather**, stay hydrated, keep blinds closed and check on older neighbors. Go to a cooling center if it gets dangerous.
 - **Garage doors:** most openers have a manual release cord. Check your manual so you know how to use it safely.
 - **Driving:** treat dark traffic signals as an all-way stop.

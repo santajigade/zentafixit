@@ -105,7 +105,7 @@ Delicate, hand wash and wool cycles spin slowly on purpose, so clothes come out 
 **Fix:**
 
 - Check the spin speed and option buttons on the console, not just the cycle knob.
-- Pick a normal or cotton cycle with a medium or high spin and run it again.
+- Pick a normal or cotton cycle with a [medium or high spin](https://www.energystar.gov/products/clothes_washers) and run it again.
 - If you used a rinse hold option, run Drain and Spin. Check your manual for your model's options.
 
 ## 6. Too many suds
@@ -115,7 +115,7 @@ High-efficiency (HE) washers use very little water. Too much detergent, or regul
 **Fix:**
 
 - Run a rinse cycle with no detergent to clear the suds. You may need to run it twice.
-- Use only HE detergent in an HE washer, and use the amount your manual suggests, not the full cap.
+- Use [only HE detergent in an HE washer](https://basc.pnnl.gov/resource-guides/clothes-washers), and use the amount your manual suggests, not the full cap.
 
 ## 7. The washer isn't level
 
@@ -162,4 +162,4 @@ Call a technician if:
 - The motor hums or you smell burning rubber or hot electrical parts.
 - The door lock or lid switch has failed, or a lock code keeps coming back.
 - The fix means tipping the washer, removing the cabinet or testing a motor or control board.
-- The washer trips a breaker, sparks or shows burnt wiring.
+- The washer [trips a breaker](https://www.esfi.org/home-electrical-fires/), sparks or shows burnt wiring.

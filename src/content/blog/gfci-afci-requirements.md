@@ -52,7 +52,7 @@ Where each one is required depends on the **room**, the **code edition your area
 
 ## 1. GFCI vs AFCI: what each one does
 
-A **GFCI** compares the current going out on the hot wire with the current coming back on the neutral. If they differ by a tiny amount (around 5 milliamps), some current is leaking, possibly through a person, and it shuts off power in a fraction of a second.
+A **GFCI** [compares the current going out](https://www.esfi.org/ground-fault-circuit-interrupters-gfci/) on the hot wire with the current coming back on the neutral. If they differ by a tiny amount (around 5 milliamps), some current is leaking, possibly through a person, and it shuts off power in a fraction of a second.
 
 An **AFCI** watches the electrical "signature" of the circuit for the patterns that arcing creates, such as a frayed cord, a nail through a cable or a loose connection, and shuts off power before the arc can start a fire.
 
@@ -78,7 +78,7 @@ Recent editions also extend GFCI rules in these areas beyond standard 120 V outl
 
 ## 3. Where AFCI protection is typically required
 
-AFCI rules started with bedroom circuits in the early 2000s and have expanded in later editions. Recent editions typically require AFCI protection on 120 V, 15 and 20 amp circuits supplying:
+AFCI rules started with [bedroom circuits](https://www.esfi.org/arc-fault-circuit-interrupter-afci-advanced-electrical-fire-protection-for-the-home/) in the early 2000s and have expanded in later editions. Recent editions typically require AFCI protection on 120 V, 15 and 20 amp circuits supplying:
 
 - **Bedrooms**
 - **Living rooms, family rooms, dens and libraries**
@@ -123,7 +123,7 @@ So a house built in one town in a given year might have different requirements t
 
 ## Testing GFCI and AFCI devices
 
-- **GFCI outlets and breakers:** press TEST. Power should cut off, and RESET or switching the breaker back on restores it. Most manufacturers recommend testing monthly. If it doesn't trip, replace it.
+- **GFCI outlets and breakers:** press TEST. Power should cut off, and RESET or switching the breaker back on restores it. Most manufacturers recommend [testing monthly](https://www.esfi.org/5-easy-steps-to-a-safer-home/). If it doesn't trip, replace it.
 - **AFCI breakers:** press TEST with the breaker on. It should trip. Switch it fully OFF, then ON to reset. Check the label for the recommended interval.
 - A plug-in tester's GFCI button won't trip a GFCI that has no ground wire, so use the device's own TEST button there.
 - An AFCI that trips repeatedly may be catching a real wiring fault or reacting to certain motors or older appliances. Don't swap it for a standard breaker. Have an electrician find the cause.

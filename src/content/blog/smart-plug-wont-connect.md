@@ -68,7 +68,7 @@ The app can only find a plug that's waiting to be set up. A plug that was set up
 
 1. Press and hold the plug's button for several seconds until the light starts blinking quickly. Some plugs need a longer hold or show a different color.
 2. If the light doesn't change, unplug it, wait a few seconds, plug it back in and try again.
-3. Follow the quick start guide for your model, because the blink pattern and hold time vary between brands.
+3. [Follow the quick start guide](https://support.google.com/googlenest/answer/9893532) for your model, because the blink pattern and hold time vary between brands.
 
 ## 3. Turn off band steering for setup
 
@@ -109,7 +109,7 @@ Smart plug apps need permission to find devices nearby. Without it, the app can'
 
 - Allow the app to use **location** (phones use it for Wi-Fi scanning), **Bluetooth** (many plugs use it for setup) and **local network** access when asked.
 - If you denied a permission earlier, open your phone's settings, find the app and turn the permission on.
-- Make sure the app is updated to the latest version.
+- Make sure the app is [updated to the latest version](https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home).
 - Turn Bluetooth and Wi-Fi off and on again on your phone, then retry.
 
 ## 7. Check the password and router security settings

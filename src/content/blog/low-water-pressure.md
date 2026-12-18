@@ -64,7 +64,7 @@ As general guidance, **many homes run around 40 to 60 psi**, and **about 80 psi 
 
 ## 1. A clogged aerator or showerhead
 
-The aerator is the small screen at the tip of a faucet. Mineral scale, sand and bits of old pipe collect there, especially after water work in the street. Showerheads clog the same way.
+The aerator is the small screen at the tip of a faucet. [Mineral scale](https://www.usgs.gov/water-science-school/science/hardness-water), sand and bits of old pipe collect there, especially after water work in the street. Showerheads clog the same way.
 
 **Fix:**
 
@@ -102,7 +102,7 @@ A leak in the supply line, under a slab or in the yard sends water somewhere oth
 **Fix:**
 
 1. Turn off every fixture and water-using appliance.
-2. Find your **water meter** (often in a box near the curb, or in the basement) and watch the small **leak indicator** dial or the last digit for 15 to 30 minutes.
+2. Find your **[water meter](https://www.epa.gov/watersense/fix-leak-week)** (often in a box near the curb, or in the basement) and watch the small **leak indicator** dial or the last digit for 15 to 30 minutes.
 3. If it moves with everything off, water is going somewhere. Check toilets, outdoor faucets, irrigation lines and the water heater.
 4. Look for wet spots, sounds of running water, or green patches in the yard along the supply line.
 
@@ -136,7 +136,7 @@ A whole-house filter cartridge or a softener with a clogged resin bed restricts 
 
 **Fix:**
 
-- Change the whole-house filter cartridge on the schedule the maker recommends, sooner if pressure has dropped.
+- Change the whole-house filter cartridge [on the schedule the maker recommends](https://www.epa.gov/system/files/documents/2024-11/ws-products-home-water-treatment-guide_508.pdf), sooner if pressure has dropped.
 - Put the softener or filter in **bypass** for a quick test. If pressure jumps back, the system is the cause. See our guide to a [water softener not working](/plumbing/water-softener-not-working/).
 
 ## 8. Old or corroded pipes

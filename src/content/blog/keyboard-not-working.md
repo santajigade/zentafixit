@@ -85,13 +85,13 @@ Bluetooth keyboards can drop their pairing after a Windows update, a battery cha
 
 1. Open **Settings > Bluetooth & devices** and make sure **Bluetooth** is on.
 2. If the keyboard is listed, select its menu (three dots) and choose **Remove device**.
-3. Put the keyboard into **pairing mode**. This usually means holding a Bluetooth or channel button until a light blinks quickly. Check the manual for your model.
+3. Put the keyboard into [**pairing mode**](https://support.microsoft.com/en-US/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242). This usually means holding a Bluetooth or channel button until a light blinks quickly. Check the manual for your model.
 4. Click **Add device > Bluetooth**, pick the keyboard, and type any code it shows if asked.
 5. Multi-device keyboards have channel buttons. Make sure you're on the channel paired to this PC.
 
 ## 4. Turn off Filter Keys and Sticky Keys
 
-**Filter Keys** ignores short or repeated presses, so the keyboard seems dead unless you hold each key. Holding the **right Shift key for about eight seconds** can turn it on by accident. **Sticky Keys**, which turns on after pressing Shift five times, makes Shift, Ctrl and Alt stay pressed.
+**Filter Keys** [ignores short or repeated presses](https://support.microsoft.com/windows/10733da7-fa82-88be-0672-f123d4b3dcfe), so the keyboard seems dead unless you hold each key. Holding the **right Shift key for about eight seconds** can turn it on by accident. **Sticky Keys**, which turns on after pressing Shift five times, makes Shift, Ctrl and Alt stay pressed.
 
 **Fix:**
 
@@ -109,7 +109,7 @@ A corrupted driver can make a keyboard stop responding, often after a Windows up
 2. Expand **Keyboards**. Look for a yellow warning icon.
 3. Right-click your keyboard (often listed as **HID Keyboard Device** or **Standard PS/2 Keyboard** on laptops) and choose **Uninstall device**.
 4. Restart the PC. Windows reinstalls the driver automatically.
-5. If it still fails, check **Windows Update** and your PC maker's support app for driver updates, and install the keyboard maker's software if it has one. See [how to update drivers in Windows 11 safely](/pc-laptops/update-drivers-windows-11/) for the safe sources.
+5. If it still fails, check [**Windows Update**](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) and your PC maker's support app for driver updates, and install the keyboard maker's software if it has one. See [how to update drivers in Windows 11 safely](/pc-laptops/update-drivers-windows-11/) for the safe sources.
 
 ## 6. Check laptop key locks and test in the BIOS
 

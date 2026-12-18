@@ -35,7 +35,7 @@ faq:
     a: "Yes, even more so. A gas dryer sends combustion gases out through the vent, so a blocked vent can push them back into your home. Keep the vent clear and have a working carbon monoxide alarm near the laundry area."
 ---
 
-Every load of laundry leaves lint behind. The lint screen catches most of it, but some always slips past and builds up in the **vent duct**, the **outdoor vent hood** and the **lint trap housing** inside the dryer. Lint is very flammable, and a clogged vent traps hot air right where that lint sits. That's why dryer vent cleaning is a fire safety job, not just a way to dry clothes faster.
+Every load of laundry leaves lint behind. The lint screen catches most of it, but some always slips past and builds up in the **vent duct**, the **outdoor vent hood** and the **lint trap housing** inside the dryer. Lint is very flammable, and a clogged vent traps hot air right where that lint sits. That's why [dryer vent cleaning is a fire safety job](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical), not just a way to dry clothes faster.
 
 The good news: most vents take under an hour to clean with a brush kit and a vacuum. The keys are **cutting power (and gas) first**, cleaning **the whole path from the dryer to the outside**, and making sure the duct itself is the **right kind of metal**.
 
@@ -49,7 +49,7 @@ The good news: most vents take under an hour to clean with a brush kit and a vac
 
 1. **Time a normal load.** If a regular load now needs more than one cycle, or a lot longer than it used to, airflow is probably restricted.
 2. **Feel the dryer and the room.** A dryer top or front that's unusually hot, or a laundry room that gets hot and humid, points to air that can't escape.
-3. **Go outside while the dryer runs.** The flap on the outdoor hood should open and you should feel a strong stream of warm air. A weak puff, or a flap that doesn't move, means a blockage.
+3. **Go outside while the dryer runs.** The [flap on the outdoor hood should open](https://www.usfa.fema.gov/downloads/pdf/publications/clothes_dryer_fire_safety_flyer.pdf) and you should feel a strong stream of warm air. A weak puff, or a flap that doesn't move, means a blockage.
 4. **Look for lint.** Lint piled around the outdoor hood, behind the dryer or stuck in the flap is a clear sign.
 5. **Notice any smell.** A **burning smell** while drying means stop using the dryer until you've cleaned the vent and lint trap housing. Some newer dryers also show a vent or airflow warning: check your manual for what yours means.
 
@@ -148,7 +148,7 @@ A few more rules for a safe vent:
 ## How often should you clean a dryer vent?
 
 - **Lint screen:** after every load, and wash it every few months.
-- **Full vent and outdoor hood:** at least **once a year**.
+- **Full vent and outdoor hood:** at least [**once a year**](https://www.energy.gov/sites/prod/files/2016/06/f32/NFPA_DryerWasherSafetyTips.pdf).
 - **More often** if you do a lot of laundry, have pets or have a long vent with several bends, and any time you notice the signs above.
 
 If your dryer's manual gives a stricter schedule, follow it.

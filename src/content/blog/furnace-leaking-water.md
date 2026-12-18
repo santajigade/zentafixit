@@ -62,7 +62,7 @@ A condensing furnace sends its water through a **trap** and a **drain hose** to 
 4. If your manual shows the trap can be removed, take it off, rinse it in a sink and put it back exactly as it was. Refill it with water if the manual says to.
 5. Reconnect the hose, restore power and watch for leaks through a heating cycle.
 
-Some technicians pour a small amount of vinegar through the line to slow future buildup. Check your furnace manual first, since some makers advise against chemicals in the trap.
+[ENERGY STAR's maintenance checklist](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) includes inspecting the condensate drain. Some technicians pour a small amount of vinegar through the line to slow future buildup. Check your furnace manual first, since some makers advise against chemicals in the trap.
 
 ## 2. Loose, cracked or disconnected drain hose
 
@@ -101,7 +101,7 @@ In some homes the condensate line runs outdoors. In freezing weather it can **ic
 
 ## 5. AC evaporator coil drain
 
-If you have central AC, the **evaporator coil** usually sits right on top of the furnace with its own drain pan and line. A clogged AC drain overflows onto the furnace. This mostly happens in summer, but a heat pump coil also sits there and some setups share drain lines.
+If you have central AC, the **evaporator coil** usually sits right on top of the furnace with its own drain pan and line. [A clogged AC drain](https://www.energy.gov/energysaver/maintaining-your-air-conditioner) overflows onto the furnace. This mostly happens in summer, but a heat pump coil also sits there and some setups share drain lines.
 
 **Fix:**
 
@@ -123,7 +123,7 @@ A whole-house humidifier mounted on the ductwork has a water supply line, a valv
 
 Water dripping **from the vent pipe**, or coming from **inside the burner area**, needs a pro. On a condensing furnace, an improperly sloped vent can send water back into the furnace. On an older furnace, a dripping metal flue can mean the vent or chimney isn't drafting properly. A cracked internal part can also cause leaks.
 
-**Fix:** Turn the furnace off, keep your CO alarms working, and call an HVAC technician. Don't try to reseal or reroute vent pipes yourself.
+**Fix:** Turn the furnace off, keep your [CO alarms working](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms), and call an HVAC technician. Don't try to reseal or reroute vent pipes yourself.
 
 ## Furnace leaking and not heating?
 

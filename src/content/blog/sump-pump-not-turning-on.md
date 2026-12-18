@@ -58,7 +58,7 @@ Most of the time the cause is simple: **no power reaching the pump, a float swit
 
 ## 1. No power: tripped GFCI or breaker
 
-Sump pumps are often on a GFCI outlet, and basements are damp. A tripped GFCI or breaker leaves the pump silent with no warning.
+Sump pumps are [often on a GFCI outlet](https://www.esfi.org/ground-fault-circuit-interrupters-gfci/), and basements are damp. A tripped GFCI or breaker leaves the pump silent with no warning.
 
 **Fix:**
 
@@ -131,7 +131,7 @@ Switches and motors wear out. A switch can fail with the float moving perfectly,
 
 ## 7. Battery backup and the pump's age
 
-A **battery backup pump** sits beside the main pump and runs when the power is out or the main pump fails. It has its own float, set a little higher. If it isn't working, you may have no backup when you need one.
+A **[battery backup pump](https://www.fema.gov/pdf/hazard/flood/2010/1935/Basement_Flood_Mitigation.pdf)** sits beside the main pump and runs when the power is out or the main pump fails. It has its own float, set a little higher. If it isn't working, you may have no backup when you need one.
 
 **Fix:**
 
@@ -141,7 +141,7 @@ A **battery backup pump** sits beside the main pump and runs when the power is o
 
 ## Basement flooding right now?
 
-- **Stay out of standing water** if any outlets, cords or appliances are near it. Call an electrician or your utility to shut off power safely.
+- **Stay out of standing water** if any outlets, cords or appliances are near it. [Call an electrician](https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html) or your utility to shut off power safely.
 - If it's safe, **unplug the pump** and try the quick fixes above: reset the GFCI, free the float, clear the intake.
 - Use a **portable utility pump** or wet/dry vacuum to lower the water if you can do so safely.
 - Call a plumber or water damage company if the water keeps rising.

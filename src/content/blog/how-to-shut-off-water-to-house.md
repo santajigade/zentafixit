@@ -35,7 +35,7 @@ faq:
     a: "Many plumbers suggest turning it off and back on once or twice a year so it doesn't seize. Do it gently, and if it's stiff, leaks at the stem or won't close fully, have it replaced before you need it in an emergency."
 ---
 
-When a pipe bursts, a water heater leaks or you need to replace a faucet, the first job is to **shut off the water to the whole house**. Every home on a public water supply has a **main shutoff valve** where the water line comes in, and knowing where it is can save you from a flooded floor.
+When a pipe bursts, a water heater leaks or you need to replace a faucet, the first job is to **[shut off the water to the whole house](https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html)**. Every home on a public water supply has a **main shutoff valve** where the water line comes in, and knowing where it is can save you from a flooded floor.
 
 Most main valves are on the **front wall of the basement or crawl space**, **near the water heater**, or in a **garage or utility room**. Turning it off takes seconds once you know whether you have a **round wheel handle** or a **lever handle**. Find it now, before an emergency, and label it.
 
@@ -118,7 +118,7 @@ Turning water back on too fast can bang the pipes and push trapped air through f
 3. Let the open faucets run until the water flows smoothly without spitting air, then close them.
 4. Open each other faucet briefly to clear air. Cloudy water usually clears in a minute.
 5. Turn the water heater back on only once it's full. Run a hot faucet until water flows steadily first.
-6. Check your repair and the main valve stem for drips.
+6. Check your repair and the main valve stem for drips. To catch hidden leaks, the EPA suggests [checking your water meter](https://www.epa.gov/watersense/fix-leak-week) before and after two hours with no water use.
 
 ## If you have a well
 

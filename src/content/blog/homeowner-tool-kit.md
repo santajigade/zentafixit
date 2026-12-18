@@ -123,7 +123,7 @@ If you'll ever replace an outlet, a switch or a light fixture, you need a way to
 
 - A **non-contact voltage tester** beeps or lights up near a live AC wire. It's fast and easy for a first check. See [how to use a non-contact voltage tester](/tools/non-contact-voltage-tester/) for the right way to use one and its limits.
 - A **digital multimeter** with AC volts, DC volts, resistance and continuity. It shows the actual voltage, tests batteries and fuses, and gives a more reliable answer on whether a circuit is dead. Here's [how to test an outlet with a multimeter](/tools/how-to-test-an-outlet-with-a-multimeter/).
-- Optional: a **plug-in outlet tester** that shows common wiring faults with a pattern of lights.
+- Optional: a **plug-in outlet tester** that shows common wiring faults with a pattern of lights. To check a GFCI outlet's protection itself, the CPSC says to [press its test button, then reset](https://www.cpsc.gov/s3fs-public/099_0.pdf).
 
 > **Safety first:** Choose testers with a **CAT II or higher** safety rating for household outlets, and **CAT III** if you might work in a breaker panel. The rating is printed on the tester. Always check a tester on a known-live outlet before trusting it to tell you something is dead.
 
@@ -132,7 +132,7 @@ If you'll ever replace an outlet, a switch or a light fixture, you need a way to
 **What to buy:**
 
 - A bright **LED flashlight** and a **headlamp**. The headlamp keeps both hands free under sinks, in attics and at the breaker panel during an outage.
-- **Safety glasses** marked **ANSI Z87.1**. Wear them when drilling, hammering, cutting, or working overhead where dust can fall.
+- **Safety glasses** marked [**ANSI Z87.1**](https://www.osha.gov/eye-face-protection/standards). Wear them when drilling, hammering, cutting, or working overhead where dust can fall.
 
 Good additions: **work gloves**, **hearing protection** for loud power tools and **dust masks** for sanding or drilling drywall.
 

@@ -107,7 +107,7 @@ To read the actual voltage and check the wiring, see [how to test an outlet with
 3. If the beep **stops partway**, the hot conductor may be broken just before that spot. This is a handy way to find a break in a damaged extension cord or a string of holiday lights.
 4. If the cord has a **switch**, only the section between the plug and the switch is live when the switch is off.
 
-A cord that has a break, cut insulation or a burnt plug should be replaced, not taped.
+A cord that has a break, cut insulation or a burnt plug [should be replaced](https://www.cpsc.gov/s3fs-public/513.pdf), not taped.
 
 ## 5. Test a switch or light fixture
 
@@ -174,7 +174,7 @@ Call a licensed electrician if:
 
 - The tester beeps on wires that should be dead after the breaker is off, and you can't find why.
 - An outlet, switch or fixture is dead and no breaker or GFCI explains it.
-- You find a live neutral, scorch marks, a burning smell or a warm cover plate.
+- You find a live neutral, scorch marks, a burning smell or [a warm cover plate](https://www.cpsc.gov/ko/node/20149).
 - You don't have a contact tester or multimeter to confirm a circuit is dead, or you're not sure how to use one.
 
 An NCVT is a great everyday tool. Used with a meter and the live-dead-live habit, it helps keep you safe.

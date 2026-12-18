@@ -53,17 +53,17 @@ One device rarely matters much. But a home can have dozens, and **a few bad ones
 
 Most electronics never fully turn off when you press the power button. They keep a small circuit running so they can respond to a remote, keep a clock, stay connected to Wi-Fi or download updates. Power adapters (the boxes on cords) can also draw a little even with nothing attached.
 
-The US Department of Energy has estimated that standby power can account for roughly 5 to 10 percent of home electricity use. Your share depends on what you own and how it's set up, which is why measuring beats guessing.
+The US Department of Energy [has estimated that standby power](https://www.energy.gov/node/483433) can account for roughly 5 to 10 percent of home electricity use. Your share depends on what you own and how it's set up, which is why measuring beats guessing.
 
 ## 2. Get a plug-in watt meter
 
-A **plug-in watt meter** (sometimes called an electricity usage monitor) sits between the device and the wall outlet and shows how many watts flow through it. Basic ones cost roughly $15 to $30 at hardware stores and online. Many also total up kWh over time.
+A **plug-in watt meter** (sometimes called an electricity usage monitor) [sits between the device and the wall outlet](https://standby.lbl.gov/frequently-asked-questions) and shows how many watts flow through it. Basic ones cost roughly $15 to $30 at hardware stores and online. Many also total up kWh over time.
 
 A **smart plug with energy monitoring** does the same job and shows readings in an app. Note that the smart plug itself uses a little standby power.
 
 Limits to know:
 
-- They work on standard **120 V plug-in devices** only. They can't measure hardwired or 240 V appliances like the water heater, furnace or electric dryer.
+- They work on standard **120 V plug-in devices** only. They [can't measure hardwired or 240 V appliances](https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use) like the water heater, furnace or electric dryer.
 - Check the meter's **maximum load** before using it with a space heater or anything that draws a lot of power.
 
 ## 3. Measure each device in its off state

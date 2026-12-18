@@ -63,7 +63,7 @@ Charging makes heat, and so does a busy processor. Gaming, streaming or video ca
 
 ## 2. Sun, hot cars and pockets
 
-Direct sun heats a phone fast, and a closed car can get far hotter than the air outside. A phone mounted on a dashboard in the sun while running navigation and charging is one of the most common ways to trigger a temperature warning. Apple says iPhone works best in ambient temperatures between **32°F and 95°F**.
+Direct sun heats a phone fast, and a closed car can get far hotter than the air outside. A phone mounted on a dashboard in the sun while running navigation and charging is one of the most common ways to trigger a temperature warning. Apple says iPhone works best in [ambient temperatures](https://support.apple.com/en-us/118431) between **32°F and 95°F**.
 
 **Fix:**
 
@@ -88,7 +88,7 @@ After a major iOS update, or when you set up a new iPhone or restore it from a b
 
 - Keep it on **Wi-Fi** and **plugged in overnight** so it can finish.
 - Give it a couple of days before deciding something is wrong.
-- Make sure iOS and your apps are up to date: **Settings > General > Software Update**, and the App Store's account page for app updates. Later updates often fix heat or battery bugs.
+- Make sure [iOS and your apps are up to date](https://support.apple.com/en-us/118575): **Settings > General > Software Update**, and the App Store's account page for app updates. Later updates often fix heat or battery bugs.
 
 ## 5. An app busy in the background
 
@@ -131,7 +131,7 @@ All lithium-ion batteries wear out. An old battery can run warmer and drain fast
 
 - Open **Settings > Battery > Battery Health** (on some models and iOS versions it is called **Battery Health & Charging**) and look for a **service** message under Maximum Capacity.
 - If service is recommended, a battery replacement from Apple or an authorized service provider usually helps.
-- Leave **Optimized Battery Charging** or a charge limit on if your model has one. It reduces the time the battery spends full and warm.
+- Leave **Optimized Battery Charging** or a charge limit on if your model has one. It [reduces the time the battery spends full](https://support.apple.com/en-us/108055) and warm.
 
 ## "iPhone needs to cool down" warning
 

@@ -40,7 +40,7 @@ Often the fix is simply pushing the handle firmly to OFF before ON. If that does
 
 <div class="key"><strong>Quick answer</strong><p>Push the handle firmly all the way to OFF until it clicks, then back to ON. If it trips the instant you switch it on, unplug and switch off everything on that circuit and try once more. If it still trips instantly, feels mushy, or the panel is hot, buzzing or wet, leave it off and call an electrician.</p></div>
 
-> **Safety first:** Your job stops at the outside of the panel: flipping breakers, pressing TEST buttons, unplugging devices. Never remove the panel cover (the dead front). Parts inside stay live even with the main breaker off. Stand on a dry floor and use one hand. If you see scorch marks, smell burning, hear buzzing, feel heat, or the panel or floor is wet, don't touch it.
+> **Safety first:** Your job stops at the outside of the panel: flipping breakers, pressing TEST buttons, unplugging devices. Never remove the panel cover (the dead front). [Parts inside stay live](https://www.cpsc.gov/s3fs-public/5133(1).pdf) even with the main breaker off. Stand on a dry floor and use one hand. If you see scorch marks, smell burning, hear buzzing, feel heat, or the panel or floor is wet, don't touch it.
 
 ## How to tell what's causing it: quick test
 
@@ -102,7 +102,7 @@ Breakers are mechanical. After years of use or many trips, the latch can wear. A
 
 ## 5. Heat, a burning smell or buzzing
 
-Stop here if you notice any of these. **A hot breaker or panel, a burning or hot plastic smell, buzzing or crackling, scorch marks or melted plastic** point to a bad connection or failing breaker that can start a fire.
+Stop here if you notice any of these. **A hot breaker or panel, a burning or hot plastic smell, [buzzing or crackling](https://www.esfi.org/home-electrical-fires/), scorch marks or melted plastic** point to a bad connection or failing breaker that can start a fire.
 
 **Fix:**
 
@@ -130,7 +130,7 @@ Water and electricity at the panel is a serious shock hazard. If there's **stand
 
 - **Stay out of the water.** Don't walk through a flooded area to reach the panel.
 - **Call your utility** and ask them to shut off power at the meter.
-- Have a **licensed electrician** inspect the panel before power is restored. Breakers and wiring that have been underwater often need replacing rather than drying out, and an electrician should make that call.
+- Have a **licensed electrician** inspect the panel before power is restored. [Breakers and wiring that have been underwater](https://www.cpsc.gov/Newsroom/News-Releases/2026/CPSC-Warns-of-Generator-Carbon-Monoxide-and-Fire-Hazards-Ahead-of-Hurricane-Season) often need replacing rather than drying out, and an electrician should make that call.
 
 ## 8. It resets, but the power is still off
 

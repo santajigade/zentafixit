@@ -94,7 +94,7 @@ A thermostat cable usually has 2 to 8 or more colored conductors. Installers oft
 
 ## 3. C: the common wire
 
-**C** completes the 24 V circuit back to the transformer. A basic thermostat doesn't need it, but most **smart thermostats** need C for steady power to run their screen and Wi-Fi.
+**C** completes the 24 V circuit back to the transformer. A basic thermostat doesn't need it, but most **smart thermostats** [need C for steady power](https://basc.pnnl.gov/resource-guides/thermostat-controls) to run their screen and Wi-Fi.
 
 **What to do:**
 
@@ -128,7 +128,7 @@ A thermostat cable usually has 2 to 8 or more colored conductors. Installers oft
 
 ## 7. O/B: heat pump reversing valve
 
-Heat pumps use one wire to switch the **reversing valve** between heating and cooling.
+Heat pumps use one wire to switch the [**reversing valve**](https://www.energy.gov/energysaver/air-source-heat-pumps) between heating and cooling.
 
 - **O** energizes the valve **for cooling**. Most heat pumps use O.
 - **B** energizes the valve **for heating**. Some brands use B.
@@ -146,7 +146,7 @@ If a wire was on a terminal your new thermostat doesn't have, don't guess. Check
 
 ## Line voltage thermostats: don't mix them up
 
-Electric **baseboard heaters** and some wall heaters use **line voltage thermostats** that switch **120 V or 240 V** directly. They look different from low-voltage systems:
+Electric **baseboard heaters** and some wall heaters use [**line voltage thermostats**](https://www.energy.gov/energysaver/electric-resistance-heating) that switch **120 V or 240 V** directly. They look different from low-voltage systems:
 
 - Usually **2 or 4 thick wires**, often black and red, joined with **wire nuts** rather than small screw terminals.
 - A label on the thermostat stating **120 V or 240 V** and a current rating.

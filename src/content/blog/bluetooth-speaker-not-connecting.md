@@ -98,7 +98,7 @@ A low battery can stop a speaker from pairing or make it drop the connection. So
 
 ## 5. Move closer and away from interference
 
-Bluetooth is a short-range radio. Range drops through walls and floors, and other devices on the same 2.4 GHz band, such as Wi-Fi routers, microwave ovens and some cordless gadgets, can cause dropouts.
+[Bluetooth is a short-range radio](https://support.apple.com/guide/platform-support/troubleshoot-bluetooth-connections-supb8bdd380d/web). Range drops through walls and floors, and other devices on the same 2.4 GHz band, such as Wi-Fi routers, microwave ovens and some cordless gadgets, can cause dropouts.
 
 **Fix:**
 
@@ -123,7 +123,7 @@ Computers and TVs often need an extra step, and not every TV can send sound over
 
 **Fix:**
 
-- **Windows 11:** open Settings, then Bluetooth & devices, turn Bluetooth on, and choose Add device, then Bluetooth. Put the speaker in pairing mode and pick it.
+- **Windows 11:** open Settings, then Bluetooth & devices, turn Bluetooth on, and [choose Add device, then Bluetooth](https://support.microsoft.com/en-US/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242). Put the speaker in pairing mode and pick it.
 - **Mac:** open System Settings, then Bluetooth, put the speaker in pairing mode and click Connect next to its name.
 - **TV:** look in the TV's sound output or Bluetooth settings. If there's no Bluetooth audio option, the TV can't do it on its own, and you'd need a Bluetooth transmitter connected to the TV's audio output.
 - If a Windows PC can't see any Bluetooth devices, its Bluetooth driver may need an update. See our guide on how to [update drivers in Windows 11](/pc-laptops/update-drivers-windows-11/).

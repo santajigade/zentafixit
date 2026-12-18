@@ -98,7 +98,7 @@ The **P-trap** is the U-shaped bend under the sink. It holds water to block sewe
 2. Loosen the two **slip nuts** on each side of the U-bend. Plastic nuts usually turn by hand. Use channel-lock pliers wrapped in a rag on stiff or metal ones.
 3. Remove the trap, empty it into the bucket and clean it out with a brush or a coat hanger.
 4. Look into the **trap arm** going into the wall. If you can see or reach gunk, clear it.
-5. Reassemble with the washers in the same position, hand-tighten the nuts plus a quarter turn, then run water and check for drips.
+5. Reassemble with the washers in the same position, hand-tighten the nuts plus a quarter turn, then run water and [check for drips](https://www.epa.gov/watersense/home-maintenance).
 
 If the old trap is cracked or badly corroded, replace it. Trap kits are inexpensive and standard sizes fit most US sinks (1-1/4 inch for many bathroom sinks, 1-1/2 inch for many kitchen sinks, but measure yours).
 
@@ -135,7 +135,7 @@ Store-bought liquid and gel drain cleaners are often based on lye (sodium hydrox
 - They can **damage old metal pipes, rubber seals and some plastic pipes** if they sit in a fully blocked drain.
 - If they don't work, the plumber now has to deal with a sink full of hazardous liquid.
 
-**Enzyme drain cleaners** are a gentler option for maintenance on slow drains. They work slowly (often overnight) and won't clear a solid blockage, but they're far safer to have around. Always read the label.
+**Enzyme drain cleaners** are a gentler option for maintenance on slow drains. They work slowly (often overnight) and won't clear a solid blockage, but they're far safer to have around. Always read the label, and keep any drain cleaner in its [original container, out of children's reach](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Poison-Prevention-Information-Center).
 
 ## Several drains slow at once?
 

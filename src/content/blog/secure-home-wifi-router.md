@@ -69,7 +69,7 @@ Encryption scrambles the traffic between your devices and the router, and it con
 - Choose **WPA3-Personal** if all your devices support it.
 - If older devices can't connect with WPA3, choose **WPA2/WPA3** (often called mixed or transition mode). New devices use WPA3 and older ones fall back to WPA2.
 - If WPA3 isn't offered, choose **WPA2-Personal with AES** (sometimes shown as CCMP).
-- Avoid **WEP**, **WPA** (without the 2) and **TKIP**. These are outdated and much easier to break.
+- Avoid **WEP**, **WPA** (without the 2) and **TKIP**. These are [outdated and much easier to break](https://support.apple.com/en-us/102766).
 
 If you have separate 2.4 GHz and 5 GHz networks, set both.
 
@@ -97,7 +97,7 @@ Firmware is the router's software. Makers release updates to fix security flaws,
 
 ## 5. Turn off WPS
 
-**WPS (Wi-Fi Protected Setup)** lets devices join with a button press or an 8-digit PIN instead of the password. The PIN method has a long-known weakness that lets attackers guess it far faster than the full password.
+**WPS (Wi-Fi Protected Setup)** lets devices join with a button press or an 8-digit PIN instead of the password. The PIN method has a [long-known weakness](https://www.cisa.gov/tips/st15-002) that lets attackers guess it far faster than the full password.
 
 **How:**
 
@@ -117,7 +117,7 @@ Firmware is the router's software. Makers release updates to fix security flaws,
 
 ## 7. Put smart home gadgets on a guest network
 
-Cheap cameras, plugs, bulbs and TV boxes often get fewer security updates than phones and laptops. A **guest network** gives them internet access while keeping them away from your computers and files.
+Cheap cameras, plugs, bulbs and TV boxes often get fewer security updates than phones and laptops. A **guest network** gives them internet access while [keeping them away from your computers](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network) and files.
 
 <figure><img src="/images/posts/secure-home-wifi-router-guest-network.svg" alt="Diagram of one router with two networks: the main network for phones, laptops and computers, and a guest network for smart plugs, cameras, bulbs and visitors, with a barrier between them; both reach the internet" width="640" height="380" loading="lazy" /><figcaption>Guest devices get the internet but can't reach your laptops.</figcaption></figure>
 

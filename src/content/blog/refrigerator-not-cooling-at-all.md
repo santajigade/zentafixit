@@ -44,7 +44,7 @@ The most common causes, simplest first, are **no power, controls set to off or d
 
 ## How to tell what's causing it: quick test
 
-1. **Measure it.** Put an appliance thermometer in the fridge and another in the freezer. After several hours, readings well above 40°F and 0°F confirm the whole system is warm.
+1. **Measure it.** Put [an appliance thermometer in the fridge](https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety) and another in the freezer. After several hours, readings well above 40°F and 0°F confirm the whole system is warm.
 2. **Open the door.** Does the inside light come on? If not, start with power (cause 1).
 3. **Look at the controls.** Check that cooling isn't set to off and that the display doesn't show a demo, showroom or off message (cause 2).
 4. **Listen near the bottom back** with the doors closed.
@@ -68,7 +68,7 @@ Many refrigerators with digital controls have a **demo or showroom mode** for st
 
 **Fix:**
 
-- Set the fridge and freezer controls to the recommended setting. Aim for **37 to 40°F** in the fridge and **0°F** in the freezer.
+- Set the fridge and freezer controls to the [recommended setting](https://basc.pnnl.gov/diy-guides/check-refrigerator-temperature). Aim for **37 to 40°F** in the fridge and **0°F** in the freezer.
 - Look for a demo, showroom or cooling off message on the display. How to turn it off differs by brand and model, so follow your manual exactly. Don't guess at button combinations.
 - After you change anything, give it several hours and check with the thermometer.
 
@@ -165,4 +165,4 @@ Call a qualified appliance technician if:
 - You hear hissing, see oily residue on the tubing or smell something unusual.
 - You smell burning or see scorch marks at the plug or outlet. Unplug the fridge and leave it unplugged.
 
-Any repair that involves refrigerant or the compressor needs a licensed, EPA-certified technician.
+Any repair that involves refrigerant or the compressor needs a licensed, [EPA-certified technician](https://www.epa.gov/section608/section-608-technician-certification-requirements).

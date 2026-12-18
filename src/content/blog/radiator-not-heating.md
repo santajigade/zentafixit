@@ -26,7 +26,7 @@ Before you touch anything, check the room itself. Dan Holohan of HeatingHelp.com
 
 ## Start at the boiler, not the radiator
 
-Radiator systems come in two kinds, and the fixes are different. Look at the boiler and at the radiator itself.
+[Radiator systems come in two kinds](https://www.energy.gov/node/374305), and the fixes are different. Look at the boiler and at the radiator itself.
 
 - **Hot water (hydronic).** The boiler has a pressure gauge, usually combined with a temperature gauge. Each radiator has two pipe connections and a small square or slotted **bleed valve** near the top corner.
 - **Steam.** The boiler has a glass **gauge glass** (sight glass) showing a water level. Weil-McLain's user manuals say the "normal waterline on a steam boiler is halfway up gauge glass." A one-pipe steam radiator has a single pipe with a valve, and a bullet shaped **air vent** on the opposite side, usually about a third of the way up (PNNL's steam balancing guide gives that position). Two-pipe steam radiators have a valve on one side and a steam trap on the other.
@@ -83,4 +83,4 @@ If no radiator heats at all, the problem is the boiler, its controls or the ther
 | Water level in the gauge glass far from halfway, or none | Steam boiler water problem | Turn the boiler off and call a technician |
 | No radiator heats | Boiler, controls or thermostat | Check the thermostat and switch, then call for service |
 
-If bleeding and venting fix it, set a reminder to repeat the check at the start of every heating season. For the thermostat side of comfort, see our guide to the [best thermostat setting in winter](/hvac/best-thermostat-setting-winter/).
+If bleeding and venting fix it, set a reminder to repeat the check at the start of every heating season. The CPSC also recommends a [yearly professional inspection](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Home-Heating-Equipment) of fuel-burning heating systems, boilers included. For the thermostat side of comfort, see our guide to the [best thermostat setting in winter](/hvac/best-thermostat-setting-winter/).

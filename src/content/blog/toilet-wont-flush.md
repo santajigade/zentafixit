@@ -94,6 +94,8 @@ If the water in the bowl rises high and then drains slowly, something is stuck i
 3. If plunging doesn't clear it, use a **toilet auger**. Feed the cable into the bowl, crank it through the trap, then pull it back out slowly. A toilet auger has a rubber sleeve that protects the porcelain.
 4. If you know a hard object went down, use the auger to try to snag it rather than pushing it deeper.
 
+Skip chemical drain cleaners here, since [drain cleaners contain very dangerous chemicals](https://medlineplus.gov/ency/article/002779.htm).
+
 ## 5. Clogged rim holes and siphon jet
 
 Small holes under the rim and a larger siphon jet at the bottom of the bowl deliver water for the swirl and the siphon. In hard water areas they slowly fill with mineral scale, so the flush gets weaker over months or years.
@@ -112,7 +114,7 @@ If the toilet clears for a moment and then backs up again, or other fixtures are
 **Fix:**
 
 - Check whether only one bathroom is affected or the whole house. One bathroom points to a branch line. The whole house points to the main sewer line.
-- Stop running water until it's cleared, to avoid sewage backing up into the house.
+- [Stop running water until it's cleared](https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html), to avoid sewage backing up into the house.
 - A main line blockage needs a plumber with a drain machine or camera. Tree roots and collapsed pipes are common in older homes.
 
 ## 7. A blocked plumbing vent
@@ -126,7 +128,7 @@ Your drains need air from a vent pipe that runs through the roof. If leaves, a b
 
 ## 8. An older low-flow toilet
 
-Some early low-flow toilets simply flush weakly by design, even when everything is working. If the tank is full, the flapper works, the rim holes are clear and the drain is open, the toilet itself may be the limit.
+Some [early low-flow toilets](https://www.epa.gov/watersense/residential-toilets) simply flush weakly by design, even when everything is working. If the tank is full, the flapper works, the rim holes are clear and the drain is open, the toilet itself may be the limit.
 
 **Fix:** A modern high-efficiency toilet with a well-reviewed flush design may solve it. Check the label inside the tank or behind the seat for the gallons per flush and model, and compare before you buy.
 

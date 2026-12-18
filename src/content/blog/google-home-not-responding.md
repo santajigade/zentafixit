@@ -49,7 +49,7 @@ The most common causes are **the microphone switch turned off, a dropped Wi-Fi c
 
 ## 1. Turn the microphone back on
 
-Every Nest speaker and display has a physical microphone switch, usually on the side or back. When it's off, the speaker can't hear you at all, and most models show orange or red lights or a mic icon to warn you.
+Every Nest speaker and display has a [physical microphone switch](https://support.google.com/googlehome/answer/7212130?hl=en), usually on the side or back. When it's off, the speaker can't hear you at all, and most models show orange or red lights or a mic icon to warn you.
 
 **Fix:**
 
@@ -66,7 +66,7 @@ The speaker sends your voice to Google over the internet. If your Wi-Fi is down,
 1. Check that the internet works on your phone while connected to the same Wi-Fi.
 2. Restart your modem and router: unplug them for about 30 seconds, then plug them back in and wait a few minutes.
 3. If you changed your Wi-Fi name or password, open the Google Home app, find the speaker and update its Wi-Fi network in the device settings. You may need to set it up again.
-4. If the speaker is far from the router, move it closer or add a mesh point nearby.
+4. If the speaker is far from the router, [move it closer](https://support.google.com/googlenest/answer/10248641?hl=en-GB) or add a mesh point nearby.
 
 If your phone says it's connected to Wi-Fi but nothing loads, our guide to [Wi-Fi connected but no internet](/networking/wifi-connected-no-internet/) walks through the fixes.
 
@@ -140,7 +140,7 @@ A factory reset clears all settings and links, so you have to set the speaker up
 
 **Fix:**
 
-- Each model resets differently, usually by holding a button or the top of the speaker for several seconds, sometimes with the mic switch off first. Follow Google's reset steps for your exact model.
+- Each model resets differently, usually by holding a button or the top of the speaker for several seconds, sometimes with the mic switch off first. Follow [Google's reset steps](https://support.google.com/googlehome/answer/7073477?hl=en) for your exact model.
 - After the reset, set it up again in the Google Home app and update the Wi-Fi details.
 
 If you also have an Amazon speaker that's acting up, see our guide to an [Alexa that's not responding](/smart-home/alexa-not-responding/).

@@ -62,7 +62,7 @@ On many dryers, the drum sits on rubber or plastic rollers. Over time the roller
 - With the dryer unplugged, open the cabinet following your model's service manual. Access is different from brand to brand, so don't force panels.
 - Spin each roller by hand. Replace any that wobble, feel rough, are flat on one side or have worn rubber. Rollers are usually replaced as a set.
 - Inspect the belt along its full length. Replace it if it is cracked, frayed, glazed or uneven.
-- Clean out lint from the bottom of the cabinet while it is open.
+- Clean out lint from the bottom of the cabinet while it is open. [Failure to clean](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical) is the leading factor in home clothes dryer fires.
 
 <figure><img src="/images/posts/dryer-making-noise-parts.svg" alt="Front view diagram of a dryer drum showing the drum rollers underneath, the belt wrapped around the drum and down to the motor pulley, the idler pulley keeping the belt tight, the front glides and seal at the drum edge, the rear drum bearing on some models, and the blower wheel on the motor shaft" width="640" height="500" loading="lazy" /><figcaption>The parts that most often make noise. Your dryer may use rollers, a rear bearing or both.</figcaption></figure>
 
@@ -97,7 +97,7 @@ Coins, keys, buttons and screws often fall out of pockets. Some get stuck in the
 - Feel along the drum surface and lifters (the fins inside the drum) for anything stuck. Check that each lifter is tight.
 - Pull the lint screen and shine a flashlight into the slot. Vacuum out anything you can reach with a crevice tool.
 - If the rattle seems to come from low in the front, the object may be in the blower housing. Reaching it usually means removing panels, so follow your model's service manual.
-- Check the outside vent hood. Its flap should open and close freely and not be loose.
+- Check the outside vent hood. Its [flap should open](https://www.usfa.fema.gov/downloads/pdf/publications/clothes_dryer_fire_safety_flyer.pdf) and close freely and not be loose.
 - A few soft clicks at the start of a cycle on a gas dryer can be normal (see the FAQ).
 
 ## 5. Roaring: blower wheel or a restricted vent
@@ -106,7 +106,7 @@ The **blower wheel** is a fan on the motor shaft that pulls air through the drum
 
 **Fix:**
 
-- Clean the lint screen and check the vent hose behind the dryer for crushing or kinks. Our [dryer vent cleaning guide](/home-safety/dryer-vent-cleaning/) walks through the full duct.
+- [Clean the lint screen](https://www.nps.gov/articles/p52-dryer-fires.htm) and check the vent hose behind the dryer for crushing or kinks. Our [dryer vent cleaning guide](/home-safety/dryer-vent-cleaning/) walks through the full duct.
 - With the dryer unplugged and the blower housing open, check the wheel for cracks, missing fins, wobble or debris. Replace a damaged wheel.
 - A blocked vent also makes clothes dry slowly. If you have that too, see [dryer takes too long to dry](/appliances/dryer-takes-too-long/).
 

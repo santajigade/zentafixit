@@ -23,11 +23,11 @@ symptoms:
 
 A heated blanket is one of the cheapest ways to stay warm at night with the thermostat turned down. It is also an appliance with a heating wire sewn through fabric that you lie on, fold, wash and stuff into a closet for eight months a year. Most problems come from that hard life, not from the design.
 
-The Electrical Safety Foundation International (ESFI) says heating pads and electric blankets cause **around 500 fires each year**, and that "almost all of these fires involve electric blankets that are more than ten years old." Age, damage and the way the blanket is used on the bed are the three things to check.
+The [Electrical Safety Foundation International](https://www.esfi.org/heating-pads-and-electric-blankets/) (ESFI) says heating pads and electric blankets cause **around 500 fires each year**, and that "almost all of these fires involve electric blankets that are more than ten years old." Age, damage and the way the blanket is used on the bed are the three things to check.
 
 ## Why are old blankets the risky ones?
 
-Part of the answer is design. UL Solutions, the testing company behind the UL mark, notes that electric bedding sold in the U.S. since the late 1980s has been designed to give off much less heat than older models, which ran at higher wattages. A blanket from before then is not only worn, it was built to run hotter.
+Part of the answer is design. [UL Solutions](https://ul.com/insights/electric-blankets-are-cozy-are-they-safe), the testing company behind the UL mark, notes that electric bedding sold in the U.S. since the late 1980s has been designed to give off much less heat than older models, which ran at higher wattages. A blanket from before then is not only worn, it was built to run hotter.
 
 The other part is wear. Every wash, fold and season in storage flexes the heating wires and the connectors where the cord meets the blanket. A wire that cracks inside the fabric can overheat at one spot without any sign from the outside until you see a dark patch or smell scorching.
 
@@ -57,7 +57,7 @@ Recalls for heated bedding are common, and some are large. Find the brand, model
 | Melinora electric heated blankets (warning) | Jul 16, 2026 | About 700 | 5 reports, 1 burn injury | Stop using and dispose; the maker did not respond to CPSC recall requests |
 | Berkshire Blanket heated throws and blankets (recall) | Nov 30, 2023 | About 29,840 | 9 reports of burning, melting or overheating | Stop using, follow the firm's refund steps |
 
-In the JKMAX and Melinora cases, CPSC said the internal wire heating elements can overheat; in the Melinora warning it said they can "melt through the polyester fabric." Those are exactly the failures your inspection is looking for, which is why a blanket with any scorch mark should go, recalled or not.
+In the [JKMAX recall](https://www.cpsc.gov/Recalls/2026/JKMAX-Recalls-Heated-Blankets-and-Heating-Pads-Due-to-Fire-and-Burn-Hazards) and the Melinora warning, CPSC said the internal wire heating elements can overheat; in the Melinora warning it said they can "melt through the polyester fabric." Those are exactly the failures your inspection is looking for, which is why a blanket with any scorch mark should go, recalled or not.
 
 ## How do you use one safely overnight?
 

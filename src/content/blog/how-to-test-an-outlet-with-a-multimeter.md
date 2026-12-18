@@ -128,7 +128,7 @@ It doesn't show the actual voltage, and it can miss some faults, such as a bootl
 
 ## Testing a GFCI outlet
 
-A multimeter's three readings work the same on a GFCI outlet. The meter draws almost no current, so it won't trip the GFCI. To test the protection itself, press the outlet's **TEST** button. Power should cut off with a click, and **RESET** restores it.
+A multimeter's three readings work the same on a GFCI outlet. The meter draws almost no current, so it won't trip the GFCI. To test the protection itself, [press the outlet's **TEST** button](https://www.cpsc.gov/s3fs-public/099_0.pdf). Power should cut off with a click, and **RESET** restores it.
 
 Many plug-in testers also have a GFCI test button. It won't trip a GFCI that has no ground wire (often labeled "No equipment ground"), so use the outlet's own TEST button there. If your GFCI keeps cutting out, see [why a GFCI outlet keeps tripping](/electrical/gfci-outlet-keeps-tripping/).
 
@@ -145,7 +145,7 @@ Call a licensed electrician if:
 
 - You find an **open neutral**, **open ground**, **reversed polarity** or low voltage you can't explain.
 - The outlet is **dead** and no breaker, GFCI or switch explains it.
-- You see **scorch marks**, smell burning, or the outlet or cover plate feels warm.
+- You see **scorch marks**, smell burning, or the [outlet or cover plate feels warm](https://www.cpsc.gov/s3fs-public/513.pdf).
 - Several outlets read oddly, or lights dim and brighten on their own. That can point to a loose neutral, which needs attention soon.
 
 Fixing these means working inside the box, which requires turning off the breaker and proving the wires dead first. If you're not trained for that, leave it to an electrician.

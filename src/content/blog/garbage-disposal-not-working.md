@@ -80,7 +80,7 @@ If reset doesn't help, the disposal may not be getting power at all.
 **Fix:**
 
 - **Plug-in units:** check that the plug is fully seated in the outlet under the sink. Try a lamp in that outlet to see if it's live.
-- **Breaker:** look for a tripped breaker in your panel. Push it fully to OFF, then back to ON. Some kitchens also have a **GFCI outlet** nearby that feeds the disposal, so check for a tripped one and press RESET.
+- **Breaker:** look for a tripped breaker in your panel. Push it fully to OFF, then back to ON. Some kitchens also have a **[GFCI outlet](https://www.esfi.org/ground-fault-circuit-interrupters-gfci/)** nearby that feeds the disposal, so check for a tripped one and press RESET.
 - **Wall switch:** a worn switch can fail. If the outlet is live but the disposal only works when the switch is jiggled, have the switch replaced.
 - **Air switch:** some sinks have a push button on the countertop that works the disposal by air pressure. Check that its small tube is still attached to the control box under the sink.
 - **Batch-feed models** only run when the stopper is set in place and turned to the on position. Check the manual for yours.
@@ -113,7 +113,7 @@ If the disposal spins normally but water stands in the sink, the clog is almost 
 
 Our [clogged sink drain guide](/plumbing/clogged-sink-drain/) covers the trap and snake steps in more detail.
 
-**Skip the chemicals.** Caustic drain cleaners can harm the disposal's seals and metal parts. If they don't clear the clog, you're left with a sink full of water that can burn your skin and eyes when you plunge or open the trap.
+**Skip the chemicals.** Caustic drain cleaners can harm the disposal's seals and metal parts. If they don't clear the clog, you're left with a sink full of water that can [burn your skin and eyes](https://medlineplus.gov/ency/article/002779.htm) when you plunge or open the trap.
 
 ## 6. The dishwasher drain or knockout plug
 
