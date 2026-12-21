@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Powering the lock from outside</text>
+  <!-- lock -->
+  <rect x="70" y="60" width="130" height="180" rx="22" fill="#fff" stroke="#0f2240" stroke-width="3"/>
+  <rect x="86" y="76" width="98" height="140" rx="12" fill="#0f2240"/>
+  <g fill="#d5dee8"><circle cx="110" cy="104" r="7"/><circle cx="135" cy="104" r="7"/><circle cx="160" cy="104" r="7"/><circle cx="110" cy="134" r="7"/><circle cx="135" cy="134" r="7"/><circle cx="160" cy="134" r="7"/><circle cx="110" cy="164" r="7"/><circle cx="135" cy="164" r="7"/><circle cx="160" cy="164" r="7"/><circle cx="135" cy="194" r="7"/></g>
+  <g fill="#d9442b"><rect x="112" y="240" width="12" height="8"/><rect x="146" y="240" width="12" height="8"/></g>
+  <!-- battery -->
+  <g stroke="#0f2240" stroke-width="2"><rect x="108" y="268" width="20" height="12" rx="2" fill="#d5dee8"/><rect x="142" y="268" width="20" height="12" rx="2" fill="#d5dee8"/><rect x="95" y="280" width="80" height="94" rx="6" fill="#ffd23f"/></g>
+  <text x="114" y="334" font-size="14" font-weight="700" fill="#0f2240">9-volt</text>
+  <path d="M166 244H212" stroke="#d9442b" stroke-width="1.5"/>
+  <text x="218" y="240" font-size="13" fill="#14202c">Two metal</text><text x="218" y="257" font-size="13" fill="#14202c">contacts</text>
+  <!-- steps -->
+  <g fill="#fff" stroke="#d5dee8" stroke-width="2"><rect x="310" y="60" width="300" height="66" rx="8"/><rect x="310" y="142" width="300" height="66" rx="8"/><rect x="310" y="224" width="300" height="66" rx="8"/><rect x="310" y="306" width="300" height="66" rx="8"/></g>
+  <g fill="#0f2240"><circle cx="338" cy="93" r="15"/><circle cx="338" cy="175" r="15"/><circle cx="338" cy="257" r="15"/><circle cx="338" cy="339" r="15"/></g>
+  <g fill="#fff" font-size="14" font-weight="700" text-anchor="middle"><text x="338" y="98">1</text><text x="338" y="180">2</text><text x="338" y="262">3</text><text x="338" y="344">4</text></g>
+  <g font-size="14" font-weight="700" fill="#14202c"><text x="366" y="89">Touch both contacts</text><text x="366" y="171">Wait for a beep or lights</text><text x="366" y="253">Enter your code</text><text x="366" y="335">Open the door</text></g>
+  <g font-size="13" fill="#566475"><text x="366" y="109">Press firmly and hold still</text><text x="366" y="191">Some locks take a moment</text><text x="366" y="273">Keep holding the battery</text><text x="366" y="355">Keep it open, change batteries</text></g>
+</svg>

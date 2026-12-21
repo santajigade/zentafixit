@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern><pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern></defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- door -->
+  <rect x="330" y="40" width="540" height="566" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="370" y="80" width="120" height="480" rx="6" fill="none" stroke="#0f2240" stroke-opacity=".3" stroke-width="4"/>
+  <!-- lock with dark keypad -->
+  <rect x="560" y="80" width="190" height="290" rx="34" fill="#ffffff" stroke="#0f2240" stroke-width="7"/>
+  <rect x="582" y="104" width="146" height="236" rx="20" fill="#16305a"/>
+  <g fill="#566475"><circle cx="618" cy="144" r="11"/><circle cx="655" cy="144" r="11"/><circle cx="692" cy="144" r="11"/><circle cx="618" cy="190" r="11"/><circle cx="655" cy="190" r="11"/><circle cx="692" cy="190" r="11"/><circle cx="618" cy="236" r="11"/><circle cx="655" cy="236" r="11"/><circle cx="692" cy="236" r="11"/></g>
+  <rect x="626" y="280" width="52" height="28" rx="4" fill="none" stroke="#d9442b" stroke-width="5"/><rect x="679" y="288" width="7" height="12" fill="#d9442b"/><rect x="632" y="286" width="8" height="16" fill="#d9442b"/>
+  <!-- contacts -->
+  <rect x="622" y="370" width="16" height="12" fill="#0f2240"/><rect x="672" y="370" width="16" height="12" fill="#0f2240"/>
+  <!-- battery -->
+  <g stroke="#0f2240" stroke-width="6"><rect x="615" y="416" width="30" height="20" rx="4" fill="#dfe9f7"/><rect x="665" y="416" width="30" height="20" rx="4" fill="#dfe9f7"/><rect x="595" y="436" width="120" height="146" rx="10" fill="#ffd23f"/><path d="M595 482H715" fill="none"/></g>
+  <g stroke="#0f2240" stroke-width="6" stroke-linecap="round"><path d="M618 460h20M628 450v20M672 460h20"/></g>
+  <!-- power marks -->
+  <g stroke="#ffd23f" stroke-width="7" stroke-linecap="round"><path d="M585 392l-30 -12M582 410h-32M725 392l30 -12M728 410h32" stroke="#1d5fae"/></g>
+  <g stroke="#9fc4f0" stroke-width="3" stroke-dasharray="8 8" fill="none"><path d="M930 80V370M915 80h30M915 370h30M930 436V582M915 436h30M915 582h30"/></g>
+  <!-- key -->
+  <g fill="none" stroke="#ffffff" stroke-width="12"><circle cx="190" cy="250" r="42"/><path d="M190 292V430M190 390h34M190 424h26"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="440" fill="#f3f6fa"/>
+  <defs><marker id="fvarr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Snow over the vent: what to do first</text>
+  <g stroke-width="2">
+    <rect x="30" y="58" width="270" height="70" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a"/>
+    <rect x="380" y="58" width="230" height="70" rx="8" fill="#fff" stroke="#d9442b"/>
+    <rect x="30" y="168" width="270" height="70" rx="8" fill="#dfe9f7" stroke="#1d5fae"/>
+    <rect x="30" y="268" width="270" height="60" rx="8" fill="#fff" stroke="#1d5fae"/>
+    <rect x="30" y="358" width="270" height="60" rx="8" fill="#fff" stroke="#1f8a5b"/>
+    <rect x="380" y="263" width="230" height="70" rx="8" fill="#fff" stroke="#d9442b"/>
+  </g>
+  <g font-size="14" fill="#14202c">
+    <text x="46" y="87" font-weight="700">CO alarm sounding,</text><text x="46" y="108" font-weight="700">or anyone feels ill?</text>
+    <text x="396" y="87" font-weight="700" fill="#d9442b">Get out, call 911</text><text x="396" y="109" font-size="13" fill="#566475">Stay out until it is safe</text>
+    <text x="46" y="197" font-weight="700">Furnace off, then dig out</text><text x="46" y="219" font-size="13" fill="#566475">Both pipes, by hand near the wall</text>
+    <text x="46" y="303" font-weight="700">Restart: full cycle OK?</text>
+    <text x="46" y="384" font-weight="700" fill="#1f8a5b">Keep checking outside</text><text x="46" y="404" font-size="13" fill="#566475">Every few hours in a storm</text>
+    <text x="396" y="292" font-weight="700" fill="#d9442b">Leave it off</text><text x="396" y="314" font-size="13" fill="#566475">Call an HVAC technician</text>
+    <g font-size="13" font-weight="700"><text x="326" y="84">Yes</text><text x="176" y="153">No</text><text x="329" y="289">No</text><text x="176" y="348">Yes</text></g>
+  </g>
+  <g stroke="#0f2240" stroke-width="2"><path d="M302 93H374" marker-end="url(#fvarr)"/><path d="M165 130V162" marker-end="url(#fvarr)"/><path d="M165 240V262" marker-end="url(#fvarr)"/><path d="M165 330V352" marker-end="url(#fvarr)"/><path d="M302 298H374" marker-end="url(#fvarr)"/></g>
+</svg>

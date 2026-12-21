@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="410" fill="#f3f6fa"/>
+  <defs><marker id="fcarr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1d5fae"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">What a cleared side wall vent looks like</text>
+  <!-- wall -->
+  <rect x="40" y="60" width="110" height="310" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+  <text x="58" y="88" font-size="14" fill="#14202c">House</text><text x="58" y="106" font-size="14" fill="#14202c">wall</text>
+  <!-- pipes -->
+  <g fill="#fff" stroke="#0f2240" stroke-width="2"><rect x="100" y="124" width="130" height="24"/><path d="M100 184H200V226H176V208H100Z"/></g>
+  <g stroke="#566475" stroke-width="2" fill="none" stroke-linecap="round"><path d="M240 130q10 -8 20 0t20 0"/><path d="M240 143q10 -8 20 0t20 0"/></g>
+  <text x="296" y="133" font-size="14" font-weight="700" fill="#14202c">Exhaust</text><text x="296" y="151" font-size="13" fill="#566475">Moist plume in cold air is normal</text>
+  <text x="296" y="200" font-size="14" font-weight="700" fill="#14202c">Intake</text><text x="296" y="218" font-size="13" fill="#566475">Must be open too</text>
+  <path d="M290 195H206" stroke="#566475" stroke-width="1.5"/>
+  <!-- snow -->
+  <path d="M150 340H390C430 335 450 270 510 262C560 258 590 290 640 296V370H150Z" fill="#fff" stroke="#9fb7da" stroke-width="2"/>
+  <rect x="0" y="370" width="640" height="40" fill="#d5dee8"/>
+  <text x="24" y="395" font-size="13" fill="#14202c">Ground</text>
+  <path d="M188 232V334" stroke="#1d5fae" stroke-width="2" marker-start="url(#fcarr)" marker-end="url(#fcarr)"/>
+  <text x="202" y="276" font-size="14" font-weight="700" fill="#1d5fae">12 inches or more</text><text x="202" y="295" font-size="13" fill="#566475">Common figure, check</text><text x="202" y="312" font-size="13" fill="#566475">your manual</text>
+  <text x="446" y="320" font-size="13" fill="#14202c">Pile snow well away</text><text x="446" y="338" font-size="13" fill="#14202c">from the wall</text>
+</svg>

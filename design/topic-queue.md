@@ -112,7 +112,7 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [ ] hvac/air-conditioners | ac-short-cycling | AC Turning On and Off Too Often? Fixes
 - [x] gadgets/monitors-and-displays | second-monitor-not-detected | Second Monitor Not Detected? Fixes
 - [x] electrical/lighting-and-ceiling-fans | ceiling-fan-wobbling | Ceiling Fan Wobbling? How to Fix It
-- [ ] smart-home/smart-locks | smart-lock-battery-dead | Smart Lock Battery Dead? How to Get In
+- [x] smart-home/smart-locks | smart-lock-battery-dead | Smart Lock Battery Dead? How to Get In
 - [ ] pc-laptops/windows-problems | windows-11-wont-boot | Windows 11 Won't Boot? Fixes
 - [ ] appliances/dishwashers | dishwasher-smells-bad | Dishwasher Smells Bad? How to Clean It
 - [x] plumbing/leaks-and-drips | how-to-shut-off-water-to-house | How to Shut Off Water to Your House
@@ -162,3 +162,4 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] solar-power/electric-bill-reduction | cost-to-run-christmas-lights | How Much Does It Cost to Run Christmas Lights? LED vs Incandescent
 - [x] appliances/refrigerators | garage-refrigerator-cold-weather | Garage Fridge Not Working in Winter? Why Cold Stops It and What Helps
 - [x] home-safety/electrical-safety | extension-cord-safety | Extension Cord Safety: Gauge, Outdoor Ratings and What Not to Plug In
+- [x] hvac/furnaces | furnace-vent-blocked-by-snow | Furnace Vent Blocked by Snow? How to Clear It Safely

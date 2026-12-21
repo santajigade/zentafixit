@@ -361,3 +361,11 @@ https://www.usgs.gov/water-science-school/science/hardness-water  # leaking-show
 
 ## vms.taps.anl.gov
 https://vms.taps.anl.gov/research-highlights/vehicle-technologies/bev-xtreme-weather/  # ev-range-cold-weather
+
+## Added Dec 21, 2026
+https://www.epa.gov/emergencies-iaq/winter-weather-and-indoor-air-quality  # furnace-vent-blocked-by-snow
+https://www.mass.gov/news/winter-weather-advisory-check-co-alarms-and-keep-vents-clear-of-snow  # furnace-vent-blocked-by-snow
+https://pts.rheem.com/docstore/webdocs/ServiceDocs/HistLib/pdfs/Furnaces/IO/92-24161-84-11_RGRM_RGTM.pdf  # furnace-vent-blocked-by-snow
+https://support.google.com/googlehome/answer/9227359?hl=en&co=GENIE.Platform%3DAndroid  # smart-lock-battery-dead
+https://www.kwikset.com/support/answers/how-do-i-install-replace-my-905-keyless-deadbolt-batteries-  # smart-lock-battery-dead
+https://www.schlage.com/content/dam/sch-us/documents/pdf/installation-manuals/23780042.pdf  # smart-lock-battery-dead
