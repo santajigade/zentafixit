@@ -146,7 +146,7 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] plumbing/leaks-and-drips | burst-pipe-what-to-do | Burst Pipe? What to Do Right Now
 - [x] appliances/water-heaters | water-heater-not-hot-enough | Water Heater Not Hot Enough in Winter? Causes and Fixes
 - [x] hvac/air-filters-and-air-quality | humidifier-not-working | Whole-House Humidifier Not Working? Fixes
-- [ ] hvac/seasonal-maintenance | how-to-winterize-your-home | How to Winterize Your Home: A Checklist
+- [x] hvac/seasonal-maintenance | how-to-winterize-your-home | How to Winterize Your Home: A Checklist
 - [x] home-safety/fire-safety | christmas-tree-fire-safety | Christmas Tree Fire Safety: Watering, Lights and Placement
 - [x] hvac/seasonal-maintenance | best-thermostat-setting-winter | What Temperature Should You Set Your Thermostat in Winter?
 - [x] phones-tablets/charging-and-battery | phone-dies-in-cold-weather | Phone Dies in Cold Weather? Why It Happens and What to Do
@@ -163,3 +163,7 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] appliances/refrigerators | garage-refrigerator-cold-weather | Garage Fridge Not Working in Winter? Why Cold Stops It and What Helps
 - [x] home-safety/electrical-safety | extension-cord-safety | Extension Cord Safety: Gauge, Outdoor Ratings and What Not to Plug In
 - [x] hvac/furnaces | furnace-vent-blocked-by-snow | Furnace Vent Blocked by Snow? How to Clear It Safely
+- [x] hvac/seasonal-maintenance | space-heater-keeps-shutting-off | Space Heater Keeps Shutting Off? Causes and Fixes
+- [ ] plumbing/leaks-and-drips | heat-tape-for-pipes | Heat Cable for Pipes: How to Use It Safely to Prevent Freezing
+- [ ] appliances/refrigerators | fridge-food-after-power-outage | Power Outage: Is the Food in Your Fridge and Freezer Still Safe?
+- [ ] electrical/lighting-and-ceiling-fans | outdoor-lights-tripping-gfci-rain | Outdoor Lights Tripping the GFCI When It Rains or Snows? Fixes

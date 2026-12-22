@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="440" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Where to winterize, from the ground up</text>
+  <!-- house -->
+  <g stroke="#0f2240" stroke-width="2">
+    <path d="M40 170L185 70L330 170Z" fill="#dfe9f7"/>
+    <rect x="60" y="170" width="250" height="200" fill="#fff"/>
+    <rect x="60" y="370" width="250" height="44" fill="#d5dee8"/>
+    <path d="M60 270H310"/>
+    <rect x="90" y="196" width="50" height="50" fill="#dfe9f7"/>
+    <rect x="232" y="300" width="44" height="70" fill="#dfe9f7"/>
+    <rect x="160" y="380" width="60" height="24" rx="4" fill="#fff"/>
+    
+  </g>
+  <path d="M30 170H340" stroke="#1d5fae" stroke-width="4"/>
+  <path d="M220 392H300M300 392V330" stroke="#1d5fae" stroke-width="4" fill="none"/>
+  <g stroke="#0f2240" stroke-width="2"><path d="M310 330H330V342"/><rect x="322" y="342" width="18" height="12" rx="3" fill="#ffd23f" fill-opacity=".45"/></g>
+  <g stroke="#0f2240" stroke-width="2" fill="#fff"><circle cx="110" cy="290" r="9"/><circle cx="220" cy="196" r="9"/><circle cx="90" cy="386" r="9"/></g>
+  <!-- number badges -->
+  <g stroke="#0f2240" stroke-width="2" fill="#ffd23f"><circle cx="350" cy="320" r="13"/><circle cx="270" cy="404" r="13" fill="#ffd23f"/><circle cx="190" cy="360" r="13"/><circle cx="115" cy="186" r="13"/><circle cx="40" cy="150" r="13"/><circle cx="140" cy="300" r="13"/></g>
+  <g font-size="14" font-weight="700" fill="#0f2240" text-anchor="middle"><text x="350" y="325">1</text><text x="270" y="409">2</text><text x="190" y="365">3</text><text x="115" y="191">4</text><text x="40" y="155">5</text><text x="140" y="305">6</text></g>
+  <!-- legend -->
+  <rect x="378" y="70" width="242" height="300" rx="8" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <g font-size="13" fill="#14202c">
+    <text x="394" y="104"><tspan font-weight="700">1</tspan>  Hoses off, faucets drained</text>
+    <text x="394" y="150"><tspan font-weight="700">2</tspan>  Insulate pipes in cold spots</text>
+    <text x="394" y="196"><tspan font-weight="700">3</tspan>  Filter, vents, heat test</text>
+    <text x="394" y="242"><tspan font-weight="700">4</tspan>  Weatherstrip doors, windows</text>
+    <text x="394" y="288"><tspan font-weight="700">5</tspan>  Gutters, roof, branches</text>
+    <text x="394" y="334"><tspan font-weight="700">6</tspan>  Smoke and CO alarms</text>
+  </g>
+  <g font-size="12" fill="#566475"><text x="410" y="122">Outside walls</text><text x="410" y="168">Crawl space, garage</text><text x="410" y="214">Furnace or heat pump</text><text x="410" y="260">And the attic hatch</text><text x="410" y="306">Downspouts away from house</text><text x="410" y="352">On every level</text></g>
+  <text x="378" y="400" font-size="12" fill="#566475">Furnace (3) sits in the basement</text>
+</svg>

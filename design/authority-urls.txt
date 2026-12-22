@@ -86,7 +86,7 @@ https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Stop-Using-Jolnyus-LE
 https://www.cpsc.gov/Newsroom/News-Releases/2009/CPSC-Releases-Dos-and-Donts-of-Holiday-Decorating  # christmas-tree-fire-safety
 https://www.cpsc.gov/Recalls/2026/JKMAX-Recalls-Heated-Blankets-and-Heating-Pads-Due-to-Fire-and-Burn-Hazards  # electric-blanket-safety
 https://www.cpsc.gov/s3fs-public/5032.pdf  # extension-cord-safety
-https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms  # drafty-house, furnace-leaking-water, furnace-maintenance-checklist
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms  # drafty-house, furnace-leaking-water, furnace-maintenance-checklist, how-to-winterize-your-home
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Home-Heating-Equipment  # radiator-not-heating
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Poison-Prevention-Information-Center  # bathtub-draining-slowly, clogged-sink-drain
 https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters  # cost-to-run-space-heater, electric-bill-suddenly-high, thermostat-blank-screen, ups-beeping
@@ -137,7 +137,7 @@ https://www.energy.gov/sites/prod/files/2016/06/f32/NFPA_DryerWasherSafetyTips.p
 https://www.energy.gov/energysaver/maintaining-your-air-conditioner  # ac-running-not-cooling, ac-unit-freezing-up, furnace-leaking-water, house-too-humid, how-often-change-furnace-filter, thermostat-not-working
 https://www.energy.gov/energysaver/electric-resistance-heating  # baseboard-heater-not-working, thermostat-c-wire-adapter, thermostat-wire-colors
 https://www.energy.gov/es/energysaver/thermostats  # best-thermostat-setting-winter, heat-pump-blowing-cold-air, heat-pump-emergency-heat
-https://www.energy.gov/energysaver/weatherize/air-sealing-your-home/weatherstripping  # condensation-on-windows, drafty-house
+https://www.energy.gov/energysaver/weatherize/air-sealing-your-home/weatherstripping  # condensation-on-windows, drafty-house, how-to-winterize-your-home
 https://www.energy.gov/energysaver/do-it-yourself-savings-project-seal-air-leaks-caulk  # drafty-house, house-too-dry-in-winter, humidifier-not-working
 https://www.energy.gov/node/374305  # furnace-blinking-light-codes, furnace-maintenance-checklist, furnace-making-noise, furnace-smells-like-burning, heat-pump-vs-furnace, radiator-not-heating
 https://www.energy.gov/energysaver/articles/tips-air-ducts  # furnace-blowing-cold-air, furnace-making-noise, furnace-short-cycling
@@ -195,7 +195,7 @@ https://www.esfi.org/5-easy-steps-to-a-safer-home/  # gfci-afci-requirements
 https://www.esfi.org/home-wiring-safety-tips/  # gfci-outlet-keeps-tripping, home-ev-charger-not-charging, how-to-reset-gfci-outlet, how-to-wire-a-3-way-switch, led-lights-flicker-on-dimmer, light-switch-not-working
 https://esfi.org/ground-fault-circuit-interrupter  # gfci-outlet-keeps-tripping, how-to-replace-an-outlet, how-to-reset-gfci-outlet
 https://esfi.org/arc-fault-circuit-interrupters-afcis-prevent-fires  # how-to-replace-an-outlet
-https://www.esfi.org/dont-overload-your-home/  # outlet-not-working, outlet-sparks-when-plugging-in, power-strip-vs-surge-protector
+https://www.esfi.org/dont-overload-your-home/  # outlet-not-working, outlet-sparks-when-plugging-in, power-strip-vs-surge-protector, space-heater-keeps-shutting-off
 https://www.esfi.org/home-surge-protective-devices  # power-strip-vs-surge-protector, whole-house-surge-protector
 https://www.esfi.org/electric-vehicle-charging-safety/  # level-2-charger-installation, nema-14-50-vs-hardwired
 https://www.esfi.org/indoor-lights-and-electrical-decorations-safety-tips/  # christmas-tree-fire-safety
@@ -210,11 +210,11 @@ https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-elec
 https://www.usfa.fema.gov/prevention/vehicle-fires/electric-vehicles/  # nema-14-50-vs-hardwired
 https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/  # candle-fire-safety
 https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/  # fireplace-safety, space-heater-safety
-https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf  # fireplace-safety, keep-house-warm-power-outage
+https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf  # fireplace-safety, keep-house-warm-power-outage, how-to-winterize-your-home
 https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/  # how-to-put-out-a-grease-fire, how-to-use-fire-extinguisher
 https://www.usfa.fema.gov/downloads/pdf/publications/electrical-fire-safety-infographic.pdf  # outlet-warm-hot
 https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/  # smoke-detector-chirping
-https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating  # baseboard-heater-not-working, furnace-smells-like-burning
+https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating  # baseboard-heater-not-working, furnace-smells-like-burning, space-heater-keeps-shutting-off
 
 ## basc.pnnl.gov
 https://basc.pnnl.gov/diy-guides/check-water-heater-temperature  # dishwasher-not-cleaning, no-hot-water, water-heater-leaking, water-heater-not-hot-enough, water-heater-pilot-light-out
@@ -237,7 +237,7 @@ https://products.geappliances.com/appliance/gea-support-search-content?contentId
 https://products.geappliances.com/appliance/gea-support-search-content?contentId=17446  # washing-machine-shaking
 
 ## ready.gov
-https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_portable-heater-fire-safety_flyer.pdf  # extension-cord-safety, outlet-warm-hot, space-heater-safety
+https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_portable-heater-fire-safety_flyer.pdf  # extension-cord-safety, outlet-warm-hot, space-heater-safety, space-heater-keeps-shutting-off
 https://www.ready.gov/home-fires  # how-to-put-out-a-grease-fire, how-to-use-fire-extinguisher, keep-house-warm-power-outage, power-outage-checklist, smoke-detector-chirping
 https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_heating-your-home_safely_flyer.pdf  # keep-house-warm-power-outage, power-outage-checklist
 https://www.ready.gov/sites/default/files/2023-12/ready-gov_winterready_heating-fire-safety-handout_0.pdf  # space-heater-safety

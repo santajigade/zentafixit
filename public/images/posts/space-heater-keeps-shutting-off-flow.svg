@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="470" fill="#f3f6fa"/>
+  <defs><marker id="shflow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Space heater shut off: where to look</text>
+  <g stroke-width="2">
+    <rect x="30" y="58" width="300" height="66" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a"/>
+    <rect x="30" y="164" width="300" height="66" rx="8" fill="#dfe9f7" stroke="#1d5fae"/>
+    <rect x="30" y="270" width="300" height="66" rx="8" fill="#dfe9f7" stroke="#1d5fae"/>
+    <rect x="30" y="376" width="300" height="66" rx="8" fill="#fff" stroke="#1f8a5b"/>
+    <rect x="390" y="58" width="230" height="66" rx="8" fill="#fff" stroke="#d9442b"/>
+    <rect x="390" y="164" width="230" height="66" rx="8" fill="#fff" stroke="#1d5fae"/>
+    <rect x="390" y="270" width="230" height="66" rx="8" fill="#fff" stroke="#1d5fae"/>
+  </g>
+  <g font-size="14" fill="#14202c">
+    <text x="46" y="86" font-weight="700">Plug, cord or outlet hot,</text><text x="46" y="107" font-weight="700">or a burning smell?</text>
+    <text x="46" y="192" font-weight="700">Room lights or outlets</text><text x="46" y="213" font-weight="700">went out too?</text>
+    <text x="46" y="298" font-weight="700">Warning light or code</text><text x="46" y="319" font-weight="700">on the heater?</text>
+    <text x="46" y="404" font-weight="700" fill="#1f8a5b">Thermostat or timer</text><text x="46" y="425" font-size="13" fill="#566475">Sections 3 and 4</text>
+    <text x="406" y="86" font-weight="700" fill="#d9442b">Unplug, stop using it</text><text x="406" y="107" font-size="13" fill="#566475">Have the outlet checked</text>
+    <text x="406" y="192" font-weight="700">Breaker or GFCI tripped</text><text x="406" y="213" font-size="13" fill="#566475">See section 5</text>
+    <text x="406" y="298" font-weight="700">Overheat or tip-over</text><text x="406" y="319" font-size="13" fill="#566475">See sections 1 and 2</text>
+    <g font-size="13" font-weight="700"><text x="344" y="84">Yes</text><text x="344" y="190">Yes</text><text x="344" y="296">Yes</text><text x="188" y="150">No</text><text x="188" y="256">No</text><text x="188" y="362">No</text></g>
+  </g>
+  <g stroke="#0f2240" stroke-width="2"><path d="M332 91H384" marker-end="url(#shflow)"/><path d="M332 197H384" marker-end="url(#shflow)"/><path d="M332 303H384" marker-end="url(#shflow)"/><path d="M180 126V158" marker-end="url(#shflow)"/><path d="M180 232V264" marker-end="url(#shflow)"/><path d="M180 338V370" marker-end="url(#shflow)"/></g>
+</svg>
