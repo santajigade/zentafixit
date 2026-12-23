@@ -71,7 +71,7 @@ https://support.apple.com/en-gb/guide/platform-support/sup9e89abfd4/26/web/26  #
 https://support.apple.com/en-us/102501  # second-monitor-not-detected
 
 ## cpsc.gov
-https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers  # furnace-blinking-light-codes, furnace-not-turning-on, furnace-short-cycling, furnace-smells-like-burning, gas-stove-burner-not-lighting, heat-pump-vs-furnace
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers  # furnace-blinking-light-codes, furnace-not-turning-on, furnace-short-cycling, furnace-smells-like-burning, gas-stove-burner-not-lighting, heat-pump-vs-furnace, gas-fireplace-wont-light
 https://www.cpsc.gov/Recalls  # how-to-read-appliance-error-codes
 https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf  # tankless-water-heater-not-heating, water-heater-leaking, water-heater-not-hot-enough
 https://cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet  # water-heater-not-hot-enough, water-heater-pilot-light-out
@@ -369,3 +369,12 @@ https://pts.rheem.com/docstore/webdocs/ServiceDocs/HistLib/pdfs/Furnaces/IO/92-2
 https://support.google.com/googlehome/answer/9227359?hl=en&co=GENIE.Platform%3DAndroid  # smart-lock-battery-dead
 https://www.kwikset.com/support/answers/how-do-i-install-replace-my-905-keyless-deadbolt-batteries-  # smart-lock-battery-dead
 https://www.schlage.com/content/dam/sch-us/documents/pdf/installation-manuals/23780042.pdf  # smart-lock-battery-dead
+
+## Added Dec 23, 2026
+https://www.cpsc.gov/Newsroom/News-Releases/1996/CPSC-Re-Issues-Heat-Tape-Guidelines-In-Wake-Of-Zoo-Fire  # heat-tape-for-pipes
+https://www.cpsc.gov/content/inspect-heat-tapes-cables-as-you-winterize-your-home  # heat-tape-for-pipes
+https://www.warmlyyours.com/en-CA/publications/PRO-TECT-PIPE-FREEZE-PROTECTION-SELF-REGULATING-HEATING-CABLE-INSTALL-MANUAL-A.pdf  # heat-tape-for-pipes
+https://www.napoleon.com/en/us/fireplaces/support  # gas-fireplace-wont-light
+https://cpsc.gov/s3fs-public/pdfs/TenenbaumVentedGasFireplaceStatement.pdf  # gas-fireplace-wont-light
+https://support.google.com/googlehome/answer/11830989?hl=en  # (verified, not yet used: Nest battery charging below 32F)
+https://ring.com/support/articles/6nmmg/ring-devices-and-extreme-temperatures  # (verified, not yet used: Ring devices and temperature)

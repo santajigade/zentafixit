@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- surround -->
+  <rect x="330" y="90" width="540" height="470" rx="18" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="300" y="70" width="600" height="40" rx="10" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <!-- firebox glass -->
+  <rect x="390" y="160" width="420" height="300" rx="14" fill="#fff" stroke="#0f2240" stroke-width="5"/>
+  <!-- logs -->
+  <g fill="#f3f6fa" stroke="#0f2240" stroke-width="5"><rect x="440" y="380" width="320" height="44" rx="22"/><rect x="480" y="345" width="240" height="40" rx="20" transform="rotate(-6 600 365)"/></g>
+  <!-- pilot flame -->
+  <path d="M600 440c-14-12-12-28 0-42 12 14 14 30 0 42z" fill="#7aace8" stroke="#0f2240" stroke-width="3"/>
+  <!-- unlit burner marks -->
+  <g stroke="#9fc4f0" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 10"><path d="M470 330v-60M540 320v-80M660 320v-80M730 330v-60"/></g>
+  <!-- grille -->
+  <rect x="390" y="480" width="420" height="50" rx="10" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="4"><path d="M430 495v20M470 495v20M510 495v20M550 495v20M650 495v20M690 495v20M730 495v20M770 495v20"/></g>
+  <circle cx="600" cy="505" r="14" fill="#ffd23f" stroke="#0f2240" stroke-width="4"/>
+  <!-- spark accent -->
+  <path d="M980 200l-40 78h32l-20 84 64-104h-36l26-58z" fill="#ffd23f"/>
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M390 140h420M390 130v20M810 130v20"/><path d="M240 160v300M230 160h20M230 460h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

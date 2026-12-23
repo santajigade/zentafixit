@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="380" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Fall check: unplug first, then look</text>
+  <rect x="24" y="54" width="286" height="40" rx="8" fill="#d9442b"/>
+  <rect x="330" y="54" width="286" height="40" rx="8" fill="#1f8a5b"/>
+  <g font-size="14" font-weight="700" fill="#fff" text-anchor="middle"><text x="167" y="79">Replace it if you see</text><text x="473" y="79">Keep using it if</text></g>
+  <g fill="#fff" stroke="#d5dee8" stroke-width="2">
+    <rect x="24" y="106" width="286" height="40" rx="8"/><rect x="24" y="154" width="286" height="40" rx="8"/><rect x="24" y="202" width="286" height="40" rx="8"/><rect x="24" y="250" width="286" height="40" rx="8"/><rect x="24" y="298" width="286" height="40" rx="8"/>
+    <rect x="330" y="106" width="286" height="40" rx="8"/><rect x="330" y="154" width="286" height="40" rx="8"/><rect x="330" y="202" width="286" height="40" rx="8"/><rect x="330" y="250" width="286" height="40" rx="8"/><rect x="330" y="298" width="286" height="40" rx="8"/>
+  </g>
+  <g fill="#d9442b"><circle cx="44" cy="126" r="6"/><circle cx="44" cy="174" r="6"/><circle cx="44" cy="222" r="6"/><circle cx="44" cy="270" r="6"/><circle cx="44" cy="318" r="6"/></g>
+  <g fill="#1f8a5b"><circle cx="350" cy="126" r="6"/><circle cx="350" cy="174" r="6"/><circle cx="350" cy="222" r="6"/><circle cx="350" cy="270" r="6"/><circle cx="350" cy="318" r="6"/></g>
+  <g font-size="13" fill="#14202c">
+    <text x="60" y="131">Discolored or melted plug or cable</text>
+    <text x="60" y="179">Scorch or char marks</text>
+    <text x="60" y="227">Cracked or brittle jacket</text>
+    <text x="60" y="275">Bare wire showing anywhere</text>
+    <text x="60" y="323">GFCI trips when it switches on</text>
+    <text x="366" y="131">Jacket flexible and intact</text>
+    <text x="366" y="179">Plug clean, prongs straight</text>
+    <text x="366" y="227">End seal in place and dry</text>
+    <text x="366" y="275">Insulation dry and undamaged</text>
+    <text x="366" y="323">GFCI holds after a reset</text>
+  </g>
+  <text x="24" y="364" font-size="12" fill="#566475">Wet, crushed or chewed insulation should be replaced too.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- pipe -->
+  <rect x="140" y="250" width="860" height="110" rx="20" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="100" y="230" width="60" height="150" rx="10" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <!-- cable along the pipe -->
+  <path d="M160 345H990" stroke="#0f2240" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#0f2240" stroke-width="4"><rect x="260" y="244" width="22" height="122" rx="4"/><rect x="420" y="244" width="22" height="122" rx="4"/></g>
+  <!-- thermostat -->
+  <rect x="320" y="352" width="70" height="38" rx="8" fill="#ffd23f" stroke="#0f2240" stroke-width="4"/>
+  <!-- insulation sleeve -->
+  <rect x="560" y="214" width="380" height="182" rx="28" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <g stroke="#9fc4f0" stroke-width="3"><path d="M620 214v182M700 214v182M780 214v182M860 214v182"/></g>
+  <!-- cord and plug -->
+  <path d="M160 345C120 345 110 420 160 450S260 520 300 500" fill="none" stroke="#f3f6fa" stroke-width="8" stroke-linecap="round"/>
+  <rect x="296" y="476" width="70" height="50" rx="10" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="6" stroke-linecap="round"><path d="M366 490h26M366 512h26"/></g>
+  <!-- snowflake -->
+  <g stroke="#ffd23f" stroke-width="7" stroke-linecap="round" fill="none"><path d="M960 90v120M908 120l104 60M908 180l104-60"/><path d="M944 100l16 14 16-14M944 200l16-14 16 14"/></g>
+  <!-- dimension lines -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M140 200h420M140 190v20M560 190v20"/><path d="M1040 250v110M1030 250h20M1030 360h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

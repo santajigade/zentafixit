@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="470" fill="#f3f6fa"/>
+  <defs><marker id="gfa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Gas fireplace won't light: where to start</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="180" y="52" width="240" height="44" rx="8"/>
+    <rect x="180" y="128" width="240" height="44" rx="8"/>
+    <rect x="30" y="210" width="270" height="56" rx="8"/>
+    <rect x="340" y="210" width="270" height="56" rx="8"/>
+    <rect x="30" y="296" width="270" height="44" rx="8"/>
+    <rect x="340" y="296" width="270" height="44" rx="8"/>
+  </g>
+  <rect x="450" y="52" width="160" height="44" rx="8" fill="#d9442b" stroke="#d9442b" stroke-width="2"/>
+  <g fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="1.5"><rect x="30" y="370" width="270" height="56" rx="8"/><rect x="340" y="370" width="270" height="56" rx="8"/></g>
+  <g fill="none" stroke="#0f2240" stroke-width="1.8" marker-end="url(#gfa)">
+    <path d="M420 74h28"/><path d="M300 96v30"/><path d="M180 150H165v58"/><path d="M420 150h55v58"/><path d="M165 266v28"/><path d="M475 266v28"/><path d="M165 340v28"/><path d="M475 340v28"/>
+  </g>
+  <g font-size="12" fill="#566475"><text x="426" y="68">yes</text><text x="306" y="116">no</text><text x="146" y="190">no</text><text x="482" y="190">yes</text><text x="171" y="358">yes</text><text x="481" y="358">yes</text></g>
+  <g font-size="14" fill="#14202c" text-anchor="middle">
+    <text x="300" y="79" font-weight="700">Smell gas?</text>
+    <text x="530" y="72" fill="#fff" font-weight="700" font-size="13">Leave, then call</text><text x="530" y="88" fill="#fff" font-size="13">from outside</text>
+    <text x="300" y="155" font-weight="700">Is the pilot lit?</text>
+    <text x="165" y="234">Check gas valve and batteries,</text><text x="165" y="254" font-size="13">then relight per the label</text>
+    <text x="475" y="234">Flames won't come on:</text><text x="475" y="254" font-size="13">check switch, remote and ON</text>
+    <text x="165" y="323">Goes out when you let go?</text>
+    <text x="475" y="323">Still no flames?</text>
+    <text x="165" y="394" font-weight="700">Pilot flame or thermocouple</text><text x="165" y="413" font-size="13">sections 4 and 5</text>
+    <text x="475" y="394" font-weight="700">Thermopile or wiring</text><text x="475" y="413" font-size="13">section 6, call a technician</text>
+  </g>
+  <text x="30" y="454" font-size="12" fill="#566475">Clicking with no flame on an electronic ignition model: see section 7.</text>
+</svg>

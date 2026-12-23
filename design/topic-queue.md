@@ -164,6 +164,7 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] home-safety/electrical-safety | extension-cord-safety | Extension Cord Safety: Gauge, Outdoor Ratings and What Not to Plug In
 - [x] hvac/furnaces | furnace-vent-blocked-by-snow | Furnace Vent Blocked by Snow? How to Clear It Safely
 - [x] hvac/seasonal-maintenance | space-heater-keeps-shutting-off | Space Heater Keeps Shutting Off? Causes and Fixes
-- [ ] plumbing/leaks-and-drips | heat-tape-for-pipes | Heat Cable for Pipes: How to Use It Safely to Prevent Freezing
+- [x] plumbing/leaks-and-drips | heat-tape-for-pipes | Heat Cable for Pipes: How to Use It Safely to Prevent Freezing
 - [ ] appliances/refrigerators | fridge-food-after-power-outage | Power Outage: Is the Food in Your Fridge and Freezer Still Safe?
 - [ ] electrical/lighting-and-ceiling-fans | outdoor-lights-tripping-gfci-rain | Outdoor Lights Tripping the GFCI When It Rains or Snows? Fixes
+- [x] hvac/seasonal-maintenance | gas-fireplace-wont-light | Gas Fireplace Won't Light or Stay Lit? Causes and Fixes
