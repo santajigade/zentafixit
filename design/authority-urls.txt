@@ -193,7 +193,7 @@ https://www.esfi.org/arc-fault-circuit-interrupter-afci-advanced-electrical-fire
 https://www.esfi.org/ground-fault-circuit-interrupters-gfci/  # breaker-keeps-tripping, garbage-disposal-not-working, gfci-afci-requirements, sump-pump-not-turning-on
 https://www.esfi.org/5-easy-steps-to-a-safer-home/  # gfci-afci-requirements
 https://www.esfi.org/home-wiring-safety-tips/  # gfci-outlet-keeps-tripping, home-ev-charger-not-charging, how-to-reset-gfci-outlet, how-to-wire-a-3-way-switch, led-lights-flicker-on-dimmer, light-switch-not-working
-https://esfi.org/ground-fault-circuit-interrupter  # gfci-outlet-keeps-tripping, how-to-replace-an-outlet, how-to-reset-gfci-outlet
+https://esfi.org/ground-fault-circuit-interrupter  # gfci-outlet-keeps-tripping, how-to-replace-an-outlet, how-to-reset-gfci-outlet, outdoor-lights-tripping-gfci-rain
 https://esfi.org/arc-fault-circuit-interrupters-afcis-prevent-fires  # how-to-replace-an-outlet
 https://www.esfi.org/dont-overload-your-home/  # outlet-not-working, outlet-sparks-when-plugging-in, power-strip-vs-surge-protector, space-heater-keeps-shutting-off
 https://www.esfi.org/home-surge-protective-devices  # power-strip-vs-surge-protector, whole-house-surge-protector
@@ -276,7 +276,7 @@ https://www.cdc.gov/natural-disasters/psa-toolkit/use-a-generator-safely.html  #
 https://www.cdc.gov/carbon-monoxide/about/index.html  # carbon-monoxide-alarm-going-off, furnace-making-noise, furnace-short-cycling
 
 ## fda.gov
-https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety  # freezer-not-freezing, garage-refrigerator-cold-weather, ice-maker-not-working, refrigerator-making-noise, refrigerator-not-cooling-at-all, refrigerator-not-cooling-freezer-works
+https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety  # freezer-not-freezing, garage-refrigerator-cold-weather, ice-maker-not-working, refrigerator-making-noise, refrigerator-not-cooling-at-all, refrigerator-not-cooling-freezer-works, fridge-food-after-power-outage
 https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens  # microwave-not-heating, microwave-sparking
 
 ## fema.gov
@@ -324,7 +324,7 @@ https://datcp.wi.gov/Pages/Publications/Generators231.aspx  # generator-transfer
 https://en-americas-support.nintendo.com/app/answers/detail/a_id/22340/~/how-to-calibrate-the-controllers  # controller-stick-drift
 
 ## foodsafety.gov
-https://www.foodsafety.gov/blog/avoid-foodborne-illness-during-temporary-power-outages  # breaker-panel-labels
+https://www.foodsafety.gov/blog/avoid-foodborne-illness-during-temporary-power-outages  # breaker-panel-labels, fridge-food-after-power-outage
 
 ## govinfo.gov
 https://www.govinfo.gov/content/pkg/GOVPUB-HS5_100-PURL-gpo59955/pdf/GOVPUB-HS5_100-PURL-gpo59955.pdf  # how-much-snow-can-a-roof-hold
@@ -378,3 +378,8 @@ https://www.napoleon.com/en/us/fireplaces/support  # gas-fireplace-wont-light
 https://cpsc.gov/s3fs-public/pdfs/TenenbaumVentedGasFireplaceStatement.pdf  # gas-fireplace-wont-light
 https://support.google.com/googlehome/answer/11830989?hl=en  # (verified, not yet used: Nest battery charging below 32F)
 https://ring.com/support/articles/6nmmg/ring-devices-and-extreme-temperatures  # (verified, not yet used: Ring devices and temperature)
+
+## Added 2026-12-24 (opened with WebFetch)
+https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/keeping-food-safe-during  # fridge-food-after-power-outage
+https://www.esfi.org/outdoor-decoration-safety-tips/  # outdoor-lights-tripping-gfci-rain
+https://www.cpsc.gov/content/cpsc-announces-holiday-season-decorating-safety-tips  # outdoor-lights-tripping-gfci-rain

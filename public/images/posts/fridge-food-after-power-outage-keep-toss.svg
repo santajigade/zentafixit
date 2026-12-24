@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="460" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Fridge food above 40°F for more than 2 hours</text>
+  <rect x="24" y="52" width="286" height="40" rx="8" fill="#d9442b"/>
+  <rect x="330" y="52" width="286" height="40" rx="8" fill="#1f8a5b"/>
+  <g font-size="14" font-weight="700" fill="#fff" text-anchor="middle"><text x="167" y="77">Throw out</text><text x="473" y="77">Usually fine to keep</text></g>
+  <g fill="#fff" stroke="#d5dee8" stroke-width="2">
+    <rect x="24" y="104" width="286" height="38" rx="8"/><rect x="24" y="150" width="286" height="38" rx="8"/><rect x="24" y="196" width="286" height="38" rx="8"/><rect x="24" y="242" width="286" height="38" rx="8"/><rect x="24" y="288" width="286" height="38" rx="8"/><rect x="24" y="334" width="286" height="38" rx="8"/><rect x="24" y="380" width="286" height="38" rx="8"/>
+    <rect x="330" y="104" width="286" height="38" rx="8"/><rect x="330" y="150" width="286" height="38" rx="8"/><rect x="330" y="196" width="286" height="38" rx="8"/><rect x="330" y="242" width="286" height="38" rx="8"/><rect x="330" y="288" width="286" height="38" rx="8"/><rect x="330" y="334" width="286" height="38" rx="8"/><rect x="330" y="380" width="286" height="38" rx="8"/>
+  </g>
+  <g fill="#d9442b"><circle cx="44" cy="123" r="6"/><circle cx="44" cy="169" r="6"/><circle cx="44" cy="215" r="6"/><circle cx="44" cy="261" r="6"/><circle cx="44" cy="307" r="6"/><circle cx="44" cy="353" r="6"/><circle cx="44" cy="399" r="6"/></g>
+  <g fill="#1f8a5b"><circle cx="350" cy="123" r="6"/><circle cx="350" cy="169" r="6"/><circle cx="350" cy="215" r="6"/><circle cx="350" cy="261" r="6"/><circle cx="350" cy="307" r="6"/><circle cx="350" cy="353" r="6"/><circle cx="350" cy="399" r="6"/></g>
+  <g font-size="13" fill="#14202c">
+    <text x="60" y="128">Meat, poultry and seafood</text>
+    <text x="60" y="174">Lunch meat and hot dogs</text>
+    <text x="60" y="220">Milk, cream and yogurt</text>
+    <text x="60" y="266">Soft or shredded cheese</text>
+    <text x="60" y="312">Eggs and egg dishes</text>
+    <text x="60" y="358">Leftovers, cooked pasta, rice</text>
+    <text x="60" y="404">Cut fruit, opened baby formula</text>
+    <text x="366" y="128">Hard cheese: cheddar, parmesan</text>
+    <text x="366" y="174">Butter and margarine</text>
+    <text x="366" y="220">Whole fruit, raw vegetables</text>
+    <text x="366" y="266">Ketchup, mustard, jelly</text>
+    <text x="366" y="312">Peanut butter, pickles</text>
+    <text x="366" y="358">Bread, rolls, plain cakes</text>
+    <text x="366" y="404">Opened fruit juice</text>
+  </g>
+  <text x="24" y="444" font-size="12" fill="#566475">When in doubt, throw it out. Toss anything moldy.</text>
+</svg>
