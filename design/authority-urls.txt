@@ -87,7 +87,7 @@ https://www.cpsc.gov/Newsroom/News-Releases/2009/CPSC-Releases-Dos-and-Donts-of-
 https://www.cpsc.gov/Recalls/2026/JKMAX-Recalls-Heated-Blankets-and-Heating-Pads-Due-to-Fire-and-Burn-Hazards  # electric-blanket-safety
 https://www.cpsc.gov/s3fs-public/5032.pdf  # extension-cord-safety
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms  # drafty-house, furnace-leaking-water, furnace-maintenance-checklist, how-to-winterize-your-home
-https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Home-Heating-Equipment  # radiator-not-heating
+https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Home-Heating-Equipment  # radiator-not-heating, furnace-running-house-still-cold
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Poison-Prevention-Information-Center  # bathtub-draining-slowly, clogged-sink-drain
 https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters  # cost-to-run-space-heater, electric-bill-suddenly-high, thermostat-blank-screen, ups-beeping
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Holiday-Safety  # cost-to-run-christmas-lights
@@ -101,7 +101,7 @@ https://www.cpsc.gov/Newsroom/News-Releases/1992/Using-A-Snow-Thrower-Could-Caus
 https://www.cpsc.gov/Recalls/2026/Hampton-Bay-Halwin-52-Inch-Ceiling-Fans-Recalled-Due-to-Impact-and-Injury-Hazards-Manufactured-by-Youngo-Limited  # ceiling-fan-wobbling
 
 ## epa.gov
-https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home  # bathtub-draining-slowly, burst-pipe-what-to-do, dishwasher-leaking, frozen-outdoor-faucet, frozen-pipes, house-too-dry-in-winter
+https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home  # bathtub-draining-slowly, burst-pipe-what-to-do, dishwasher-leaking, frozen-outdoor-faucet, frozen-pipes, house-too-dry-in-winter, frozen-drain-pipe
 https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens  # microwave-not-heating, microwave-sparking
 https://www.epa.gov/section608/section-608-technician-certification-requirements  # ac-blowing-hot-air, ac-leaking-water-inside, ac-maintenance-checklist, ac-making-noise, refrigerator-not-cooling-at-all, refrigerator-not-cooling-freezer-works
 https://www.epa.gov/greenvehicles/plug-electric-vehicle-charging-basics  # level-1-vs-level-2-charging
@@ -140,7 +140,7 @@ https://www.energy.gov/es/energysaver/thermostats  # best-thermostat-setting-win
 https://www.energy.gov/energysaver/weatherize/air-sealing-your-home/weatherstripping  # condensation-on-windows, drafty-house, how-to-winterize-your-home
 https://www.energy.gov/energysaver/do-it-yourself-savings-project-seal-air-leaks-caulk  # drafty-house, house-too-dry-in-winter, humidifier-not-working
 https://www.energy.gov/node/374305  # furnace-blinking-light-codes, furnace-maintenance-checklist, furnace-making-noise, furnace-smells-like-burning, heat-pump-vs-furnace, radiator-not-heating
-https://www.energy.gov/energysaver/articles/tips-air-ducts  # furnace-blowing-cold-air, furnace-making-noise, furnace-short-cycling
+https://www.energy.gov/energysaver/articles/tips-air-ducts  # furnace-blowing-cold-air, furnace-making-noise, furnace-short-cycling, furnace-running-house-still-cold
 https://www.energy.gov/energysaver/air-source-heat-pumps  # heat-pump-blowing-cold-air, heat-pump-iced-over, heat-pump-not-heating, heat-pump-running-constantly, thermostat-wire-colors
 https://www.energy.gov/energysaver/heat-pump-systems  # heat-pump-running-constantly, heat-pump-vs-furnace
 https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use  # cost-to-run-christmas-lights, electric-bill-suddenly-high, home-battery-backup-runtime, phantom-power-standby, ups-for-wifi-router, what-size-power-station-do-i-need
@@ -178,7 +178,7 @@ https://www.energystar.gov/saveathome/seal_insulate/attic-insulation-project  # 
 https://www.energystar.gov/saveathome/heating-cooling/duct-sealing  # ac-blowing-hot-air, ac-leaking-water-inside
 https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist  # ac-leaking-water-inside, ac-maintenance-checklist, ac-making-noise, ac-not-turning-on, ac-running-not-cooling, ac-unit-freezing-up
 https://www.energystar.gov/saveathome/heating-cooling/10-tips-hiring  # ac-maintenance-checklist, ac-not-turning-on
-https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently  # ac-running-not-cooling, ac-unit-freezing-up, furnace-blowing-cold-air, furnace-not-turning-on
+https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently  # ac-running-not-cooling, ac-unit-freezing-up, furnace-blowing-cold-air, furnace-not-turning-on, furnace-running-house-still-cold
 https://www.energystar.gov/products/air_source_heat_pumps  # cost-to-run-space-heater, heat-pump-emergency-heat, heat-pump-iced-over, heat-pump-not-heating
 https://www.energystar.gov/saveathome/heating-cooling  # heat-pump-running-constantly, how-often-change-furnace-filter
 https://www.energystar.gov/products/smart_home_tips/smart_thermostats  # thermostat-c-wire-adapter
@@ -348,7 +348,7 @@ https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_As
 https://pvwatts.nrel.gov  # solar-panels-low-output
 
 ## redcross.org
-https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html  # how-to-shut-off-water-to-house, running-water-sound-in-walls, sump-pump-not-turning-on, sump-pump-running-constantly, toilet-wont-flush
+https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html  # how-to-shut-off-water-to-house, running-water-sound-in-walls, sump-pump-not-turning-on, sump-pump-running-constantly, toilet-wont-flush, frozen-drain-pipe
 
 ## ring.com
 https://ring.com/support/articles/utvz2/Guidelines-for-Hardwiring-Your-Ring-Video-Doorbell  # doorbell-not-ringing
@@ -372,7 +372,7 @@ https://www.schlage.com/content/dam/sch-us/documents/pdf/installation-manuals/23
 
 ## Added Dec 23, 2026
 https://www.cpsc.gov/Newsroom/News-Releases/1996/CPSC-Re-Issues-Heat-Tape-Guidelines-In-Wake-Of-Zoo-Fire  # heat-tape-for-pipes
-https://www.cpsc.gov/content/inspect-heat-tapes-cables-as-you-winterize-your-home  # heat-tape-for-pipes
+https://www.cpsc.gov/content/inspect-heat-tapes-cables-as-you-winterize-your-home  # heat-tape-for-pipes, frozen-drain-pipe
 https://www.warmlyyours.com/en-CA/publications/PRO-TECT-PIPE-FREEZE-PROTECTION-SELF-REGULATING-HEATING-CABLE-INSTALL-MANUAL-A.pdf  # heat-tape-for-pipes
 https://www.napoleon.com/en/us/fireplaces/support  # gas-fireplace-wont-light
 https://cpsc.gov/s3fs-public/pdfs/TenenbaumVentedGasFireplaceStatement.pdf  # gas-fireplace-wont-light

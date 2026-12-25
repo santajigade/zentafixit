@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="440" fill="#f3f6fa"/>
+  <defs><marker id="fdarr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Frozen drain: one fixture or the whole house?</text>
+  <g stroke-width="2">
+    <rect x="170" y="56" width="300" height="56" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a"/>
+    <rect x="24" y="160" width="270" height="70" rx="8" fill="#dfe9f7" stroke="#1d5fae"/>
+    <rect x="346" y="160" width="270" height="70" rx="8" fill="#fff" stroke="#d9442b"/>
+    <rect x="24" y="274" width="270" height="56" rx="8" fill="#fff" stroke="#1d5fae"/>
+    <rect x="24" y="364" width="125" height="56" rx="8" fill="#fff" stroke="#1f8a5b"/>
+    <rect x="169" y="364" width="125" height="56" rx="8" fill="#fff" stroke="#d9442b"/>
+  </g>
+  <g font-size="14" fill="#14202c">
+    <text x="186" y="80" font-weight="700">Which drains are slow</text><text x="186" y="100" font-weight="700">or backing up?</text>
+    <text x="40" y="186" font-weight="700">One fixture only</text><text x="40" y="208" font-size="13" fill="#566475">Warm room, hair dryer on pipe</text>
+    <text x="362" y="186" font-weight="700" fill="#d9442b">All drains, or a floor drain</text><text x="362" y="208" font-size="13" fill="#566475">Stop using water, call a plumber</text>
+    <text x="40" y="307" font-weight="700">Drains again within an hour?</text>
+    <text x="40" y="390" font-weight="700" fill="#1f8a5b">Check for</text><text x="40" y="408" font-weight="700" fill="#1f8a5b">leaks</text>
+    <text x="185" y="390" font-weight="700" fill="#d9442b">Call a</text><text x="185" y="408" font-weight="700" fill="#d9442b">plumber</text>
+    <g font-size="13" font-weight="700"><text x="58" y="356">Yes</text><text x="242" y="356">No</text></g>
+  </g>
+  <g stroke="#0f2240" stroke-width="2" fill="none">
+    <path d="M260 114L160 154" marker-end="url(#fdarr)"/>
+    <path d="M380 114L480 154" marker-end="url(#fdarr)"/>
+    <path d="M159 232V268" marker-end="url(#fdarr)"/>
+    <path d="M90 332V358" marker-end="url(#fdarr)"/>
+    <path d="M230 332V358" marker-end="url(#fdarr)"/>
+  </g>
+  <text x="346" y="290" font-size="13" fill="#566475">Never use a flame, a heat gun,</text>
+  <text x="346" y="310" font-size="13" fill="#566475">boiling water or drain cleaner.</text>
+  <text x="346" y="330" font-size="13" fill="#566475">Pipe inside a wall or under a</text>
+  <text x="346" y="350" font-size="13" fill="#566475">slab? Call a plumber.</text>
+</svg>

@@ -168,6 +168,6 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 - [x] appliances/refrigerators | fridge-food-after-power-outage | Power Outage: Is the Food in Your Fridge and Freezer Still Safe?
 - [x] electrical/lighting-and-ceiling-fans | outdoor-lights-tripping-gfci-rain | Outdoor Lights Tripping the GFCI When It Rains or Snows? Fixes
 - [x] hvac/seasonal-maintenance | gas-fireplace-wont-light | Gas Fireplace Won't Light or Stay Lit? Causes and Fixes
-- [ ] hvac/furnaces | furnace-running-house-still-cold | Furnace Running but House Still Cold? Causes and Fixes
-- [ ] plumbing/leaks-and-drips | frozen-drain-pipe | Frozen Drain Pipe? How to Thaw It Safely
+- [x] hvac/furnaces | furnace-running-house-still-cold | Furnace Running but House Still Cold? Causes and Fixes
+- [x] plumbing/leaks-and-drips | frozen-drain-pipe | Frozen Drain Pipe? How to Thaw It Safely
 - [ ] hvac/seasonal-maintenance | one-room-colder-than-others | One Room Colder Than the Rest of the House? Fixes
