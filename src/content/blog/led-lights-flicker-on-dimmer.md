@@ -1,9 +1,10 @@
 ---
-title: "LED Lights Flickering or Buzzing on a Dimmer? Fixes"
-description: "Why LED bulbs flicker or buzz on a dimmer (non-dimmable bulbs, an old dimmer, minimum load, trim setting, a poor match) and how to fix each one."
+title: "LED Lights Flicker on a Dimmer? 8 Causes and Fixes"
+description: "LED lights flicker or buzz on a dimmer? Check for non-dimmable bulbs, an old dimmer, too little load, a low trim setting or mixed bulbs, then fix each one."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: electrical
 subcategory: switches-and-dimmers
 tags: [led, dimmer, flickering, buzzing, light bulbs, switches]
@@ -30,11 +31,15 @@ faq:
     a: "One marked for LED or CFL use, often labeled LED or CFL/LED, with an LED wattage rating that covers your bulbs. Check the maker's compatibility list for your exact bulbs if they publish one."
   - q: "Why do my LED lights glow when the dimmer is off?"
     a: "Some dimmers leak a tiny current to power their electronics. Incandescent bulbs ignore it, but LEDs can glow faintly or flash. A dimmer with a lower minimum load, adding bulbs, or a neutral-wire dimmer usually fixes it."
+  - q: "Why do my LED lights flicker only when dimmed low?"
+    a: "The bulbs can't run steadily at the very bottom of the dimmer's range. Raise the dimmer's minimum level (the low-end trim, or the minimum setting in a smart dimmer's app) until the lights stay steady at the lowest position."
+  - q: "Do I need to replace all the LED bulbs on a dimmer at once?"
+    a: "It's the best approach. Different brands, and even newer versions of the same bulb, can dim differently at the low end, so one odd bulb may flicker or drop out first. Put the same model in every socket and reuse the old bulbs on a regular switch."
 ---
 
-LED bulbs use a fraction of the power of the incandescent bulbs most dimmers were designed for. The electronics inside each LED have to make sense of the chopped-up power a dimmer sends, and when the bulb and dimmer don't agree, you get **flicker, buzzing, a faint glow when off, or lights that drop out at the low end**.
+LED lights flicker on a dimmer when the bulbs and the dimmer don't work well together: most often the **bulbs aren't dimmable**, the **dimmer was made for incandescent bulbs**, or the LEDs draw **too little power** for the dimmer's minimum load. Dimmable bulbs, an LED-rated dimmer or a higher low-end trim setting fixes most cases.
 
-The cause is usually **non-dimmable bulbs**, an **old incandescent dimmer**, or **too little load** for the dimmer. Most fixes take a new bulb, a new dimmer, or a small trim adjustment.
+LED bulbs use a fraction of the power of the incandescent bulbs older dimmers were designed for. The electronics inside each LED have to make sense of the chopped-up power a dimmer sends, and when they can't, you get **flicker, buzzing, a faint glow when off, or lights that drop out at the low end**.
 
 <figure><img src="/images/posts/led-lights-flicker-on-dimmer-flow.svg" alt="Flowchart: check that the bulbs are marked dimmable. If not, replace them. If yes, check that the dimmer is LED rated. If not, replace the dimmer. If yes, adjust the low-end trim or add bulbs to meet the minimum load" width="640" height="440" loading="lazy" /><figcaption>Bulbs first, dimmer second, settings third.</figcaption></figure>
 
@@ -59,6 +64,7 @@ The cause is usually **non-dimmable bulbs**, an **old incandescent dimmer**, or 
 | Drops out or shimmers at the low end | Trim set too low (cause 4) |
 | One bulb misbehaves, others fine | Mixed bulb models (cause 6) |
 | Flicker at full brightness | Loose bulb or wiring (cause 7) |
+| Hum from an under-cabinet, track or MR16 light | Low-voltage transformer mismatch (cause 8) |
 
 ## 1. The bulbs aren't dimmable
 
@@ -101,7 +107,9 @@ Many LED dimmers have a small **trim dial** or a programming mode that sets the 
 1. Find the trim control. It's often a tiny dial on the side of the dimmer, behind the wall plate or under a removable faceplate.
 2. Set the dimmer to its **lowest** position.
 3. Turn the trim up slowly until the lights are **steady**, then a little more.
-4. Some smart and digital dimmers set this in an app or with a button sequence instead. Check the dimmer's manual.
+4. Some smart and digital dimmers set this in an app or with a button sequence instead. Leviton's digital dimmers, for example, have a minimum adjustment in the app that raises the lowest dim level. Check your dimmer's manual for its exact steps.
+
+**Long slide before anything happens?** If you move the slider a long way before the light starts to dim, or it pops on at a set point, some dimmers also have a **maximum level** setting. Leviton suggests lowering the maximum to just above the point where you first see the light change, so the whole slider travel does useful dimming. Not every dimmer has this setting.
 
 ## 5. The bulb and dimmer aren't a tested match
 
@@ -109,9 +117,20 @@ Even dimmable LEDs and LED-rated dimmers [don't always get along](https://www.en
 
 **Fix:**
 
-- Look up your dimmer model on the maker's website and find its LED compatibility list or tool.
+- Look up your dimmer model on the maker's website and find its LED compatibility list or tool. Leviton, for example, has an online LED compatibility tool for its dimmers, and bulb makers such as GE Lighting publish dimmer lists for their bulbs.
 - Pick a bulb from the list, or a dimmer that lists your bulb.
 - Buy one test bulb first before replacing a whole room.
+
+As an example of what these lists look like, GE Lighting names these dimmers as showing no flicker at very low light levels in its own testing with its LED bulbs. A good result with GE bulbs doesn't guarantee the same with other brands.
+
+| Dimmer maker | Models GE lists |
+|---|---|
+| Lutron LED+ | DVCL-153, LECL-153, MACL-153 |
+| Lutron Caseta | PD-6WCL |
+| Lutron Maestro Sensor | MSCL-OP153P |
+| Leviton SureSlide | 6633, 6672 |
+| Legrand Radiant | RHCL453 |
+| Cync and C by GE | All models |
 
 ## 6. Mixed bulbs or too much LED load
 
@@ -119,7 +138,8 @@ Different bulb brands on one dimmer can each dim differently, so one flickers wh
 
 **Fix:**
 
-- Use **the same bulb model** in every socket on a dimmer.
+- Use **the same bulb model** in every socket on a dimmer, and never mix dimmable and non-dimmable bulbs on one dimmer.
+- When you replace bulbs, **replace all of them on that dimmer at once**. A newer version of the same bulb can behave differently at the low end. Move the old ones to fixtures on regular switches.
 - Add up the actual LED wattage and keep it under the dimmer's **LED rating**, which is printed on the dimmer or its packaging.
 
 ## 7. A loose bulb or connection
@@ -129,12 +149,33 @@ If a light flickers even at **full brightness**, or a tap on the fixture changes
 **Fix:**
 
 - With the light off and cool, **tighten each bulb** gently.
+- Move the flickering bulb to another socket. If it still flickers there and a new bulb doesn't, the bulb itself is **failing** and should be replaced.
 - With the breaker off, check that the brass tab in the bottom of the socket isn't flattened. Lift it slightly with a small screwdriver if needed.
 - A loose wire at the dimmer or fixture can arc and heat up. If you're not experienced, have an electrician check and tighten the connections.
 
+## 8. A low-voltage fixture or its transformer
+
+Under-cabinet lights, track heads, landscape lights and MR16 or other pin-base bulbs often run on **low voltage** through a transformer in the fixture or elsewhere. The dimmer has to suit that transformer, not just the bulb. A **hum from the fixture** while dimming is a common sign the transformer and dimmer don't work together.
+
+**Fix:**
+
+- Find out what kind of transformer the fixture uses: **magnetic** or **electronic**. It's usually on the transformer label or the fixture's spec sheet.
+- Use a dimmer rated for that type. Magnetic low-voltage (MLV) and electronic low-voltage (ELV) dimmers are **not interchangeable**, though some universal dimmers cover both.
+- For fixtures with **built-in LEDs** (no bulb to swap), check the fixture maker's list of compatible dimmers. The driver inside the fixture decides how well it dims.
+
+## Smart dimmer flickering?
+
+Smart and digital dimmers have the same bulb and load limits as regular ones, so work through causes 1 to 6 first. Then:
+
+- Raise the **minimum dim level** in the dimmer's app.
+- Turn the dimmer off and on at the breaker to reset it, then try a different dimmable bulb.
+- Check the app for an **error message** or firmware update, and contact the maker if the problem stays.
+
+If the dimmer is part of a two-switch setup, it must be a model rated for **three-way** use, with a matching companion switch where the maker requires one. See [how a 3-way switch is wired](/electrical/how-to-wire-a-3-way-switch/) before you change anything.
+
 ## Flickering in more than one room?
 
-If lights flicker in **several rooms**, including ones without dimmers, or they dim when a large appliance starts, the problem isn't the dimmer. It could be a loose connection in the panel, a shared neutral issue, or a supply problem. Call an electrician, and your utility if the whole house is affected. (For the engineering side of how LEDs turn current into light, see this explainer on [how an LED works](https://www.instrumentationblog.in/led-working-principle/).)
+If lights flicker in **several rooms**, including ones without dimmers, or they dim when a large appliance starts, the problem isn't the dimmer. It could be a loose connection in the panel, a shared neutral issue, or a supply problem. Work through our guide to [lights flickering in the whole house](/electrical/lights-flickering-whole-house/), and call an electrician, and your utility if the whole house is affected. (For the engineering side of how LEDs turn current into light, see this explainer on [how an LED works](https://www.instrumentationblog.in/led-working-principle/).)
 
 ## When to call an electrician
 

@@ -1,9 +1,10 @@
 ---
-title: "iPhone Won't Turn On? 8 Fixes to Try"
-description: "iPhone screen stays black or stuck on the Apple logo? Charge it, force restart it the right way for your model, and use recovery mode before you pay for repair."
+title: "iPhone Won't Turn On? 8 Fixes for a Black Screen"
+description: "iPhone won't turn on, screen black or stuck on the Apple logo? Charge it, force restart it the right way for your model, then try recovery mode before repair."
 pubDate: 2026-11-05
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-05
+updatedDate: 2026-12-26
 category: phones-tablets
 subcategory: iphone-problems
 tags: [iphone, black screen, force restart, apple logo, recovery mode, battery]
@@ -30,9 +31,13 @@ faq:
     a: "Apple advises against it, because small grains can get into the phone. Instead, tap it gently with the port facing down to remove liquid, then leave it in a dry place with some airflow. Don't charge it until it's dry."
   - q: "What does the red battery icon with a cable mean?"
     a: "It means the battery is too low to start the phone. Keep it plugged in. It should start once it has enough charge, which can take a while if the battery was fully drained."
+  - q: "How can I tell if my iPhone is charging when the screen is black?"
+    a: "Leave it on a wall charger for 30 minutes, then look for a red battery icon or a charging screen. A phone that is fully off turns on by itself once it has enough charge, so the Apple logo appearing on its own is a good sign. If nothing appears after an hour on a known-good cable, it isn't charging."
+  - q: "Why does my iPhone show the Apple logo and then turn off again?"
+    a: "A logo that comes and goes, or a progress bar that hasn't moved for over an hour, usually means iOS is damaged, often after an interrupted update. Connect it to a computer and use recovery mode, then choose Update to keep your data. A worn battery that can't supply enough power at startup can cause the same loop."
 ---
 
-When your iPhone won't turn on, the screen stays black no matter which button you press. Most of the time the phone isn't broken: the battery is fully drained, the software has frozen with the screen off, or it's too cold or too hot to start.
+If your iPhone won't turn on, charge it on a wall adapter for up to an hour, then force restart it with the button sequence for your model. That brings back most "dead" iPhones, because usually the battery is fully drained or the software has frozen with the screen off, not broken.
 
 The most common causes are **a dead battery or a bad cable**, **a frozen iPhone that needs a force restart**, **extreme temperatures**, and **an update that went wrong**. Work through the fixes below in order. Only the later ones risk erasing anything.
 
@@ -58,7 +63,10 @@ A battery that's completely empty can't power the screen, and some phones take a
 - Use a **wall adapter**, not a computer USB port or a car charger, which may supply too little power.
 - Try a different cable and adapter if you have them. Frayed or uncertified cables often fail without any sign.
 - If you see a **red battery icon with a cable**, keep it plugged in. It needs more charge before it starts.
-- If nothing shows after an hour, check the charging port for lint and see our guide to an [iPhone not charging](/phones-tablets/iphone-not-charging/).
+- **Clean the port.** Pocket lint packs into the bottom of the Lightning or USB-C port and stops the plug from seating. Shine a light in, then gently lift debris out with a wooden toothpick (never metal), and push the cable in firmly.
+- **Try wireless charging** if you have a MagSafe or Qi charger. If the phone starts on wireless but not with a cable, the cable or the port is the problem.
+- If you only get a battery icon after 30 minutes, force restart it (fix 2), then charge it for another 30 minutes.
+- If nothing shows after an hour, see our guide to an [iPhone not charging](/phones-tablets/iphone-not-charging/).
 
 ## 2. Force restart it the right way
 
@@ -83,6 +91,8 @@ iPhones are designed to work in [roughly 32 °F to 95 °F](https://support.apple
 - **Too cold:** bring it indoors and let it warm up to room temperature on its own for 30 minutes or so, then charge it and try again. Don't put it on a heater.
 - **Too hot:** move it out of the sun or the car, take off the case, and let it cool. Don't put it in the fridge or freezer.
 
+If heat or cold is a regular problem, see why a [phone dies in cold weather](/phones-tablets/phone-dies-in-cold-weather/) and what to do when an [iPhone keeps overheating](/phones-tablets/iphone-overheating/).
+
 ## 4. The screen is on but you can't see it
 
 If the phone vibrates, rings, or makes sounds but the screen stays black, the phone has turned on. The problem is the display, or the brightness is turned all the way down.
@@ -105,16 +115,18 @@ Older batteries lose capacity and can shut the phone off suddenly, especially wh
 
 ## 6. Update or restore with recovery mode
 
-If the phone shows the **Apple logo and then goes black again**, or stays on the logo for a long time, iOS may be damaged, often after an interrupted update. [Recovery mode lets a computer reinstall iOS](https://support.apple.com/en-us/118430).
+If the phone shows the **Apple logo and then goes black again** (a boot loop), stays on the logo, or shows a progress bar that hasn't moved for more than an hour, iOS may be damaged, often after an interrupted update. [Recovery mode lets a computer reinstall iOS](https://support.apple.com/en-us/118430).
 
 **Fix:**
 
-1. Connect the iPhone to a Mac (using Finder) or a Windows PC (using the Apple Devices app or iTunes).
+1. Connect the iPhone to a Mac (Finder on macOS Catalina or later, iTunes on Mojave or earlier) or a Windows PC (the Apple Devices app or iTunes).
 2. Do the force restart sequence for your model from fix 2, but **keep holding** the last button even after the Apple logo appears. Release it when you see a picture of a computer and cable.
 3. On the computer, choose **Update** first. This reinstalls iOS and keeps your data.
 4. Only if Update fails, choose **Restore**. This **erases the iPhone**. You can then restore from an iCloud or computer backup if you have one.
 
-If the download takes longer than about 15 minutes, the phone may exit recovery mode on its own. Just repeat step 2.
+If the download takes longer than about 15 minutes, the phone may exit recovery mode on its own. Let the download finish, then repeat step 2.
+
+**Computer doesn't see the phone?** Try a different USB cable, a different port on the computer, or another computer. If it still won't enter recovery mode, it needs service.
 
 ## 7. Liquid damage
 
@@ -128,6 +140,8 @@ Water can short the charging port, battery connector or screen. Newer iPhones ar
 - If it still won't start once fully dry, contact Apple Support.
 
 ## 8. Hardware damage
+
+**Broken side button?** If the side button is stuck or does nothing, the phone may be fine but you can't switch it on. Plug a powered-off iPhone into a charger: if it starts by itself, the button needs repair, not the phone.
 
 A hard drop, a bent frame or a failed part (the battery, the charging port, the display or the logic board) can stop the phone from starting, and there's nothing you can do at home to fix it.
 

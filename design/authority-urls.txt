@@ -417,3 +417,11 @@ https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/heat-pump-tr
 https://www.se.com/ca/en/faqs/FA158827/  # ups-beeping
 https://support.google.com/googlenest/answer/15765771  # smart-home-routines-not-working
 https://www.samsung.com/us/support/troubleshooting/TSG10007110/  # washer-wont-drain
+https://honeywellhome.com/us/en/support/how-do-i-fix-a-blank-display-on-my-rth6360-thermostat  # thermostat-blank-screen
+https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/NCVT-3P-1390427ART%20-%20WEB.pdf  # non-contact-voltage-tester
+https://solaredge.com/us/support/system-owner/pv-production-and-system-issues  # solar-panels-low-output
+https://hunterfan.com/pages/how-to-fix-a-ceiling-fan  # ceiling-fan-not-working
+https://support.roku.com/article/360034303013  # soundbar-no-sound
+https://products.geappliances.com/appliance/gea-support-search-content?contentId=15901  # refrigerator-making-noise
+https://www.hp.com/us-en/tech-takes/printers/glossary/ink-subscriptions.html  # printer-not-printing
+https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-ac-voltage-with-a-digital-multimeter  # how-to-test-an-outlet-with-a-multimeter

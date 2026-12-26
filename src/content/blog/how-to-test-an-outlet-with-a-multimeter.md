@@ -1,9 +1,10 @@
 ---
-title: "How to Test an Outlet With a Multimeter (Safely)"
-description: "Test a 120 V outlet with a multimeter step by step: meter setup, live-dead-live check, the three readings to take and what each result means."
+title: "How to Test an Outlet With a Multimeter: 120 V and 240 V"
+description: "Test an outlet with a multimeter: set AC volts, take the three readings on a 120 V outlet, check a 240 V dryer outlet and learn what each number means."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: tools
 subcategory: multimeters-and-testers
 tags: [multimeter, outlets, voltage, testing, wiring, safety]
@@ -21,7 +22,7 @@ symptoms:
   - { label: "Testing a GFCI outlet", to: "testing-a-gfci-outlet" }
 faq:
   - q: "What should an outlet read on a multimeter?"
-    a: "A standard US outlet should read about 120 V between hot and neutral and about 120 V between hot and ground. Readings within roughly 114 to 126 V are normal. Neutral to ground should be close to 0 V."
+    a: "A standard US outlet should read about 120 V between hot and neutral and about 120 V between hot and ground. At the outlet, readings of roughly 110 to 126 V are normal. Neutral to ground should be close to 0 V."
   - q: "What setting do I use on a multimeter to test an outlet?"
     a: "Use AC volts, marked V~ or VAC. On an autoranging meter, just pick V~. On a manual meter, pick the first range above 120 V, such as 200 V or 600 V. Black lead in COM, red lead in the V jack."
   - q: "Is it safe to test an outlet with a multimeter?"
@@ -30,9 +31,15 @@ faq:
     a: "Digital meters are very sensitive and can pick up 'ghost' voltage induced from nearby live wires. A few volts or an unsteady reading on a wire you expect to be dead is usually this effect. Meters with a LoZ (low impedance) mode filter it out."
   - q: "Is a plug-in outlet tester as good as a multimeter?"
     a: "For a quick wiring check, a plug-in tester is easier and catches the common faults like open ground and reversed polarity. It doesn't show the actual voltage, and it can miss some faults, so a multimeter tells you more."
+  - q: "How do I test a 240 V dryer or range outlet with a multimeter?"
+    a: "Set the meter to AC volts on a range above 240 V. Probe the two hot slots: you should see about 240 V. Then probe each hot slot to the neutral slot: each should read about 120 V. On a 4-slot outlet, neutral to ground should be near 0 V."
+  - q: "Can I test an outlet without removing the cover plate?"
+    a: "Yes. All three voltage readings are taken through the slots with the cover plate on. You only need to remove the plate and outlet to inspect or replace the wiring, and that should be done with the breaker off."
 ---
 
-A multimeter tells you whether an outlet has power and whether it's wired correctly. On a standard US duplex outlet you take **three readings**: **hot to neutral**, **hot to ground** and **neutral to ground**. Together they show a dead circuit, a missing ground or swapped wires.
+To test an outlet with a multimeter, set the dial to **AC volts (V~)** and put the probes in the short and tall slots: a working US outlet reads **about 120 V**. Then take two more readings, **hot to ground** (about 120 V) and **neutral to ground** (near 0 V), to confirm the ground and the polarity.
+
+Those **three readings** together show a dead circuit, a missing ground or swapped wires. A 240 V dryer or range outlet is tested the same way with one extra reading, covered below.
 
 The test takes a few minutes and you never open the outlet. What matters most is a **properly rated meter**, the **right setting**, and **checking the meter on a known-live outlet first**.
 
@@ -76,11 +83,12 @@ On a US outlet, the **short slot is hot** and the **tall slot is neutral**. The 
 
 **How:**
 
-1. Put the **black probe in the tall (neutral) slot** first, then the **red probe in the short (hot) slot**.
-2. Hold the probes steady by their grips and read the display.
-3. Remove the red probe first, then the black.
+1. Put the **black probe in the tall (neutral) slot** first, then the **red probe in the short (hot) slot**. Push the tips in until they touch the metal contacts inside; a tip that only sits in the opening can read 0 V on a live outlet.
+2. Hold the probes steady by their grips and read the display. If it's hard to watch the screen and the probes at once, press **HOLD** to freeze the reading.
+3. Remove the red probe first, then the black. Fluke's guide to [measuring AC voltage with a multimeter](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-ac-voltage-with-a-digital-multimeter) uses the same order: black on first, red off first.
+4. Repeat on the **other half** of the duplex outlet. The top and bottom can be fed or switched separately, so one half can be live while the other is dead.
 
-**Normal reading: about 120 V.** US household voltage is nominally 120 V and typically falls within about **114 to 126 V**. A reading in that range means the outlet has power.
+**Normal reading: about 120 V.** US household voltage is nominally 120 V. At the outlet, readings of about **110 to 126 V** are normal; the lower end is more common on long circuits or when other things on the circuit are running.
 
 ## 4. Measure hot to ground
 
@@ -117,8 +125,28 @@ Finish the **live-dead-live** check by measuring the known-live outlet again. If
 A few notes:
 
 - **Ghost voltage:** digital meters can show a few volts, or a jumpy reading, on a wire that isn't really connected. Treat an unsteady low reading as "not connected". Meters with a **LoZ** (low impedance) mode filter this out.
-- **Low but steady voltage** (well under 114 V) can come from a loose connection or a long, heavily loaded circuit. You can estimate how much a long wire run drops with this [cable voltage drop calculator](https://zentacalculator.com/electrical/cable-voltage-drop/), but loose connections need an electrician.
+- **Low but steady voltage** (well under 110 V) can come from a loose connection or a long, heavily loaded circuit. You can estimate how much a long wire run drops with this [cable voltage drop calculator](https://zentacalculator.com/electrical/cable-voltage-drop/), but loose connections need an electrician.
 - **Reversed polarity** still powers most things, but it leaves the hot connected to parts meant to be neutral, such as the threaded shell of a lamp socket. Get it fixed.
+
+## Testing a 240 V dryer or range outlet
+
+Electric dryers, ranges and some heaters use larger 240 V outlets. They have **two hot slots** instead of one, so you take one more reading. The probes and safety rules are the same, but the shock risk is higher, so keep your fingers well behind the guards and never let the tips touch each other.
+
+**How:**
+
+1. Set the meter to **AC volts** on a range **above 240 V** (600 V on a manual meter). Check it on a known-live 120 V outlet first.
+2. Identify the slots. On a **4-slot** outlet, the two hot slots are the matching straight slots on the left and right, the round or U-shaped hole is ground, and the remaining slot is neutral (L-shaped on most dryer outlets). On an older **3-slot** dryer outlet, the two **angled** slots are hot and the L-shaped slot is neutral, with no separate ground.
+3. Probe **hot to hot**. Normal is **about 240 V** (roughly 220 to 252 V at the outlet).
+4. Probe **each hot to neutral**, one at a time. Each should read **about 120 V**, and the two readings should be close to each other.
+5. On a 4-slot outlet, probe **neutral to ground**. It should be **near 0 V**.
+
+| Reading | Normal | If not |
+| --- | --- | --- |
+| Hot to hot | About 240 V | Well under 240 V: one hot is missing, often a half-tripped double breaker |
+| Each hot to neutral | About 120 V each | 0 V on one side: that hot is dead; 0 V on both: neutral or both hots open |
+| Neutral to ground (4-slot) | Near 0 V | More than a few volts: possible loose neutral, call an electrician |
+
+A missing hot is a common reason an electric dryer tumbles but doesn't heat. Turn the **double breaker** fully OFF and back ON. If the reading stays wrong, call an electrician.
 
 ## Easier option: a plug-in outlet tester
 
@@ -134,10 +162,12 @@ Many plug-in testers also have a GFCI test button. It won't trip a GFCI that has
 
 ## No reading at all?
 
-- **Check the meter again** on a known-live outlet (step 2).
+- **Check the meter again** on a known-live outlet (step 2), and make sure the probe tips are reaching the metal contacts.
 - **Check for a GFCI** elsewhere on the circuit. A tripped GFCI in a bathroom, kitchen, garage or outside can cut power to ordinary outlets after it. Press RESET on each one.
 - **Check the breaker panel** for a tripped breaker. Push it fully to OFF, then back ON.
 - **Check for a wall switch.** Some outlets, often in living rooms and bedrooms, are switched for a lamp, and sometimes only the top or bottom half.
+
+For more causes, from loose backstabbed wires to a failed outlet, see [outlet not working: how to find the problem](/electrical/outlet-not-working/). To check for power without touching anything inside the slots, a [non-contact voltage tester](/tools/non-contact-voltage-tester/) is a quick first step, but it can't tell you the voltage or show wiring faults.
 
 ## When to call an electrician
 

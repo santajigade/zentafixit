@@ -1,9 +1,10 @@
 ---
-title: "Soundbar No Sound From TV? Fixes"
-description: "Soundbar on but no sound from the TV? Check the soundbar input, TV audio output, the HDMI ARC port, HDMI-CEC and the optical PCM setting step by step."
+title: "Soundbar No Sound From TV? 8 Causes and Fixes"
+description: "Soundbar on but no sound from the TV? Fix the input, TV speaker setting, HDMI ARC port and CEC, with menu paths for Samsung, LG, Sony, Vizio and Roku TVs."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: soundbars-and-speakers
 tags: [soundbar, tv, hdmi arc, earc, optical, cec, home theater]
@@ -28,11 +29,15 @@ faq:
     a: "For HDMI ARC and eARC to work, most TVs need HDMI-CEC turned on. CEC also lets the TV remote control the soundbar's volume and power. TV makers often give it a brand name, so check your manual if you can't find CEC in the menu."
   - q: "Why does my optical soundbar have no sound on some channels or apps?"
     a: "The TV may be sending a surround format the soundbar can't decode through optical. Set the TV's digital audio output format to PCM. You'll get stereo sound that works with every soundbar."
+  - q: "Why is my soundbar so quiet even at full volume?"
+    a: "The TV may be sending a surround format the soundbar handles at a low level, or a night or dialogue mode is on. Set the TV's digital audio output format to PCM, turn off night mode, and raise both the TV and soundbar volume."
+  - q: "How do I know if my soundbar or my TV is the problem?"
+    a: "Connect a different device, such as a phone over Bluetooth or a game console over HDMI, to the soundbar. If that plays, the soundbar works and the problem is the TV or its settings. If nothing plays from any input, the soundbar likely needs service."
   - q: "Is eARC better than ARC?"
     a: "eARC has much more bandwidth, so it can carry lossless and object-based surround formats that ARC can't. ARC is fine for most TV watching. Both need the right port on each device and CEC turned on."
 ---
 
-When a soundbar is on but silent, the problem is almost always a setting or a port, not a broken speaker. The most common causes are the **soundbar on the wrong input**, the **TV still sending sound to its own speakers**, the **HDMI cable in the wrong port**, **HDMI-CEC switched off**, or an **audio format the soundbar can't play over optical**.
+If your soundbar is on but there's no sound from the TV, the TV is usually still sending audio to its own speakers or the soundbar is on the wrong input. Switch the soundbar to the input that matches your cable, then set the TV's sound output to the soundbar. If that doesn't work, the cause is almost always a setting or a port, not a broken speaker. The most common causes are the **soundbar on the wrong input**, the **TV still sending sound to its own speakers**, the **HDMI cable in the wrong port**, **HDMI-CEC switched off**, or an **audio format the soundbar can't play over optical**.
 
 Start by checking which cable connects your TV and soundbar: **HDMI** (a wide, flat plug) or **optical** (a small square plug, often with a red light glowing inside). The fixes depend on which one you use.
 
@@ -46,6 +51,7 @@ Start by checking which cable connects your TV and soundbar: **HDMI** (a wide, f
 2. **Press volume up on the soundbar's own remote or buttons.** If the volume display changes but there's no sound, the signal isn't arriving (fixes 1 to 5).
 3. **Check the TV's speakers.** If sound still comes from the TV, the TV's audio output setting is wrong (fix 2).
 4. **Play something from a different source**, such as a built-in TV app and then a cable box or game console. If only one source is silent, see fix 5 and the section on one source near the end.
+5. **Test the soundbar on its own.** Pair a phone over Bluetooth and play music. If it plays, the soundbar is fine and the problem is between it and the TV. If it's silent on every input, see fix 8.
 
 ## 1. Set the soundbar to the right input
 
@@ -54,7 +60,9 @@ Soundbars have several inputs, and pressing the wrong button on the remote can s
 **Fix:**
 
 - Press the **input** or **source** button on the soundbar or its remote until it shows the input that matches your cable: **HDMI ARC** (sometimes shown as ARC, eARC or TV) or **optical**.
-- If you're not sure which label your soundbar uses, check the manual. Cycle slowly, waiting a few seconds on each input.
+- If you're not sure which label your soundbar uses, check the manual. Cycle slowly, waiting a few seconds on each input. Samsung notes its soundbars can take 4 to 5 seconds to start playing after you switch.
+- On many **Samsung soundbars**, HDMI ARC sound comes in on the **D.IN** input, not "HDMI". When ARC connects, the display changes to **TV ARC** by itself. If it never shows TV ARC, suspect the cable, the port or CEC (fixes 3 and 4).
+- On **Sony soundbars**, press the **TV** button to select the TV input.
 
 ## 2. Change the TV audio output setting
 
@@ -65,7 +73,17 @@ The TV decides where to send sound. If it's set to its own speakers, the soundba
 - Open the TV's **sound** or **audio** settings and find **sound output**, **speakers** or **audio output**.
 - Choose the soundbar, **HDMI ARC**, **receiver**, **external speaker** or **optical**, whichever matches your connection.
 - If the TV has a separate **TV speakers on or off** option, turn the TV speakers off.
-- Menu names vary by brand. Your TV's manual or the maker's support site will show the exact steps.
+- On a Sony TV, set **Speakers** to **Audio System**. On a Samsung TV, look for **Speaker Select** or **Speaker Settings** under Sound.
+- Menu names vary by brand and year. The table below lists common paths. If yours differs, check the manual.
+
+| TV brand | Turn on CEC | Send sound to the soundbar |
+| --- | --- | --- |
+| Samsung | Settings > All Settings > Connections > External Device Manager > **Anynet+ (HDMI-CEC)** | Sound > **Speaker Select** (or Speaker Settings) |
+| LG | Settings > General > **SIMPLINK (HDMI-CEC)** > On | Sound > Sound Out > **HDMI ARC** |
+| Sony | Settings > Watching TV > External Inputs > **BRAVIA Sync** settings | Set Audio Output, eARC mode to **Auto** if offered |
+| Vizio | Settings > All Settings > System > **CEC** > On | Check your manual |
+| Roku TV (TCL, Hisense and others) | Settings > System > **Control other devices (CEC)** | Settings > Audio > Audio Output > **eARC** |
+
 
 ## 3. Use the HDMI ARC or eARC port
 
@@ -88,7 +106,7 @@ HDMI ARC relies on **HDMI-CEC**, a feature that lets devices control each other 
 **Fix:**
 
 - Find CEC in the TV's settings, usually under **general**, **external devices**, **connections** or **inputs**.
-- TV makers often use their own name for it, for example **Anynet+** (Samsung), **SIMPLINK** (LG) or **BRAVIA Sync** (Sony). Others simply call it HDMI-CEC or HDMI control. Check your manual if you can't find it.
+- TV makers often use their own name for it, for example **Anynet+** (Samsung), **SIMPLINK** (LG) or **BRAVIA Sync** (Sony). Others simply call it HDMI-CEC or HDMI control. Roku's support site lists [the CEC and ARC paths](https://support.roku.com/article/360034303013) for several TV brands, and the table in fix 2 shows the common ones.
 - Some soundbars also have a CEC or **HDMI control** setting. Turn it on there too.
 - If the TV has an **eARC** setting, set it to **auto** or **on** if [your soundbar supports eARC](https://www.hdmi.org/spec2sub/enhancedaudioreturnchannel).
 
@@ -100,7 +118,9 @@ Through an optical cable, the TV can send stereo (PCM) or a compressed surround 
 
 **Fix:**
 
-- In the TV's sound settings, find **digital audio out**, **digital output format** or **audio format**, and set it to **PCM** (or stereo).
+- In the TV's sound settings, find **digital audio out**, **digital output format** or **audio format**, and set it to **PCM** (or stereo). This often also fixes a soundbar that plays but stays very quiet at full volume.
+- On a **Roku TV**, go to Settings > System > Audio > **S/PDIF and ARC** and pick **PCM-Stereo**. This setting covers HDMI ARC too, so try it even if you don't use optical.
+- The cable must run from the TV's **optical OUT** to the soundbar's **optical IN** (often labeled D.IN or OPTICAL).
 - If your soundbar supports Dolby Digital, you can try **auto** later. If the silence comes back, go back to PCM.
 - Check that both ends of the optical cable have their **clear plastic caps removed**. New cables ship with them on.
 - Push the plug in until it clicks, and make sure you see a **red light** at the cable end when the TV is on. No light usually means the TV's optical output is off or the cable is faulty.
@@ -114,7 +134,7 @@ It sounds obvious, but the TV and soundbar can each have their own volume and mu
 
 - Press **mute** on the soundbar remote, then press it again, and turn the soundbar volume up.
 - With optical, the TV remote often doesn't change the soundbar volume unless the TV has a variable output setting. Use the soundbar remote.
-- Check that **night mode** or a similar setting isn't set to very low volume.
+- Check that **night mode**, dialogue enhancement or a similar setting isn't set to very low volume. Sony soundbars show **MUTING** on the display when muted.
 - If a subwoofer is silent but the bar plays, check that the sub is powered and paired. Many subwoofers have a pairing button. See the manual.
 
 ## 7. Power cycle the TV and soundbar
@@ -128,6 +148,22 @@ HDMI and CEC handshakes can get stuck, especially after a power cut or a TV upda
 3. Plug in and turn on the **TV first**, then the **soundbar**.
 4. If you have a cable box, game console or streaming stick, turn it on last.
 5. Check for a **firmware update** for both the TV and the soundbar (in settings or the maker's app).
+6. If the HDMI cable has been in place for years, unplug **both ends**, check for bent pins, and push them back in firmly. If nothing changes, try a different cable.
+
+## 8. Reset the soundbar or test it on another device
+
+If the soundbar stays silent on every input, rule out the TV before you assume the bar is broken.
+
+**Fix:**
+
+1. **Try a different source on the same port.** Connect a game console, streaming stick or another TV to the soundbar with the same cable type. If it plays, the soundbar is fine and the problem is your TV or its settings.
+2. **Use demo mode if your soundbar has one.** Sony suggests this: if the demo plays sound, the bar works and the fault is upstream.
+3. **Reset the soundbar.** Many models have a button combination for a factory reset. On JBL Bar 300 and Bar 500 models, for example, you hold **VOL minus, VOL plus and Source** together. The combination differs by brand, so check your manual.
+4. **Redo the setup.** After a reset, pair the subwoofer again and redo any app setup the maker requires.
+
+## Soundbar turns off or drops out?
+
+A soundbar that cuts out after a few minutes is often going into **auto standby** because the signal is too quiet, which is common with a 3.5 mm aux cable. Turn the TV's volume up high and control the level from the soundbar, or switch to HDMI ARC or optical. If sound plays but lags behind the picture, see [TV sound out of sync](/tv-audio/tv-sound-out-of-sync/).
 
 ## Only one source is silent?
 
@@ -137,7 +173,7 @@ If TV apps play through the soundbar but a game console, cable box or Blu-ray pl
 
 Contact the soundbar or TV maker, or a home theater installer, if:
 
-- The soundbar makes no sound from **any** input, including Bluetooth.
+- The soundbar makes no sound from **any** input, including Bluetooth, even after a reset. If only Bluetooth fails, see [Bluetooth speaker not connecting](/tv-audio/bluetooth-speaker-not-connecting/).
 - The TV's ARC port won't work with a known-good soundbar and cable, after a reset and update. The port may be faulty.
 - You hear crackling, popping or buzzing from the soundbar itself.
 - You see damage to an HDMI port, or a burning smell.

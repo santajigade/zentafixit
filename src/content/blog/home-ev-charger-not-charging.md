@@ -1,9 +1,10 @@
 ---
 title: "Home EV Charger Not Charging? Level 2 Troubleshooting Guide"
-description: "Level 2 home EV charger not charging? Check car schedules and limits, the connector latch, breaker, fault lights and cable damage before calling an electrician."
+description: "Home EV charger plugged in but not charging? Check the car's schedule and limit, the latch, the breaker and status lights (Tesla, ChargePoint, Emporia)."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: ev-charging
 subcategory: charger-troubleshooting
 tags: [ev charger, level 2, ev charging, breaker, gfci, troubleshooting]
@@ -28,11 +29,15 @@ faq:
     a: "A breaker that trips repeatedly points to a problem with the circuit, a loose connection, a charger set to draw more current than the circuit allows, or a failing charger. Don't keep resetting it. Have a licensed electrician check the circuit and the charger's current setting."
   - q: "Can a GFCI breaker cause EV charger problems?"
     a: "It can. Level 2 chargers have their own built-in ground-fault protection, and some combinations of a charger and a GFCI breaker or outlet cause nuisance trips. An electrician can check whether your setup is correct for your charger and your local code."
+  - q: "How do I reset my home EV charger?"
+    a: "Unplug the handle from the car, then turn the charger's breaker off, wait a minute or two and turn it back on. Many chargers also have a reboot option in their app, for example ChargePoint's Settings menu has Reboot Charger. If a fault returns after a reset, contact the charger maker or an electrician."
+  - q: "What does a red light on my EV charger mean?"
+    a: "On most chargers a red, amber or orange flashing light means the charger has found a fault and won't charge. On a ChargePoint Home Flex a red status light means a fault, and on an Emporia charger flashing orange lights mean a fault. Note the color and flash pattern and look it up in the app or manual."
   - q: "How do I know if the problem is the charger or the car?"
     a: "Try the car on a different charger, such as a public Level 2 station or the portable cord that came with the car. If it charges elsewhere, your home charger or its circuit is the likely cause. If it won't charge anywhere, the problem is with the car."
 ---
 
-When a home Level 2 EV charger won't charge, the hardware is often fine. The car may be waiting for a scheduled start time, already be at its charge limit, or not detect that the connector is fully plugged in.
+If your home EV charger is plugged in but not charging, the cause is usually a charging schedule or charge limit in the car, a connector that isn't fully latched, or a tripped breaker or fault the charger has detected. The charger's status light and the car's app tell you which one, and most of these take minutes to fix without a service call.
 
 The most common causes are **a charging schedule or limit in the car**, **a connector that isn't fully latched**, **a tripped breaker or ground-fault shutdown**, and **damage to the cable or plug**. Start with the settings, then work outward from the car to the charger and the circuit.
 
@@ -69,7 +74,7 @@ The car won't start charging until it detects that the connector is fully seated
 1. Unplug the handle and look into the connector and the car's charge port for dirt, ice, leaves or bent pins. Don't poke metal objects into either one.
 2. Plug it in straight and firm until you hear or feel the latch click.
 3. If the handle has a latch button, make sure it springs back up fully. A sticky or broken latch can stop charging.
-4. If you use an **adapter** (for example, between a J1772 charger and a Tesla or NACS port), check that both the adapter and the handle are fully seated, and that the adapter is rated for your charger.
+4. If you use an **adapter** (for example, between a J1772 charger and a Tesla or NACS port), check that both the adapter and the handle are fully seated, and that the adapter is rated for your charger. It must be an AC (Level 2) adapter. DC fast-charging adapters, such as CCS adapters, won't work on a home charger. Emporia, for example, asks for a UL-listed adapter rated for 240 V and at least 48 A.
 
 <figure><img src="/images/posts/ev-charger-setup-parts.svg" alt="Diagram of a home Level 2 charging setup: a 240 volt double-pole breaker in the panel, an outlet or hardwired circuit, the wall charger with its status light, the cable, the handle latch and the car's charge settings, numbered 1 to 6" width="640" height="390" loading="lazy" /><figcaption>Check each link in the chain, from the breaker to the car.</figcaption></figure>
 
@@ -96,7 +101,16 @@ Most chargers use a light or a short pattern of flashes to show their state. Col
 - Note the exact color and how many times it flashes, then look it up in your charger's manual or app. The app often shows a plain-English error.
 - Common fault types include ground fault, overheating, incorrect supply voltage, a missing ground connection and a failed self-test.
 - Power-cycle the charger at its breaker: turn it off, wait about a minute, then turn it back on. This clears many temporary faults.
-- If the same fault keeps returning, contact the charger maker with the code. Some faults, like a missing ground or wrong voltage, point to the wiring and need an electrician.
+- If the same fault keeps returning, contact the charger maker with the code. Tesla asks for a short video of the lights during the fault, a photo of the label with the part and serial number, and any message on the car's screen.
+
+Here's what the lights mean on three popular home chargers, from each maker's own support pages:
+
+| Charger | Normal lights | Fault or waiting | Maker's reset steps |
+|---|---|---|---|
+| Tesla Wall Connector (Gen 3) | Top green solid: ready to plug in. All green streaming: charging | Solid blue: waiting to charge, talking to the car. Red: fault | Contact Tesla with a video of the lights (see above) |
+| ChargePoint Home Flex | Green ring: activated, on Wi-Fi, car not plugged in | Red round status light: fault, won't charge | Unplug and replug; then in the app, Restore to Factory Default; then flip the breaker |
+| Emporia | Green power light on: charger has power | Flashing orange: fault (see Emporia's fault code guide) | Breaker off, wait 1 to 2 minutes, back on |
+ Some faults, like a missing ground or wrong voltage, point to the wiring and need an electrician.
 
 ## 5. Don't blame Wi-Fi (but check app approval)
 
@@ -105,7 +119,8 @@ Most home chargers will charge normally even if they lose Wi-Fi. The connection 
 **Fix:**
 
 - Check whether your charger is set to require **approval before each session** (in the app or with an RFID card). If so, approve the session or turn that setting off for home use.
-- Some chargers need to be set up in the app once before they'll charge. If you just installed it, finish setup.
+- Some chargers need to be set up in the app once before they'll charge. If you just installed it, finish setup. A ChargePoint Home Flex, for example, charges at only 16 A until it's activated and set to your breaker size (in the app under Home Charger, Settings, Breaker Amperage).
+- Check that the charger is switched **On** in its app and that no app schedule is active. Emporia's app, for example, has an On setting and its own schedules.
 - If the charger is online, check for a firmware update in the app. Updates can fix charging bugs.
 
 ## 6. Inspect the cable, handle and outlet
@@ -145,13 +160,13 @@ Testing on a second charger is the fastest way to split the problem in half.
 - **Car charges elsewhere:** the problem is your home charger, its outlet or its circuit. Contact the charger maker, or an electrician for the circuit.
 - **Car won't charge anywhere:** the problem is the car. Contact the dealer.
 
-If your car charges but more slowly than you expect, estimate the normal time for your battery and charger with this [EV charging time calculator](https://zentacalculator.com/ecology/ev-charging-time/). A low current setting in the charger, or a power-sharing setup, can also limit speed.
+If your car charges but more slowly than you expect, see our guide to [slow EV charging at home](/ev-charging/ev-charging-slow-at-home/). To estimate the normal time for your battery, use this [EV charging time calculator](https://zentacalculator.com/ecology/ev-charging-time/). A low current setting in the charger, or a power-sharing setup, can also limit speed. A charger can only use about 80% of its breaker's rating: Tesla's install manual, for example, lists 32 A of output on a 40 A breaker and 48 A on a 60 A breaker.
 
 ## Charger completely dead?
 
 - **Check the breaker** for the charger, and the main breaker if other circuits are out too.
 - **Check for a power outage** in your home or area.
-- **On a plug-in charger,** make sure the plug is fully pushed into the outlet.
+- **On a plug-in charger,** make sure the plug is fully pushed into the outlet. If you're weighing a plug-in charger against a hardwired one, see [NEMA 14-50 vs hardwired](/ev-charging/nema-14-50-vs-hardwired/).
 - If the breaker is ON, there's no outage, and the charger still shows no lights at all, don't open it. Contact the charger maker if it's under warranty, or have an electrician confirm whether power is reaching it.
 
 ## When to call an electrician

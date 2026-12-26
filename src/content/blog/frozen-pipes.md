@@ -1,9 +1,10 @@
 ---
 title: "Frozen Pipes? How to Thaw Them Safely and Prevent Bursts"
-description: "No water from a faucet on a cold morning? Find the frozen pipe, thaw it safely without an open flame, check for leaks and stop it happening again."
+description: "Frozen pipes? Find the frozen section, thaw it safely without a flame, check for leaks, and learn at what temperature pipes freeze and how to prevent it."
 pubDate: 2026-12-01
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-01
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: leaks-and-drips
 tags: [frozen pipes, winter, burst pipe, thaw pipes, pipe insulation, outdoor faucet, plumbing]
@@ -22,6 +23,8 @@ symptoms:
 faq:
   - q: "How do I know if my pipes are frozen?"
     a: "On a cold day, a faucet gives no water or only a trickle while other faucets work normally. You may also see frost on an exposed pipe, or a toilet that won't refill. If every faucet in the house is dry, the frozen spot may be where the main line enters, or the problem may be with your water supply."
+  - q: "At what temperature do pipes freeze?"
+    a: "Water freezes at 32°F, but pipes usually need colder air for a while before they freeze solid. Research from the University of Illinois found uninsulated attic pipes began freezing when it fell to 20°F or below, which is why many utilities treat 20°F as the alert point. Exposed pipes in wind or outside walls can freeze at higher temperatures."
   - q: "Will frozen pipes thaw on their own?"
     a: "They often do once the weather warms, but waiting is risky. Pressure builds while the pipe stays frozen, and a crack can start leaking the moment it thaws. Thawing it yourself, with the faucet open and someone watching for leaks, is safer."
   - q: "Can I use a torch to thaw a frozen pipe?"
@@ -34,7 +37,9 @@ faq:
     a: "It depends on your policy and the circumstances, such as whether the home was heated. Call your insurer as soon as the water is shut off, and take photos of the damage before you clean up."
 ---
 
-On a cold morning a faucet coughs out a trickle, or nothing at all, while the rest of the house has water. That's usually a **frozen pipe**. Ice has plugged a section of pipe that runs through a cold spot: an **outside wall**, a **crawl space**, an **unheated garage or attic**, or the line to an **outdoor faucet**.
+To thaw a frozen pipe, **open the faucet** it feeds, then warm the pipe with a **hair dryer, heating pad or warm towels**, starting near the faucet and working back toward the ice. Never use an open flame, and find your **main water shutoff** first in case the pipe has already split.
+
+You know a pipe is frozen when, on a cold morning, a faucet coughs out a trickle, or nothing at all, while the rest of the house has water. Ice has plugged a section of pipe that runs through a cold spot: an **outside wall**, a **crawl space**, an **unheated garage or attic**, or the line to an **outdoor faucet**.
 
 A frozen pipe isn't damaged yet, but it can be. Ice blocks the pipe and pressure builds between the ice and the closed faucet. That's why a pipe often splits a short distance from the ice, and why the leak often shows up **when it thaws**. The fix is to **find your shutoff first**, **open the faucet**, and **warm the pipe gently, never with a flame**.
 
@@ -48,8 +53,20 @@ A frozen pipe isn't damaged yet, but it can be. Ice blocks the pipe and pressure
 
 1. **Test other faucets.** If one faucet is dry and the others work, the frozen section is on the pipe feeding that faucet. If the whole house is dry, check the main line where it enters, and call your water utility in case the problem is on their side.
 2. **Check hot and cold separately.** If only the cold side is dead, the frozen part is on the cold line, and the reverse for hot.
-3. **Trace the pipe.** Follow it from the faucet toward where it runs through a cold space. Look for frost, a bulge or a pipe that feels much colder than the rest.
-4. **Look and listen for leaks.** Water spraying, dripping, or a wet ceiling or wall means a pipe has already split. Skip to [Pipe burst? Do this now](#pipe-burst-do-this-now).
+3. **Trace the pipe.** Follow it from the faucet toward where it runs through a cold space. Look for frost (easiest to see on copper), a bulge or a pipe that feels much colder than the rest.
+4. **Listen.** Gurgling, clanking or bubbling when you open the faucet often means water is trying to get past ice. A toilet that won't refill is another clue.
+5. **Look for leaks.** Water spraying, dripping, or a wet ceiling or wall means a pipe has already split. Skip to [Pipe burst? Do this now](#pipe-burst-do-this-now).
+
+## When do pipes freeze? Temperature and risk
+
+Water freezes at 32°F, but a pipe inside a house is usually a little warmer than the air outside, so it takes a longer, colder spell to freeze one solid. A University of Illinois Building Research Council study found that uninsulated pipes in an unheated attic began to freeze once the outdoor temperature fell to **20°F or below**. The U.S. Department of Energy likewise notes that southern states generally start seeing frozen pipes around 20°F, partly because pipes there more often run through cold spaces such as attics and outside walls.
+
+Treat that as a guide, not a guarantee:
+
+- **Wind** blowing through a crawl space vent or a gap around a pipe can freeze it well above 20°F.
+- **Several nights** in a row below freezing, or a sudden drop after a mild spell, raise the risk.
+- **Pipes that already froze once** are likely to freeze again in the same spot.
+- Pipes rarely burst where the ice is. Pressure builds in the stretch between the ice and the closed faucet, so the split is usually there.
 
 ## 1. Open the faucet and find the frozen section
 
@@ -83,7 +100,8 @@ If you can't hold a hair dryer there for long, wrap the pipe instead.
 
 - Soak towels in hot tap water from a working faucet, wring them out and wrap them around the frozen section. Replace them as they cool, and put a bucket or old towels underneath to catch drips.
 - Or wrap an electric heating pad around the pipe on a medium setting, keeping its cord and controller dry.
-- Electric heat cable (heat tape) can be fitted to a problem pipe for the rest of winter. Use a listed product meant for that pipe material and follow its instructions exactly, because heat cable that's installed wrong can start a fire.
+- Don't pour boiling water over the pipe. Hot tap water on towels is enough, and boiling water can damage plastic pipe and scald you.
+- Electric heat cable (heat tape) can be fitted to a problem pipe for the rest of winter. Use a listed product meant for that pipe material and follow its instructions exactly, because heat cable that's installed wrong can start a fire. Our guide to [heat tape for pipes](/plumbing/heat-tape-for-pipes/) covers choosing and fitting it.
 
 ## 4. Warm the whole space with a space heater
 
@@ -103,7 +121,8 @@ Pipes in outside walls freeze when insulation is missing or cold air leaks in. Y
 **Fix:**
 
 - Turn up the heat and open the cabinet or closet nearest the pipe.
-- Aim a space heater or hair dryer at the wall where the pipe runs, from a safe distance.
+- Aim a space heater or hair dryer at the wall where the pipe runs, from a safe distance. An infrared heat lamp also works, kept well back from the wall and never left unattended.
+- If the pipe runs up from a basement or crawl space, or into an attic, warm the part you can reach there. Heat travels along a copper pipe.
 - If water doesn't return within an hour or two, or you hear dripping inside the wall, shut off the main water and call a plumber. A plumber may open the wall to thaw and repair it.
 - Don't cut into a wall yourself unless you know what's behind it. Wires and gas lines run in walls too.
 
@@ -118,6 +137,8 @@ Outdoor faucets (hose bibs) and pipes in unheated garages are among the first to
 3. Once it flows, check inside the house where the pipe passes through the wall. A split often leaks there, not outside.
 4. For the rest of winter, close the indoor shutoff for that faucet if it has one, open the outdoor faucet to drain it, and fit an insulated faucet cover. Frost-free faucets still need the hose removed to drain properly.
 5. In a garage, keep the big door closed during cold weather.
+
+For a faucet that still won't run, or one that froze with the hose attached, see our full guide to a [frozen outdoor faucet](/plumbing/frozen-outdoor-faucet/).
 
 ## 7. Check for leaks after it thaws
 
@@ -142,12 +163,14 @@ If water is spraying, dripping through a ceiling or pooling on the floor:
 
 ## How to keep pipes from freezing
 
-1. **Insulate exposed pipes** in crawl spaces, attics, garages and basements with foam pipe sleeves.
+1. **Insulate exposed pipes** in crawl spaces, attics, garages and basements with foam pipe sleeves. Cut the sleeves at an angle to fit snugly around elbows and tape every seam, because gaps at bends are where pipes often freeze.
 2. **Seal cold air leaks** near pipes, such as gaps where pipes and cables pass through outside walls.
 3. **Let faucets on outside walls drip** slowly during a hard freeze, hot and cold.
 4. **Open cabinet doors** under kitchen and bathroom sinks on outside walls so warm air reaches the pipes.
 5. **Keep the heat steady** day and night during a cold snap. If you travel, many safety groups advise not setting the thermostat below 55°F, or have the water shut off and the lines drained.
-6. **Drain outdoor faucets** before the first freeze and disconnect hoses.
+6. **Drain outdoor faucets** before the first freeze and disconnect hoses. Drain sprinkler and pool supply lines as their manufacturer or installer directs. Don't put car antifreeze in water lines; it's poisonous and harmful to the environment.
+7. **Add a freeze alarm.** A Wi-Fi temperature or water-leak sensor placed near a problem pipe can alert your phone when it gets cold or wet, which helps when you're away.
+8. **Renters:** tell your landlord about a pipe that froze, check your lease for a minimum thermostat setting, and leave the heat on while you travel.
 
 ## When to call a plumber
 

@@ -1,9 +1,10 @@
 ---
-title: "Streaming Keeps Buffering? Fixes"
-description: "Streaming keeps buffering on your TV? Check your speed against what the stream needs, improve Wi-Fi to the TV, go wired, clear the app cache, rule out your ISP."
+title: "Streaming Keeps Buffering on Your TV? 8 Fixes"
+description: "Streaming keeps buffering on your TV? Test speed at the TV, fix weak Wi-Fi, go wired, update your Roku or Fire TV, clear the app cache and rule out your ISP."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: streaming-problems
 tags: [streaming, buffering, smart tv, wi-fi, streaming stick, internet speed]
@@ -28,13 +29,17 @@ faq:
     a: "Usually, yes. A cable gives a steady connection that isn't affected by walls, distance or neighbors' networks. Many TVs have 100 Mbps Ethernet ports, which is still plenty for 4K streaming."
   - q: "Does clearing the cache stop buffering?"
     a: "Sometimes. A corrupted or bloated app cache can cause playback problems in one app. Clearing it or reinstalling the app helps when only that app buffers. It won't fix a slow or unstable connection."
+  - q: "Why does my Roku or Fire TV Stick keep buffering?"
+    a: "Most often it's weak Wi-Fi behind the TV, where the TV's metal back blocks the signal. Use the HDMI extender to move the stick out, check the signal in the device's network settings, update its software, and clear the app's cache on Fire TV. If it streams smoothly on a cable or adapter, the Wi-Fi is the problem."
+  - q: "How do I check the Wi-Fi signal on my Roku?"
+    a: "Press Home, go to Settings, then Network, then About. You'll see the signal strength rated Poor, Fair, Good or Excellent, and you can select Check connection for a quick speed test. Poor or Fair means the Roku needs to be closer to the router or wired."
   - q: "Why does streaming buffer more at night?"
     a: "Evenings are when everyone in your home and your neighborhood is online, so your Wi-Fi and your provider's network are busiest. Pausing big downloads at home helps. If it's every evening on a decent plan, ask your provider about congestion."
 ---
 
-Buffering means your TV or streaming device can't get video data as fast as it plays it. It stops, loads, plays a bit and stops again, or the picture drops to a blurry low quality.
+Streaming keeps buffering when your TV or streaming device can't download video as fast as it plays it. The usual causes are **weak Wi-Fi at the TV**, **too little speed for the quality you're streaming**, **other devices using the connection**, and **an app or device that needs an update or a cache clear**.
 
-The usual causes are **weak Wi-Fi at the TV**, **too little speed for the quality you're streaming**, **other devices using the connection**, and **an app that needs a cache clear or update**. Sometimes it's **your provider or the streaming service** itself. A couple of quick checks tell you which.
+Sometimes it's **your provider or the streaming service** itself. The picture stops, loads, plays a bit and stops again, or drops to a blurry low quality. A couple of quick checks tell you which cause you're dealing with.
 
 <figure><img src="/images/posts/streaming-keeps-buffering-flow.svg" alt="Flowchart: try a second streaming app and run a speed test next to the TV; if every app buffers, the problem is the network or provider; if only one app buffers, the problem is that app or service" width="640" height="430" loading="lazy" /><figcaption>Every app or just one? That decides where to start.</figcaption></figure>
 
@@ -43,7 +48,7 @@ The usual causes are **weak Wi-Fi at the TV**, **too little speed for the qualit
 ## How to tell what's causing it: quick test
 
 1. **Try a second streaming app or service.** If everything buffers, the problem is your network or provider (fixes 1 to 4, 7, 8). If only one app does, start with fixes 5, 6 and 8.
-2. **Run a speed test on your phone, standing next to the TV**, connected to the same Wi-Fi network. Mobile data off. Many streaming apps also have a network test in their help or settings menu.
+2. **Run a speed test on your phone, standing next to the TV**, connected to the same Wi-Fi network. Mobile data off. Better still, test on the TV itself: on a Roku, go to **Settings > Network > About** and select **Check connection**; in the Netflix app, open **Get Help > Check your Network**. Our guide on [how to test your internet speed](/networking/how-to-test-internet-speed/) explains what the numbers mean.
 3. **Compare with a test next to the router.** A big drop between the two means weak Wi-Fi at the TV (fix 2).
 4. **Note the time.** Buffering mostly in the evening points to a busy network (fixes 4 and 8).
 
@@ -62,6 +67,7 @@ Every stream needs a steady speed, and higher quality needs more. These are **ro
 - Add up everything happening at once. Two 4K streams plus a game download need far more than one HD stream.
 - Leave headroom. Wi-Fi rarely delivers your full plan speed, and the speed needs to stay steady, not just peak in a test.
 - If your speed test at the TV is below what you need, work through fixes 2 to 4 before upgrading your plan.
+- Mobile hotspots, cellular and satellite connections are often too slow or variable for smooth HD or 4K. If that's your connection, set a lower quality (fix 6).
 - If your test next to the router is far below what you pay for, restart the modem and router (fix 7) and then talk to your provider.
 
 ## 2. Improve the Wi-Fi signal to the TV
@@ -75,7 +81,11 @@ TVs are often at the far end of the house, in a cabinet, or against a wall full 
 - **Move the router** up off the floor, out of cabinets, and as close to the middle of the home as you can.
 - **Use the 5 GHz band** for the TV if it's within a room or two of the router. It's faster but has less range than 2.4 GHz. Some routers combine both under one name and choose for you.
 - **Move a streaming stick out from behind the TV** with a short HDMI extender cable. Many sticks include one in the box.
+- **Keep the router away from interference** such as microwaves, cordless phones and baby monitors, and out of enclosed spaces.
+- **Check the signal on the device.** On a Roku, **Settings > Network > About** rates the signal Poor, Fair, Good or Excellent. Poor or Fair means it needs a better path to the router.
+- **Roku can't see your 5 GHz network?** Some Roku models can't use certain 5 GHz channels, known as DFS channels. Setting the router to a channel from 36 to 48 or 149 to 165 usually fixes it.
 - **Power the stick from its own adapter**, not the TV's USB port. Some TV USB ports don't supply enough power, which can cause odd behavior.
+- **Replace an old router.** A router more than about five years old may not have the speed or range for streaming today. A newer dual-band or mesh system often helps.
 - **Add mesh Wi-Fi or an access point** if the TV is far away. Placement matters, so see our guide on [where to place mesh Wi-Fi units](/networking/mesh-wifi-placement/).
 
 ## 3. Use a wired connection
@@ -107,10 +117,21 @@ When only one app buffers or freezes, its stored data or an old version may be t
 
 **Fix:**
 
-- **Update the app** and the TV or streaming device's software. Look in the settings for a system or software update.
-- **Clear the cache:** on Android TV, Google TV and Fire TV devices, open the settings, find the app list, select the app and choose **Clear cache**. Menu names vary by model.
+- **Update the app** and the TV or streaming device's software. The table below shows where to find updates on common devices.
+- **Clear the cache:** on a Fire TV, go to **Settings > Applications > Manage Installed Applications**, select the app and choose **Clear Cache**. Android TV and Google TV have a similar option in the app list in settings. Menu names vary by model.
 - **Other platforms** may not offer a cache option. Restarting the device (fix 7) clears temporary data, or uninstall and reinstall the app.
 - **Sign out and back in** if the app has playback errors as well as buffering.
+
+| Device or app | Task | Where to find it |
+| --- | --- | --- |
+| Roku | Test the connection | Home > Settings > Network > About > Check connection |
+| Roku | Update the software | Home > Settings > System > Software update > Check now |
+| Fire TV | Update the software | Settings > My Fire TV > About > Check for Updates |
+| Fire TV | Clear an app's cache | Settings > Applications > Manage Installed Applications > (app) > Clear Cache |
+| Apple TV | Update the software | Settings > System > Software Updates > Update Software |
+| Netflix app on a TV | Test the network | Get Help > Check your Network (in the menu or under Settings) |
+
+Smart TVs from Samsung, LG, Sony and others put updates in different places, so check your manual or the maker's support site. If one app still fails after all this, see our guides on [Netflix not working on a TV](/tv-audio/netflix-not-working-on-tv/) and [Roku or Fire TV problems](/tv-audio/roku-not-working/).
 
 ## 6. Lower the streaming quality
 

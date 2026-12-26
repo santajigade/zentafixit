@@ -1,9 +1,10 @@
 ---
-title: "Refrigerator Making Noise? What Each Sound Means"
-description: "Humming, buzzing, clicking, squealing or rattling fridge? Learn which sounds are normal, which mean a fan, valve or compressor problem, and what to do."
+title: "Refrigerator Making Noise? 10 Sounds and What They Mean"
+description: "Fridge humming, buzzing, clicking, squealing or rattling? See which sounds are normal, which point to a fan, valve or compressor fault, and how to fix each one."
 pubDate: 2026-11-12
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-12
+updatedDate: 2026-12-26
 category: appliances
 subcategory: refrigerators
 tags: [refrigerator, fridge, noise, buzzing, clicking, evaporator fan, condenser fan, compressor]
@@ -28,11 +29,15 @@ faq:
     a: "The most common cause is an ice maker that is switched on with no water line connected or the water shut off. The water inlet valve keeps trying to fill and buzzes each time. Turn the ice maker off, or connect and open the water supply."
   - q: "Why does my refrigerator click but not start?"
     a: "A click every few minutes with no hum from the compressor usually means the start relay or overload protector is trying to start the compressor and failing. The fridge will warm up. This needs an appliance technician, because the cause can be the relay or the compressor itself."
+  - q: "Why does my refrigerator beep?"
+    a: "Most fridges beep when a door is left open or not fully closed, or when the inside gets too warm. Close each door firmly and check that nothing blocks it. If the beeping continues with the doors shut and the temperature normal, check your manual or contact the maker."
+  - q: "Why does my new refrigerator door squeak?"
+    a: "The door gasket on a new fridge seals very tightly and can squeak or whistle for the first few days until it softens. Squeaky hinges usually mean the fridge isn't level or a door was reinstalled out of line. Level the fridge, and use food-grade silicone spray on hinges, not WD-40."
   - q: "Can a noisy refrigerator be dangerous?"
     a: "Usually not, but a burning smell, a loud hiss with the fridge getting warm, or a buzz from the outlet or cord is a reason to unplug it and call a technician. Never open the sealed refrigerant system yourself."
 ---
 
-Refrigerators are never fully silent. The compressor hums, fans whir, refrigerant gurgles and the liner pops. Most of these sounds are normal, and a new fridge often sounds different from the old one.
+Most refrigerator noises are normal: the compressor hums, fans whir, refrigerant gurgles and the plastic liner pops as it warms and cools. A noise is a problem when it is new, loud, keeps repeating, or comes with the fridge getting warm, and each sound points to a specific part.
 
 A sound is worth checking when it is new, louder than usual, or comes with the fridge warming up. The most common problem noises are **a buzzing water valve on an ice maker with no water**, **a squealing evaporator fan**, **a condenser fan hitting debris**, and **clicking from a compressor that won't start**. Where and when you hear it tells you which part to look at.
 
@@ -59,6 +64,10 @@ A sound is worth checking when it is new, louder than usual, or comes with the f
 | Sizzling | Defrost water on the heater | Normal |
 | Cracking, popping | Plastic liner expanding, ice dropping | Normal |
 | Short buzz while filling | Water inlet valve | Normal |
+| Chirp, flutter or "woof" | Air damper door opening or closing | Normal |
+| Clicks for a few minutes after a power cut | Compressor restarting | Normal |
+| Squeak at the door | New gasket, hinges, leveling | Usually an easy fix |
+| Bang in the pipes when filling | Water hammer at the inlet valve | Check it |
 | Loud buzz every few minutes | Ice maker on with no water | Problem: turn ice maker off |
 | Click, no compressor start | Start relay, overload or compressor | Problem: call a pro |
 | Squeal, chirp, whir in freezer | Evaporator fan motor | Problem |
@@ -100,21 +109,21 @@ A sound is worth checking when it is new, louder than usual, or comes with the f
 
 ## 4. Loud buzzing every few minutes
 
-**Normal:** a short buzz or hum for a few seconds while the water inlet valve opens to fill the ice maker or dispenser.
+**Normal:** a short buzz or hum for a few seconds while the water inlet valve opens to fill the ice maker or dispenser. GE says a dispenser buzz should stop within about 7 seconds after you finish.
 
-**Problem:** a loud buzz that repeats every few minutes. The most common cause is an ice maker that is switched on with **no water line connected** or the water supply shut off. The valve keeps opening, gets no water, and buzzes each time.
+**Problem:** a loud buzz that repeats every few minutes (GE mentions about every 15 minutes). The most common cause is an ice maker that is switched on with **no water line connected** or the water supply shut off. The valve keeps opening, gets no water, and buzzes each time.
 
 **Fix:**
 
 1. If your fridge has no water line, turn the ice maker off using its switch, wire arm or control panel setting. Check your manual for where it is.
 2. If it does have a water line, make sure the shutoff valve behind or under the fridge is fully open and the line isn't kinked.
-3. A clogged water filter can also restrict flow. Replace it if it is overdue.
+3. A clogged water filter can also restrict flow. Replace it if it is overdue; see our [refrigerator water filter guide](/plumbing/refrigerator-water-filter/).
 
 If the buzzing continues with water flowing and the ice maker still isn't making ice, see our [ice maker troubleshooting guide](/appliances/ice-maker-not-working/).
 
 ## 5. Clicking, then the compressor won't start
 
-**Normal:** a single click when the compressor starts or stops, or when the defrost cycle switches on.
+**Normal:** a single click when the compressor starts or stops, or when the defrost cycle switches on. After a power outage, GE notes the compressor may click for 3 to 5 minutes while it restarts.
 
 **Problem:** a click every few minutes with no compressor hum afterward, and the fridge slowly getting warm. This usually means the start relay or overload protector is trying to start the compressor and failing. The fault can be the relay or the compressor itself.
 
@@ -148,8 +157,8 @@ If the buzzing continues with water flowing and the ice maker still isn't making
 **Fix:**
 
 1. Move food to coolers, unplug the fridge and prop the doors open with towels down.
-2. Let all the ice melt, often 24 hours or more. Don't use sharp tools or heat guns.
-3. Plug it back in. If the noise and frost return within days or weeks, a defrost part has failed. Our guide to a [refrigerator not cooling while the freezer works](/appliances/refrigerator-not-cooling-freezer-works/) explains the defrost system.
+2. Let all the ice melt, often 24 hours or more. Swap the towels as they get wet. Don't use sharp tools, heat guns or a hair dryer.
+3. Plug it back in and give it about 2 hours to cool before restocking. A manual defrost only buys time: if the noise and frost return within days or weeks, a defrost part has failed. Our guide to a [refrigerator not cooling while the freezer works](/appliances/refrigerator-not-cooling-freezer-works/) explains the defrost system.
 
 ## 8. Rattling or grinding at the bottom
 
@@ -174,8 +183,17 @@ If the buzzing continues with water flowing and the ice maker still isn't making
 **Fix:**
 
 - Unplug the fridge, pull it out slowly and look for a water line or loose tubing tapping the wall. Coil the line loosely and secure it so it can't touch the wall.
-- Make sure the fridge isn't touching the wall or cabinets, and nothing loose sits on top or behind it.
+- Make sure the fridge isn't touching the wall or cabinets, and nothing loose sits on top or behind it. Samsung suggests about 2 inches of clearance at the top, sides and back, which also quiets fan whistling. Check your manual for your model's spacing.
 - If the knock comes from the compressor itself, call an appliance technician.
+
+## 10. Squeaking, beeping or a bang in the water line
+
+**Fix:**
+
+- **Squeaking or whistling door on a new fridge:** the gasket seals tightly at first. [GE lists this as normal](https://products.geappliances.com/appliance/gea-support-search-content?contentId=15901) and says it fades within a few days. Squeaky hinges usually mean the fridge isn't level or a door was refitted out of line. Level it (section 8) and use food-grade silicone spray on the hinges, not WD-40.
+- **Beeping:** usually the door alarm (a door not fully closed) or a warning that the inside is too warm. Close the doors firmly and check the temperature.
+- **A bang in the pipes when the ice maker fills:** this is water hammer, caused by the inlet valve closing quickly when house water pressure is high. If it's loud or shakes the pipes, have a plumber check your water pressure.
+- **Grinding when you dispense ice:** the auger motor pushing ice forward, louder with crushed ice. It's normal unless it grinds when you aren't dispensing.
 
 ## Noisy and getting warm?
 
@@ -183,6 +201,7 @@ If a noise comes with the fridge or freezer warming up, protect your food first.
 
 - **Clicking with no hum:** the compressor isn't starting (section 5).
 - **Freezer quiet or scraping:** the evaporator fan has stopped or is iced (sections 6 and 7).
+- **Silent and warm:** check the plug and breaker, then see our guide to a [refrigerator not cooling at all](/appliances/refrigerator-not-cooling-at-all/).
 
 ## When to call an appliance technician
 

@@ -1,9 +1,10 @@
 ---
-title: "Low Water Pressure in the House? Causes and Fixes"
-description: "Find out why your water pressure is low: one fixture or the whole house, clogged aerators, a half-closed valve, a failing regulator, leaks or a well switch."
+title: "Low Water Pressure in the House? 10 Causes and Fixes"
+description: "Why your house water pressure is low and how to fix it: clogged aerators, a half-open main or meter valve, a failing PRV, leaks, frozen pipes or a well switch."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: water-pressure
 tags: [water pressure, low pressure, aerator, pressure regulator, prv, well pump, plumbing]
@@ -32,11 +33,15 @@ faq:
     a: "Screw an inexpensive pressure gauge onto an outdoor hose faucet or the washing machine spigot, make sure no water is running in the house, and open the faucet fully. The reading is your static pressure."
   - q: "Can a water softener or filter cause low water pressure?"
     a: "Yes. A clogged whole-house filter cartridge or a softener with problems can restrict flow to the whole house. Putting the system in bypass for a quick test shows whether it is the cause."
+  - q: "Can a water heater cause low water pressure?"
+    a: "Yes, but usually only on the hot side. Sediment in a tank or scale in a tankless unit, or a partly closed cold inlet valve on the heater, can weaken hot water while cold stays strong. If hot and cold are both weak, look at the main valve, PRV, pipes or supply instead."
+  - q: "Will a booster pump fix low water pressure?"
+    a: "Only when the supply itself is weak, for example at the end of a long city line or on a hill. A booster will not fix a clog, a half-closed valve, a leak or a failing regulator, so rule those out first. Installing one is usually a plumber's job and may need utility approval."
 ---
 
-Low water pressure turns a shower into a drizzle and makes filling a pot take forever. The first thing to figure out is **whether it's one fixture or the whole house**, because that points to completely different causes.
+Low water pressure in a house is most often caused by **a clogged aerator or showerhead, a main or meter valve that isn't fully open, a failing pressure regulator (PRV), a leak, or a problem with the city supply**. Start by checking **whether it's one fixture or the whole house**, because that points to completely different causes.
 
-One weak faucet usually means **a clogged aerator or a partly closed valve** under that sink. A whole house problem is more often **the main shutoff, the pressure regulator, a leak or the water supply** itself.
+One weak faucet usually means **a clogged aerator or a partly closed valve** under that sink. A whole house problem is more often **the main shutoff, the pressure regulator, a leak or the water supply** itself. In winter, a **partly frozen pipe** is another common culprit.
 
 <figure><img src="/images/posts/low-water-pressure-flow.svg" alt="Flowchart: if only one fixture is weak, clean its aerator or showerhead and check the valve under the sink; if the whole house is weak, test with a pressure gauge, check the main shutoff and pressure regulator, look for leaks, and ask neighbors or the utility" width="640" height="430" loading="lazy" /><figcaption>One fixture or the whole house? That one question narrows it down fast.</figcaption></figure>
 
@@ -46,8 +51,9 @@ One weak faucet usually means **a clogged aerator or a partly closed valve** und
 
 1. **Try several fixtures.** Run the kitchen sink, a bathroom sink, a shower and an outdoor faucet. Only one weak? Start with cause 1. All weak? Keep going.
 2. **Compare hot and cold.** If only the hot side is weak everywhere, jump to "Only the hot water is weak?" below.
-3. **Ask a neighbor** or check your utility's website for repair work, main breaks or service notices.
-4. **Measure it.** Use a gauge (next section) so you have a real number, not just a feeling.
+3. **Check the timing.** Weak only when the washer, sprinklers or a second shower run, or only at busy morning and evening hours? See cause 9. Started during a cold snap? See cause 10.
+4. **Ask a neighbor** or check your utility's website for repair work, main breaks or service notices.
+5. **Measure it.** Use a gauge (next section) so you have a real number, not just a feeling.
 
 ## Test your pressure with a gauge
 
@@ -73,6 +79,9 @@ The aerator is the small screen at the tip of a faucet. [Mineral scale](https://
 3. Soak it in **white vinegar** for an hour or so to dissolve scale, then rinse and refit it.
 4. For a showerhead, unscrew it and soak it the same way, or tie a bag of vinegar over it.
 5. Replace the aerator if it's damaged. Take the old one to the store to match the size and thread.
+6. If the aerator is clean and the faucet is still weak, scale may be inside the faucet cartridge. Shut off the valves under the sink and clean or replace the cartridge.
+
+If only the shower is weak, our guide to [low water pressure in the shower](/plumbing/low-water-pressure-shower/) covers flow restrictors and mixing valves. A washing machine or dishwasher that fills slowly while faucets are fine usually has clogged **inlet screens**: turn off the supply valves, remove the hoses and rinse the small screens inside the fill valve ports.
 
 ## 2. A shutoff valve not fully open
 
@@ -82,6 +91,8 @@ A valve that's only partly open is a common cause, often after a repair, a home 
 
 - **One fixture weak:** check the small shutoff valves under the sink or behind the toilet. Turn them counterclockwise until they stop.
 - **Whole house weak:** find the **main shutoff valve** where the water line enters the house (often in the basement, crawlspace, garage or a utility closet). A gate valve with a round wheel should be turned fully counterclockwise. A **ball valve** with a lever is fully open when the lever is parallel to the pipe.
+- **Meter valve:** there is often a second valve on one or both sides of the water meter. A lever handle is open when it lines up with the pipe. Valves at the curb or meter pit usually belong to the utility, so call them rather than turning one yourself.
+- If you're not sure where your valves are, see [how to shut off water to your house](/plumbing/how-to-shut-off-water-to-house/), then reverse the steps to open them fully.
 - Don't force an old valve that's stiff. If it won't open fully or starts to leak, call a plumber.
 
 ## 3. A failing pressure regulator (PRV)
@@ -147,6 +158,26 @@ Older homes with **galvanized steel pipes** can lose pressure over decades as ru
 
 - A plumber can confirm it by comparing pressure and flow at different points.
 - The long-term fix is repiping with copper or PEX. It's a big job, so get more than one quote.
+
+## 9. Too much demand at once or a shared line
+
+If pressure is fine with one tap open but sags when the washer, dishwasher, sprinklers and a shower run together, your pipes may simply be too small for the demand, or the home may share a service line with a neighbor. City pressure also dips at peak times, and homes at the end of a long main or uphill from the water tower get less to begin with.
+
+**Fix:**
+
+- Spread out big water uses: run the dishwasher and laundry at night and set irrigation for early morning when nobody is showering.
+- Ask the utility what pressure they deliver at your address and whether your line is shared.
+- If the supply itself is low and every other cause is ruled out, a plumber can size a **booster pump**. Adding one without fixing a clog, leak or bad PRV only hides the problem.
+
+## 10. A partly frozen pipe
+
+In cold weather, ice can form inside a pipe in an outside wall, crawlspace, garage or attic and narrow it before it blocks it completely. You'll notice a weak trickle at the fixtures fed by that pipe, often first thing on a frigid morning.
+
+**Fix:**
+
+- Open the affected faucet slightly so water can move as the ice melts.
+- Warm the suspected section with a hair dryer or space heater, never an open flame, and check for cracks once flow returns.
+- Follow our step-by-step guide to [frozen pipes](/plumbing/frozen-pipes/), and shut off the main right away if you find a leak.
 
 ## Only the hot water is weak?
 

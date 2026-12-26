@@ -1,9 +1,10 @@
 ---
-title: "External Hard Drive Not Showing Up? 8 Fixes for Windows and Mac"
-description: "External hard drive not showing up? Check the cable, port and power, give it a drive letter in Disk Management and fix Mac or Windows format issues safely."
+title: "External Hard Drive Not Showing Up? Windows and Mac Fixes"
+description: "External hard drive not showing up? Check the cable, port and power, fix Offline or missing drive letters in Disk Management, and mount it in Mac Disk Utility."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: gadgets
 subcategory: external-drives-and-usb
 tags: [external hard drive, usb, disk management, windows, mac, exfat, data recovery]
@@ -21,6 +22,10 @@ symptoms:
 faq:
   - q: "Why is my external hard drive not showing up but the light is on?"
     a: "The drive has power, but the computer either isn't recognizing it or can't read it. Check Disk Management on Windows or Disk Utility on Mac. If the drive appears there, it usually needs a drive letter or uses a format your computer can't read. If it doesn't appear, try another cable and port."
+  - q: "Why does my external drive show in Disk Management but not in File Explorer?"
+    a: "Windows sees the hardware but has nothing it can open. The disk may be Offline, the partition may have no drive letter, or the file system may be RAW or a Mac format. Right-click and choose Online, or add a letter with Change Drive Letter and Paths. Don't format if you need the files."
+  - q: "Why is my external hard drive not showing up on my Mac?"
+    a: "Often it's connected but not mounted, or Finder is set to hide external disks. Open Disk Utility, choose View > Show All Devices and click Mount, then turn on External disks in Finder settings. If it isn't listed in Disk Utility at all, check the cable, port and power."
   - q: "Will initializing a disk delete my files?"
     a: "Initializing writes a new partition table, which makes the existing files inaccessible. Recovery may still be possible afterward, but it gets harder with every step you take. If the drive held important files, don't initialize or format it. Try it on another computer first, or contact a data recovery service."
   - q: "What format works on both Mac and Windows?"
@@ -31,7 +36,7 @@ faq:
     a: "No. Repeated clicking usually means a mechanical fault inside the drive. Every time you power it on you risk more damage to the data. Unplug it and, if the files matter, contact a professional data recovery service."
 ---
 
-An external hard drive that doesn't show up is alarming, but most of the time the files are still there. The computer just isn't **seeing** the drive, or it sees it and **can't read** it.
+An external hard drive that doesn't show up is usually caused by **a bad cable, port or power supply, a missing drive letter, an Offline disk in Windows, or a format the computer can't read**. Most of the time the files are still there: the computer just isn't **seeing** the drive, or it sees it and **can't read** it.
 
 The common causes are a **bad cable, port or power supply**, a **missing drive letter** in Windows, or a **file system the computer doesn't understand**. Start with the simple checks. Don't format or initialize anything until you've read fix 5.
 
@@ -89,14 +94,27 @@ A drive can work perfectly and still be hidden in File Explorer because Windows 
 
 **Fix:**
 
-1. Open **Disk Management** and find the drive by its size.
-2. If the partition shows a healthy file system (such as NTFS or exFAT) but no letter, right-click it and choose **Change Drive Letter and Paths**.
-3. Click **Add**, pick a free letter and click OK.
-4. The drive should now appear in File Explorer.
+1. Open **Disk Management** and find the drive by its size. Not listed? Unplug the drive, plug it back in and choose **Action > Rescan Disks**.
+2. If the disk is labeled **Offline**, right-click the gray box on the left with the disk number and choose **Online**.
+3. If the partition shows a healthy file system (such as NTFS or exFAT) but no letter, right-click it and choose **Change Drive Letter and Paths**.
+4. Click **Add**, pick a free letter and click OK.
+5. The drive should now appear in File Explorer.
 
 This step doesn't touch your files. If the menu only offers options like **New Simple Volume** or **Format**, stop and read fixes 5 and 6 first.
 
 ## 5. "Disk not initialized": stop before you click
+
+The status Disk Management shows next to the drive tells you a lot. Here is what each one means, based on Microsoft's Disk Management troubleshooting guidance, and what is safe when the drive holds files.
+
+| Status in Disk Management | What it means | Safe next step if you need the files |
+|---|---|---|
+| Healthy, no drive letter | Partition is fine, Windows didn't assign a letter | Add a letter (fix 4) |
+| Offline | Windows has the disk switched off | Right-click and choose Online |
+| Not Initialized | No valid disk signature found | Cancel, test on another computer |
+| Unknown | Boot sector corrupted, or setup never finished | Don't initialize, seek recovery |
+| Unallocated | No partition in that space | Don't create a New Simple Volume |
+| RAW | No readable file system | Don't format, try the other OS or recovery |
+
 
 If Windows pops up **Initialize Disk**, or Disk Management shows the drive as "Not Initialized" or "Unknown", Windows can't read the drive's partition table.
 
@@ -135,6 +153,8 @@ On a Mac, the drive may be connected but not mounted, or hidden from the Finder 
 - In **Disk Utility**, choose View > **Show All Devices**. If the drive's volume is greyed out, [select it and click **Mount**](https://support.apple.com/en-gb/guide/platform-support/sup9e89abfd4/26/web/26).
 - In Finder settings, under General and Sidebar, make sure **External disks** is ticked.
 - If macOS asks you to allow an accessory to connect, choose Allow.
+- If it mounts but won't open, or files seem damaged, select the volume in Disk Utility and click **First Aid**, then **Run**. Work up the sidebar: volume first, then its container, then the device itself. First Aid works on Mac formats, so skip it for a Windows NTFS drive.
+- If the drive doesn't appear in Disk Utility at all, even with Show All Devices on, recheck the cable, port and power, then try another Mac. The same port and cable checks are in our guide to a [USB device not recognized](/gadgets/usb-not-recognized/).
 
 ## 8. Try another computer or enclosure
 

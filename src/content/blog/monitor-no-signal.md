@@ -1,9 +1,10 @@
 ---
-title: "Monitor Says No Signal? Fixes"
-description: "Monitor says No Signal? Check the input source, cables, the graphics card port, Windows projection mode, resolution and sleep settings with these fixes."
+title: "Monitor Says No Signal? 9 Fixes for Windows and Mac"
+description: "Monitor says No Signal while the PC is on? Check the input source, cable, graphics card port, Windows + P, resolution, sleep and Mac display settings."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: gadgets
 subcategory: monitors-and-displays
 tags: [monitor, no-signal, hdmi, displayport, graphics card, windows 11, second monitor]
@@ -30,9 +31,15 @@ faq:
     a: "Press Windows + P and choose Extend or Duplicate. Then open Settings > System > Display, click Detect under Multiple displays, and check the second monitor's input source and cable."
   - q: "Does a USB-C cable work for a monitor?"
     a: "Only if your PC's USB-C port supports video output (often marked with a DisplayPort or Thunderbolt symbol) and the cable supports video. Many USB-C ports and charge-only cables don't carry a picture."
+  - q: "How do I know if my monitor is broken or the PC is the problem?"
+    a: "Connect the monitor to another device, such as a laptop or game console, with a known-good cable. Many monitors also have a built-in self-test or self-diagnosis in their menu. If the monitor shows its menu and passes the test, the problem is the cable or the PC."
+  - q: "Why does my monitor say No Signal on a Mac?"
+    a: "Check the cable and any adapter, connect directly instead of through a dock, then open System Settings > Displays, hold the Option key and click Detect Displays. On Apple silicon laptops, allow the display if macOS asks to let the accessory connect."
 ---
 
-When a monitor shows **No Signal**, the screen itself is working: it powered on and is looking for a picture. It just isn't getting one on the input it's watching. The cause is almost always simple: the **wrong input source**, a **loose or wrong cable**, a cable in the **motherboard port instead of the graphics card**, or **Windows not sending a picture** to that screen.
+A monitor says **No Signal** when it is powered on but isn't receiving a picture on the input it's set to. The fix is usually to select the **right input source**, reseat or swap a **loose or faulty cable**, move the cable from the **motherboard port to the graphics card**, or get **Windows (or macOS) to send a picture** to that screen.
+
+The message itself is a good sign: the monitor works well enough to show it. It is also normal for a few seconds while the PC starts, and while the PC is asleep or off (some monitors say "Power Save Mode" instead).
 
 Work through these fixes in order. The quick ones come first.
 
@@ -47,6 +54,7 @@ Work through these fixes in order. The quick ones come first.
     - **Yes, then it goes black:** the cable and port work. The problem is in Windows (fixes 4 to 7).
     - **No picture at all:** check input, cable and port (fixes 1, 2, 3 and 8), then the "even when the PC starts" section.
 3. **Try another screen** (a TV works) with the same cable and port. If that one works, focus on the monitor's input and settings.
+4. **Power cycle everything.** Turn off the PC and monitor, unplug both (and any dock or switch) for about 30 seconds, reconnect and turn them back on.
 
 ## 1. Select the right input source
 
@@ -57,6 +65,7 @@ Most monitors have two or more inputs, such as HDMI 1, HDMI 2, DisplayPort and U
 - Press the monitor's **Input** or **Source** button, or open its menu, and choose the port your cable is in. Port names are printed next to each socket.
 - If the monitor has an **auto input** or **auto source** setting, turn it on so it finds the active input.
 - Give it a few seconds after switching. Some monitors take a moment to lock on.
+- If two devices are connected and auto input is on, the monitor may jump to the other one. While testing, connect **only one video cable**.
 
 ## 2. Reseat the cable at both ends
 
@@ -110,6 +119,7 @@ If you changed the resolution or refresh rate and the screen went blank, the mon
 **Fix:**
 
 - **Wait about 15 seconds.** Windows reverts a display change you don't confirm.
+- If it happened when a game started, press **Alt + Enter**. In many games this switches to windowed mode, so you can lower the game's resolution or refresh rate.
 - If it stays blank, connect a different screen, open **Settings > System > Display**, and choose the **Recommended** resolution. Under **Advanced display**, choose a lower refresh rate.
 - No other screen? Use low-resolution mode. If Windows is interrupted while starting two or three times in a row (hold the power button to turn it off as the logo shows), it opens the blue recovery screen. Choose **Troubleshoot > Advanced options > Startup Settings > Restart**, then **Enable low-resolution video**, and fix the setting from there.
 - High refresh rates often need DisplayPort or [a newer HDMI port and cable](https://www.hdmi.org/resource/cables). Check what your monitor supports on each input.
@@ -123,7 +133,9 @@ Cables do fail, sometimes only at higher resolutions. Adapters (USB-C to HDMI, D
 - Swap in a **known-good cable** of the same type.
 - Try a **different port** on both the PC and the monitor.
 - Remove adapters, docks and switches while testing, and connect directly.
-- For **USB-C**, make sure the PC's port supports video (often marked with a DisplayPort or Thunderbolt symbol) and the cable isn't a charge-only cable.
+- Look inside both ports for dust, bent pins or damage. Blow out dust; don't push anything metal into a port.
+- For **USB-C**, make sure the PC's port supports video (often marked with a DisplayPort or Thunderbolt symbol) and the cable isn't a charge-only cable. A USB-C adapter must support DisplayPort Alt Mode or Thunderbolt to carry a picture.
+- If the blank screen is the second of two **daisy-chained DisplayPort monitors**, update the monitors' firmware (see fix 8).
 
 If you're working with a TV rather than a monitor, many of the same checks apply. See [TV says No Signal on HDMI](/tv-audio/tv-no-signal-hdmi/) for TV-specific fixes.
 
@@ -136,6 +148,23 @@ A broken or outdated graphics driver can leave Windows unable to drive a screen,
 1. Connect a screen that works, or use the laptop screen.
 2. Install the latest driver from Windows Update, your PC maker, or the graphics chip maker. See [how to update drivers in Windows 11 safely](/pc-laptops/update-drivers-windows-11/).
 3. If the problem started right after a driver update, roll that driver back in **Device Manager > Display adapters**.
+4. Check the monitor maker's support site for a **firmware update** for your model (Samsung, for example, posts monitor firmware in its Download Center). Firmware fixes some wake and DisplayPort problems.
+
+If you see the Windows logo at startup but the screen goes black once you sign in, see our [Windows 11 black screen fixes](/pc-laptops/windows-11-black-screen/).
+
+## 9. On a Mac: reconnect and detect the display
+
+macOS can also fail to pick up an external monitor, especially through a hub or after sleep.
+
+**Fix:**
+
+1. Connect the monitor **directly** to the Mac, not through a hub or dock, and check that any USB-C adapter supports the monitor's resolution and refresh rate.
+2. Unplug the monitor's video cable and its power cable, then reconnect both.
+3. Put the Mac to sleep and wake it. On a MacBook, close the lid for a few seconds and open it again.
+4. Choose **Apple menu > System Settings > Displays**, hold the **Option** key and click **Detect Displays**.
+5. On an Apple silicon MacBook, if macOS asks whether to allow the accessory to connect, allow it. Otherwise the screen stays dark.
+6. Using a MacBook with the lid closed? It must be on power with an external keyboard and mouse connected.
+7. Restart the Mac and install any macOS updates.
 
 ## No Signal even when the PC starts?
 
@@ -145,6 +174,8 @@ If you never see a logo or BIOS screen, Windows isn't the problem yet:
 - **Graphics card power:** many cards need one or more power cables from the power supply. Check they're fully clipped in.
 - **Reseat parts** if you're comfortable: with the PC unplugged, reseat the graphics card and memory.
 - **Test the monitor** with another device, such as a laptop or game console. If nothing shows on any input, the monitor may be faulty.
+- **Run the monitor's self-test** if it has one. On Samsung models that offer it, look under **Menu > Support > Self Diagnosis > Picture Test** (menu names vary by model). Dell monitors have a self-test that runs with all video cables unplugged; check your manual for the steps. If the monitor passes, the fault is in the cable or the PC.
+- On a **second monitor** that Windows doesn't list at all, see [second monitor not detected](/gadgets/second-monitor-not-detected/).
 
 ## When to call a pro
 

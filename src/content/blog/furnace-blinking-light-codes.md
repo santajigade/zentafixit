@@ -1,9 +1,10 @@
 ---
-title: "Furnace Blinking Light: How to Read the Code"
-description: "Your furnace's blinking light is a fault code. Find the control board LED, count the blinks, match them to the chart on the door and know when to call a pro."
+title: "Furnace Blinking Light Codes: What Each Flash Means"
+description: "Furnace blinking light codes explained: what green, red and steady lights mean, Carrier, Goodman and Lennox examples, how to reset and when to call a pro."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: hvac
 subcategory: hvac-error-codes
 tags: [furnace, error codes, blinking light, control board, pressure switch, flame sensor, heating]
@@ -30,11 +31,15 @@ faq:
     a: "Many furnaces have a door safety switch that cuts power when the blower door is removed. The code can disappear when power is lost. Read and record the code through the viewing window before you open anything."
   - q: "Can a dirty filter cause a furnace error code?"
     a: "Yes. A clogged filter can make the furnace overheat and trip its limit switch, which shows up as a limit code on many furnaces. Replacing the filter is the first thing to try for that kind of code."
+  - q: "Will a furnace lockout clear on its own?"
+    a: "On many furnaces, yes. After repeated failed tries the board locks out, then retries by itself after a set time. Some Goodman boards wait one hour and some Carrier boards wait three hours. If the fault is still there, it locks out again."
+  - q: "What does a solid red light on a furnace mean?"
+    a: "It depends on the board. On some furnaces a steady LED just means power is on and nothing is wrong. On others, such as some Carrier models, a solid red LED points to a control board fault or low 24-volt power. Check your door chart, and call a technician if the furnace isn't heating."
 ---
 
-A blinking light on your furnace is the control board talking to you. Most modern gas furnaces have a small **LED on the control board** that flashes a pattern when something has gone wrong, and many also blink a simple pattern when everything is fine.
+A blinking light on your furnace is a diagnostic code from the control board: the number of flashes between pauses tells you which fault it found. A steady light or slow, regular blink usually means normal operation, while a set count of flashes with a pause points to a fault, most often the **pressure switch, ignition and flame sensing, or the limit switch**.
 
-The meaning of each pattern depends on the furnace maker and model, so there's no universal chart. What you can always do is **count the blinks**, **match them to the chart printed inside your furnace door**, and work out which general area the fault is in. The usual suspects are the **pressure switch, flame sensing, the limit switch and ignition**.
+The meaning of each count depends on the furnace maker and model, so there's no universal chart. Three flashes can mean a pressure switch problem on one brand and an overheating limit on another. What you can always do is **count the blinks**, **match them to the chart printed inside your furnace door**, and work out which general area the fault is in.
 
 <figure><img src="/images/posts/furnace-blinking-light-codes-where.svg" alt="Front of a gas furnace showing the upper burner door, the lower blower door with a small viewing window, the control board LED visible through the window, the code chart label on the inside of the door and the service switch on the wall beside the furnace" width="640" height="420" loading="lazy" /><figcaption>Read the light through the window before you remove any door.</figcaption></figure>
 
@@ -71,6 +76,16 @@ Most boards flash a **number of times, pause, then repeat**. Some use two digits
 - Start counting right after a **long pause**, then count again on the next cycle to confirm.
 - Note **steady on, steady off, rapid flicker or a slow regular blink**. On many furnaces these mean normal, no power or standby, but it varies.
 - Note the **color** if there's more than one LED or the LED changes color.
+- Note whether the furnace is **running, heating or silent** while the light flashes. That helps you and a technician narrow it down.
+
+**What colors and steady lights usually mean** (always confirm with your own chart):
+
+- **Green, slow blink:** on Trane furnaces this may mean no call for heat, and a faster blink means the furnace is heating. Both are normal.
+- **Red or amber, counted flashes with a pause:** usually a fault code.
+- **Steady on:** normal on many boards, such as some Goodman models. On some Carrier boards, though, a solid red LED means a control fault or low 24-volt power.
+- **Off with the power on:** some makers list this as a control board failure. Check the service switch and breaker first.
+- **Rapid, continuous flashing:** on several brands this means reversed line voltage polarity or a poor ground, a wiring job for a pro.
+- **A number or letter on a small display:** some boards, such as Lennox's, show codes like E223 instead of flashes. Look the code up in the same way.
 - A **phone video** is the easiest way to get it right. You can play it back and count slowly.
 
 ## 3. Match the pattern to the chart on the door
@@ -83,7 +98,19 @@ Furnace makers print a **diagnostic code chart** on a label, usually on the **in
 2. If the label is missing or faded, find the **model number** on the rating plate inside the cabinet, and download the installation or service manual from the maker's website.
 3. Write the meaning on a piece of tape near the furnace so you have it next time.
 
-Don't rely on a chart for a different brand or model. Two furnaces can use the same flash count for completely different faults.
+Don't rely on a chart for a different brand or model. Two furnaces can use the same flash count for completely different faults, as these examples from three makers' own manuals show:
+
+| Fault | Goodman (*M(H,S)8 series) | Carrier (58MVP) | Lennox (ML180UHVK) |
+|---|---|---|---|
+| How codes show | Flash count on one LED | Two-digit code on yellow and green LEDs | Code on a small display |
+| Failed ignition, locked out | 1 flash | 14 | E270 |
+| Pressure switch problem | 2 flashes (stuck closed) or 3 flashes (stuck open) | 31 or 32 | E224 (stuck closed) or E223 (didn't close) |
+| High limit open (overheating) | 4 flashes | 33 | E250 |
+| Rollout switch open | 6 flashes (or open fuse) | Check your chart | E200 |
+| Low flame signal | 7 flashes | Check your chart | E240 |
+| Lockout retry time | 1 hour | 3 hours | 60 minutes |
+
+Other models from the same brand can use different codes, so treat this as an illustration, not your chart.
 
 ## 4. Pressure switch codes
 
@@ -93,7 +120,7 @@ Common causes are a **blocked vent or intake pipe** (snow, ice, leaves or a bird
 
 **Fix:**
 
-- Outside, check the **plastic vent and intake pipes** where they leave the house. Clear snow, ice or debris by hand.
+- Outside, check the **plastic vent and intake pipes** where they leave the house. Clear snow, ice or debris by hand. After a storm, see [how to clear a furnace vent blocked by snow](/hvac/furnace-vent-blocked-by-snow/).
 - On a high-efficiency (condensing) furnace, look for **water backed up** in the drain trap or hose, or a kinked drain line.
 - Listen for the **inducer fan** starting before ignition. Loud rattling or no sound at all needs a technician.
 - Don't replace the switch just because the code mentions it. The switch is often reporting a venting problem correctly.
@@ -120,6 +147,7 @@ The **high limit switch** shuts the burners off if the furnace gets too hot. Tha
 - **Replace the air filter.** This is the most common cause. See [how often to change your furnace filter](/hvac/how-often-change-furnace-filter/).
 - Open closed supply vents and clear furniture or rugs off return grilles.
 - Make sure the blower door is fully seated.
+- If the furnace keeps starting and stopping without a code, see [why a furnace turns on and off repeatedly](/hvac/furnace-short-cycling/).
 
 If the limit code keeps coming back with a clean filter and open vents, the blower motor, its capacitor or [the heat exchanger](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) may need checking. A limit switch that trips repeatedly is a reason to call a pro, not to keep resetting.
 
@@ -128,6 +156,10 @@ Some furnaces also have a separate **flame rollout switch** near the burners. A 
 ## 7. Other codes you may see
 
 Charts often include codes for **reversed polarity or a missing ground**, a **low flame signal**, **blower or motor faults**, **communication errors** with a smart or communicating thermostat, and a **stored fault history**. Treat these the same way: read the chart, check the simple things (power, filter, vents, thermostat wiring), then call a technician.
+
+**Check the stored codes.** Many boards remember recent faults even after the light goes back to normal. On some Goodman furnaces you press a small button on the board for about 2 seconds, with the thermostat not calling for heat, and the LED flashes the last five faults, newest first. Carrier and Lennox boards have their own recall steps in the manual. A history of the same code is useful to your technician.
+
+**Blinking but no heat?** If the burners won't stay lit and the light shows an ignition or flame code, the board may be in **lockout**. Many boards try again on their own after a set wait (see the table above). If the house is getting cold, one manual reset is fine, but a repeat lockout needs a technician.
 
 ## Why you shouldn't keep resetting it
 

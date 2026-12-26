@@ -1,9 +1,10 @@
 ---
-title: "Mac Running Slow? 9 Fixes to Speed It Up"
-description: "Mac running slow? Find the cause in Activity Monitor, then free storage, trim login items, tame browser tabs and check memory pressure, step by step."
+title: "Mac Running Slow? 10 Fixes for MacBook, iMac and Mac mini"
+description: "Mac running slow? Find the cause in Activity Monitor, free up storage, trim login items, check Low Power Mode and repair the disk, with steps for any Mac."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: pc-laptops
 subcategory: mac-problems
 tags: [mac, macos, slow mac, activity monitor, storage, memory]
@@ -30,11 +31,15 @@ faq:
     a: "On Macs with Apple silicon, memory is built into the chip and can't be upgraded. Some older Intel Macs, mainly certain iMac and Mac mini models, allow RAM upgrades. Check Apple's technical specifications for your exact model."
   - q: "Do I need a cleaner app to speed up my Mac?"
     a: "Usually not. The built-in tools (Activity Monitor, Storage settings and Login Items) handle most slowdowns. Be careful with apps that claim to clean or speed up your Mac, as some are aggressive or unwanted software."
+  - q: "Why is my MacBook slow only on battery?"
+    a: "Check whether Low Power Mode is on. It cuts energy use to stretch battery life, which can make heavy tasks feel slower. Look in System Settings > Battery, under Energy Mode, and choose a different setting for On battery."
+  - q: "Why is my Mac slow even with plenty of free storage?"
+    a: "Storage is only one cause. Check Activity Monitor for an app using a lot of CPU, look at the Memory Pressure graph, trim login items and browser extensions, and run Disk Utility First Aid to rule out disk errors."
 ---
 
-A slow Mac is rarely broken. In most cases something is using more than its share: **one app or browser tab eating CPU or memory**, a **nearly full drive**, **too many apps launching at login**, or **background indexing after a macOS update**. Older Macs can also simply be **short on memory** for today's apps.
+A Mac usually runs slow because something is using more than its share: **one app or browser tab eating CPU or memory**, a **nearly full drive**, **too many apps launching at login**, or **background indexing after a macOS update**. Restart it, then open **Activity Monitor** to see which of these it is.
 
-macOS has the tools to find the cause built in. Start with a restart and Activity Monitor, then work down the list.
+Less often the cause is **Low Power Mode** on a MacBook, **disk errors**, **adware** or an older Mac that's simply **short on memory** for today's apps. The steps below work on any MacBook Air, MacBook Pro, iMac or Mac mini, Apple silicon or Intel.
 
 <figure><img src="/images/posts/mac-running-slow-flow.svg" alt="Flowchart: restart, then open Activity Monitor and check the Memory tab; if memory pressure is green, look for a CPU hog, a full drive, login items or indexing; if it is yellow or red, cut tabs and apps, and consider that the Mac may need more memory" width="640" height="440" loading="lazy" /><figcaption>The Memory Pressure graph tells you which half of the list to start with.</figcaption></figure>
 
@@ -48,6 +53,19 @@ macOS has the tools to find the cause built in. Start with a restart and Activit
 4. **Click the Memory tab** and look at the **Memory Pressure** graph at the bottom.
     - **Green?** Memory is fine. Check causes 2, 3, 4 and 6.
     - **Yellow or red?** Your Mac is short on memory. Check causes 5, 8 and 9.
+5. **Notice when it's slow.** Use the table below to jump to the likely cause.
+
+| When it's slow | Most likely cause | Go to |
+| --- | --- | --- |
+| Everything, fans loud | One app or process using lots of CPU | Cause 2 |
+| Everything, "disk almost full" warnings | Low free storage | Cause 3 |
+| Only at startup | Login items and background apps | Cause 4 |
+| Mostly in the browser | Tabs, extensions or adware | Cause 5 |
+| Only after a macOS update or new Mac setup | Spotlight indexing, Photos analysis | Cause 6 |
+| Only on battery (MacBook) | Low Power Mode | Cause 10 |
+| Only web pages load slowly | Your Wi-Fi or internet, not the Mac | See below |
+
+If apps open quickly but web pages crawl, the Mac is probably fine. See [why Wi-Fi is slow on one device](/networking/wifi-slow-on-one-device/) instead.
 
 ## 1. Restart your Mac
 
@@ -110,6 +128,7 @@ Modern websites are heavy. A browser with dozens of open tabs, video pages and e
 - Review your extensions and remove any you don't use or don't recognize. In Safari, open **Safari > Settings > Extensions**. In other browsers, look in the browser's settings or menu.
 - In Chrome, the built-in Task Manager (in the More tools menu) shows which tabs use the most memory.
 - Try another browser for a day. If the Mac feels quicker, your old browser profile or extensions are the problem.
+- Watch for **adware** signs: a homepage or search engine you didn't choose, constant pop-ups, or apps in your Applications folder you don't remember installing. Remove the unknown extensions and drag the unknown apps to the Trash, then restart.
 
 ## 6. Give Spotlight time after an update
 
@@ -153,11 +172,26 @@ Macs slow themselves down when they get too hot, to protect the chip. Older Macs
 - On older Intel Macs, loud constant fans can mean dust buildup. A repair shop can clean it.
 - Check **About This Mac** for the year and chip. If Apple no longer offers new macOS versions for it, apps will keep getting slower over time.
 - To make the interface lighter, try **System Settings > Accessibility > Display** and turn on **Reduce motion** and **Reduce transparency**.
+- If the bottom of a MacBook is hot to the touch and it slows under load, see [laptop overheating fixes](/pc-laptops/laptop-overheating/).
+
+## 10. Turn off Low Power Mode on a MacBook
+
+**Low Power Mode** cuts energy use to stretch battery life, which can make heavy tasks such as video calls, exports or games feel slower. It's easy to leave on by accident, and on recent macOS versions it can be set separately for battery and for the power adapter.
+
+**Fix:**
+
+1. Open **Apple menu > System Settings > Battery** (on desktop Macs that support it, **Energy**).
+2. Under **Energy Mode**, check the **On battery** and **On power adapter** menus. Pick any setting other than **Low Power Mode**.
+3. On macOS Sequoia 15.1 or later you can also switch Energy Mode from **Control Center**.
+4. On macOS Monterey or earlier, open **System Preferences > Battery**, click **Battery** or **Power Adapter** in the sidebar and change the **Energy Mode** menu away from **Low Power**.
+
+If the Mac is fast on the charger and slow on battery even with Low Power Mode off, an aging battery may be the cause. Check the battery health status in **System Settings > Battery**.
 
 ## Still slow after all that?
 
 - **Try Safe Mode.** It [starts the Mac with only essential software](https://support.apple.com/en-us/116946). On Apple silicon, shut down, then press and hold the power button until startup options appear. Select your startup disk, hold **Shift** and click **Continue in Safe Mode**. On Intel Macs, hold **Shift** right after turning it on. If it's fast in Safe Mode, a login item or add-on is the cause.
 - **Try a new user account.** If a fresh account is fast, the problem is in your own settings or apps.
+- **Run Disk Utility First Aid.** Disk errors can cause freezes and apps that quit unexpectedly. Back up first, open **Disk Utility** (in Applications, then Utilities), choose **View > Show All Devices**, then select the **last volume** listed under your startup disk and click **First Aid**, then **Run**. Work up the list: each volume, then the container, then the disk itself. To repair the startup disk fully, run it from **macOS Recovery**. If First Aid reports errors it can't repair, back up right away and book a repair.
 - **Reinstall macOS** from macOS Recovery as a last resort. Back up first. Reinstalling normally keeps your files, but a backup protects you if anything goes wrong.
 
 ## When to call a pro

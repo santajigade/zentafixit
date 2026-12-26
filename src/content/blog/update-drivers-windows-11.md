@@ -1,9 +1,10 @@
 ---
-title: "How to Update Drivers in Windows 11 Safely"
+title: "How to Update Drivers in Windows 11: 4 Safe Ways"
 description: "Update drivers in Windows 11 the safe way: Windows Update, Device Manager, your PC maker's app and GPU drivers, plus how to roll back a bad driver."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: pc-laptops
 subcategory: drivers-and-updates
 tags: [drivers, windows 11, device manager, graphics card, windows update, restore point]
@@ -30,7 +31,13 @@ faq:
     a: "Open Device Manager, right-click the device and choose Properties, then open the Driver tab. It shows the driver provider, date and version number."
   - q: "What if Roll Back Driver is grayed out?"
     a: "Windows has no previous driver saved for that device. You can uninstall the device and restart so Windows reinstalls a default driver, install an older version from your PC maker's site, or use a restore point made before the update."
+  - q: "Why does Windows say the best drivers are already installed?"
+    a: "That message only means Windows found nothing newer in the places it checked. It doesn't mean your driver is the latest the maker offers. Check Optional updates in Windows Update, then your PC maker's or chip maker's support site."
+  - q: "How do I install a driver I downloaded?"
+    a: "If it's an installer (.exe), run it and restart when asked. If it's a ZIP, extract it first. For a folder of driver files, open Device Manager, right-click the device, choose Update driver > Browse my computer for drivers, pick the folder, tick Include subfolders and click Next."
 ---
+
+To update drivers in Windows 11, open **Settings > Windows Update**, click **Check for updates**, then install any driver updates listed under **Advanced options > Optional updates**. To update one device, right-click **Start**, open **Device Manager**, right-click the device and choose **Update driver**.
 
 Drivers are small programs that let Windows talk to your hardware: the graphics chip, Wi-Fi, audio, touchpad, printer and more. Most of the time [Windows 11 keeps them current](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers) on its own, and you never need to think about them.
 
@@ -66,9 +73,10 @@ Windows Update is the easiest and safest source. Drivers here have been submitte
 
 **How:**
 
-1. Open **Settings > Windows Update** and click **Check for updates**. Install what it finds and restart if asked.
-2. Go to **Advanced options > Optional updates**.
-3. Expand **Driver updates**. Tick only the drivers for devices you're having trouble with, then click **Download & install**.
+1. Open **Settings > Windows Update > Advanced options** and make sure **Receive updates for other Microsoft products** is **On**.
+2. Go back to **Windows Update** and click **Check for updates**. Install what it finds and restart if asked.
+3. Go to **Advanced options > Optional updates** (under **Additional options**).
+4. Expand **Driver updates**. Tick only the drivers for devices you're having trouble with, then click **Download & install**, and restart.
 
 Optional drivers aren't always needed. If your PC is working well, it's fine to leave them alone.
 
@@ -78,15 +86,23 @@ Device Manager lists every piece of hardware and flags problem devices with a **
 
 **How:**
 
-1. Right-click **Start** and choose **Device Manager**.
+1. Right-click **Start** and choose **Device Manager**. You need an administrator account to change drivers.
 2. Expand the category (for example **Display adapters**, **Network adapters** or **Bluetooth**) and find the device.
-3. Right-click it and choose **Update driver**, then **Search automatically for drivers**.
-4. If Windows says the best driver is already installed, that only means it found nothing newer on your PC. Check Windows Update or your PC maker next.
-5. If you downloaded a driver from a trusted source, choose **Browse my computer for drivers** and point it to the folder.
+3. **Check the current version first:** right-click the device, choose **Properties** and open the **Driver** tab. Note the **Driver Date** and **Driver Version** so you can tell later whether anything changed.
+4. Right-click the device and choose **Update driver**, then **Search automatically for drivers**.
+5. If Windows says **"The best drivers for your device are already installed,"** that only means it found nothing newer in the places it checked. Click **Search for updated drivers on Windows Update** if it's offered, or check your PC maker next.
+
+**Installing a driver you downloaded:**
+
+- **An installer (.exe):** just run it, follow the prompts and restart.
+- **A ZIP file:** right-click it, choose **Extract All**, then continue below.
+- **A folder of driver files (with an .inf file):** in Device Manager, right-click the device, choose **Update driver > Browse my computer for drivers**, click **Browse**, pick the folder, tick **Include subfolders** and click **Next**.
+
+Download drivers only from the device maker's official site, and pick the Windows 11 version that matches your PC's processor type: x64 for most PCs, Arm64 for Snapdragon laptops.
 
 <figure><img src="/images/posts/update-drivers-windows-11-driver-tab.svg" alt="Device Manager device Properties window, Driver tab, showing driver provider, date and version, and the buttons Driver Details, Update Driver, Roll Back Driver, Disable Device and Uninstall Device, with Roll Back Driver highlighted" width="640" height="420" loading="lazy" /><figcaption>The Driver tab shows your version and has the Roll Back button.</figcaption></figure>
 
-**Tip:** if a device acts up and no update helps, right-click it and choose **Uninstall device**, then restart. Windows reinstalls a default driver for most devices on startup.
+**Tip:** if a device acts up and no update helps, right-click it and choose **Uninstall device**, then restart. Windows reinstalls a default driver for most devices on startup. Printers are an exception: you may need to reinstall the printer driver from its maker yourself. For device-specific problems, see [Wi-Fi not showing on Windows 11](/pc-laptops/wifi-not-showing-windows-11/) or [no sound on Windows 11](/pc-laptops/windows-11-no-sound/).
 
 ## 3. Use your PC maker's support app or website
 
@@ -132,7 +148,7 @@ If a device stopped working, the screen flickers, or Wi-Fi drops after a driver 
 
 **How:**
 
-1. Open **Device Manager**, right-click the device and choose **Properties**.
+1. Open **Device Manager** (signed in as an administrator), right-click the device and choose **Properties**.
 2. Open the **Driver** tab and click **Roll Back Driver**.
 3. Pick a reason, click **Yes**, and restart.
 
@@ -146,6 +162,7 @@ If the PC crashes, shows a black screen or won't reach the desktop after a drive
 
 - **Black screen but the PC is on:** press **Windows + Ctrl + Shift + B**. This [restarts the graphics driver](https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows) and often brings the picture back.
 - **Use System Restore:** search for **Create a restore point**, click **System Restore**, and pick the point you made before the update.
+- **Still black after a restart:** work through [the Windows 11 black screen fixes](/pc-laptops/windows-11-black-screen/).
 - **Can't reach the desktop:** if Windows fails to start a few times in a row, it opens the recovery screen. Choose **Troubleshoot > Advanced options > System Restore**, or **Startup Settings** to start in Safe Mode and roll back the driver from there.
 
 ## When to get help
