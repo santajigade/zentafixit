@@ -1,9 +1,10 @@
 ---
 title: "Refrigerator Leaking Water? 7 Causes and How to Fix Them"
-description: "Water inside or under your fridge? Find the cause: a clogged defrost drain, drain pan, water line, filter, leveling or door seal, and fix it step by step."
+description: "Refrigerator leaking water inside or on the floor? Find the cause: a clogged defrost drain, drain pan, water line, filter, dispenser or leveling, and fix it."
 pubDate: 2026-11-09
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-09
+updatedDate: 2026-12-26
 category: appliances
 subcategory: refrigerators
 tags: [refrigerator, leak, defrost drain, drain pan, water line, water filter, ice maker]
@@ -30,9 +31,15 @@ faq:
     a: "Most manufacturers want the front slightly higher than the back, so the doors swing closed on their own and defrost water runs toward the drain. The exact amount varies, so check your manual for the recommended tilt."
   - q: "Is it OK to keep using a fridge that is leaking?"
     a: "For a small defrost drain leak, usually yes for a day or two while you fix it, as long as you keep the floor dry. If the water supply line is leaking, shut off the water valve right away, because a supply leak can keep running until it floods the floor."
+  - q: "Why is my refrigerator leaking water on the floor?"
+    a: "Water under the front usually comes from an overflowing or cracked drain pan, or defrost water spilling forward because the fridge leans forward. Water behind the fridge almost always comes from the water supply line, a loose fitting or the inlet valve. Dry the floor, then see where the water shows up first."
+  - q: "Why is my fridge water dispenser dripping?"
+    a: "A few drops right after you dispense are normal. Steady dripping usually means air in the line after a filter change, melting ice in the ice chute, a stuck dispenser lever or a filter that isn't the right one. Run a few gallons through the dispenser to purge air, clean and dry the ice chute, and check the filter."
 ---
 
-Water around a refrigerator is alarming, but the cause is usually simple. Fridges deal with two kinds of water: melt water from the automatic defrost cycle, which runs down a drain to a pan under the fridge, and fresh water from your plumbing, which feeds the ice maker and dispenser. A leak means one of those paths is blocked, cracked or loose.
+A refrigerator leaks water when either its defrost water or its supply water ends up somewhere it shouldn't, most often because of a clogged defrost drain, a cracked drain pan or a loose water line. Water inside the fridge usually points to the defrost drain, while water under or behind it points to the drain pan, water line or filter.
+
+Fridges deal with two kinds of water: melt water from the automatic defrost cycle, which runs down a drain to a pan under the fridge, and fresh water from your plumbing, which feeds the ice maker and dispenser. A leak means one of those paths is blocked, cracked or loose.
 
 The most common causes are **a clogged defrost drain**, **a cracked or misplaced drain pan**, **a leaking water supply line or filter**, and **a fridge that isn't level**. Where the water shows up tells you which path to check first.
 
@@ -101,7 +108,7 @@ Filters sit inside the fridge, in the front grille or on the back, depending on 
 
 - Remove the filter and check the O-rings for cuts or twists.
 - Reinstall it until it locks fully, following your manual.
-- Use the filter your manual lists for your model number. A filter that fits loosely won't seal.
+- Use the filter your manual lists for your model number. A filter that fits loosely won't seal. Brands warn that non-genuine or look-alike filters are a common leak source. See [when and how to change a refrigerator water filter](/plumbing/refrigerator-water-filter/).
 - Run water through the dispenser as your manual directs to purge air. Trapped air can make the dispenser sputter and drip.
 - If water drips from the filter housing itself with a correct filter installed, the housing may be cracked and need replacing.
 
@@ -135,12 +142,29 @@ The ice maker can leak if its fill tube is out of position, the ice maker isn't 
 - Look for ice buildup around the ice maker and fill tube, and see our [ice maker troubleshooting guide](/appliances/ice-maker-not-working/) for thawing a frozen fill tube.
 - Check the ice maker is mounted straight and the fill tube points into the mold.
 - Empty and dry the dispenser drip tray.
+- **Dispenser drips:** a few drops after you let go are normal, so hold the glass there a few seconds. Steady dripping after a filter change usually means trapped air: dispense into a large pitcher for a few minutes until the stream runs smooth.
+- **Ice chute drips:** ice left in the chute or a door seal that doesn't press against the ice bucket lets ice melt and drip. Clear and dry the chute. If you've turned the ice maker off, empty the ice bin too.
+- **Stuck dispenser lever:** sugary spills can make the lever stick so water keeps trickling. Lock the dispenser, clean the lever with warm water and mild detergent, and press it a few times until it springs back.
 - Check the minimum water pressure in your manual. If your whole house has weak flow, see our guide to [low water pressure](/plumbing/low-water-pressure/).
 - If water keeps dripping into the ice maker with the fridge unplugged, the inlet valve is likely leaking through and needs replacing.
 
+## Samsung, LG, GE or Whirlpool: brand-specific checks
+
+The causes above apply to every brand, but each maker's support pages add a few model details worth knowing:
+
+| Brand | What to check |
+|---|---|
+| Samsung | Use a genuine filter. Water should fill 6 oz (3/4 cup) in under 10 seconds at the dispenser. If the leak began after the doors were removed for delivery, check the water line coupler under the door hinge cover. Models with an Autofill pitcher can leak from a cracked pitcher or lid. |
+| LG | Water lines push into quick-connect fittings. Only one black line on the tube should show at the fitting; if you see two, the tube isn't fully seated. On French door models, water under the left door can come from the dispenser reservoir fitting. |
+| GE | Ice on the freezer floor or under the vegetable pans points to a clogged defrost drain. On side-by-side models you can often clear it yourself; on most other models GE recommends a service call. |
+| Whirlpool, KitchenAid, Maytag | The defrost drain is usually at the bottom back of the freezer, so keep food from covering it. A translucent ice clog in the water line often clears if you leave the fridge unplugged about two hours. Replace the filter about every 6 months. |
+
+Samsung lists a [safe water pressure range of 30 to 130 psi](https://www.samsung.com/us/support/troubleshoot/TSG10003766/) for its fridges. Pressure above that can make valves and fittings leak and needs a plumber's pressure regulator. Other brands set their own limits in the installation guide.
+
 ## Leak won't stop or keeps coming back?
 
-- **Water keeps flowing with the fridge unplugged:** shut off the water supply valve. The leak is in the supply line, a fitting or the inlet valve.
+- **Water keeps flowing with the fridge unplugged:** shut off the water supply valve. The leak is in the supply line, a fitting or the inlet valve. If you can't find or close the fridge valve, [shut off the water to the house](/plumbing/how-to-shut-off-water-to-house/).
+- **Small puddles after a power outage or a long door opening:** that may be condensation or melted frost, not a leak. Dry it and watch for a day.
 - **The defrost drain refreezes within days:** the defrost heater, sensor or control may be failing. That's a job for a technician.
 - **Water is near the power cord, outlet or compressor area:** leave the fridge unplugged and dry the area before using it again.
 - **The floor is soft or stained:** the leak may have been running for a while. Check under the floor if you can, and dry it out [to prevent mold](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home).

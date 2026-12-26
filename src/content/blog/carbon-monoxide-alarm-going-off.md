@@ -1,9 +1,10 @@
 ---
 title: "Carbon Monoxide Alarm Going Off? What to Do Now"
-description: "Carbon monoxide alarm going off? Get everyone out and call 911 from outside. Then learn alarm vs chirp, low battery, end of life and common CO sources."
+description: "Carbon monoxide alarm going off? Get out and call 911 from outside. Then decode 4 beeps, 1 chirp, 5 chirps or a chirp every 30 seconds, and find the CO source."
 pubDate: 2026-11-13
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-13
+updatedDate: 2026-12-26
 category: home-safety
 subcategory: smoke-and-co-detectors
 tags: [carbon-monoxide, co-alarm, co-detector, emergency, home-safety, furnace, generator]
@@ -29,6 +30,10 @@ faq:
     a: "A low battery warning is usually a single short chirp about once a minute. A CO alarm is a loud, repeating pattern, and many CO alarms use 4 quick beeps followed by a pause. Patterns vary by brand, so check the label or manual. If you're not sure, treat it as an alarm and get out."
   - q: "Can a carbon monoxide alarm go off for no reason?"
     a: "Sometimes an old or faulty alarm misbehaves, but you can't tell that from inside the house, and CO has no smell or color. Always get out and call 911. If responders find no CO, check the alarm's age and have your fuel-burning appliances inspected anyway."
+  - q: "Why is my carbon monoxide detector beeping 5 times or every 30 seconds?"
+    a: "That is usually an end-of-life warning, not a CO alarm. First Alert CO alarms give 5 beeps every minute at end of life, and Kidde CO alarms chirp once every 30 seconds. On some models the same chirp can mean a fault. Replace the alarm, because it may no longer sense CO."
+  - q: "My CO alarm went off and then stopped. Is it safe?"
+    a: "Not necessarily. The reading can drop below the alarm point once doors open, while the source is still there. Get out and call 911 anyway. If it sounds again within a day, have a qualified technician check every fuel-burning appliance."
   - q: "How long do carbon monoxide alarms last?"
     a: "Many CO alarms are designed to last about 7 to 10 years, depending on the model. The manufacture date or a replace-by date is printed on the back. Check the label, and replace the whole alarm when it reaches end of life."
   - q: "Do I need a CO alarm if I don't have gas appliances?"
@@ -57,17 +62,11 @@ If the alarm is sounding its full pattern, do these in order. Don't stop to find
 
 ## 1. Get everyone out to fresh air
 
-The goal is to stop breathing the gas as fast as possible. Fresh outdoor air is the fix, not a window cracked open in one room.
-
-- Go straight out. Don't search for the source or shut off appliances on the way unless a responder asks you to and it's safe.
-- Wake anyone who is asleep. CO can make people drowsy and confused, so they may not react to the alarm.
+Fresh outdoor air is the fix, not a window cracked open in one room. Go straight out without hunting for the source, and wake anyone who is asleep: CO makes people drowsy and confused, so they may not react to the alarm.
 
 ## 2. Call 911 from outside
 
-Call 911 or your fire department once you're outside, even if everyone feels fine. Firefighters can measure CO with their own meters, find likely sources and air out the home safely.
-
-- Tell them a **carbon monoxide alarm** is sounding and whether anyone has symptoms.
-- Don't go back in when the alarm stops. It may have stopped because the reading dropped while the doors were open, not because the source is gone.
+Call even if everyone feels fine. Firefighters measure CO with their own meters, find likely sources and air out the home safely. Tell the dispatcher a **carbon monoxide alarm** is sounding and whether anyone has symptoms. Don't go back in when the alarm stops: the reading may have dropped because doors were opened, not because the source is gone.
 
 ## 3. Get medical help for anyone with symptoms
 
@@ -81,12 +80,20 @@ Early [symptoms of CO poisoning](https://www.cdc.gov/carbon-monoxide/about/index
 
 ## 4. Tell a CO alarm from a chirp
 
-Once you're safe, it helps to know what you heard. Two very different sounds come from a CO alarm:
+Once you're safe, it helps to know what you heard. A real CO alarm is loud, repeating and urgent. A chirp is a short sound once every 30 to 60 seconds, and it's a battery, end-of-life or fault warning, not a CO detection. The two biggest US brands use these patterns:
 
-- **Alarm:** loud, repeating and urgent. **Many CO alarms use a pattern of 4 quick beeps, then a pause, repeating.** Some combination smoke and CO units also speak a warning or flash a light.
-- **Chirp:** a single short chirp, usually about once a minute. This is a battery, end-of-life or fault warning, not a CO detection.
+| What you hear or see | Usual meaning | What to do |
+| --- | --- | --- |
+| **4 quick beeps, a pause, repeating** | CO detected (First Alert and Kidde) | Get out and call 911 |
+| **1 chirp every minute** | Low battery | Replace the battery |
+| **5 beeps every minute** | End of life (First Alert) | Replace the alarm |
+| **1 chirp every 30 seconds** | End of life or a fault (Kidde) | Replace the alarm |
+| **Long, steady squeal** from a plug-in Kidde | Unit unplugged or loose in the outlet, or a fault | Push it back in, then check the manual |
+| **"Lb" on the display** | Low battery | Replace the battery |
+| **"ERR" on the display** | Error code | Look the code up in the manual |
+| **A number on the display, no alarm yet** | CO is present | Get out and call 911 |
 
-Patterns vary by brand, so **check the label on the back or the manual**. If you can't tell which one it is, treat it as an alarm and get out. CO alarms are designed to sound based on both the CO level and how long it has been present, so a home can have a dangerous buildup even when nobody notices anything wrong.
+[Kidde's beep and chirp guide](https://www.kidde.com/home-safety/en/us/support/help-center/browse-articles/articles/why-is-my-carbon-monoxide-alarm-beeping-or-chirping.html) is clear on that last row: a reading on the screen means CO is in the air, even before the alarm sounds. Other brands differ, so **check the label on the back or the manual**. Combination smoke and CO units may also speak a warning or flash a light. If you can't tell what you heard, treat it as an alarm and get out.
 
 ## 5. Fix a low battery chirp
 
@@ -104,7 +111,7 @@ Some CO alarms have a **sealed battery** that can't be replaced. When those chir
 
 ## 6. Replace an alarm at end of life
 
-CO sensors wear out. **Many CO alarms are designed to last about 7 to 10 years**, and many give an end-of-life chirp or show a message when that time comes. A new battery won't stop it.
+CO sensors wear out. **Many CO alarms are designed to last about 7 to 10 years**, and most give an end-of-life signal when that time comes: 5 beeps a minute on First Alert, a chirp every 30 seconds on Kidde, or a message on the display of some models. A new battery won't stop it, and an alarm in end-of-life mode may no longer sense CO at all.
 
 **Fix:**
 
@@ -129,7 +136,7 @@ Carbon monoxide comes from burning fuel: natural gas, propane, oil, wood, charco
 | **Portable generator** | Run indoors, in a garage or too close to doors and windows |
 | **Grills and camp stoves** | Used indoors, in a garage or a tent |
 
-**Never use a portable generator, charcoal or gas grill, or camp stove indoors or in a garage**, even with the door open. Run a generator outside, well away from doors, windows and vents, and follow the manual. If your generator is giving you trouble, see [why a portable generator won't start](/electrical/portable-generator-wont-start/), but never move it inside to work on it while it's running.
+**Never use a portable generator, charcoal or gas grill, or camp stove indoors or in a garage**, even with the door open. Run a generator outside, well away from doors, windows and vents, and follow the manual. Our [portable generator safety guide](/electrical/portable-generator-safety/) covers safe placement. If your generator is giving you trouble, see [why a portable generator won't start](/electrical/portable-generator-wont-start/), but never move it inside to work on it while it's running.
 
 ## 8. Get appliances checked before using them again
 
@@ -151,9 +158,11 @@ Placement matters so the alarm wakes you in time.
 - **Follow the manufacturer's instructions** for height and distance from fuel-burning appliances, kitchens, bathrooms and vents. They differ by model.
 - **Test monthly** with the test button and replace batteries as the label says.
 
-## Alarm went off but responders found nothing?
+## Alarm went off then stopped, or responders found nothing?
 
-It happens, and it's still right that you got out and called. CO levels can drop quickly once doors are opened, and some sources only produce CO under certain conditions, such as on a cold morning when the furnace runs hard.
+It happens, and it's still right that you got out and called. CO levels can drop quickly once doors are opened, and some sources only produce CO under certain conditions, such as on a cold morning when the furnace runs hard or after snow blocks a [furnace vent](/hvac/furnace-vent-blocked-by-snow/). Pressing the silence or reset button only quiets the alarm for a short time. If CO is still there, it will sound again.
+
+- **If it sounds again within 24 hours**, get out, call 911 again, and then have a qualified technician check every fuel-burning appliance. Kidde and Google Nest both give this advice.
 
 - **Check the alarm's age.** An alarm past its date can misbehave. Replace it.
 - **Have the fuel-burning appliances inspected anyway**, especially if the alarm sounded more than once.

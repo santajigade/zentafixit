@@ -1,9 +1,10 @@
 ---
 title: "Garbage Disposal Not Working? 8 Causes and Fixes"
-description: "Garbage disposal humming, silent, leaking or not draining? Check the reset button, power, jams and clogs with these safe step-by-step fixes."
+description: "Garbage disposal humming, won't turn on or not draining? Press the reset button, free a jam with a 1/4 inch hex key, check power and clear the drain safely."
 pubDate: 2026-11-06
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-06
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: clogged-drains
 tags: [garbage disposal, kitchen sink, clogged drain, reset button, hex key, jammed disposal]
@@ -28,11 +29,17 @@ faq:
     a: "It's best not to. Chemical drain cleaners can damage seals and metal parts, and if the clog doesn't clear you are left with a sink full of caustic water that is dangerous to plunge or take apart. Clear the trap or use a snake instead."
   - q: "Is it safe to put my hand in a garbage disposal?"
     a: "No, never. Even with the switch off, someone can flip it on by mistake. Unplug the unit or turn off its breaker, then use tongs or pliers to pull objects out."
+  - q: "Will unplugging a garbage disposal reset it?"
+    a: "Usually not. Most units have a thermal overload that only resets when you press the red button on the bottom after the motor cools. Some InSinkErator EZ Connect models reset on their own after cooling, and air switch models reset by unplugging the control box for up to 20 minutes."
+  - q: "Why won't my garbage disposal turn off?"
+    a: "The wall switch or the air switch control box has stuck in the on position. Cut power at the breaker or unplug the unit, then have the switch or control box replaced. Don't keep using it until it's fixed."
   - q: "How do I know if my garbage disposal needs replacing?"
     a: "Replace it if it leaks from the bottom of the body, keeps tripping the breaker after you have cleared any jam, or hums and won't turn even when the flywheel spins freely by hand. Older units that grind poorly are also good candidates."
 ---
 
-A garbage disposal that stops working usually does one of three things: it **hums without spinning**, it **does nothing at all**, or it **runs but leaves water in the sink**. Each points to a different part of the system, so the sound it makes is your best clue.
+If your garbage disposal stopped working, press the **red reset button** on its bottom, and if it hums without spinning, cut the power and free the jam with a **1/4 inch hex key** in the socket at the center of the bottom. If it runs but water stays in the sink, the clog is in the trap or drain below the disposal, not in the unit itself.
+
+So the sound it makes is your best clue: a **hum without spinning**, **no sound at all**, or a unit that **runs but leaves water in the sink** each point to a different part of the system.
 
 The most common causes are a **jammed flywheel**, a **tripped reset button**, **no power at the switch or breaker**, and a **clog in the drain below**. Almost all of them can be fixed with a hex key, a flashlight and a bit of patience.
 
@@ -61,7 +68,18 @@ A hum means the motor has power but can't turn. Something is wedged between the 
 4. Use a flashlight and tongs to **pull out whatever caused the jam** from the top.
 5. Wait a few minutes, press the **reset button** (cause 2), restore power and test with cold water running.
 
-If your unit has no hex socket, check the manual. Some describe freeing the flywheel from above with a wooden handle, with the power off.
+InSinkErator says to keep working the wrench until it [turns freely in complete circles](https://www.insinkerator.com/en-us/support/fixing-a-jammed-garbage-disposal) in both directions, and that firm force is fine if it's stiff. Some models have no socket underneath (InSinkErator lists its Builder Series, Amana and ES units): with power off, turn the turntable from above with the handle of a wooden spoon, then lift the object out with tongs.
+
+### Reset button and jam tool by brand
+
+| Brand | Reset button | Jam tool |
+|---|---|---|
+| InSinkErator | Small red square on the bottom, sits about 1/4 inch lower when tripped | Jam-Buster wrench or a 1/4 inch Allen key, bottom center |
+| InSinkErator EZ Connect | Automatic: switch off and let it cool up to 20 minutes | Same wrench, bottom center |
+| GE | Red, on the bottom or lower back side | Check your manual |
+| Whirlpool, KitchenAid, Maytag | Small red button on the bottom or side | Hex key or disposer wrench |
+
+Other brands follow the same idea, but check the manual or the label on the unit.
 
 ## 2. The reset button has tripped
 
@@ -70,7 +88,8 @@ Disposals have a thermal overload that shuts the motor off when it overheats, us
 **Fix:**
 
 - Find the **reset button** on the bottom of the unit or low on its side. It's often red.
-- Let the motor **cool for several minutes**, then press the button firmly. You may feel a click.
+- Turn the wall switch **off** first, let the motor **cool for several minutes**, then press the button. You may feel a click. InSinkErator says that if it won't stay in, wait ten minutes and try again.
+- **Air switch models:** the control box under the sink also has an overload. Unplug it, wait up to 20 minutes, then plug it back in.
 - If it won't stay in, or trips again right away, there's probably still a jam. Go back to cause 1 and spin the flywheel by hand.
 
 ## 3. No power at the switch, outlet or breaker
@@ -79,8 +98,9 @@ If reset doesn't help, the disposal may not be getting power at all.
 
 **Fix:**
 
-- **Plug-in units:** check that the plug is fully seated in the outlet under the sink. Try a lamp in that outlet to see if it's live.
-- **Breaker:** look for a tripped breaker in your panel. Push it fully to OFF, then back to ON. Some kitchens also have a **[GFCI outlet](https://www.esfi.org/ground-fault-circuit-interrupters-gfci/)** nearby that feeds the disposal, so check for a tripped one and press RESET.
+- **Plug-in units:** check that the plug is fully seated in the outlet under the sink. Then unplug the disposal, plug in a lamp that is switched on, and flip the disposal's wall switch on and off a few times. If the lamp follows the switch, the power is fine and the disposal itself needs service. If it doesn't, the switch, outlet or circuit is the problem.
+- **Hardwired units:** there's no plug to test. Check the breaker; beyond that, leave the wiring to an electrician.
+- **Breaker:** look for a tripped breaker in your panel. Push it fully to OFF, then back to ON. Some kitchens also have a **[GFCI outlet](https://www.esfi.org/ground-fault-circuit-interrupters-gfci/)** nearby that feeds the disposal, so check for a tripped one and press RESET (see [how to reset a GFCI outlet](/electrical/how-to-reset-gfci-outlet/)).
 - **Wall switch:** a worn switch can fail. If the outlet is live but the disposal only works when the switch is jiggled, have the switch replaced.
 - **Air switch:** some sinks have a push button on the countertop that works the disposal by air pressure. Check that its small tube is still attached to the control box under the sink.
 - **Batch-feed models** only run when the stopper is set in place and turned to the on position. Check the manual for yours.
@@ -149,11 +169,20 @@ Food residue builds up on the rubber splash guard and inside the chamber, causin
 - Keep **grease, fibrous peels, bones and coffee grounds** out of the disposal.
 - If an older unit still grinds poorly after cleaning, it may be worn out.
 
+## Won't turn off?
+
+A disposal that keeps running with the switch off has a stuck switch, not a motor problem. **Cut the power right away** at the breaker, or unplug it if you can reach the plug safely.
+
+- **Wall switch:** a switch whose contacts have stuck needs replacing. That's a small electrical job; call an electrician if you're not comfortable with it.
+- **Air switch:** the relay in the control box under the sink can stick. Unplug the box, wait, and plug it back in. If it still runs on its own, replace the control box or call a pro.
+
+Leave the power off until it's fixed.
+
 ## Still dead after all of this?
 
-If the flywheel turns freely, the reset button is in, and the outlet or circuit has power, but the motor stays silent or only hums, the motor or its internal switch has likely failed. A disposal that **trips the breaker every time it starts**, even with nothing jammed, may have a shorted motor or wiring fault. Stop resetting the breaker and have the unit and circuit checked.
+If the flywheel turns freely, the reset button is in, and the outlet or circuit has power, but the motor stays silent or only hums, the motor or its internal switch has likely failed. A disposal that **trips the breaker every time it starts**, even with nothing jammed, may have a shorted motor or wiring fault. Stop resetting the breaker and have the unit and circuit checked; our guide to a [breaker that keeps tripping](/electrical/breaker-keeps-tripping/) explains why repeated resets are risky.
 
-In most cases a failed motor means replacing the disposal. New units commonly cost from about $100 to $400 or more depending on size and features, plus labor if a plumber installs it. Check that a new unit fits your sink mount and matches the horsepower you need.
+If the unit is still under warranty, contact the manufacturer before buying a new one. Otherwise, a failed motor usually means replacing the disposal. New units commonly cost from about $100 to $400 or more depending on size and features, plus labor if a plumber installs it. Check that a new unit fits your sink mount and matches the horsepower you need.
 
 ## When to call a plumber
 

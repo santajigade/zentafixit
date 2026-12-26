@@ -1,9 +1,10 @@
 ---
-title: "Hear Water Running in Walls? 8 Causes and How to Find the Leak"
-description: "Hear water running when nothing is on? Use the water meter test to confirm a leak, then check the toilet, water heater, appliances and pipes in the wall."
+title: "Hear Water Running in Walls When Nothing Is On? 9 Causes"
+description: "Water running in the walls with every tap off is usually a refilling toilet, an appliance or a hidden leak. Use the meter test to find out which, then fix it."
 pubDate: 2026-11-10
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-10
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: leaks-and-drips
 tags: [leaks, water-meter, toilet, water-heater, slab-leak, water-hammer, pipes]
@@ -28,13 +29,19 @@ faq:
     a: "Not always, but treat it seriously until you know the cause. If the meter shows flow and you can't find a toilet or appliance responsible, or you see wet drywall, stains or a sagging ceiling, close the main shutoff valve and call a plumber. Hidden leaks can cause rot and mold."
   - q: "Can a toilet make water run in the wall?"
     a: "Yes. A worn flapper lets water seep from the tank into the bowl, and the fill valve tops the tank up every so often. You hear that refill through the supply pipe in the wall, even though the leak is inside the toilet. A dye test confirms it."
+  - q: "Why do I hear water running in the wall at night?"
+    a: "Night is when the house is quiet, so normal refills are easier to hear. Water softeners usually regenerate overnight, and sprinkler timers often run before dawn. If the sound happens at the same time every night, check those first. If it is steady all night, do the meter test."
+  - q: "I'm on a well with no water meter. How do I check for a leak?"
+    a: "Use the pump and pressure tank instead. With all water off, note the reading on the pressure gauge near the tank and listen for the pump. If the pressure slowly falls and the pump switches on by itself, water is leaking somewhere or a check valve is letting water flow back toward the well."
+  - q: "Does homeowners insurance cover a leak inside a wall?"
+    a: "It depends on your policy. Many policies cover sudden and accidental water damage but exclude damage from a slow leak that went on for a long time, and often exclude the repair of the pipe itself. Photograph everything and call your insurer early."
   - q: "What does a slab leak sound like?"
     a: "Usually like faint running or hissing water under the floor, often loudest in one spot. Other signs are a warm patch on a hard floor (if the hot line is leaking), damp carpet, new floor cracks, a water heater that runs more than usual and a higher water bill."
 ---
 
-Hearing water running when every tap is off is unsettling. Sometimes it is harmless, like a drain carrying water from upstairs. Sometimes it is a leak quietly soaking a wall or the ground under your slab.
+If you hear water running in a wall when nothing is on, something in the house is usually filling (a toilet, water heater or appliance) or a pressurized pipe is leaking. The water meter test tells you which in about 15 minutes. Sometimes the sound is harmless, like a drain carrying water from upstairs, but a hidden leak can soak a wall or the ground under your slab for weeks.
 
-The most common causes are **a toilet that keeps refilling**, **the water heater or an appliance filling**, and **a leaking supply pipe in a wall or under the floor**. Noises from **water hammer** and **drains shared with a neighbor** sound similar but are not leaks. The water meter test sorts these out in about 15 minutes.
+The most common causes are **a toilet that keeps refilling**, **the water heater or an appliance filling**, and **a leaking supply pipe in a wall or under the floor**. Noises from **water hammer** and **drains shared with a neighbor** sound similar but are not leaks.
 
 <figure><img src="/images/posts/running-water-sound-in-walls-sound-guide.svg" alt="Table matching the sound you hear to its likely source: a steady hiss points to a toilet, wall or slab leak; short runs point to a toilet, water heater or ice maker refilling; long overnight runs point to a softener or irrigation; a bang points to water hammer; a whoosh only when water is used points to a drain or vent pipe" width="640" height="436" loading="lazy" /><figcaption>The pattern of the sound is your first clue. The meter test confirms it.</figcaption></figure>
 
@@ -54,7 +61,11 @@ Your water meter measures every drop entering the house, so it separates a real 
 4. **If it moves, close the main shutoff valve** inside the house and watch again.
     - **Still moving?** The leak is between the meter and your valve, on the service line outside (or the valve itself is leaking through).
     - **Stopped?** The leak or the running fixture is inside the house. Work through causes 1 to 6.
-5. **If it never moved,** water is not flowing into your home. Jump to causes 7 and 8.
+5. **If it never moved,** water is not flowing into your home. Jump to causes 7 to 9.
+
+**On a private well?** There is no meter, so use the pressure tank instead. Turn off all water, note the reading on the pressure gauge near the tank, and listen. If the pressure drifts down and the pump kicks on by itself, water is leaking somewhere or a check valve is letting water slip back toward the well.
+
+**Constant or on and off?** A sound that starts and stops on its own points to something refilling (causes 1 to 4). A steady hiss that never stops points to a leaking pipe (causes 5 and 6).
 
 Want to know what a small leak adds up to? This [water leak calculator](https://zentacalculator.com/ecology/water-leak/) estimates the gallons lost over a month or a year.
 
@@ -93,7 +104,7 @@ These appliances use water on their own schedule:
 - **Reverse osmosis filter under the sink:** sends some water to the drain while it refills its tank. If its shutoff fails, it can trickle to the drain constantly.
 - **Furnace humidifier:** some models run water through a pad while the heat is on.
 
-**Fix:** Close the supply valve to one appliance at a time and repeat the meter test. If the flow stops, you have found it. Check that appliance's manual for its normal cycle before assuming it is faulty.
+**Fix:** Close the supply valve to one appliance at a time and repeat the meter test. If the flow stops, you have found it. Check that appliance's manual for its normal cycle before assuming it is faulty. A softener that never stops sending water to the drain is covered in our [water softener troubleshooting guide](/plumbing/water-softener-not-working/).
 
 ## 4. Irrigation, hose bibs and outdoor lines
 
@@ -111,7 +122,9 @@ If the meter moves with every fixture and appliance ruled out, suspect a pressur
 
 **Fix:**
 
-- Listen along the wall to find where the sound is loudest. Look for stains, bubbling paint, soft or swollen drywall, warped baseboards or a musty smell.
+- Listen along the wall to find where the sound is loudest. A trick: press the tip of a long screwdriver against the wall or an exposed pipe and put your ear to the handle. The hiss is loudest nearest the leak.
+- Look for stains, bubbling paint, soft or swollen drywall, warped baseboards or a musty smell. Check the ceiling below bathrooms and the walls behind showers.
+- A **shower or tub valve** can leak inside the wall only while it is in use, or drip slowly behind the trim after it is shut off. If the sound or a damp patch shows up near a shower, suspect the valve.
 - A moisture meter can confirm damp drywall without cutting into it.
 - Close the main valve when you aren't using water until the leak is repaired.
 - Call a plumber. Many use acoustic gear and thermal cameras to pinpoint the leak. Don't cut into a wall blindly: wiring may be behind it.
@@ -141,11 +154,23 @@ Drain pipes carry a lot of water past your walls. A whoosh or gurgle that starts
 
 **Fix:** If your meter doesn't move, there is no supply leak. Note when the sound happens. If it matches a neighbor's routine, it's their drain. If you share a water meter with other units, ask building management to check for leaks instead.
 
+A faucet or showerhead that drips steadily into a tub or sink can also make a trickling sound down the drain pipe in the wall. Check every fixture for a slow drip.
+
+## 9. Boiler, AC or rain sounds (not your water supply)
+
+Several systems move water through the walls without touching your water meter:
+
+- **Hot water heating (boiler and baseboard or radiators):** air trapped in the loop gurgles or trickles as water circulates, often right after the heat kicks on. Bleeding the radiators or having the system purged usually quiets it.
+- **Air conditioner or heat pump:** refrigerant flowing through the line set can sound like trickling or bubbling, and the condensate line drains water while it runs. Notice whether the sound stops when the system shuts off.
+- **Rain and snowmelt:** interior downspouts, roof drains and clogged gutters can carry water down inside a wall during and after a storm. Melting ice in a plumbing vent can drip for a while too.
+
+**Fix:** Turn the heating or cooling off for a while and listen. If the sound goes with it, it is that system. If water is getting into the wall during rain, check the gutters and roof, since that is a roof leak, not a plumbing one.
+
 ## Water coming through a ceiling or wall?
 
 Act fast:
 
-1. **Close the main shutoff valve.** It is usually where the water line enters the house, often near the water heater, in a basement, crawlspace, garage or utility closet. In some warm-climate homes it is outside.
+1. **Close the main shutoff valve.** It is usually where the water line enters the house, often near the water heater, in a basement, crawlspace, garage or utility closet. In some warm-climate homes it is outside. Our guide on [how to shut off water to your house](/plumbing/how-to-shut-off-water-to-house/) shows where to look.
 2. **Open a faucet at the lowest point** of the house to relieve pressure in the pipes.
 3. **Turn off power** to the wet area at the breaker panel, but only if you can reach the panel while [standing on a dry floor](https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html). If not, call an electrician or your utility.
 4. **Stay out from under** a sagging or bulging ceiling.

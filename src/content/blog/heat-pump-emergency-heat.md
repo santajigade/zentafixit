@@ -1,9 +1,10 @@
 ---
-title: "Heat Pump Emergency Heat: What It Is and When to Use It"
-description: "What emergency heat and aux heat mean on a heat pump thermostat, when to switch to emergency heat, why it costs more, and what to do if it won't heat."
+title: "Heat Pump Emergency Heat: What It Is, When to Use It"
+description: "Emergency heat shuts off your heat pump and runs backup heat only. See when to use it, how to turn it on or off on Nest or Honeywell, and how aux heat differs."
 pubDate: 2026-12-04
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-04
+updatedDate: 2026-12-26
 category: hvac
 subcategory: heat-pumps
 tags: [heat pump, emergency heat, aux heat, heat strips, thermostat, winter, dual fuel, electric bill]
@@ -29,15 +30,19 @@ faq:
     a: "Aux heat means the thermostat has brought on the backup heat source to help the heat pump. It's normal during a defrost cycle, on very cold days, and after you raise the temperature by a few degrees. If aux heat runs almost all the time in mild weather, have the heat pump checked."
   - q: "What's the difference between EM heat and aux heat?"
     a: "Aux heat is automatic and runs together with the heat pump when extra heat is needed. EM heat (emergency heat) is a mode you choose yourself. It shuts off the outdoor unit and heats the house with the backup heat source alone."
+  - q: "Does emergency heat turn on by itself?"
+    a: "No. Emergency heat is a mode you select, and it stays on until you switch it off. What turns on by itself is aux heat. Some systems are also set up by the installer to lock out the heat pump below a set outdoor temperature, so backup heat runs alone in deep cold even in normal Heat mode."
+  - q: "How long can I run emergency heat?"
+    a: "There's no fixed limit. It's safe to run for hours or days while you wait for a repair, but every day on heat strips costs more than the heat pump would. If you need it for more than a few days, push for the repair or ask the technician about a temporary fix."
   - q: "Does emergency heat use the furnace?"
     a: "On a dual fuel system, yes. Emergency heat runs the gas or propane furnace and keeps the heat pump off. On an all-electric system, it runs the electric heat strips in the indoor air handler."
   - q: "How do I turn off emergency heat?"
     a: "Set the thermostat's system mode back to Heat (or Auto, if you use it). The EM or emergency heat indicator should go out. Menus differ by brand, so check your thermostat manual if you can't find the setting."
 ---
 
-Most heat pump thermostats have an **Emergency Heat** setting, often shown as **EM Heat** or **E Heat**, and many also show **Aux Heat** on the screen. They sound alike, but they're not the same thing, and using emergency heat at the wrong time can make your electric bill jump.
+**Emergency heat (EM Heat or E Heat) is a thermostat mode that shuts off the outdoor heat pump and heats your home with the backup heat source alone**, usually electric heat strips or a gas furnace. Use it only when the outdoor unit is broken, damaged or buried in ice, not just because it's cold outside.
 
-In short: **aux heat comes on by itself** to help the heat pump, while **emergency heat is a mode you choose** when the outdoor unit can't run at all. This guide explains both, when to switch, how to do it, and what to check if emergency heat doesn't warm the house.
+It's easy to confuse with **Aux Heat**, which many thermostats also show. **Aux heat comes on by itself** to help a working heat pump, while **emergency heat is a mode you choose** when the outdoor unit can't run at all. Using emergency heat at the wrong time can make your electric bill jump. This guide explains both, when to switch, how to do it on common thermostats, and what to check if emergency heat doesn't warm the house.
 
 <figure><img src="/images/posts/heat-pump-emergency-heat-system.svg" alt="Diagram of a heat pump system: the outdoor unit moves heat into the indoor air handler through refrigerant lines, and the backup heat source in the air handler, either electric heat strips or a gas furnace on dual fuel systems, provides aux and emergency heat" width="640" height="400" loading="lazy" /><figcaption>Emergency heat runs only the backup heat source inside.</figcaption></figure>
 
@@ -106,7 +111,16 @@ On most thermostats it's a system mode, like Heat or Cool.
 3. Set the temperature you want. The outdoor unit should stay off.
 4. To turn it off, set the mode back to **Heat** (or Auto).
 
-If you don't see an emergency heat option at all, the thermostat may not be set up for a heat pump. Don't change the installer settings unless you're sure of your wiring.
+**On common thermostats:**
+
+| Thermostat | Where to find it | What you'll see |
+| --- | --- | --- |
+| **Nest Thermostat or Nest Learning Thermostat (4th gen)** | On the thermostat: Settings, then Emergency Heat. In the Google Home app: touch and hold the thermostat tile, then Settings, Thermostat, Emergency Heat | A switch to turn it on or off |
+| **Nest Learning Thermostat (3rd gen and earlier) or Thermostat E** | Press the ring, then Settings, Equipment, Continue twice, then Emer. Heat. To stop it: Thermostat, then Turn Off | A confirmation prompt |
+| **Honeywell Home with a heat pump** | The System or Mode setting, then **Em Heat** (labeled EM HT on some models) | The mode name on the screen |
+| **Trane Home** | The mode settings (check your manual), if your dealer enabled it | "Emergency Heating" and a flame icon with an "E" |
+
+[Google's Nest emergency heat steps](https://support.google.com/googlenest/answer/9276120?hl=en) also explain why the option can be missing: the system needs a backup heat wire, such as an E terminal or W1 set as "AUX heat." On a Nest Thermostat E, W1 labeled "Alt heat" means emergency heat isn't available. On some Trane systems, emergency heat can be disabled by the installer. Either way, don't change installer or wiring settings unless you're sure of your wiring.
 
 ## 6. Why emergency heat costs more
 
@@ -118,6 +132,18 @@ Electric heat strips turn electricity straight into heat. A heat pump moves heat
 - Keep the thermostat at [a steady setting](https://www.energy.gov/es/energysaver/thermostats) instead of large setbacks, which can trigger aux heat when you turn it back up.
 - Check what you're paying per kilowatt hour on your bill, then estimate the cost of running the heat strips with an [electricity cost calculator](https://zentacalculator.com/everyday-life/electricity-cost/). The heat strip size is usually on the air handler label, in kW.
 - On dual fuel systems, the cost depends on your gas or propane price instead.
+
+## 7. Aux heat comes on all the time?
+
+Frequent aux heat isn't a reason to switch to emergency heat. It's a sign the heat pump isn't doing its share. Common causes:
+
+- **A dirty filter** that chokes airflow. Replace it, and check it monthly in heavy heating weeks.
+- **A tripped breaker or disconnect** for the outdoor unit. The indoor fan runs on backup heat while the outdoor unit sits dead. Reset a tripped breaker once.
+- **Ice that won't clear** from the outdoor coil, or a failed defrost cycle.
+- **Big setbacks.** Raising the setpoint several degrees at once often calls for backup heat.
+- **Low refrigerant, a bad sensor or an undersized unit.** These need a technician.
+
+If the outdoor unit runs but can't keep up, see [heat pump running constantly](/hvac/heat-pump-running-constantly/). If it runs and the house stays cold, see [heat pump not heating](/hvac/heat-pump-not-heating/).
 
 ## Emergency heat not working?
 

@@ -1,9 +1,10 @@
 ---
 title: "Bluetooth Won't Connect? Fixes for iPhone and Android"
-description: "Bluetooth won't connect or pair? Put the device in pairing mode, forget and re-pair it, free it from another device and fix interference on iPhone or Android."
+description: "Bluetooth won't connect to your phone? Use pairing mode, re-pair it, free it from other devices, check app access and fix car pairing on iPhone or Android."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: phones-tablets
 subcategory: bluetooth-and-pairing
 tags: [bluetooth, pairing, iphone, android, earbuds, headphones, speakers]
@@ -18,7 +19,7 @@ symptoms:
   - { label: "Connects to my other phone or laptop", to: "3-make-sure-it-isnt-connected-to-another-device" }
   - { label: "Keeps dropping out", to: "5-move-closer-and-away-from-interference" }
   - { label: "Connected but no sound", to: "connected-but-no-sound" }
-  - { label: "Nothing works on any device", to: "8-reset-network-settings-as-a-last-resort" }
+  - { label: "Nothing works on any device", to: "9-reset-network-settings-as-a-last-resort" }
 faq:
   - q: "Why won't my Bluetooth connect to my phone?"
     a: "The most common reasons are that the accessory isn't in pairing mode, it's still connected to another phone, tablet or laptop, its battery is low, or the saved pairing has gone stale. Put it in pairing mode, forget it on your phone and pair it again."
@@ -30,11 +31,17 @@ faq:
     a: "No, it doesn't delete photos, apps or messages. It does erase saved Wi-Fi networks and passwords, paired Bluetooth devices and VPN settings, so you'll need to reconnect to Wi-Fi and pair your accessories again."
   - q: "Why does turning off Bluetooth in Control Center not fix it on iPhone?"
     a: "On iPhone, tapping Bluetooth in Control Center disconnects accessories but leaves Bluetooth on for some features. To turn it fully off and on, use Settings > Bluetooth."
+  - q: "What PIN or passcode do I enter when pairing Bluetooth?"
+    a: "Most modern accessories don't need one. If your phone asks for a passcode and the manual doesn't list one, try 0000 or 1234, which many accessories use. For a car, just confirm that the code on the car's screen matches the one on your phone."
+  - q: "Why won't my phone connect to my car's Bluetooth?"
+    a: "Usually the car's memory is full of old phones, another phone in the car connects first, or the old pairing is stale. Delete your phone from the car's device list, forget the car on your phone, then pair again starting from the side your car's manual says to use."
+  - q: "Why is Bluetooth grayed out or won't turn on?"
+    a: "Restart the phone, update its software and try a network settings reset. If the switch is still grayed out or no accessory at all will connect, the phone likely needs service, so contact Apple, your phone maker or your carrier."
 ---
 
-When Bluetooth won't connect, the phone and the accessory usually just aren't ready at the same moment. The most common causes are an accessory **not in pairing mode**, one that's **still connected to another device**, a **stale saved pairing**, or **distance and interference**.
+If Bluetooth won't connect, put the accessory in pairing mode, forget it in your phone's Bluetooth settings and pair it again with the two side by side. When that fails, the cause is usually an accessory **still connected to another device**, a **low battery**, **distance and interference**, or an **app or car memory problem**.
 
-These fixes work for earbuds, headphones, speakers, car systems and smartwatches on both iPhone and Android. Work through them in order: the first four solve most problems.
+These fixes work for earbuds, headphones, speakers, car systems and smartwatches on both iPhone and Android. Work through them in order: the first four solve most problems. For brand-specific steps, see our guides to [AirPods not connecting](/phones-tablets/airpods-not-connecting/) and a [Bluetooth speaker not connecting](/tv-audio/bluetooth-speaker-not-connecting/).
 
 <figure><img src="/images/posts/bluetooth-wont-connect-flow.svg" alt="Flowchart: does the accessory appear in your phone's Bluetooth list? If no, put it in pairing mode, disconnect it from other devices, move closer and charge it. If yes but it fails to connect, forget the device, restart both and pair again. If it connects but drops out, reduce distance and interference and update both devices" width="640" height="420" loading="lazy" /><figcaption>Where it gets stuck tells you which fix to try.</figcaption></figure>
 
@@ -48,6 +55,7 @@ These fixes work for earbuds, headphones, speakers, car systems and smartwatches
     - **It never appears?** The accessory isn't discoverable. See causes 2, 3 and 6.
     - **It appears but fails or asks again and again?** See causes 4 and 6.
     - **It connects but drops out or crackles?** See causes 5 and 7.
+    - **Only one app (a fitness, hearing or headphone app) can't find it?** See cause 8.
 4. **Try it with a different phone or computer.** If it won't pair with anything, the accessory itself is the likely problem.
 
 ## 1. Turn Bluetooth off and on again
@@ -70,6 +78,8 @@ A Bluetooth accessory only shows up to a new phone when it's [in **pairing mode*
 - **Headphones and speakers:** often a long press on the power or Bluetooth button until the light flashes, or a separate pairing button.
 - **Car systems:** start pairing from the car's screen first, then from the phone.
 - A **flashing light** or a voice prompt usually means it's ready. Check your manual for the exact method and how long pairing mode lasts.
+- **Keyboards and older accessories** may ask for a passcode. If the manual doesn't give one, try **0000** or **1234**.
+- **Android Fast Pair:** if a pop-up card appears when you open the earbud case, tap **Connect**. If it doesn't appear, keep the phone close, turn on **Bluetooth** and **Location**, and pair from **Settings > Connected devices > Pair new device** instead.
 
 ## 3. Make sure it isn't connected to another device
 
@@ -96,7 +106,7 @@ The saved pairing on your phone holds a security key. If the accessory was reset
 
 ## 5. Move closer and away from interference
 
-Bluetooth is a short-range radio. Walls, your body, metal furniture and other devices on the 2.4 GHz band (Wi-Fi routers, microwave ovens, cordless phones and some USB 3 hubs) can weaken the signal.
+Bluetooth is a short-range radio. Most phones and accessories are meant to work within about 30 feet with a clear path, and often less in practice. Walls, your body, metal furniture and other devices on the 2.4 GHz band (Wi-Fi routers, microwave ovens, cordless phones and some USB 3 hubs) can weaken the signal.
 
 **Fix:**
 
@@ -125,7 +135,20 @@ Software bugs can cause pairing problems that updates fix, on either side.
 - **Android:** look in **Settings** for **System update** or **Software update** (the location varies by brand).
 - Many headphones, earbuds, speakers and cars get firmware updates through the maker's companion app or website. Check the manual.
 
-## 8. Reset network settings as a last resort
+## 8. Check app permissions and companion apps
+
+Many accessories (fitness trackers, smartwatches, hearing aids, smart scales and headphones with EQ settings) connect through their own app. If that app isn't allowed to use Bluetooth, or the accessory is paired in phone Settings but not in the app, the app can't find it.
+
+**Fix:**
+
+- **iPhone:** open **Settings > Privacy & Security > Bluetooth** and make sure the switch is on for the accessory's app.
+- **Android:** open **Settings > Apps**, pick the app, tap **Permissions** and allow **Nearby devices** (and **Location** if the app asks for it).
+- **Use the maker's app when there is one.** Samsung Galaxy Buds and watches, for example, pair through the **Galaxy Wearable** app. If you pair the device in phone Settings only, some features may not work.
+- **Forget the device in the app too** when you re-pair, not just in phone Settings.
+- **Android only:** if Bluetooth broke right after you installed an app, restart in **Safe mode** (on Samsung and many other phones, press and hold **Power off** in the power menu, then tap **Safe mode**). If pairing works there, uninstall your most recent apps one at a time.
+- **Old phone, new gadget?** Very old phones may not support the low-energy Bluetooth that fitness trackers and many smartwatches use. Check the accessory's compatibility list.
+
+## 9. Reset network settings as a last resort
 
 If nothing will connect to your phone, but the accessory pairs fine with other devices, reset the phone's network settings. This is a last resort because it **erases all saved Wi-Fi networks and passwords, paired Bluetooth devices and VPN settings**. It doesn't delete photos, apps or messages.
 
@@ -141,6 +164,27 @@ If nothing will connect to your phone, but the accessory pairs fine with other d
 - **Check the volume** on both the phone and the accessory. Some accessories have their own volume.
 - **Check the device's audio settings.** On Android, tap the device in the Bluetooth list and make sure media audio or call audio is turned on.
 - **Car stereo:** set the car's source to Bluetooth audio.
+- **Stop other devices playing.** If a tablet or laptop is also connected, it may be sending audio instead of your phone.
+
+## Car Bluetooth won't pair?
+
+Cars remember a limited number of phones, and they reconnect to whichever known phone they find first. That's why a car often grabs a passenger's phone or refuses a new one.
+
+1. **Clear old phones from the car.** Use the car's phone or Bluetooth settings menu to delete phones you no longer use, including your own if you paired it before. Your owner's manual shows where the list is.
+2. **Forget the car on your phone.** On Android, open **Settings > Connected devices > Saved devices** (or **Bluetooth**), tap the gear next to the car and tap **Forget**. On iPhone, tap the **(i)** next to the car and tap **Forget This Device**.
+3. **Pair from the right side.** Some cars want you to start from the car's screen, others from the phone. Keep your phone's Bluetooth screen open while you do it.
+4. **Confirm the code and allow access.** Check that the code on both screens matches, tap **Pair**, and allow contacts and call history if you want them in the car.
+5. **Turn on call and media audio.** On Android, tap the gear next to the car and turn on **Phone audio** and **Media audio** (names vary by brand). Not every car plays music over Bluetooth, especially older ones.
+6. **Pair while parked.** Many cars only allow pairing when the car is in Park.
+
+## Bluetooth won't turn on or is grayed out?
+
+If the Bluetooth switch is grayed out, flips back off, or your phone can't see any accessory at all:
+
+- Restart the phone, then install any software update (cause 7).
+- Reset network settings (cause 9).
+- On Android, test in Safe mode (cause 8) to rule out an app.
+- If none of this helps, back up the phone. A factory reset is the next software step, but it erases everything, so many people prefer to let the maker or carrier check the phone first.
 
 ## When to call a pro
 

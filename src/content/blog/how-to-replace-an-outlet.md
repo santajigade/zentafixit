@@ -4,6 +4,7 @@ description: "Replace a standard 120 V outlet safely: shut off and prove the pow
 pubDate: 2026-11-12
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-12
+updatedDate: 2026-12-26
 category: electrical
 subcategory: wiring-basics
 tags: [outlets, receptacle, wiring, replace outlet, tamper-resistant, diy electrical]
@@ -31,19 +32,29 @@ faq:
     a: "It's better not to. Push-in (backstab) connections can loosen over time. Wrapping the wire clockwise around the side screws, or using a clamp-style back-wire terminal that tightens with the screw, gives a firmer connection."
   - q: "Can I replace a two-prong outlet with a three-prong outlet?"
     a: "Not by itself if there's no ground wire. The usual options are another two-prong outlet, or a GFCI outlet labeled 'No equipment ground'. An electrician can also check whether the box is grounded or run a ground. Confirm the rules where you live."
+  - q: "How do I wire an outlet with two black and two white wires?"
+    a: "Two cables means power continues to other outlets. Put one black on each brass screw and one white on each silver screw, or join each color with a short pigtail and connect only the pigtails to the outlet. The ground wires join together with a pigtail to the green screw."
+  - q: "How can I tell if a two-prong outlet box is grounded?"
+    a: "With the power off, look for a bare or green wire, metal armored cable or metal conduit entering a metal box. A metal box alone doesn't prove a ground path. An electrician can test it with the power on before you fit a three-prong outlet."
   - q: "Why do new outlets have shutters in the slots?"
     a: "Those are tamper-resistant (TR) outlets. The shutters only open when both prongs push in together, which helps keep children from inserting objects. TR outlets are typical for homes today."
 ---
 
-Replacing a worn, cracked or loose outlet is one of the most common home electrical jobs. The wiring itself is simple: **black to brass, white to silver, bare or green to green**. What makes it safe is everything around that: **turning off the right breaker**, **proving every wire in the box is dead**, and **buying an outlet that matches the circuit**.
+To replace an outlet, switch off its breaker, prove every wire in the box is dead, then move each wire to the same spot on a new outlet of the same amp rating: **black to brass, white to silver, bare or green to green**. Most people finish in under an hour with a screwdriver, a wire stripper and a voltage tester, and the safety steps matter more than the wiring: **the right breaker**, **a proven-dead box** and **an outlet that matches the circuit**.
 
-This guide covers a standard 120 V duplex outlet, plus the cases that trip people up: **switched outlets**, **GFCI outlets** and **two-prong outlets with no ground**.
+This guide covers a standard 120 V duplex outlet, plus the cases that trip people up: **boxes with four or more wires**, **switched outlets**, **GFCI outlets** and **two-prong outlets with no ground**.
 
 <figure><img src="/images/posts/how-to-replace-an-outlet-terminals.svg" alt="Simplified diagram of an outlet's terminals: black hot wire to the brass screw on one side, white neutral wire to the silver screw on the other side, bare or green ground wire to the green screw at the bottom. The connecting tab between the brass screws is marked, and the push-in holes are marked as best avoided" width="640" height="440" loading="lazy" /><figcaption>Black to brass, white to silver, bare or green to green.</figcaption></figure>
 
 <div class="key"><strong>Quick answer</strong><p>Turn off the breaker, prove every wire in the box is dead with a tester you've checked on a live outlet, and photograph the old wiring. Move each wire to the same position on a new outlet with the same amp rating: hot (black) to brass, neutral (white) to silver, ground to green, hooked clockwise under each screw. Then restore power and test with a plug-in tester.</p></div>
 
 > **Safety first:** You'll be handling wires that carry 120 V. Always turn off the breaker and [**prove the wires are dead**](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333) before you touch them. A box can hold wires from more than one circuit, so test every wire, not just the outlet. Work with dry hands and a dry floor. If you find **aluminum wiring**, **scorched or melted wires**, **brittle or crumbling insulation** or a **loose box**, stop and call a licensed electrician.
+
+## Does the outlet really need replacing?
+
+Replace an outlet that is **cracked or chipped**, **loose in the wall**, **won't grip plugs** (they sag or fall out), **feels warm**, or shows **scorch marks**. Swapping is also how you upgrade to a **tamper-resistant**, **GFCI**, **USB** or **decorator-style** outlet.
+
+If an outlet is simply dead, don't replace it yet. Check for a tripped GFCI elsewhere in the room or a tripped breaker first; our guide to an [outlet that's not working](/electrical/outlet-not-working/) walks through those checks. If it's **hot, sparking, smoking or smells like burning**, stop using it and see [what a warm or hot outlet means](/home-safety/outlet-warm-hot/) before you open it.
 
 ## Before you start: quick checklist
 
@@ -87,6 +98,7 @@ The new outlet must suit the circuit it's on. Getting this wrong can overheat wi
 - **Tamper-resistant (TR).** TR outlets have internal shutters and are typical for homes today. Look for "TR" on the face.
 - **Location.** Outdoor and damp locations generally call for weather-resistant (WR) outlets, and bathrooms, kitchens, garages, basements and outdoors generally need GFCI protection. Some areas also require [arc-fault (AFCI) protection](https://esfi.org/arc-fault-circuit-interrupters-afcis-prevent-fires) when outlets are replaced. Check with your local building department or an electrician.
 - **Like for like.** If the old outlet was a GFCI, replace it with a GFCI.
+- **Style and features.** A **decorator** outlet has a rectangular face and needs a matching rectangular cover plate; a standard duplex uses the familiar two-oval plate. **USB** and **GFCI** outlets are much deeper, so a crowded box may not have room for one.
 
 Standard outlets usually cost a few dollars; GFCIs cost roughly $15 to $30.
 
@@ -99,6 +111,18 @@ Before you disconnect anything, take a clear photo of each side of the outlet. N
 - If there are **two sets of wires**, mark one set with tape (for example "top") so the pairs stay together.
 - If a white wire is connected to a brass screw, wrap black or red tape on it. That wire is being used as a hot.
 - If the wiring looks different from the diagram above, stop and call an electrician.
+
+### What you may find in the box
+
+| What's connected | What it usually means | What to do |
+|---|---|---|
+| One black, one white, one ground | One cable: the outlet is the end of the run | Standard swap |
+| Two blacks, two whites, ground (four wires plus ground) | Two cables: power passes through to more outlets | Use both pairs of screws, or pigtail each color |
+| Red and black on the brass side, tab broken | Half the outlet is switched, or fed by two circuits | See [split or switched outlets](#split-or-switched-outlets) |
+| White wire on a brass screw | White used as a hot | Mark it with black tape and reconnect it to brass |
+| Only black and white, no ground | Ungrounded circuit | See [two-prong outlet with no ground](#two-prong-outlet-with-no-ground) |
+
+Whatever you find, copy the old layout exactly. If nothing matches the table, stop and call an electrician.
 
 ## 5. Remove the old outlet
 
@@ -182,6 +206,10 @@ Rules vary, so confirm with an electrician or your local building department.
 - A **loose box** that moves in the wall, or a cracked box.
 - Wires **too short** to strip and connect safely.
 - A wire that stays live after you've switched off every breaker you can find.
+
+## DIY cost vs hiring an electrician
+
+Doing it yourself costs the outlet (usually a few dollars for a standard TR outlet, roughly $15 to $30 for a GFCI) plus about $10 to $25 for a plug-in tester if you don't own one. Electricians usually charge a service call minimum, so if you hire one, have them replace several worn outlets in the same visit. Get a written quote first.
 
 ## When to call an electrician
 

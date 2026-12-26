@@ -1,10 +1,10 @@
 ---
-title: "Modem Lights Meaning: Solid, Blinking and Off Explained"
-description: "What each modem light means when it's solid, blinking or off, with a color guide for power, DS, US, online and Wi-Fi lights and what to do when online is off."
+title: "Modem Lights Meaning: Solid, Blinking, Red and Off Explained"
+description: "What each modem light means when solid, blinking, red or off: power, DS, US, online and Ethernet, plus Xfinity, Arris and Netgear colors and fixes."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: networking
 subcategory: routers-and-modems
 tags: [modem, modem lights, cable modem, router, internet, isp, ethernet]
@@ -32,11 +32,15 @@ faq:
     a: "On many modems, red or orange signals a problem, such as no connection to the provider or a failed startup. Some brands use other colors for other meanings, so check your modem's label or manual before assuming a fault."
   - q: "How long should modem lights take after a restart?"
     a: "Usually a few minutes. The lights come on in order as the modem starts, finds a signal and connects. After an outage or a firmware update it can take longer. If the online light isn't solid after about 10 minutes, start troubleshooting."
+  - q: "Why are all my modem lights on but there's no internet?"
+    a: "If power, downstream, upstream and online are all solid, the modem is connected to your provider, so the fault is usually further along: the router, the cable between modem and router, or a single device. Restart the modem and then the router, check the router's WAN or internet light, and test with a device plugged straight into the modem."
+  - q: "What does a flashing amber or orange light mean on a modem?"
+    a: "On many cable modems, a flashing amber light means a firmware update is downloading or installing. ARRIS SURFboard modems use flashing amber for this. Leave the modem plugged in and wait until the lights settle before you restart or troubleshoot it."
 ---
 
-The lights on the front of your modem are a quick status report. They show whether the modem has power, whether it can **hear** your internet provider (downstream), whether it can **talk** back (upstream), whether it is **online**, and whether your router or computer is connected.
+Modem lights tell you how far the connection gets: **solid** usually means that step is working, **blinking** means it's still connecting or passing data, and **off** means no power or no connection. On a working cable modem, power, downstream, upstream and online are all solid, and **red** usually points to a problem (amber depends on the brand).
 
-Most cable modems use the same basic set of lights, but **names, colors and blink patterns vary by brand and model**. Use this guide for the general meaning, then **check the label on your modem or its manual** for the exact details.
+In order, the lights show whether the modem has power, whether it can **hear** your internet provider (downstream), whether it can **talk** back (upstream), whether it is **online**, and whether your router or computer is connected. Most cable modems use the same basic set of lights, but **names, colors and blink patterns vary by brand and model**. Use this guide for the general meaning, then **check the label on your modem or its manual** for the exact details.
 
 <figure><img src="/images/posts/modem-lights-meaning-panel.svg" alt="Front panel of a typical cable modem with five lights labeled power, downstream, upstream, online and Ethernet, with what solid and blinking usually mean for each" width="640" height="420" loading="lazy" /><figcaption>A typical cable modem. Your labels and colors may differ.</figcaption></figure>
 
@@ -96,6 +100,8 @@ Show a wired connection between the modem and your router or computer. There may
 - **Off:** no link. Check both ends of the Ethernet cable, [try a different cable](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows) or port, and make sure the router or computer is powered on.
 - **Different colors:** on some models, the color shows the link speed (for example, one color for gigabit and another for slower speeds). Check the manual.
 
+Your router has a matching light, usually called **WAN** or **Internet**, on the port the modem cable plugs into. If the modem's online light is solid but the router's WAN light is off or amber, the problem is the cable or the router. Our [router not working guide](/networking/router-not-working/) covers the next steps.
+
 ## 6. Wi-Fi and WPS lights
 
 These only appear on a **gateway**, a modem with a built-in router. A plain modem has no Wi-Fi.
@@ -120,8 +126,21 @@ Colors are the least standard part. In general:
 
 - **Green, white or blue** usually means normal operation.
 - **Amber, orange or red** often means a problem or a slower or limited connection.
-- On some cable modems, the downstream and upstream color shows **how many channels are bonded**. One color can mean one channel and another color multiple channels, which gives faster speeds.
-- Some newer modems and gateways have a **single status light** that changes color or blink pattern for each state.
+- On some cable modems, the downstream and upstream color shows **how many channels are bonded**. On NETGEAR cable modems, for example, [solid amber means one channel](https://kb.netgear.com/000060399/What-do-the-LEDs-on-my-NETGEAR-cable-modem-mean) is locked and solid green or white means two or more, which gives faster speeds. Amber here is not a fault.
+- **Flashing amber** on many modems means a firmware update is in progress. Don't unplug it until the lights settle.
+- Some newer modems and gateways have a **single status light** that changes color or blink pattern for each state. See the brand table below.
+
+## Single-light modems: Xfinity, ARRIS and others
+
+Many newer modems and ISP gateways have one status light instead of a row. Here's what the common ones mean, from each maker's own light guide.
+
+| Modem or gateway | Normal | Still connecting or updating | Problem |
+|---|---|---|---|
+| Xfinity gateway (xFi) | Solid white (may have a purple tint) | Other colors: wait about 15 minutes | Solid red: no internet. Off: no power |
+| ARRIS SURFboard (e.g. S33) | Solid green (DOCSIS 3.0) or solid blue (DOCSIS 3.1) | Blinking green: searching for channels. Flashing amber: firmware update | Blue and green flashing in turn: error |
+| NETGEAR cable modem | Online solid green or white | Online or DS/US blinking: connecting | DS, US or online off |
+
+On an Xfinity gateway, **blinking blue** just means it's in WPS pairing mode. On an ARRIS SURFboard, solid green is still fully online, just in the older DOCSIS 3.0 mode. Spectrum, Cox and other providers supply several modem brands, so look up your exact model number on the label.
 
 Because this varies so much, **always confirm with the chart on the label, in the manual or on the maker's support site**. Don't assume that orange means broken on your model.
 
@@ -135,13 +154,13 @@ Not every internet connection uses a cable modem.
 ## Online light off? What to do
 
 1. **Check power and wait.** Make sure all the lights have finished starting up, which can take a few minutes.
-2. **Restart the modem.** [Unplug it for 30 seconds](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows), plug it back in and wait for the lights to settle. Use the power plug, not the reset pinhole, which erases settings.
+2. **Restart the modem.** Unless the lights show a firmware update (often flashing amber), [unplug it for 30 seconds](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows), plug it back in and wait for the lights to settle. Use the power plug, not the reset pinhole, which erases settings.
 3. **Check the coax cable.** It should be finger-tight at the modem and at the wall. Remove any extra splitters between the wall and the modem as a test.
 4. **Check for an outage** with your provider's app or website, using your phone on mobile data.
 5. **Check your account.** A new or replacement modem must be activated by your provider before it will go online.
 6. **Contact your provider** if downstream or upstream keeps blinking after all of this. They can see the signal levels on your line.
 
-If it connects but keeps dropping, see [why your internet keeps disconnecting](/networking/internet-keeps-disconnecting/).
+Once it's back online, restart the router too, in the right order. Our guide on [how to reset your router](/networking/how-to-reset-router/) explains restart versus factory reset. If it connects but keeps dropping, see [why your internet keeps disconnecting](/networking/internet-keeps-disconnecting/).
 
 ## When to call your internet provider
 

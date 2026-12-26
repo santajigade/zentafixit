@@ -1,9 +1,10 @@
 ---
-title: "How to Reset Your Router (Restart vs Factory Reset)"
-description: "Restart or factory reset your router the right way: the power cycle order, how long to hold the reset button, what you lose and how to set it up again."
+title: "How to Reset Your Router: Restart and Factory Reset Steps"
+description: "How to reset a router: the power cycle order, how long to hold the reset button on NETGEAR, TP-Link, eero and Nest Wifi, what you lose and how to set it up."
 pubDate: 2026-11-04
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-04
+updatedDate: 2026-12-26
 category: networking
 subcategory: routers-and-modems
 tags: [router, reset, restart, factory reset, modem, wifi, power cycle]
@@ -29,11 +30,15 @@ faq:
     a: "On many routers, about 10 seconds while it's powered on, until the lights flash or change. Some models need longer. Check the label or the manual for your model, because a short press may only restart it."
   - q: "Will resetting my router make my internet faster?"
     a: "A restart can clear temporary glitches, memory problems and stuck connections, so things may feel faster afterward. It won't increase the speed of your internet plan, and a factory reset rarely helps speed unless settings were wrong."
+  - q: "How do I reset my router without the reset button?"
+    a: "Many routers can factory reset from their app or admin page. On TP-Link, sign in at tplinkwifi.net and go to Advanced > System Tools > Backup and Restore, then select Factory Restore. eero and Google Nest Wifi reset from their apps. Menu names vary by model, so check your manual."
+  - q: "Should I restart the modem or the router first?"
+    a: "Unplug both, then plug the modem in first and wait until its online or internet light is steady. Then plug in the router. The router needs a working connection from the modem when it starts up."
   - q: "Do I need to call my ISP after a factory reset?"
     a: "Usually not for a router you own. If your router is an ISP gateway, or your connection needs a login (such as PPPoE on some DSL and fiber services), you may need details from your ISP or its app to get back online."
 ---
 
-"Reset your router" can mean two very different things. A **restart** (power cycle) turns it off and back on and fixes most everyday glitches in a couple of minutes. A **factory reset** wipes every setting and is the last resort for a forgotten password or a router that won't behave.
+To reset your router, unplug it for about 30 seconds and plug it back in. That's a **restart** (power cycle), and it fixes most slow or dropped connections in a few minutes. A **factory reset** is different: you hold the recessed reset button for about 10 seconds while the router is on, and it wipes every setting. Save it for a forgotten password or a router that won't behave.
 
 Always **try a restart first**. Restart the **modem before the router**, and only do a factory reset when you have the router's **default login details** at hand.
 
@@ -97,6 +102,30 @@ The reset button is a small recessed hole, usually on the back or bottom, labele
 
 A quick tap usually restarts the router instead of resetting it. On some ISP gateways, the WPS button sits right next to the reset hole, so make sure you're pressing the right one.
 
+### Reset button hold times by brand
+
+Hold times and light signals differ by brand. These come from each maker's own support pages. Models change, so check your manual if the router doesn't respond.
+
+| Brand | Hold the button for | What you'll see |
+|---|---|---|
+| NETGEAR | About 7 seconds; some Nighthawk models need 10 or more | The router restarts with default settings |
+| TP-Link | More than 10 seconds | Release when the SYS light flashes quickly. On a combined WPS/Reset button, under 5 seconds only starts WPS |
+| Verizon routers | 15 seconds | Wait for a steady green or white power light |
+| eero | About 15 seconds (hard reset) | Light flashes red, then blue when ready to set up. Under 8 seconds (light flashes yellow) is a soft reset that keeps your network |
+| Google Nest Wifi | 10 seconds (Nest Wifi Pro: 12) | Light flashes yellow, then goes solid yellow. Release then and don't unplug it |
+| Google Wifi | 10 seconds | Light flashes orange, then solid blue. Holding over 15 seconds cancels the reset |
+
+### No reset button, or can't reach it?
+
+You can often factory reset from the app or admin page instead:
+
+- **TP-Link:** sign in at tplinkwifi.net, go to **Advanced > System Tools > Backup and Restore** (System on some models) and select **Factory Restore**.
+- **eero:** in the eero app, tap the eero on the **Home** tab, open the menu at the top right and tap **Remove**, which returns it to factory settings.
+- **Google Nest Wifi and Google Wifi:** in the Google Home app, open the device's **Settings** and choose **Factory reset network**. This also removes it from your Google Account.
+- **Other brands:** look for Factory Defaults, Restore or Reset under a System, Administration or Maintenance menu.
+
+If the button seems to do nothing, make sure the router is powered on, hold it longer, and check you aren't pressing the WPS button.
+
 ## 5. Set the router up again
 
 1. Connect to the default Wi-Fi name on the label, or plug a computer into a LAN port with an Ethernet cable.
@@ -123,8 +152,8 @@ If you find yourself restarting it every few days, that's a sign of a deeper pro
 ## Reset didn't fix the problem?
 
 - **Connected but no internet:** the problem may be with your ISP or the modem. Check for an outage in your ISP's app or website, then follow our guide to [Wi-Fi connected but no internet](/networking/wifi-connected-no-internet/).
-- **Drops every so often:** check for overheating (give the router space and airflow), an old or loose cable, or interference from where it sits.
-- **Router won't power on or lights stay off:** try a different outlet and check the adapter is firmly plugged into the router. If the lights still stay off, the power adapter or the router itself has likely failed.
+- **Drops every so often:** check for overheating (give the router space and airflow), an old or loose cable, or interference from where it sits. Our guide to [internet that keeps disconnecting](/networking/internet-keeps-disconnecting/) goes further.
+- **Router won't power on or lights stay off:** try a different outlet and check the adapter is firmly plugged into the router. If the lights still stay off, the power adapter or the router itself has likely failed. See [router not working](/networking/router-not-working/) for more checks.
 - **One device can't connect:** forget the Wi-Fi network on that device and join it again.
 
 ## When to call your ISP

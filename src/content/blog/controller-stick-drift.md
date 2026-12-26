@@ -1,9 +1,10 @@
 ---
-title: "Controller Stick Drift: How to Fix Joystick Drift"
-description: "Controller stick drift makes your character or camera move on its own. Try firmware updates, recalibration, deadzone settings and cleaning before repair."
+title: "Controller Stick Drift: How to Fix PS5, Xbox and Switch"
+description: "Fix controller stick drift on PS5, Xbox, Switch and PC: reset and update the controller, recalibrate, clean the stick, raise the deadzone or swap the module."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: gadgets
 subcategory: gaming-controllers
 tags: [controller, stick drift, joystick, gamepad, deadzone, calibration, gaming]
@@ -29,15 +30,19 @@ faq:
     a: "Drift from normal use is often treated as a defect within the warranty period. Check the controller maker's support site and start a repair request. Opening the controller yourself usually voids the warranty, so ask first."
   - q: "Do Hall effect sticks prevent drift?"
     a: "Hall effect sticks measure position with magnets instead of a sliding contact, so they don't suffer the same physical wear. They are much less prone to drift from wear, though they can still need calibration. Some newer and third-party controllers use them."
+  - q: "How do I reset a PS5 controller to fix drift?"
+    a: "Turn off the PS5, unplug the controller, then press and hold the button inside the small hole next to the Sony logo on the back for at least 5 seconds with a pin or paperclip. Reconnect it with a USB cable and press the PS button. A reset clears glitches but won't fix a worn stick."
+  - q: "Can you calibrate an Xbox or PS5 controller?"
+    a: "Not with a built-in stick calibration tool on standard Xbox and PlayStation controllers. Update the firmware and raise the deadzone in the game instead. The DualSense Edge lets you set stick deadzones in a custom profile, and Nintendo Switch has a full calibration tool."
 ---
 
-**Stick drift** is when a controller's thumbstick sends movement while you're not touching it. Your camera slowly pans, your character walks off a ledge, or menus scroll on their own.
+To fix controller stick drift, reset and update the controller, recalibrate the stick if your system allows it, clean around the stick's base and raise the deadzone in your game. If the stick still moves on its own after that, the sensor inside is worn and needs a warranty repair, a new stick module or a new controller.
 
-Most of the time it's caused by **worn sensors inside the stick**, **dust or debris** under the stick, or a **calibration problem** after an update or a knock. Some of these you can fix at home in a few minutes. Worn sensors need a repair or a replacement controller.
+**Stick drift** is when a thumbstick sends movement while you're not touching it: the camera pans, your character walks off a ledge, or menus scroll by themselves. It's usually caused by **worn sensors inside the stick**, **dust, crumbs or sweat** under the stick, a **knock or drop**, or a **calibration problem** after an update.
 
 <figure><img src="/images/posts/controller-stick-drift-inside.svg" alt="Cutaway diagram of a thumbstick module: the stick sits on a gimbal that turns two potentiometers, one for left and right and one for up and down; a worn track or dust under the wiper gives a false reading" width="640" height="420" loading="lazy" /><figcaption>Each stick has two sensors, one per direction. Wear on either causes drift.</figcaption></figure>
 
-<div class="key"><strong>Quick answer</strong><p>Update the controller's firmware and recalibrate the sticks if your console or PC offers it. Raise the deadzone in game settings to hide mild drift. Clean around the stick with compressed air. If it keeps getting worse, use the warranty or a repair service before opening it yourself.</p></div>
+<div class="key"><strong>Quick answer</strong><p>Reset the controller, update its firmware and recalibrate the sticks if your console or PC offers it. Raise the deadzone in game settings to hide mild drift. Clean around the stick with compressed air. If it keeps getting worse, use the warranty or a repair service before opening it yourself.</p></div>
 
 ## How to tell if it's really stick drift
 
@@ -46,7 +51,16 @@ Most of the time it's caused by **worn sensors inside the stick**, **dust or deb
 3. **Try the drifting controller on another device**, such as a PC. Drift that follows the controller is a controller problem.
 4. **Use a stick tester.** Many consoles and PC tools show stick position. A dot that sits off center or jitters at rest confirms drift.
 
-## 1. Restart, recharge and re-pair
+### Fixes by console at a glance
+
+| Controller | Update it | Calibrate it | Reset it |
+|---|---|---|---|
+| PS5 DualSense | Settings > Accessories > Controller (General) | No calibration tool (Edge: deadzone in custom profiles) | Pinhole button on the back |
+| Xbox Wireless | Xbox Accessories app or Settings > Devices & connections > Accessories | No calibration tool | Turn off, remove batteries, re-pair |
+| Nintendo Switch | System Settings > Controllers and Sensors > Update Controllers | Calibrate Control Sticks in the same menu | Re-pair or use the SYNC button |
+| PC or Steam | Maker's app (PlayStation Accessories, Xbox Accessories) | Windows game controller settings or Steam | Maker's app or unplug and reconnect |
+
+## 1. Restart, recharge, reset and re-pair
 
 A low battery or a confused wireless connection can cause erratic input that looks like drift.
 
@@ -55,7 +69,9 @@ A low battery or a confused wireless connection can cause erratic input that loo
 - Charge the controller fully or fit fresh batteries.
 - Turn the console or PC off completely and back on, not just sleep mode.
 - Re-pair the controller, or connect it with a USB cable as a test.
-- Many controllers have a small reset button on the back. Check your manual for its location and how to use it.
+- **PS5 DualSense:** turn off the PS5 and unplug the controller. Press and hold the button inside the small hole next to the Sony logo on the back for at least 5 seconds with a pin or paperclip. Then connect it with a USB cable and press the PS button.
+- **Xbox Wireless Controller:** turn it off, take the batteries out for a minute, then pair it again with the pair button on the console and the small pair button on top of the controller.
+- **Other controllers:** many have a reset hole or button. Check your manual for its location and how to use it.
 
 ## 2. Update the controller firmware
 
@@ -63,8 +79,8 @@ Controllers have their own firmware, and makers release updates that can improve
 
 **Fix:**
 
-- **Xbox controllers:** use the **Xbox Accessories** app on the console or on a Windows PC to check for updates.
-- **PlayStation controllers:** the console usually prompts you when a controller update is available. Keep the console updated and accept the prompt.
+- **Xbox controllers:** press the Xbox button, go to **Profile & system > Settings > Devices & connections > Accessories**, select the controller and the **...** button to check its firmware. On a Windows PC, use the **Xbox Accessories** app.
+- **PS5 controllers:** go to **Settings > Accessories > Controller (General) > DualSense Wireless Controller Device Software**, with the controller connected by USB. On a Windows PC, PlayStation offers its [**PlayStation Accessories** app](https://www.playstation.com/en-us/support/hardware/accessories/) for controller updates. Also keep the console's system software up to date.
 - **Nintendo Switch:** look for **Update Controllers** under Controllers and Sensors in System Settings.
 - **Third-party controllers:** check the maker's app or support page.
 
@@ -76,6 +92,7 @@ Calibration tells the controller where "center" is. If that point is off after a
 
 - **Nintendo Switch:** System Settings > Controllers and Sensors > [**Calibrate Control Sticks**](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22340/~/how-to-calibrate-the-controllers). Follow the on-screen steps.
 - **PC:** in Windows, search for "Set up USB game controllers", select the controller, then open Properties. Some controllers show a **Calibrate** option there. Steam also offers controller calibration in its controller settings for many gamepads.
+- **Steam Deck:** its Controller settings include a calibration and deadzone screen for the built-in sticks.
 - **Xbox and PlayStation:** the consoles don't offer a general stick calibration tool for standard controllers. Skip to deadzone settings, and check your controller's app if it's a premium or third-party model.
 
 Leave the sticks untouched when the calibration asks for the center position.
@@ -88,7 +105,9 @@ The **deadzone** is a small area around the center where the game ignores input.
 
 - Open the game's **controls** or **controller** settings and look for "deadzone", "inner deadzone" or "stick sensitivity". The name and location vary by game.
 - Increase it in small steps until the drift stops. Too large and fine aiming feels sluggish.
-- Some controller apps and Steam Input let you set a deadzone for all games at once.
+- **DualSense Edge:** go to **Settings > Accessories > DualSense Edge Wireless Controller > Custom Profiles**, create a profile and open **Stick Sensitivity/Deadzone**.
+- **Xbox Elite Series 2:** use a custom profile in the **Xbox Accessories** app to adjust how the sticks respond.
+- Some controller apps and Steam Input let you set a deadzone for all games at once. For PC setup problems, see our guide to a [controller not connecting to a PC](/gadgets/controller-not-connecting-to-pc/).
 
 This doesn't repair the stick. It buys time while drift is mild.
 
@@ -106,7 +125,9 @@ Dust, pet hair and snack crumbs can get under the rubber skirt at the base of th
 4. Click the stick down a few times and roll it in full circles to work loose any debris.
 5. Turn it on and test again.
 
-Don't spray liquids, contact cleaner or lubricant into the controller from outside. Liquid can reach the circuit board and cause more problems than it solves.
+**If the base looks grimy or sticky,** wipe around it with a cotton swab that's only barely damp with isopropyl (rubbing) alcohol, 70% or stronger. Tilt the stick so you can reach under the rim, roll it in circles, then let the controller dry for at least 10 minutes before you turn it on.
+
+Don't spray or drip liquids, contact cleaner or lubricant into the controller from outside. Liquid can reach the circuit board and cause more problems than it solves.
 
 ## 6. Use the warranty or a repair service
 
@@ -119,6 +140,19 @@ If drift returns or gets worse after cleaning and calibration, the sensor is wor
 - **Repair shops:** local game and phone repair shops often replace stick modules. Prices vary, so compare the quote with the cost of a new controller.
 
 > **Before you open it:** Opening the controller usually **voids the warranty**. Replacing a stick module on most controllers involves soldering small joints on the circuit board. Only try it if the warranty has ended and you're comfortable with fine soldering.
+
+## 7. Swap the stick module (DualSense Edge)
+
+The PS5 **DualSense Edge** is one of the few mainstream controllers with stick modules you can replace yourself, with no tools or soldering. Left and right modules are the same part, and replacements are sold separately.
+
+**Fix:**
+
+1. Turn the controller off (hold the PS button until the light goes out) and unplug the USB cable.
+2. Slide the **RELEASE** latch on the back and lift off the front cover.
+3. Raise the release lever next to the stick, pull out the old module and slide in the new one until it clicks.
+4. Lower the lever and press the cover back on until it clicks.
+
+Sticks on standard DualSense, Xbox and Joy-Con controllers are built into the controller, not designed to be swapped by owners, so they need the warranty route or a repair shop.
 
 ## Drift that won't go away?
 

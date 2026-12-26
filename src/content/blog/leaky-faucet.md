@@ -1,9 +1,10 @@
 ---
-title: "Leaky Faucet? How to Fix a Dripping Faucet"
-description: "Fix a dripping faucet: identify compression, cartridge, ball or ceramic disc types, shut off the water and replace the worn washer, O-ring or cartridge."
+title: "How to Fix a Leaky Faucet: Washer, Cartridge or Ball"
+description: "How to fix a leaky faucet: find your faucet type and brand, shut off the water and replace the worn washer, cartridge, seats and springs or O-ring."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: leaks-and-drips
 tags: [faucet, leaks, dripping faucet, cartridge, washer, o-ring]
@@ -30,11 +31,17 @@ faq:
     a: "If the faucet is very old, the body is cracked or corroded, or parts are no longer available, a new faucet can make more sense. Otherwise a washer, O-ring or cartridge usually fixes the drip for much less."
   - q: "Is a dripping faucet worth fixing?"
     a: "Yes. A steady drip runs all day and night, adds to your water bill and can leave mineral stains. A hot water drip also wastes the energy used to heat it."
+  - q: "How do I tell which handle is leaking on a two-handle faucet?"
+    a: "Close only the hot shutoff valve under the sink and watch the spout for a few minutes. If the drip stops, the hot side needs the new part. If it keeps dripping, open the hot valve, close the cold one and check again."
+  - q: "Is it normal for a faucet to drip right after I turn it off?"
+    a: "A few drops right after shutoff are usually just water draining from the spout and aerator. A drip that keeps going after a minute or two, or starts again later, means a seal inside the valve is leaking."
   - q: "Why is water leaking from under the handle instead of the spout?"
     a: "That usually means a worn O-ring or packing around the valve stem or spout, not the main seal. Replacing the O-ring and adding a thin coat of plumber's grease normally stops it."
 ---
 
-A dripping faucet means something inside the valve no longer seals tightly when the handle is off. Water pressure pushes a little past the worn part, and it drips from the spout or seeps out around the handle. The EPA says [a faucet that drips once per second](https://www.epa.gov/watersense/fix-leak-week) can waste more than 3,000 gallons a year.
+To fix a leaky faucet, shut off the water under the sink, take off the handle and replace the worn part inside: a rubber washer, a cartridge, a set of seats and springs, or an O-ring. Which part you need depends on your faucet type and brand, and the repair usually takes under an hour with basic tools.
+
+A drip means something inside the valve no longer seals tightly when the handle is off, so water pressure pushes a little past the worn part. The EPA says [a faucet that drips once per second](https://www.epa.gov/watersense/fix-leak-week) can waste more than 3,000 gallons a year.
 
 The cause is almost always **a hardened rubber washer, a worn cartridge, or tired O-rings and seals**. The fix depends on which of the four faucet types you have, so start by identifying it.
 
@@ -47,7 +54,8 @@ The cause is almost always **a hardened rubber washer, a worn cartridge, or tire
 1. **Count the handles.** Two separate hot and cold handles are usually compression, cartridge or ceramic disc. A single lever is usually cartridge, ball or ceramic disc.
 2. **Feel how it shuts off.** If you have to turn a handle firmly until it stops, and it tightens harder as the washer wears, it is a **compression** faucet. A quarter turn or half turn to a hard stop usually means a **cartridge** or **ceramic disc** valve.
 3. **Look under the lever.** A rounded dome cap under a single lever that swings in a wide arc is typical of a **ball** faucet. A wide, flat-bottomed cylinder under the lever usually means **ceramic disc**.
-4. **Check for a brand or model.** Look on the faucet body, the escutcheon, under the sink or in the paperwork. The manufacturer's site usually has an exploded parts diagram, which removes the guesswork.
+4. **Find which side leaks (two handles).** Feel the drip: warm water points to the hot side. To be sure, close only the hot shutoff valve under the sink. If the drip stops within a few minutes, fix the hot side; if not, test the cold side the same way.
+5. **Check for a brand or model.** Look on the faucet body, the escutcheon, under the sink or in the paperwork. The manufacturer's site usually has an exploded parts diagram, which removes the guesswork.
 
 If you're still unsure, take the faucet apart (step 1 first) and compare what you find with the diagram above.
 
@@ -62,7 +70,9 @@ Every repair starts here, and skipping it is how screws end up in the drain.
 3. **Plug the drain** with the stopper or a rag, and lay a towel in the sink to protect it and catch small parts.
 4. Take a photo of each stage as you take it apart, and lay the parts out in order. That makes reassembly easy.
 
-Old shutoff valves sometimes drip from the stem once you turn them. A gentle snug of the packing nut behind the handle usually stops it. If one won't close at all, that valve may need replacing, which is a good job to hand to a plumber.
+**Stuck handle?** Don't pry against the finish. Spray a little penetrating oil around the screw and the handle base, wait 10 to 15 minutes, then wiggle it off. An inexpensive handle puller lifts a corroded handle straight off without cracking the faucet. If the handle screw is stripped, a screw extractor usually gets it out.
+
+If your main valve is hard to find, our guide on [how to shut off the water to your house](/plumbing/how-to-shut-off-water-to-house/) shows where it usually is. Old shutoff valves sometimes drip from the stem once you turn them. A gentle snug of the packing nut behind the handle usually stops it. If one won't close at all, that valve may need replacing, which is a good job to hand to a plumber.
 
 ## 2. Compression faucet: replace the washer
 
@@ -87,7 +97,7 @@ Cartridge faucets use a plastic or brass cartridge that moves up and down or rot
 
 **Fix:**
 
-1. Remove the handle. The screw is often under a decorative cap, or there is a small set screw that takes a hex key.
+1. Remove the handle. The screw is often under a decorative cap, or there is a small set screw that takes a hex key. Loosen a set screw only enough to lift the handle (Pfister uses a 3/32 inch hex key on most models), because it is tiny and easy to lose.
 2. Remove the **retaining clip** or **retaining nut** that holds the cartridge in place. Keep the clip safe, it is easy to lose.
 3. Note which way the cartridge faces (take a photo), then pull it **straight up**. Pliers help on a stuck one. Some brands need an inexpensive cartridge puller.
 4. **Take the old cartridge to the store** and buy an exact match, or order by the faucet's model number.
@@ -103,7 +113,11 @@ A ball faucet has a rotating ball with holes that line up with the hot and cold 
 2. Loosen the set screw and remove the handle. Unscrew the dome cap.
 3. Lift out the cam, the cam washer and the ball. Note how the ball sits.
 4. Use a small screwdriver to lift out the old seats and springs from the faucet body.
-5. Press new springs and seats into place, refit the ball, cam and cap, and snug the adjusting ring just enough to stop leaks without making the handle stiff.
+5. Press new springs into the holes, then the new seats over them.
+6. Check the ball. If it's scratched, pitted or worn flat, replace it too.
+7. Refit the ball, cam and cap, then tighten the adjusting ring only until water stops leaking around the stem. Delta warns that [overtightening the adjusting ring](https://www.deltafaucet.com/node/853) wears the new parts out early.
+
+If the cam turns along with the cap when you try to unscrew it, stop and call a plumber rather than forcing it.
 
 If water leaks from around the spout collar instead, replace the O-rings on the faucet body at the same time (step 6).
 
@@ -119,6 +133,19 @@ Ceramic disc faucets use two polished discs that slide over each other. The disc
 4. Reassemble and turn the water on **slowly**. A sudden blast of pressure can crack a ceramic disc.
 
 If a disc is chipped or cracked, replace the whole cylinder.
+
+## Find the right part for your brand
+
+Parts that look alike often aren't interchangeable, so match them to your faucet before you buy. Look for the model number on the original paperwork, or match photos with the maker's online product finder.
+
+| Brand | Usual valve in single-handle faucets | How to get the right part |
+|---|---|---|
+| Moen | Cartridge (one per handle) | Cartridges differ between Moen models. Use the parts sheet for your model on moen.com, or call 1-800-BUY-MOEN |
+| Delta | Ball (older single lever) or cartridge | Ball faucets use the Delta RP4993 seats and springs. For cartridges, look up your model's parts list on deltafaucet.com |
+| Pfister | Cartridge | Find your model's Maintenance Guide on pfisterfaucets.com for the cartridge part number. Tick "show discontinued items" for faucets over 5 years old |
+| Kohler, American Standard, Glacier Bay and others | Cartridge, often ceramic disc | Look up the model on the brand's site, or take the old cartridge to the store to match it |
+
+If the faucet is still under warranty, check the brand's warranty page before buying anything. The maker may send a replacement part under warranty.
 
 ## 6. Leaking at the handle or base: replace the O-rings
 
@@ -142,11 +169,21 @@ The brass seat that the washer presses against can get pitted or grooved by year
 - Seats that don't unscrew can sometimes be smoothed with a **seat dresser** (reseating tool).
 - If the seat can't be removed or dressed, replacing the faucet is often the simpler answer.
 
+## Leaking under the sink instead?
+
+A puddle in the cabinet is usually not the faucet valve at all. Dry everything, then run cold water, hot water and the drain in turn, watching each connection with a flashlight.
+
+- **Supply line nut** at the shutoff valve or the faucet: snug it gently with a wrench. If it still weeps, replace the supply line with one the same length and thread size.
+- **Supply line itself** wet or bulging: replace it, since braided lines can burst.
+- **Drain or pop-up stopper nut:** hand-tighten the nut behind the drain pipe.
+- **Water on top of the counter around the base:** usually the base O-rings (step 6) or a worn gasket under the faucet.
+
 ## Still dripping after a new part?
 
 - **Wrong part.** A cartridge that is a few millimeters off, or a washer that is too thin, won't seal. Compare it with the old one again.
-- **Debris in the valve.** Grit can lodge between new parts. Remove the part, flush the line briefly with the water on (into a bucket) and reinstall.
+- **Debris in the valve.** Grit loosened during the repair can lodge between new parts. Unscrew the aerator from the spout tip, open the handle and run the water for about a minute to flush the line, then clean the aerator screen and refit it. If it still drips, take the part out and check it for grit.
 - **Damaged seat or body.** Pitting or corrosion inside the faucet body can't be fixed with new parts alone.
+- **A tub or shower is dripping too.** The same parts wear the same way. See our guide to a [leaking shower faucet](/plumbing/leaking-shower-faucet/).
 - **High water pressure.** Very high pressure wears parts faster and can push past seals. If several fixtures drip or bang, check your pressure. Our guide to [low water pressure](/plumbing/low-water-pressure/) explains how to test it with a simple gauge.
 
 Curious how much a drip is costing you? You can estimate it with this [water leak calculator](https://zentacalculator.com/ecology/water-leak/).
