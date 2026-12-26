@@ -1,13 +1,13 @@
 ---
-title: "Netflix Not Working on Your TV? 9 Fixes for Any Streaming App"
-description: "Netflix or another streaming app not working on your smart TV or streaming stick? Check for an outage, restart, reinstall, update, then fix network and HDMI."
+title: "Netflix Not Working on TV? 9 Fixes for Smart TVs and Sticks"
+description: "Netflix not working on your Samsung, LG or other smart TV? Restart the TV and router, sign out, reinstall and update, then fix error codes like tvq-st-131."
 pubDate: 2026-11-30
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-30
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: streaming-problems
-tags: [streaming, netflix, smart tv, streaming stick, apps, hdmi, wi-fi]
+tags: [streaming, netflix, smart tv, samsung tv, lg tv, error codes, streaming stick, apps, hdmi, wi-fi]
 image: { src: /images/featured/netflix-not-working-on-tv.webp, alt: "Illustration of a TV showing a stalled loading circle, with a streaming stick plugged into its side and a weak Wi-Fi signal" }
 difficulty: easy
 time: 10 to 30 min
@@ -31,11 +31,17 @@ faq:
     a: "Streaming services stop supporting older TVs and devices over time, usually because the device can no longer run the current app or its security requirements. If the app is gone or says the device is no longer supported, a low-cost streaming stick plugged into an HDMI port is the usual fix."
   - q: "Can a VPN stop streaming apps from working?"
     a: "Yes. Many streaming services detect VPN and proxy connections and may refuse to play, show an error or show a different catalog. Turn the VPN off on the TV, the streaming stick or the router and try again."
+  - q: "What does Netflix error tvq-st-131 mean?"
+    a: "Netflix says tvq-st-131 usually means a network problem is stopping the TV from reaching Netflix, often with a \"Couldn't connect to Netflix\" message. Restart the TV and your modem and router, turn off any VPN or custom DNS, and move the router closer if Wi-Fi is weak."
+  - q: "Why does Netflix keep crashing or freezing on my TV?"
+    a: "Netflix says freezing usually means data stored on the TV needs refreshing, or a network problem is interrupting it. Unplug the TV for a minute, sign out of Netflix and back in, then reinstall or update the app. On a Samsung TV, resetting Smart Hub is the next step."
   - q: "Why are none of my streaming apps working on my TV?"
     a: "When every app fails at once, the cause is usually the network or the TV itself, not the apps. Restart the router, unplug the TV for 60 seconds, then check the date and time and run a software update. If you use a streaming stick, restart that too."
 ---
 
-When Netflix or another streaming app stops working on your TV, it might refuse to open, freeze on a loading screen, show an error, or play sound over a black picture. The same steps work for most services, whether the app is built into a smart TV or runs on a streaming stick or box.
+If Netflix is not working on your TV, unplug the TV for a minute, restart your modem and router, then sign out of Netflix and back in. If it still fails, reinstall or update the app and the TV's software; those steps fix most cases on Samsung, LG, Sony, Vizio and other smart TVs, and on streaming sticks too.
+
+The app might refuse to open, freeze on a loading screen, keep crashing, show an error code such as tvq-st-131, or play sound over a black picture. The same steps work for Hulu, Disney+, YouTube and other apps.
 
 Most of the time the cause is **a stuck app, a TV that hasn't fully restarted in weeks, or a network problem**. Less often it's **an outage on the service's end, an outdated app or TV, or an HDMI copy protection problem** with an external device.
 
@@ -49,7 +55,7 @@ Most of the time the cause is **a stuck app, a TV that hasn't fully restarted in
     - **Fails on the phone too?** It's probably the service or your account (fixes 1 and 5).
     - **Works on the phone?** The problem is on the TV or streaming device (fixes 2 to 9).
 2. **Open a different streaming app on the TV.** If every app fails, suspect the network, date and time, or TV software (fixes 6 to 8). If only one app fails, focus on that app (fixes 2 to 5).
-3. **Note any error message or code** and search for it on the service's own help site. Codes mean different things on different services.
+3. **Note any error message or code.** Common Netflix codes are in the error code table below; for other apps, search the code on the service's own help site.
 4. **If you use a streaming stick through a soundbar or receiver,** try plugging it straight into the TV (fix 9).
 
 ## 1. Check whether the service is down
@@ -79,10 +85,12 @@ Turning a TV off with the remote often puts it into standby rather than a full s
 **Fix:**
 
 1. Unplug the TV (and [the streaming stick or box](https://support.roku.com/en-us/article/29562302017815), if you use one) from the wall outlet or power strip.
-2. Wait about a minute.
+2. Press the TV's power button once while it's unplugged, then wait about a minute. Netflix suggests leaving a smart TV unplugged for 3 minutes if you skip the button press.
 3. Plug it back in, turn it on and open the app.
 
-While you're at it, restart your router too if other devices on the network have been slow or dropping out.
+On many Samsung TVs you can do a similar full restart with the remote: with the TV on, press and hold the power button until the TV turns off and the Samsung logo appears again.
+
+While you're at it, restart your network: turn off the TV, unplug the modem and router for 30 seconds, plug them back in, and wait about a minute for them to reconnect before turning the TV on.
 
 ## 4. Clear the app's cache or reinstall it
 
@@ -102,9 +110,11 @@ A sign-in that has gone stale or a profile glitch can stop playback or cause acc
 
 **Fix:**
 
-1. Sign out inside the app (usually under settings, help or your profile).
-2. Restart the app and sign back in.
-3. If you can't reach the sign-out option, many services let you sign out of all devices from your account page on their website. You'll then need to sign in again on every device.
+1. **In Netflix:** on the Netflix home screen, press Back on the remote to open the menu. Select **Get Help** (at the bottom of a left-side menu, or under your profile icon if the menu is at the top), then **Sign out** and **Yes**.
+2. **On an error screen:** select **More Details**, then **Sign out** or **Reset**.
+3. **No menu at all?** On the Netflix screen, press Up, Up, Down, Down, Left, Right, Left, Right, Up, Up, Up, Up on the remote, then choose Sign out, Reset or Deactivate.
+4. Sign back in and try again. For other apps, sign out under the app's settings, help or profile menu.
+5. If you can't reach any sign-out option, most services let you sign out of all devices from your account page on their website. You'll then need to sign in again on every device.
 
 Also check your account on the service's website: an expired payment, a plan that allows fewer screens than you're using, or rules about use outside your household can all block playback. The service's error message usually says which.
 
@@ -116,6 +126,7 @@ Services update their apps regularly, and an old version may stop working with t
 
 - Look for a software or firmware update option in your TV's or streaming device's settings and install anything available. Leave the TV powered on until it finishes.
 - Update the app from the TV's app store, or turn on automatic app updates if your TV has the option.
+- On Samsung and LG TVs, the update is usually under **Settings > All Settings > Support > Software Update**. Menus vary by year, so check your manual if yours differs.
 - If the TV says there are no updates and the app still fails, see the older TV section below.
 
 ## 7. Check your network, DNS and VPN
@@ -124,11 +135,12 @@ If every app on the TV fails to load, or apps open but nothing plays, the TV may
 
 **Fix:**
 
-- **Check the connection:** run the network test in your TV's settings if it has one. If the TV won't connect at all, see [smart TV won't connect to Wi-Fi](/tv-audio/smart-tv-wont-connect-wifi/).
+- **Check the connection:** run the network test in your TV's settings if it has one. In Netflix, **Get Help > Check Your Network** tests the connection from inside the app.
+- **Check the speed:** Netflix recommends about 3 Mbps for HD, 5 Mbps for Full HD and 15 Mbps for 4K. Hotspots, satellite and crowded public Wi-Fi can fall short. If the TV won't connect at all, see [smart TV won't connect to Wi-Fi](/tv-audio/smart-tv-wont-connect-wifi/).
 - **Try a cable:** if the TV is near the router, an Ethernet cable rules out Wi-Fi problems.
 - **Reset DNS:** if you or someone else ever set a custom DNS server on the TV or router, switch the TV back to automatic DNS and test again.
 - **Turn off any VPN:** many streaming services block VPN and proxy connections. Turn off the VPN on the TV, stick or router.
-- **Try another network:** connect the TV to a phone hotspot for a minute. If the app works there, the problem is your home network or internet provider, not the TV.
+- **Try another network:** connect the TV to a phone hotspot for a minute. If the app works there, the problem is your home network or internet provider, not the TV. If the TV says it's connected but nothing loads, see [Wi-Fi connected but no internet](/networking/wifi-connected-no-internet/).
 
 ## 8. Fix the date and time
 
@@ -154,7 +166,29 @@ When a streaming stick, box or game console connects through a soundbar, AV rece
 4. Turn everything off, then power it on in order: TV first, then the soundbar or receiver, then the streaming device.
 5. Check for firmware updates for the soundbar or receiver, and check its manual for HDCP or 4K settings.
 
-If the stick itself freezes or shows a black screen, see [Roku or streaming stick not working](/tv-audio/roku-not-working/).
+If the stick itself freezes or shows a black screen, see [Roku or streaming stick not working](/tv-audio/roku-not-working/). If you get sound but no picture on every input, not just in Netflix, see [TV has sound but no picture](/tv-audio/tv-has-sound-but-no-picture/).
+
+## Netflix error codes on TV
+
+Netflix shows a code at the bottom of most error screens. Search the exact code on [Netflix's help center](https://help.netflix.com/en/node/62405), since the meaning can change with the letters and numbers after it. These are the ones TV owners see most:
+
+| Code | What Netflix says it means | Start with |
+|---|---|---|
+| tvq-st-131 (and other tvq codes) | A network problem is stopping the TV reaching Netflix ("Couldn't connect to Netflix") | Fixes 3 and 7 |
+| NW-2-5 | The TV took too long to connect, usually a home network or internet problem | Fixes 3 and 7 |
+| UI-800-3 | Data stored on the TV needs refreshing, or a network problem stopped Netflix opening | Fixes 3, 5 and 4 |
+
+If a code stays after those fixes, call your internet provider and ask them to check DNS and whether your TV can reach Netflix.
+
+## Samsung and LG TV extra steps
+
+These brand tools go one step further. Both sign you out of your apps, so have your passwords ready.
+
+**Samsung: reset Smart Hub.** Smart Hub is the app and account system on Samsung TVs, and resetting it clears corrupted app data. Switch to live TV or an HDMI input first (it won't reset while an app is open), then go to **Settings > Support > Device Care > Self Diagnosis > Reset Smart Hub** and enter your PIN (0000 unless you changed it). On some models it's **Settings > Support > Self Diagnosis > Reset Smart Hub**. Afterward, reinstall Netflix from the Apps screen if it's gone, and sign in again.
+
+**LG: reinstall and check the country.** Delete Netflix from the home screen's app list, restart the TV, then reinstall it from the LG app store. Also check that the TV's location or country setting in the general settings matches where you live, since a wrong region can stop apps from working.
+
+**Last resort: factory reset.** It clears every app and setting, so try it only after the steps above fail. If Netflix still won't work afterward, contact the TV maker's support.
 
 ## App missing or won't open on an older TV?
 

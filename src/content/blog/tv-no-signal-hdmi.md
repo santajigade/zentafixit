@@ -1,10 +1,10 @@
 ---
-title: "TV Says No Signal? 9 Fixes for HDMI, Cable Box and More"
-description: "TV says No Signal even though everything is plugged in? Check the input, HDMI cable and port, cable box, CEC, resolution and HDCP with these simple fixes."
+title: "TV Says No Signal? 9 HDMI Fixes for Samsung, LG and More"
+description: "TV says No Signal but everything is plugged in? Pick the right input on Samsung, LG, TCL, Vizio or Roku TV, then check the HDMI cable, port and cable box."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: hdmi-and-connectivity
 tags: [hdmi, tv, no-signal, 4k, soundbar, receiver, hdcp]
@@ -35,9 +35,11 @@ faq:
     a: "It means the TV is on and working, but the input it's set to isn't receiving a picture. The cause is almost always outside the screen itself: the wrong input, a device that's off or asleep, a loose or faulty cable, or a cable box that has lost its own signal."
   - q: "Why did my TV suddenly start saying No Signal?"
     a: "A sudden No Signal after it worked fine usually means a device went to sleep, the input changed after a power cut, a cable was knocked loose, or a cable box lost its service. Check the input, then unplug the TV and the device for 60 seconds and plug them back in."
+  - q: "How do I change the input on a Samsung, LG or Roku TV?"
+    a: "On Samsung, press Home and choose Connected Devices or Source. On LG, press Input, or press and hold the Home button if your remote has no Input button. On a Roku TV, press Home and select the HDMI tile with the matching number."
 ---
 
-A **No Signal** message means the TV is working but isn't receiving a picture on the input you've selected. The TV, the cable and the device (cable box, streaming stick, game console or computer) all have to be on, connected and agreeing on the same format.
+A **No Signal** message means your TV is working, but the input it's set to isn't receiving a picture. Usually the fix is to press **Input** or **Source** and choose the HDMI port the cable is actually plugged into, or to turn on the cable box, streaming stick or console.
 
 Most of the time the cause is simple: the **wrong input is selected**, the **device is off or asleep**, or the **cable is loose or faulty**. Less often, the TV and device fail a **format or copy protection handshake**, especially through a receiver or soundbar.
 
@@ -47,11 +49,12 @@ Most of the time the cause is simple: the **wrong input is selected**, the **dev
 
 ## How to tell what's causing it: quick test
 
-1. **Read the port number** on the back of the TV where the cable is plugged in, then select that same input with the remote.
-2. **Plug a different device** (a streaming stick or game console you know works) into the same port with the same cable.
+1. **Press Home or Menu** on the TV remote. If the TV's own menu appears, the TV is fine and the problem is the input, the cable or the device.
+2. **Read the port number** on the back of the TV where the cable is plugged in, then select that same input with the remote.
+3. **Plug a different device** (a streaming stick or game console you know works) into the same port with the same cable.
     - **It works?** The original device or its settings are the problem (fixes 2, 7, 8).
     - **Still no signal?** The cable, the port or the TV is the problem (fixes 3, 4, 9).
-3. **If you use a receiver or soundbar** in between, connect the device straight to the TV. If that works, the problem is in the middle box (fix 6).
+4. **If you use a receiver or soundbar** in between, connect the device straight to the TV. If that works, the problem is in the middle box (fix 6).
 
 ## 1. Select the right input (source)
 
@@ -62,6 +65,18 @@ TVs number their HDMI ports (HDMI 1, HDMI 2 and so on), and the TV only shows th
 - Press **Input** or **Source** on the remote and step through each HDMI input slowly. Give each one a few seconds.
 - Match the input to the number printed beside the port on the TV.
 - If the remote is lost, most TVs have an input button on the side, bottom or back of the set. Check your manual.
+
+Where the input menu lives depends on the brand:
+
+| TV brand | How to pick the input |
+| --- | --- |
+| Samsung | Press **Home**, go to **Connected Devices** (or **Source**), then pick the HDMI port |
+| LG | Press **Input**. No Input button? Press and hold **Home** to open the input list |
+| Roku TV (TCL, Hisense, onn and others) | Press **Home** and select the **HDMI 1**, **HDMI 2** or **HDMI 3** tile |
+| Vizio | Press **Input** on the remote and step through the HDMI inputs |
+| Sony | Press **Input**, **Source** or **TV/VIDEO**, then pick the HDMI input |
+
+**Roku TV input tile missing?** On TCL Roku TVs, go to **Settings > TV inputs**, pick the HDMI port and choose **Set up input**. The tile then shows up on the Home screen. A tile that says No signal means the TV sees the port but nothing is coming in, so move on to the device and cable checks.
 
 ## 2. Make sure the device is on and awake
 
@@ -84,6 +99,8 @@ HDMI connectors are a friction fit and can work loose, especially behind a wall-
 3. Swap in a **known-good cable**, ideally a short one. If the new cable works, throw away the old one.
 4. Avoid tight bends right at the connector. Leave some slack so the plug isn't being pulled.
 
+**Samsung owners:** many recent models can test the cable for you. Go to **Settings > Support > Device Care > Self Diagnosis > Signal Information** and run the **HDMI Cable Test**. Samsung notes in its [no picture troubleshooting guide](https://www.samsung.com/us/support/troubleshooting/TSG10002233/) that the test works on cables under about 6 feet and isn't on older models.
+
 ## 4. Power cycle the TV and source in the right order
 
 The TV and the device exchange information over HDMI when they first connect. If that exchange gets stuck, a full power cycle usually clears it. A plain off and on with the remote often isn't enough, because many TVs only go into standby.
@@ -104,6 +121,7 @@ HDMI-CEC lets devices control each other over the cable, for example turning on 
 - Turn off HDMI-CEC in the TV's settings (look under general, external device or input settings, and check your manual for the exact name).
 - Turn it off on the device too if it has a CEC option.
 - Power cycle both (fix 4) and test. If the picture comes back, leave CEC off or turn it back on after a firmware update.
+- **Roku streaming player keeps grabbing the TV?** On the Roku, go to **Settings > System > Control other devices** and uncheck **1-touch play**.
 
 ## 6. Take the receiver or soundbar out of the chain
 
@@ -116,7 +134,7 @@ An AV receiver, soundbar, HDMI switch or splitter sits between the device and th
 1. Connect the device **straight to the TV** with a known-good cable.
 2. If that works, the receiver or soundbar is the problem. Power cycle it, check it's set to the right input, and update its firmware.
 3. Check that its HDMI input and output are rated for the format you're sending (for example 4K at 60Hz with HDR, or 4K at 120Hz). The manual or the label by the ports will tell you.
-4. A common fix is to connect the device directly to the TV and send sound to the soundbar or receiver through the TV's **HDMI ARC or eARC** port instead.
+4. A common fix is to connect the device directly to the TV and send sound to the soundbar or receiver through the TV's **HDMI ARC or eARC** port instead. Our guide to [HDMI ARC vs eARC](/tv-audio/hdmi-arc-vs-earc/) explains which port to use.
 
 ## 7. Lower the resolution or refresh rate
 
@@ -165,10 +183,13 @@ If the TV shows No Signal only on the cable or satellite box, the TV is usually 
 - **Check the box is on.** Look for its power or clock light. Press the power button on the box, not just the TV remote.
 - **Restart the box.** Unplug it for 60 seconds, plug it back in and wait a few minutes for it to fully start.
 - **Tighten the coax cable** on the back of the box and at the wall outlet, finger tight.
+- **Remove splitters** on the coax line if your provider doesn't require them, and connect the cable straight to the box.
+- **Satellite:** heavy rain, snow or a new tree branch in front of the dish can block the signal. It usually returns when the weather clears.
 - **Check for an outage** in your provider's app or website, especially after a storm.
-- **Using an antenna?** Set the TV's input to **TV**, **Antenna** or **Air**, not HDMI, then run a **channel scan** from the TV's settings.
+- **Using an antenna?** Set the TV's input to **TV**, **Antenna** or **Air**, not HDMI, then run a **channel scan** from the TV's settings. On LG TVs from 2021 on, it's **Settings > All Settings > General > Channels > Channel Tuning > Auto Tuning**.
+- **Older VCR or box on coax?** Some older devices output on **channel 3 or 4**. Tune the TV to that channel, then use the device's own remote.
 
-If your streaming stick shows nothing, see [Roku or streaming stick not working](/tv-audio/roku-not-working/). If the TV itself won't power on, see [TV won't turn on](/tv-audio/tv-wont-turn-on/).
+If you hear sound but see only a black screen, that's a different fault: see [TV has sound but no picture](/tv-audio/tv-has-sound-but-no-picture/). If your streaming stick shows nothing, see [Roku or streaming stick not working](/tv-audio/roku-not-working/). If the TV itself won't power on, see [TV won't turn on](/tv-audio/tv-wont-turn-on/).
 
 ## Still no signal? Update firmware, then reset
 

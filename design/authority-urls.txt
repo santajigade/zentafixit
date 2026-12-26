@@ -383,3 +383,10 @@ https://ring.com/support/articles/6nmmg/ring-devices-and-extreme-temperatures  #
 https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/keeping-food-safe-during  # fridge-food-after-power-outage
 https://www.esfi.org/outdoor-decoration-safety-tips/  # outdoor-lights-tripping-gfci-rain
 https://www.cpsc.gov/content/cpsc-announces-holiday-season-decorating-safety-tips  # outdoor-lights-tripping-gfci-rain
+
+## Added Dec 26, 2026 (guide upgrades)
+https://assets.dewalt.com/GLOBALBOM/QU/DCB606C/1/Instruction_Manual/EN/NA485664_man_battery_charger_DCB1106_NA.pdf  # drill-battery-not-charging
+https://support.apple.com/guide/mac-help/change-order-network-services-mac-mchlp2711/mac  # ethernet-not-working
+https://help.netflix.com/en/node/62405  # netflix-not-working-on-tv
+https://www.samsung.com/us/support/troubleshooting/TSG10002233/  # tv-no-signal-hdmi
+https://www.samsung.com/us/support/troubleshoot/TSG10002218  # tv-wont-turn-on

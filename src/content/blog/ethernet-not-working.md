@@ -1,10 +1,10 @@
 ---
-title: "Ethernet Not Working? 8 Fixes for a Wired Connection"
-description: "Ethernet not working on your PC, console or TV? Check link lights, cables and ports, then fix adapter, driver, IP and powerline adapter problems step by step."
+title: "Ethernet Not Working or Connected but No Internet? 9 Fixes"
+description: "Ethernet not working, or connected with no internet? Check the lights, cable and port, then fix adapter, driver, IP and Unidentified network errors."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: networking
 subcategory: ethernet-and-powerline
 tags: [ethernet, wired, network cable, router, powerline, windows, adapter]
@@ -33,9 +33,15 @@ faq:
     a: "Cat 5e or Cat 6 cable handles gigabit home internet. Cat 6 has a little more headroom. Pick a length that reaches without being stretched tight, and avoid flat cables pinched under doors."
   - q: "Why does Ethernet say connected but there's no internet?"
     a: "The cable link to your router is working, but the router isn't getting internet from the modem or your provider. Check whether Wi-Fi devices are online too. If nothing is online, restart the modem and router and check the modem's online light."
+  - q: "What does Unidentified network mean on Ethernet?"
+    a: "Windows can see a wired link but didn't get a valid address from the router, so it can't identify the network. Restart the router, check that IP assignment is set to Automatic (DHCP), then reset the network stack with the netsh and ipconfig commands in an admin Command Prompt."
+  - q: "Why is my Ethernet slower than my Wi-Fi?"
+    a: "Usually the wired link has dropped to 100 Mbps because of a damaged cable, an old Cat 5 cable or a weak port, while a modern Wi-Fi 6 or Wi-Fi 7 connection can run faster than that. Check the link speed, swap the cable and try another router port. Powerline adapters in the path are also often slower than good Wi-Fi."
 ---
 
-When a wired connection fails, your computer, console or TV usually says **"network cable unplugged"**, shows no internet, or simply never gets an address. Ethernet is simpler than Wi-Fi, so the fault is almost always in one of a few places along the wire.
+If Ethernet isn't working, swap the cable, move it to another router port and restart the router: those three steps fix most wired problems. If the port lights are on but you get **"No internet"** or **"Unidentified network"**, the wiring is fine and the fix is in the device's settings: the adapter, its driver or its IP address.
+
+Your device may also say **"network cable unplugged"** or never get an address. Ethernet is simpler than Wi-Fi, so the fault is almost always in a few places along the wire.
 
 The most common causes are **a bad or loose cable**, **a dead port on the router**, **a disabled Ethernet adapter or broken driver**, and **wrong IP settings**. If you use **powerline adapters**, add pairing problems and surge strips to that list. Start at the lights, because they tell you which half of the problem you're in.
 
@@ -45,9 +51,9 @@ The most common causes are **a bad or loose cable**, **a dead port on the router
 
 ## How to tell what's causing it: quick test
 
-1. **Check whether Wi-Fi works** on the same device or another device. If nothing in the house has internet, the problem is the modem or your provider, not the cable. See [Wi-Fi connected but no internet](/networking/wifi-connected-no-internet/) for that.
+1. **Check whether Wi-Fi works** on the same device or another device. If nothing in the house has internet, the problem is the modem or your provider, not the cable. See [Wi-Fi connected but no internet](/networking/wifi-connected-no-internet/) for that. Then **turn Wi-Fi off** on the device you're testing, so a working Wi-Fi link can't hide a dead wired one.
 2. **Look at the lights** where the cable plugs into the router and into your device. Dark on both ends points to the cable, a port or the adapter (fixes 1 to 4).
-3. **Lights on but no internet?** The wiring is probably fine. Focus on settings and drivers (fixes 4 to 6).
+3. **Lights on but no internet?** The wiring is probably fine. On Windows 11, open **Settings > Network & internet**: Ethernet should say **Connected**. If it says **Action needed**, **No internet** or **Unidentified network**, focus on settings and drivers (fixes 4 to 6 and 9).
 4. **Plug a different device** (a laptop, for example) into the same cable. If that works, the problem is on the first device.
 
 ## 1. Check the link lights on both ends
@@ -59,16 +65,16 @@ Most Ethernet ports have one or two small lights. A steady **link** light means 
 - Look at the router port and the device port with the cable plugged in. Wait about 10 seconds after plugging in.
 - **No light at either end:** the cable, one of the ports, or the adapter is the problem. Go to fixes 2 to 4.
 - **Light on the router but not on the device** (or the reverse): suspect the cable's plug at the dark end, or that port.
-- Light colors (green, amber, white) often show speed, but they mean different things on different brands. Check your manual before reading too much into the color.
+- Light colors (green, amber, white) often show speed, but meanings vary by brand. Check your manual.
 
 ## 2. Reseat or swap the cable
 
-Ethernet cables fail more often than people think. The little plastic clip breaks so the plug sits loose, the cable gets crushed under furniture, or a pet chews it.
+Cables fail more often than people think: the plastic clip breaks, the cable gets crushed under furniture, or a pet chews it.
 
 **Fix:**
 
 1. Unplug both ends and push them back in until you hear or feel a **click**.
-2. Look at the plugs. A broken clip, bent pins or a cracked housing means replace the cable.
+2. Look at the plugs. A broken clip, bent pins or a cracked housing means replace the cable. Shine a flashlight into the port too: bent contacts or debris inside it can stop a good cable from connecting. Blow dust out with compressed air, and leave bent contacts to a repair shop.
 3. **Swap in a cable you know works**, such as the one from a game console or the one in the router box.
 4. If you're going through a **wall jack**, test with a cable run directly from the router to the device. If that works, the wall jack or the cable inside the wall is the problem.
 
@@ -76,7 +82,7 @@ For home internet, **Cat 5e or Cat 6** cable is plenty. Very old cables marked C
 
 ## 3. Try a different router port and restart the router
 
-Router ports can fail, especially after a power surge or a storm. Restarting the router also clears a stuck switch chip, which is more common than a truly dead port.
+Router ports can fail after a power surge or storm. A restart clears a stuck switch chip, which is more common than a truly dead port.
 
 **Fix:**
 
@@ -84,6 +90,7 @@ Router ports can fail, especially after a power surge or a storm. Restarting the
 - Restart the router by unplugging its power for about 30 seconds.
 - If you have a separate **network switch** between the router and your device, make sure it has power, then try plugging the device straight into the router to rule the switch out.
 - If one port never lights up with any cable or device, that port is likely dead. Use another one, or replace the router if several are dead.
+- Check the router's app or web page for a **firmware update**. Updates often fix port and connection bugs.
 
 If no device in the house can get online, check your modem's lights with our [modem lights guide](/networking/modem-lights-meaning/) and see [how to reset a router](/networking/how-to-reset-router/) the right way.
 
@@ -95,13 +102,19 @@ A disabled adapter looks exactly like an unplugged cable. It can get switched of
 
 1. Press **Windows + R**, type `ncpa.cpl` and press Enter. This opens **Network Connections** in Windows 10 and 11.
 2. Find **Ethernet**. If it's gray and says **Disabled**, right-click it and choose **Enable**.
-3. If it says **Network cable unplugged** with a known-good cable, go back to fixes 2 and 3, then fix 5.
+3. If it's enabled but has no internet, right-click it, choose **Disable**, wait a few seconds, then choose **Enable**. This restarts the adapter and often clears a stuck connection.
+4. If it says **Network cable unplugged** with a known-good cable, go back to fixes 2 and 3, then fix 5.
 
-**Fix on a Mac:** open **System Settings > Network** and check that Ethernet (or your USB adapter) is listed and shows **Connected**. If it isn't listed, unplug and replug the adapter.
+**Fix on a Mac:** open **System Settings > Network** and check that Ethernet (or your USB adapter) is listed and shows **Connected**. If it isn't listed, unplug and replug the adapter. When Wi-Fi and Ethernet are both on, your Mac [uses the service at the top](https://support.apple.com/guide/mac-help/change-order-network-services-mac-mchlp2711/mac) of its list first. To put Ethernet first, click the **Action** pop-up menu (the three dots) at the bottom of the list, choose **Set Service Order**, drag Ethernet above Wi-Fi and click **OK**.
 
 **On a console, TV or streaming box:** go to its network settings and choose wired or Ethernet setup. Many devices use Wi-Fi until you tell them to use the cable.
 
-**USB and USB-C Ethernet adapters and docks:** try another USB port, plug the dock's own power supply in if it has one, and unplug and replug the adapter.
+**Laptop port, USB-C adapter or dock:** many thin laptops have no Ethernet port and rely on an adapter or dock.
+
+- Try another USB port, plug the dock's own power supply in if it has one, and unplug and replug the adapter.
+- Plug the same adapter into another computer. If it fails there too, the adapter is bad. Basic USB adapters are cheap to replace.
+- Docks often need their own driver or firmware from the dock or laptop maker's support page.
+- If a built-in laptop port fails with every cable but a USB adapter works, the port has failed. Keep using the adapter.
 
 ## 5. Update or reinstall the network driver
 
@@ -114,8 +127,8 @@ A broken or outdated driver can stop the adapter working, often right after a Wi
 1. Right-click the **Start** button and open **Device Manager**.
 2. Expand **Network adapters** and find the Ethernet one (names often include Ethernet, GbE, or Family Controller).
 3. A yellow warning icon means a driver problem. Right-click it and choose **Update driver**.
-4. If that doesn't help, choose **Uninstall device**, then restart the PC. Windows reinstalls a driver automatically.
-5. For the best driver, download it from your PC or motherboard maker's support page using another device. Our guide to [updating drivers in Windows 11](/pc-laptops/update-drivers-windows-11/) walks through it.
+4. If that doesn't help, choose **Uninstall device**, tick **Attempt to remove the driver for this device**, choose **Uninstall**, then restart the PC. Windows reinstalls a driver automatically.
+5. For the best driver, download it from your PC or motherboard maker's support page before you uninstall, and save it to a USB drive in case the PC can't get online afterward. Our guide to [updating drivers in Windows 11](/pc-laptops/update-drivers-windows-11/) walks through it.
 
 If the Ethernet adapter doesn't appear at all, even under **View > Show hidden devices**, check that it isn't turned off in the BIOS or UEFI settings (check your PC manual), or the port may have failed.
 
@@ -128,15 +141,15 @@ Your device needs an address from the router, handed out automatically by a feat
 1. Open **Command Prompt** and run `ipconfig`. Look at the Ethernet adapter's IPv4 address.
 2. An address starting with **169.254** means the device didn't get one from the router. Restart the router and the device.
 3. To check for a static address in Windows 11, go to **Settings > Network & internet > Ethernet**, find [**IP assignment**](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/essential-network-settings-and-tasks-in-windows) and choose **Edit**. Set it to **Automatic (DHCP)**. Do the same for **DNS server assignment** unless you set a custom DNS on purpose.
-4. Then, in an admin Command Prompt, run `ipconfig /release`, `ipconfig /renew` and `ipconfig /flushdns`.
+4. Then renew the address with the commands in fix 9.
 
 **Fix on a Mac:** in **System Settings > Network > Ethernet > Details > TCP/IP**, set Configure IPv4 to **Using DHCP**, then click **Renew DHCP Lease**.
 
-If a VPN is running, disconnect it and test again. VPNs can take over the wired connection too.
+If a VPN is running, disconnect it and test again. VPNs can take over the wired connection too. Third-party antivirus or firewall software can also block a new network, so pause it briefly to test, then turn it back on.
 
 ## 7. Fix powerline adapters that won't connect
 
-Powerline adapters send your network through the home's electrical wiring. They're handy, but they're picky about where and how they're plugged in.
+Powerline adapters send your network through the home's electrical wiring. They're handy, but they're picky about where and how they're plugged in. Our full [powerline adapter troubleshooting guide](/networking/powerline-adapter-not-working/) goes deeper on each point below.
 
 **Fix:**
 
@@ -149,7 +162,7 @@ Powerline adapters send your network through the home's electrical wiring. They'
 
 ## 8. Wired but slow: check the link speed
 
-A damaged cable or a weak port often still connects, just at **100 Mbps instead of 1,000 Mbps (gigabit)**. If your plan is faster than 100 Mbps, you'll notice.
+A damaged cable or a weak port often still connects, just at **100 Mbps instead of 1,000 Mbps (gigabit)**. If your plan is faster than 100 Mbps, you'll notice, and a modern Wi-Fi 6 or Wi-Fi 7 connection can then beat the cable. That's the usual reason Ethernet is slower than Wi-Fi.
 
 **Fix:**
 
@@ -157,13 +170,25 @@ A damaged cable or a weak port often still connects, just at **100 Mbps instead 
 - Swap the cable first. Gigabit needs all eight wires in the cable working; 100 Mbps uses only four, so a single broken wire can drop the speed.
 - Try another router port and make sure any switch in the path is a gigabit model.
 - Some TVs and older devices have 100 Mbps ports by design. That's normal and still plenty for streaming.
+- Powerline adapters, older switches and outdated router firmware can also cap wired speed. Test wired and Wi-Fi back to back with the same [internet speed test](/networking/how-to-test-internet-speed/) to compare fairly.
+
+## 9. Reset the network stack (Windows)
+
+If Windows still shows **Unidentified network** or **No internet** with the lights on and DHCP on automatic, its network settings may be corrupted. Resetting them is safe.
+
+**Fix:**
+
+1. On Windows 11, first try the **Network and Internet** troubleshooter in the **Get Help** app.
+2. Search for **Command prompt**, choose **Run as administrator**, then run these one at a time: `netsh winsock reset`, `netsh int ip reset`, `ipconfig /release`, `ipconfig /renew` and `ipconfig /flushdns`. Restart the PC.
+3. Still stuck? Go to **Settings > Network & internet > Advanced network settings > Network reset** and choose **Reset now**. The PC restarts and reinstalls every network adapter with default settings.
+4. After a network reset you'll need to rejoin Wi-Fi networks and may need to reinstall VPN software. Home networks may also switch to the **Public** profile, so set yours back to **Private** if you share files or printers.
 
 ## Still no connection on any port?
 
 - **Test with a second device and a second cable** on the same router port. If neither works, the router's ports or the router itself has failed.
 - **Plug your device directly into the modem** (restart the modem first). If that works, the router is the problem.
-- **Factory reset the router** only if you can set it up again. A reset erases your Wi-Fi name, password and settings.
-- On a desktop, a **cheap plug-in network card or USB Ethernet adapter** is an easy way around a dead built-in port.
+- **Factory reset the router** only if you can set it up again. It erases your Wi-Fi name and password.
+- A **USB Ethernet adapter** or plug-in network card gets around a dead built-in port.
 
 ## When to call a pro
 
@@ -172,4 +197,4 @@ Call your internet provider or a local network installer if:
 - A cable run inside the walls, or a wall jack, tests dead and you'd rather not re-terminate it yourself.
 - Several router ports died after a storm or power surge. The router, and possibly other connected gear, may need replacing.
 - The modem has no internet on a wired connection either, after a restart. That's a provider issue.
-- You want new wired runs to an office or TV. Installers can run and terminate Cat 6 cleanly.
+- You want new wired runs to an office or TV.

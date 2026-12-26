@@ -1,10 +1,10 @@
 ---
 title: "Roku Not Working? 8 Fixes That Also Work for Fire TV Sticks"
-description: "Roku or other streaming stick not working? Fix a black screen, a dead remote, no Wi-Fi, apps that crash or a stick that keeps restarting, step by step."
+description: "Roku or Fire TV Stick not working? Fix no signal, a dead remote, Wi-Fi error codes, a red light or a Roku that keeps restarting, with clear step-by-step checks."
 pubDate: 2026-11-11
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-11
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: streaming-problems
 tags: [roku, fire tv, streaming stick, remote, hdmi, wi-fi, streaming]
@@ -24,7 +24,9 @@ faq:
   - q: "Why is my Roku on but showing a black screen?"
     a: "The TV is usually on the wrong HDMI input, the stick isn't getting enough power, or the HDMI connection or HDCP handshake failed. Switch inputs, plug the stick's adapter into a wall outlet, and power cycle both the TV and the stick. Trying another HDMI port often fixes it."
   - q: "Why does my streaming stick keep restarting?"
-    a: "Not enough power is the most common reason, especially when the stick is powered from a TV USB port. Use the adapter and cable that came with it, plugged into a wall outlet. Overheating behind the TV and a pending software update are other causes."
+    a: "Not enough power is the most common reason, especially when the stick is powered from a TV USB port. A flashing red light on a Roku means low power and a solid red light means overheating. Use the original adapter in a wall outlet and give it airflow. A Roku TV stuck in a restart loop may need Recovery Mode."
+  - q: "What does Roku error code 009 or 014 mean?"
+    a: "Error 009 means the Roku reached your router but not the internet, so restart the modem and router. Code 014 variants point to Wi-Fi trouble: 014.40 and 014.41 mean a wrong password, while 014.20 means a weak signal. Check that your phone can get online on the same Wi-Fi."
   - q: "How do I control my Roku or Fire TV without the remote?"
     a: "Install the official Roku app or Amazon Fire TV app on your phone. When the phone is on the same Wi-Fi network as the stick, the app works as a remote, including a keyboard for typing passwords. You can use it to reconnect Wi-Fi or pair a new remote."
   - q: "Will a factory reset delete my apps and settings?"
@@ -37,7 +39,7 @@ faq:
     a: "Switch the TV to the HDMI input the stick is plugged into, then check that the stick has power from its own adapter in a wall outlet, not a weak USB port on the TV. If the status light stays off, try a different outlet and HDMI port."
 ---
 
-When a Roku, Fire TV Stick or other streaming stick stops working, the problem is usually simple: **the TV is on the wrong input**, the stick **isn't getting enough power**, the **remote has lost its connection**, or the **Wi-Fi has dropped**. Most fixes take a few minutes and none need tools.
+If your Roku is not working, unplug its power for 10 to 30 seconds, plug it back in and make sure the TV is on the right HDMI input. That fixes most frozen, black or "no signal" screens, and the rest usually come down to **not enough power**, a **remote that lost its pairing** or **dropped Wi-Fi**. The same checks work for a Fire TV Stick, and none need tools.
 
 Start with a full power cycle, then work through the steps below in order. They apply to Roku, Amazon Fire TV, Google TV and most other sticks that plug into an HDMI port.
 
@@ -62,7 +64,9 @@ Streaming sticks are small computers and they can freeze. A full restart clears 
 1. **Unplug the stick's power cable** (not just the HDMI end) and the **TV's power cord**.
 2. Wait about **30 seconds**.
 3. Plug the TV in and turn it on, then plug the stick back in.
-4. If the menus respond, you can also [restart from the settings menu](https://support.roku.com/en-us/article/29562302017815) next time. On Roku it's under **Settings > System** (on some models inside **Power**), and on Fire TV under **Settings > My Fire TV**.
+4. If the menus respond, you can also [restart from the settings menu](https://support.roku.com/en-us/article/29562302017815) next time. On Roku go to **Settings > System > Power > System restart** (some models have no Power submenu, so pick **System restart** directly). On Fire TV go to **Settings > My Fire TV > Restart**.
+
+Pressing the power button on the remote or the TV only puts the stick to sleep. It is not a real restart, so unplug it when the screen is frozen.
 
 ## 2. Wrong input or a bad HDMI connection
 
@@ -78,13 +82,20 @@ If the screen says **No Signal** or stays black, the TV may simply be on another
 
 ## 3. Not enough power
 
-Many sticks need more power than a TV's USB port can supply. An underpowered stick can show a black screen, a warning about power, or restart over and over. A stick powered from the TV's USB port also switches off with the TV, so it can miss updates.
+Many sticks need more power than a TV's USB port can supply. An underpowered stick can show a black screen, a "low power" or "insufficient power" warning, or restart over and over. A stick powered from the TV's USB port also switches off with the TV, so it can miss updates. On Roku, the status light tells you which problem you have:
+
+| Roku light or message | What it means | What to do |
+|---|---|---|
+| Flashing red, or a low power warning | Not enough power | Power it from a wall outlet with its own cable and adapter |
+| Solid red, or "Your device is overheating" | Too hot | Unplug it, move it somewhere with airflow, wait at least 10 minutes |
+| No light at all | No power reaching it | Try another outlet and the original adapter |
 
 **Fix:**
 
-- Use the **power adapter and cable that came with the stick**, plugged into a **wall outlet** or a good power strip.
-- Replace a cable that's damaged, loose or not the original. Some cheap cables can't carry enough current.
-- Give the stick room to breathe. A stick wedged against the back of a wall-mounted TV can overheat. An HDMI extender moves it away from the hottest spot.
+- Use the **power adapter and cable that came with the stick**, plugged into a **wall outlet** or a good power strip. A replacement adapter should be rated at least 5 V and 1 A.
+- Replace a cable that's damaged, loose or not the original. Some cheap cables can't carry enough current, and long USB extension cables lose voltage.
+- Give the stick room to breathe. Don't stack anything on a box player or put it in direct sun. A stick wedged against the back of a wall-mounted TV can overheat, and an HDMI extender moves it away from the hottest spot.
+- If the overheating warning comes back after a cool-down, stop using the device and contact the maker.
 
 <figure><img src="/images/posts/roku-not-working-connections.svg" alt="Back of a TV with a streaming stick plugged into an HDMI port through a short HDMI extender. The stick's power cable runs to its own adapter in a wall outlet, which is marked correct. A second cable to the TV's USB port is crossed out because the port may not supply enough power" width="640" height="420" loading="lazy" /><figcaption>Power from the wall, not the TV, fixes most random restarts.</figcaption></figure>
 
@@ -97,10 +108,11 @@ Most dead remotes have weak batteries or have lost their pairing. Simple infrare
 1. **Put in fresh batteries**, checking the + and - direction.
 2. **Move closer** and remove anything blocking the stick or TV, such as a soundbar.
 3. **Re-pair the remote.**
-    - **Roku voice and enhanced remotes:** many have a small **pairing button** inside the battery compartment. Power cycle the stick, then hold that button until the remote's light flashes.
-    - **Fire TV remotes:** hold the **Home** button for about 10 seconds near the stick.
+    - **Roku voice and enhanced remotes:** many have a small **pairing button**, often inside the battery compartment. Power cycle the stick, then hold that button for about 5 seconds until the remote's light flashes. If your remote has no pairing button, hold **Back** and **Home** together for 5 seconds. You can also start pairing from **Settings > Remotes & devices**.
+    - **Roku simple remotes** (no microphone or magnifying glass button) are infrared only. They don't pair, so point them straight at the stick or TV.
+    - **Fire TV remotes:** hold the **Home** button for about 10 seconds near the stick. If that fails, reset the remote: unplug the Fire TV for 60 seconds, hold **Left**, **Menu** and **Back** together for 12 seconds, take the batteries out, plug the Fire TV back in, then put the batteries back and press **Home**.
     - Other brands: check the remote's manual or the maker's help page.
-4. While you fix it, install the official **Roku app** or **Amazon Fire TV app** on your phone and use it as a remote. Your phone must be on the same Wi-Fi network.
+4. While you fix it, install the official **Roku app** or **Amazon Fire TV app** on your phone and use it as a remote. Your phone must be on the same Wi-Fi network, not a guest network. If the app can't find the stick, check that both are on the same network name.
 5. If a new set of batteries and re-pairing don't help, a replacement remote is usually inexpensive. Buy one listed for your exact model.
 
 ## 5. Wi-Fi or network problems
@@ -109,10 +121,23 @@ If the menus work but nothing plays, or you see a "not connected" message, the s
 
 **Fix:**
 
+- First check another device, like your phone, on the **same Wi-Fi**. If it can't get online either, the problem is your internet, not the stick.
 - Restart your **router and modem**: [unplug them for 30 seconds](https://help.netflix.com/en/node/230), then wait for the internet light to come back.
-- On the stick, open its **network settings** and run the connection check or select your network again. Re-enter the Wi-Fi password carefully.
+- On the stick, open its **network settings** and run the connection check or select your network again. On Roku that's **Settings > Network**. Re-enter the Wi-Fi password carefully. A password with special symbols such as $ can cause trouble on some Roku devices.
 - Move the router closer or remove obstacles. A stick behind a TV gets weaker Wi-Fi. Some sticks support a USB or Ethernet adapter for a wired connection.
-- If shows start and then stall, see our guide to [streaming that keeps buffering](/tv-audio/streaming-keeps-buffering/).
+- If shows start and then stall, see our guide to [streaming that keeps buffering](/tv-audio/streaming-keeps-buffering/). A Roku TV with the same problem is covered in [smart TV won't connect to Wi-Fi](/tv-audio/smart-tv-wont-connect-wifi/).
+
+Roku shows an error code when the connection fails. The common ones:
+
+| Roku error code | Meaning | First thing to try |
+|---|---|---|
+| 014, 014.40, 014.41 | Wrong Wi-Fi password | Retype the password |
+| 014.20, 016, 017 | Weak Wi-Fi signal | Move the Roku or router closer, restart both |
+| 009, 014.30, 014.50 | Connected to the router but not the internet | Restart the modem and router |
+| 012, 013 | Wired (Ethernet) problem | Reseat or swap the cable |
+| 018 | Slow internet | Move closer, restart the modem and router |
+
+Code 009 means your router is reachable but the internet behind it isn't. Our guide to [Wi-Fi connected but no internet](/networking/wifi-connected-no-internet/) walks through that.
 
 ## 6. One app or channel misbehaving
 
@@ -155,6 +180,14 @@ A Roku TV is a normal TV with HDMI ports, so a Fire TV Stick or any other stream
 - **One remote:** turn on **HDMI-CEC** in the Roku TV's settings (often listed as control other devices) and the Fire TV remote can usually turn the TV on and off. Fire TV's equipment control settings can also set up TV volume.
 - If the stick shows nothing, work through causes 2 and 3 above.
 
+## Roku TV keeps restarting or stuck on the logo?
+
+On a Roku TV (a TV with Roku built in, such as TCL, Hisense or Onn), a loop of logo, black screen and restart usually means the software didn't load properly or got stuck during an update.
+
+1. **Unplug the TV from the wall for 60 seconds**, then plug it in and turn it on.
+2. If it still loops, try a factory reset with the small **Reset button** on the back or bottom of the TV. Hold it for about 12 seconds. Some models use a pinhole, so you'll need a paperclip.
+3. If the TV restarts before you can do anything, hold the Reset button for **at least 20 seconds** until a **Recovery Mode** screen appears. Choose your language, select **Wireless**, connect to Wi-Fi and pick **Update now** to reinstall the software.
+4. If Recovery Mode doesn't appear within about 30 seconds, your model may not support it. Contact Roku or the TV's maker and have the device ID from the back of the TV ready.
 ## Still not working? Factory reset
 
 A factory reset erases everything and returns the stick to its out-of-the-box state. Use it as a last resort.

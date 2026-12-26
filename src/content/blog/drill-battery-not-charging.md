@@ -1,9 +1,10 @@
 ---
-title: "Cordless Drill Battery Not Charging? 8 Fixes"
-description: "Cordless drill battery not charging? Learn what the charger light means, fix hot or cold packs, dirty contacts and deep discharge, and when to replace it."
+title: "Drill Battery Not Charging? Charger Lights and 8 Fixes"
+description: "Drill battery not charging? Decode DeWalt, Milwaukee, Ryobi, Makita and Bosch charger lights, fix hot, cold or dirty packs, and know when to replace it."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: tools
 subcategory: power-tools
 tags: [cordless-drill, battery, charger, lithium-ion, power-tools]
@@ -21,7 +22,11 @@ symptoms:
   - { label: "Battery is swollen or cracked", to: "swollen-leaking-or-damaged-battery" }
 faq:
   - q: "Why is my drill battery charger blinking red?"
-    a: "It depends on the brand. On some chargers a blinking light means charging, on others it means the pack is too hot or cold, or that there's a fault. The code chart is usually printed on the charger's label or in the manual. Check it before assuming the battery is dead."
+    a: "It depends on the brand. On DeWalt chargers a blinking red light is normal and means charging. On Milwaukee, a fast flashing red light means the pack or charger is too hot or too cold. On Ryobi, a flashing red light with the green off means the charger is waiting on a hot, cold or very low pack. On Makita, it usually means the pack is too hot or cold. On Bosch, a flashing red light means a fault. Check the brand table in this guide or the label on your charger."
+  - q: "Why is my Milwaukee charger flashing red and green?"
+    a: "Flashing red and green is Milwaukee's fault signal. Push the pack in fully, or remove and reinsert it. If it keeps flashing, take the pack out, unplug the charger for at least 2 minutes and try again. If a second M12 or M18 pack charges fine, the first pack is likely faulty. If both flash, the charger may be."
+  - q: "What does the yellow light on a DeWalt charger mean?"
+    a: "A yellow light together with a blinking red light is DeWalt's hot/cold pack delay. The pack is outside its safe charging temperature, so the charger waits. Move the pack and charger somewhere around room temperature and charging starts on its own."
   - q: "Can a dead lithium drill battery be revived?"
     a: "Sometimes. A pack that was left discharged for months may be locked out by its protection circuit. Some chargers can recover a pack that is only slightly too low. If yours won't, the safe answer is a replacement. Don't try to jump-start it from another battery or bypass the protection."
   - q: "How long do cordless drill batteries last?"
@@ -32,7 +37,7 @@ faq:
     a: "No. Chargers are designed for their own battery platform and voltage. Mixing brands or using adapters can damage the pack or cause overheating, and may void the warranty."
 ---
 
-When a cordless drill battery won't charge, the charger is usually telling you why with its light. The most common causes are **a pack that is too hot or too cold**, **dirty contacts**, a **deeply discharged lithium pack** and a **battery that has simply worn out**. A failed charger is less common, and easy to rule out with a second battery.
+A drill battery that won't charge is usually **too hot or too cold**, has **dirty contacts**, has sat **deeply discharged** for too long, or has simply **worn out**. The charger's light tells you which one: a flashing pattern is far more often a temperature delay or a pack fault than a dead charger, and a second battery rules the charger in or out in a minute.
 
 Most fixes take a few minutes. The one thing to avoid is forcing a damaged or locked-out battery to charge.
 
@@ -59,7 +64,27 @@ Charger lights are **not standard across brands**. Solid red, blinking red, alte
 
 - Find the **code chart**. It's usually printed on the charger's label, sometimes on the underside, and always in the manual or on the maker's support site.
 - Note whether the pattern means "**hot or cold delay**", "**problem with the pack**" or "**problem with the charger**". That points you to the right section below.
-- If the light shows a fault, remove the pack, unplug the charger for a minute, then try again once.
+- If the light shows a fault, remove the pack, unplug the charger for **at least 2 minutes** (Milwaukee's own advice), then plug it back in and reinsert the pack firmly.
+
+### Charger light codes by brand
+
+These are the patterns for current lithium-ion chargers from each maker's manual. Older chargers, multi-bay chargers and other regions can differ, so treat this as a starting point and confirm with the label on your charger.
+
+| Brand (platform) | Charging | Full | Too hot or cold | Fault or bad pack |
+|---|---|---|---|---|
+| **DeWalt** (12V, 20V MAX, FLEXVOLT) | Red light blinking | Light stays on solid | Yellow light on while red keeps blinking | No light at all with a pack seated |
+| **Milwaukee** (M12, M18) | Solid red | Solid green (slow flashing green when nearly full) | Fast flashing red | Flashing red and green |
+| **Ryobi** (18V ONE+) | Green flashing | Solid green | Red flashing, green off (also shown for a very low pack) | Red and green both flashing, or a fading red on some models |
+| **Makita** (18V LXT) | Solid red | Solid green | Red flashing | Red and green flashing alternately |
+| **Bosch** (18V) | Green flashing | Solid green | Solid red | Red flashing |
+
+A few brand details worth knowing:
+
+- **DeWalt:** blinking red is normal, not an error. The yellow light only appears during a hot/cold pack delay, and [DeWalt says not to charge](https://assets.dewalt.com/GLOBALBOM/QU/DCB606C/1/Instruction_Manual/EN/NA485664_man_battery_charger_DCB1106_NA.pdf) below 40°F or above 104°F.
+- **Milwaukee:** a slow flashing red on a multi-bay charger just means the pack is waiting its turn. Flashing red and green, or no light, means reseat the pack, then do the 2 minute unplug.
+- **Ryobi:** a flashing red light with the green off means the charger is testing the pack. It warms up to normal charging on its own if the pack was hot, cold or very low, so give it time before you call it dead.
+- **Makita:** red and green flashing alternately means the charger can't charge the pack, usually from dust in the terminals or a worn-out or damaged battery. A flashing yellow light on DC18RC-style chargers points to a cooling problem, often clogged vents.
+- **Bosch:** a solid red light is a temperature hold. A flashing red light is a fault, such as a pack not fully inserted or dirty contacts.
 
 ## 2. The battery is too hot or too cold
 
@@ -69,7 +94,8 @@ Lithium-ion chargers protect the pack by refusing to charge, or charging very sl
 
 - Let the pack sit **indoors at room temperature** for 30 to 60 minutes, then try again.
 - Don't heat a cold pack with a heater, hair dryer or oven, and don't put a hot pack in the freezer.
-- Check the charging temperature range in your manual. Room temperature is ideal for most packs.
+- Know your charger's limits. Milwaukee and DeWalt chargers want roughly **40°F to 104°F**, Makita **50°F to 104°F**, and Bosch about **32°F to 113°F**. Charging is fastest and easiest on the pack near room temperature.
+- A cold pack that does start charging may still charge more slowly than usual. That's normal.
 - Keep the charger out of direct sun and away from heaters. Some chargers have a fan, so keep the vents clear.
 
 ## 3. Dirty or damaged contacts
@@ -92,7 +118,7 @@ Lithium-ion packs have a built-in protection circuit. If a pack is run completel
 
 **Fix:**
 
-- Leave it on the charger for **several minutes**. Some chargers try a slow recovery charge on low packs before the normal charge starts.
+- Leave it on the charger for **several minutes**. Some chargers try a slow recovery charge on low packs before the normal charge starts. Ryobi chargers, for example, flash red with the green light off while they pre-charge a very low pack.
 - Try a **different charger** made for the same battery platform, if you can borrow one.
 - If it still won't take a charge, **replace the pack**. Contact the maker if it's under warranty.
 - **Don't** connect it to another battery, a car battery or a power supply to "wake it up". That bypasses the protection that keeps the cells safe.
@@ -117,11 +143,11 @@ If two batteries won't charge on the same charger, the charger or its power supp
 
 **Fix:**
 
-- Plug a lamp or phone charger into the same outlet to confirm it has power. Check for a tripped GFCI or breaker. Some garage and outdoor outlets are GFCI protected.
+- Plug a lamp or phone charger into the same outlet to confirm it has power. Check whether the outlet is controlled by a wall switch. Check for a tripped GFCI or breaker: garage and outdoor outlets are often GFCI protected, and [resetting a GFCI outlet](/electrical/how-to-reset-gfci-outlet/) takes a few seconds. If the outlet is dead, see [outlet not working](/electrical/outlet-not-working/).
 - Plug the charger **directly into a wall outlet**, not a long extension cord or a power strip that's switched off.
 - Look for a damaged cord, a cracked case or a burning smell. Stop using a charger with any of these.
 - Unplug it for a few minutes to let it reset, then try again.
-- If a known-good battery still won't charge, replace the charger with [the model made for your battery platform](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Micromobility-Information-Center).
+- If a known-good battery still won't charge, replace the charger with the model made for your battery platform, or have it checked by the maker's service center if it's under warranty.
 
 ## 7. Wrong charger or a poor fit
 

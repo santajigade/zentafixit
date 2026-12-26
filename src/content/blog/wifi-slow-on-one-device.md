@@ -1,9 +1,10 @@
 ---
-title: "Wi-Fi Slow on One Device Only? 9 Fixes That Work"
-description: "Wi-Fi fast on your phone but slow on one laptop or tablet? Compare devices, then fix the band, VPN, background downloads, drivers and router limits."
+title: "Wi-Fi Slow on One Device? 10 Fixes for Laptop or Phone"
+description: "Wi-Fi slow on one device but fast on others? Find out why one laptop, PC or phone lags, then fix the band, VPN, DNS, background downloads and drivers."
 pubDate: 2026-11-07
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-08
+updatedDate: 2026-12-26
 category: networking
 subcategory: slow-internet-fixes
 tags: [wi-fi, slow internet, laptop, phone, windows, vpn, router]
@@ -28,13 +29,17 @@ faq:
     a: "A VPN sends all your traffic through another server, which adds distance and extra work for the device. A nearby, fast server may barely change your speed, while a distant or busy one can slow things a lot. Disconnect it briefly to compare."
   - q: "Should I turn off private or random MAC addresses?"
     a: "Keep them on for public Wi-Fi, where they protect your privacy. On your home network, turning them off for that one network is fine if your router uses device rules, such as priority or parental limits, that need to recognize the device."
+  - q: "Why is Wi-Fi slow on my laptop but fast on my phone?"
+    a: "Phones often have newer Wi-Fi radios than laptops a few years older, and they switch bands more readily. On the laptop, check which band and Wi-Fi standard it is using, update the Wi-Fi driver, turn off adapter power saving and look for downloads or a VPN running in the background."
+  - q: "Why is my Wi-Fi slow on my phone only?"
+    a: "Common causes are the phone sitting on the 2.4 GHz band, Low Power or Low Data Mode, a VPN or private DNS setting, iCloud Private Relay on an iPhone, or a photo backup running. Forget and rejoin the network, turn those settings off one at a time and test again."
   - q: "Will a new router fix one slow device?"
     a: "Usually not. If every other device is fast, the router is doing its job. A new router only helps if the old one is very old, or if the slow device supports a newer Wi-Fi standard than the router does."
 ---
 
-When one laptop, phone or tablet crawls on Wi-Fi while everything else in the house is fast, the good news is that your internet plan and router are probably fine. Something about that one device, or how it connects, is holding it back.
+If Wi-Fi is slow on one device but fast on others, your internet plan and router are working, and the problem is that device or the way it connects. Usually it's sitting on the slower 2.4 GHz band, running a VPN, busy with background downloads or using an outdated Wi-Fi driver.
 
-The most common causes are **a weak or crowded band (2.4 GHz instead of 5 GHz)**, **distance and walls**, **a VPN**, **background updates or cloud sync**, and on Windows laptops, **an outdated Wi-Fi driver**. Less often it's **an older Wi-Fi radio**, **a router limit** or **a hardware fault**.
+The full list: **a weak or crowded band (2.4 GHz instead of 5 GHz)**, **distance and walls**, **a VPN**, **background updates or cloud sync**, and on Windows laptops, **an outdated Wi-Fi driver**. Less often it's **an older Wi-Fi radio**, **a DNS or privacy setting**, **a router limit** or **a hardware fault**.
 
 <figure><img src="/images/posts/wifi-slow-on-one-device-flow.svg" alt="Flowchart: run a speed test on the slow device and on another device in the same spot at the same time; if both are slow, the problem is the spot, the router or the internet service; if only one is slow, the problem is that device's settings, software or Wi-Fi hardware" width="640" height="440" loading="lazy" /><figcaption>A side-by-side test tells you whether to fix the device or the spot.</figcaption></figure>
 
@@ -42,11 +47,23 @@ The most common causes are **a weak or crowded band (2.4 GHz instead of 5 GHz)**
 
 ## How to tell what's causing it: quick test
 
-1. **Put both devices in the same spot.** On a phone, turn off mobile data so you're testing Wi-Fi.
+1. **Put both devices in the same spot and on the same network.** On a phone, turn off mobile data so you're testing Wi-Fi. Make sure the slow device isn't on the guest network, an extender's network or a neighbor's open network. With mesh Wi-Fi, check in the app that it's linked to the nearest unit.
 2. **Run the same speed test on both,** one after the other, using the same website or app.
 3. **Both slow?** The problem is the spot or the connection, not the device. Move closer to the router, or check the router and internet service.
 4. **Only one slow?** The problem is on that device. Work through the fixes below in order.
-5. **Optional: move the slow device right next to the router** and test again. If it's fast there, distance or band is the cause (fix 3). If it's slow even there, look at its software, settings and hardware (fixes 4 to 9).
+5. **Optional: move the slow device right next to the router** and test again. If it's fast there, distance or band is the cause (fix 3). If it's slow even there, look at its software, settings and hardware (fixes 4 to 10).
+
+Run each test two or three times. Our guide on [how to test your internet speed](/networking/how-to-test-internet-speed/) explains the numbers. Then use this table:
+
+| What you see | What it points to |
+|---|---|
+| Slow device is fast next to the router, slow farther away | Distance, walls or the 2.4 GHz band (fix 3) |
+| Both devices slow in the same room | Coverage in that spot, not the device |
+| Slow on Wi-Fi, fast on an Ethernet cable | The device's Wi-Fi driver, settings or radio (fixes 6 to 8) |
+| Slow on every network, even a phone hotspot | The device itself: software, malware or hardware |
+| Pages take a while to start, then load fast | DNS or a privacy setting (fix 10) |
+| Only one browser or app is slow | That app, its extensions or its cache (fix 10) |
+| Every device slow everywhere | Router, modem or internet service |
 
 ## 1. Restart the device
 
@@ -80,7 +97,7 @@ Most routers broadcast on two bands, and some newer ones on three. **2.4 GHz** [
 - If your router shows separate network names for each band, join the **5 GHz** one when you're within a room or two of the router.
 - If it uses one name, some router apps show which band each device is on, or let you split the bands. Check your manual.
 - On some Windows laptops, the Wi-Fi adapter's **Advanced** tab in Device Manager has a **Preferred Band** option. Not every adapter has it.
-- If the slow device is in a far room, better router placement or mesh Wi-Fi is the real fix. See our guide to [mesh Wi-Fi placement](/networking/mesh-wifi-placement/).
+- If the slow device is in a far room, better router placement or mesh Wi-Fi is the real fix. See our guide to [mesh Wi-Fi placement](/networking/mesh-wifi-placement/), and [Wi-Fi extender vs mesh](/networking/wifi-extender-vs-mesh/) if the device connects through an extender.
 
 Signal strength is shown in **dBm** on some devices, a negative number where closer to zero is stronger. Around -67 dBm or stronger is a common target for smooth streaming and video calls. (For how the scale works, see this explainer on [decibels, dB and dBm](https://www.instrumentationblog.in/decibel-in-electronics-db-dbm/).) On a Mac, hold **Option** and click the Wi-Fi icon in the menu bar to see it.
 
@@ -94,6 +111,7 @@ A VPN sends all your traffic through another server, often far away, and a busy 
 - If it's much faster without the VPN, pick a closer server in the app, or update the app.
 - **Windows:** go to **Settings > Network & internet > Proxy** and turn off any manual proxy you didn't set up on purpose.
 - Some security apps filter web traffic too. Pause it briefly to test.
+- Gaming "network optimizer" or traffic-shaping apps, sometimes preinstalled on gaming laptops, can hold back ordinary downloads and browsing. Turn them off or uninstall them to test.
 
 ## 5. Stop background updates and cloud sync
 
@@ -155,15 +173,29 @@ Many routers can limit single devices with speed caps, priority (QoS), parental 
 - Check the device isn't on the **guest network**. Some routers limit guest speeds.
 - **Private or random MAC addresses:** phones, tablets and Windows PCs can use a [different hardware address (MAC)](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/connect-to-a-wi-fi-network-in-windows) per network, so the router may see a new device and your rule no longer matches. For your home network only, you can switch this off: on iPhone, tap the info button next to the network and change **Private Wi-Fi Address**; on Android, look for a **Privacy** or MAC option in the network's details; on Windows, look for **Random hardware addresses** in Wi-Fi settings.
 
+## 10. Check DNS, private relay and the browser
+
+If pages pause before they start loading, then come in fast, the device may be waiting on a slow or blocked DNS server, or on a privacy service that routes traffic elsewhere. If only one browser or app is slow, the problem lives there.
+
+**Fix:**
+
+- **iPhone or iPad:** go to **Settings > Wi-Fi**, tap the info button next to your network and turn off **Limit IP Address Tracking** to test. This also turns off iCloud Private Relay for that network.
+- **Mac:** in **System Settings > Network > Wi-Fi**, click **Details** next to your network and turn off **Limit IP address tracking**.
+- **Android:** go to **Settings > Network & internet > Private DNS** (search for "Private DNS" if you can't find it). If it's set to a provider hostname, switch to **Automatic** and test.
+- **Windows:** if you typed custom DNS servers into the Wi-Fi properties, set DNS back to automatic to test.
+- **Browser:** try a different browser, or a private window with extensions off. If that's fast, clear the cache and remove extensions you don't need, such as toolbars and coupon add-ons.
+
 ## Still slow right next to the router?
 
 If it's still slow sitting beside the router, look at these:
 
+- **A Windows network reset:** open Command Prompt as administrator and run `netsh winsock reset`, `netsh int ip reset`, `ipconfig /release`, `ipconfig /renew` and `ipconfig /flushdns`, one at a time, then restart.
 - **Malware:** run a full scan. On Windows, use **Windows Security**. Unknown apps using a lot of network in Task Manager or Activity Monitor are a warning sign.
 - **Phone cases and accessories:** remove cases with metal parts, magnetic mount plates or battery packs, and test again.
 - **A damaged antenna:** on many laptops the Wi-Fi antennas run through the screen lid. If Wi-Fi got worse after a drop or a screen repair, an antenna cable may be loose or damaged.
 - **Reset network settings:** on Windows 11, go to **Settings > Network & internet > Advanced network settings > Network reset**. On iPhone, go to **Settings > General > Transfer or Reset iPhone > Reset > Reset Network Settings**. You'll need to re-enter Wi-Fi passwords.
 - **Test on another network,** such as a phone hotspot. If it's slow everywhere, the device is the problem.
+- **Slow on a wired connection too?** An older Cat5 cable or a 100 Mbps Ethernet port caps speed at about 100 Mbps. Try a Cat5e or Cat6 cable and a different router port.
 
 ## When to call a pro
 

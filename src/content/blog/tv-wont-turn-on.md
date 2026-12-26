@@ -1,10 +1,10 @@
 ---
-title: "TV Won't Turn On? 8 Fixes When the Red Light Is On or Off"
-description: "TV won't turn on, or the light blinks and nothing happens? Check the outlet and remote, power cycle it, read the standby light and do a flashlight test."
+title: "TV Won't Turn On? Fixes for Red Light On, Blinking or Off"
+description: "TV won't turn on? Fixes for a red light that's on, blinking or off: outlet, breaker and remote checks, a proper power reset, plus Samsung, LG and Sony tips."
 pubDate: 2026-11-06
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-06
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: smart-tvs
 tags: [tv, smart-tv, power, remote, standby-light, backlight, hdmi-cec]
@@ -35,9 +35,11 @@ faq:
     a: "A flashing standby light usually means the TV is trying to start and stopping because it detected a fault. Unplug it for 60 seconds with every cable removed and try again. If it keeps flashing, count the blinks and look up the pattern in your manual or on the maker's support site."
   - q: "My smart TV stopped working suddenly. What should I check first?"
     a: "Check that the outlet works with a lamp or charger, then unplug the TV for 60 seconds and press the power button on the TV itself, not the remote. If you hear sound but see no picture, do the flashlight test to check the backlight."
+  - q: "Why won't my Samsung or LG TV turn on?"
+    a: "On both brands a steady standby light means the TV has power, so try fresh remote batteries and the TV's own power button. No light means check the cord, outlet and breaker. A Samsung light that keeps blinking after a 30 second unplug on a working wall outlet points to a hardware fault, so contact Samsung support."
 ---
 
-A TV that won't turn on is usually not dead. Most of the time the cause is outside the TV: **a switched-off power strip or dead outlet**, **weak remote batteries**, or **a TV that's frozen in standby** and needs a proper reset.
+If your TV won't turn on, unplug it from the wall for 60 seconds, plug it straight into an outlet you know works, and press the power button on the TV itself. That fixes most cases, because the usual cause is outside the TV: **a switched-off power strip or dead outlet**, **weak remote batteries**, or **a TV that's frozen in standby**.
 
 If those check out, the problem may be **a setting that turns the TV off or keeps the screen dark**, an **HDMI-CEC conflict** with another device, or a real fault such as **a failed backlight or power board**. Start with the quick, free checks below.
 
@@ -52,7 +54,7 @@ If those check out, the problem may be **a setting that turns the TV off or keep
 1. **Plug the TV straight into a wall outlet** that you know works, with no power strip, surge protector or extension cord in between.
 2. **Unplug it for about 60 seconds**, then plug it back in.
 3. **Look at the standby light** (a small light on the front or bottom edge of most TVs).
-    - **No light at all?** Power may not be reaching the TV (causes 1 and 3). Note that some TVs keep the light off in standby, so check your manual.
+    - **No light at all?** Power may not be reaching the TV (causes 1 and 3). But on many TVs, Samsung included, the light also goes off when the TV is on, so press a volume or menu button on the TV. If anything appears, the TV is on with a dark screen (causes 6 to 8). Some TVs also keep the light off in standby, so check your manual.
     - **Light on or blinking?** Power is reaching the TV. Focus on the remote, the TV's own button, settings and the screen (causes 2, 4 to 8).
 4. **Press the power button on the TV**, not the remote, and listen. A click, a startup sound or audio with a black screen means the TV is at least partly on.
 
@@ -63,9 +65,10 @@ Many "dead" TVs are really on a switched-off power strip, a worn-out surge prote
 **Fix:**
 
 - **Test the outlet** by plugging in a lamp or phone charger. If that doesn't work either, the problem is the outlet or circuit, not the TV. See [how to find why an outlet isn't working](/electrical/outlet-not-working/).
+- **Check the breaker panel.** A tripped breaker sits in the middle or off position. Reset it once. If it trips again, see [why a breaker keeps tripping](/electrical/breaker-keeps-tripping/).
 - **Check for a wall switch.** Some living room and bedroom outlets are controlled by a light switch.
 - **Check the power strip's switch** and any reset button on it.
-- **Look at the surge protector.** Many have a "protected" light. If it's off, or the surge protector is old or took a lightning hit, it may have stopped passing power. Replace it.
+- **Look at the surge protector.** Many have a "protected" light. If it's off, or the surge protector is old or took a lightning hit, it may have stopped passing power properly. [Samsung's own troubleshooting steps](https://www.samsung.com/us/support/troubleshoot/TSG10002218) say to test the TV on a wall outlet without one, because a worn surge protector may not supply the right voltage.
 - **Check the power cord** at both ends. Many TVs have a detachable cord that can work loose at the back of the set.
 
 ## 2. Test the remote and its batteries
@@ -75,8 +78,8 @@ If the standby light is on but the remote does nothing, the remote is the prime 
 **Fix:**
 
 - **Replace the batteries** with fresh ones, and check they're the right way round.
-- **Test an infrared (IR) remote with a phone camera.** Point the remote's front end at the camera and press a button. On many phones you'll see the remote's bulb flicker on the screen. No flicker usually means a dead remote or dead batteries. Some phone cameras filter this light, so try a different camera if you see nothing.
-- **Bluetooth or voice remotes** may need re-pairing after a power cut or battery change. Check your manual for the pairing steps for your model.
+- **Test an infrared (IR) remote with a phone camera.** Point the remote's front end at the camera and press a button. On many phones you'll see the remote's bulb flicker on the screen. No flicker usually means a dead remote or dead batteries. Some cameras, including many iPhone cameras, filter this light, so a blank screen there proves nothing.
+- **Bluetooth or voice remotes** may need re-pairing after a power cut or battery change. On a Samsung Smart Remote, point it at the TV and hold **Return** and **Play/Pause** together for at least 3 seconds. For other brands, check your manual.
 - **Clear the path.** A soundbar, decor or a new piece of furniture can block the TV's remote sensor.
 
 ## 3. Power cycle the TV by unplugging it
@@ -97,7 +100,7 @@ Every TV has a physical power button or control stick, often hidden on the botto
 
 **Fix:**
 
-- Feel along the bottom edge and back corners for a small button or joystick. Your manual shows where it is.
+- Feel along the bottom edge and back corners for a small button or joystick. On LG TVs it's usually under the logo or on the back, and on most newer Samsung TVs it's on the back, toward the right side. Your manual shows the exact spot.
 - On some TVs one press brings up a small menu, and you choose power from it.
 - If the TV turns on from its own button but never from the remote, go back to cause 2.
 
@@ -124,7 +127,7 @@ If you hear sound, see the standby light change, or the TV clicks on but the scr
     - **You see a faint image:** the TV works but the backlight or its power supply has failed. That's a repair job (see "When to get it repaired").
     - **You see nothing:** the TV may not be fully on, or the screen is off by a setting (causes 7 and 8).
 
-OLED TVs make their own light and have no backlight, so this test doesn't apply to them.
+OLED TVs make their own light and have no backlight, so this test doesn't apply to them. If the TV clearly runs but the screen stays black, see [TV has sound but no picture](/tv-audio/tv-has-sound-but-no-picture/).
 
 ## 7. Check sleep timers and auto power off
 
@@ -144,9 +147,21 @@ Setting names and menu locations vary, so look under the power, eco or general s
 
 **Fix:**
 
-- **Unplug every HDMI cable** and power cycle the TV (cause 3). If it now turns on and stays on, a connected device is the trigger.
+- **Unplug every HDMI cable and USB device**, including flash drives and hard drives, and power cycle the TV (cause 3). If it now turns on and stays on, a connected device is the trigger.
 - **Turn off HDMI-CEC** in the TV's settings, or on the soundbar, streaming device or console, then reconnect one device at a time.
 - **Check the input.** A TV that's on but showing a source that's asleep can look dead. Press the input or source button and pick the right one. If you see "No signal", work through [fixes for a TV that says No Signal on HDMI](/tv-audio/tv-no-signal-hdmi/).
+
+## Samsung, LG and Sony TV won't turn on: brand notes
+
+The steps above work on any TV, but the big brands differ in how their lights behave and how they reset.
+
+| Brand | Light on, steady | Light off | Light blinking | Brand-specific tip |
+|---|---|---|---|---|
+| Samsung | Normal standby: TV has power. Try the TV's own button, then the remote. | No power, or the TV is on with a black screen. Press a non-power button to check. | Unplug 30 seconds, try a wall outlet with no surge protector. Still blinking: hardware fault, contact Samsung. | On One Connect models, unplug the One Connect Box too and reseat its cable to the TV. |
+| LG | Standby: TV has power. Try the button under the logo or on the back. | Check the cord at both ends, the outlet and the breaker. | Unplug with every device disconnected. If it continues, contact LG. | If the TV's own button works but the remote doesn't after new batteries, the remote or the TV's remote sensor is at fault. |
+| Sony | Standby. Try the TV's power button. | Check the cord and press the TV's power switch. Some older models have an Energy Saving switch that must be set to On. | Unplug for 2 minutes and disconnect HDMI and USB devices. Still blinking: count the blinks and contact Sony. | On Google TV or Android TV models, hold POWER until a menu appears and choose Restart. |
+
+Other brands such as Vizio, TCL, Hisense and Roku TVs follow the same pattern, but light colors and blink codes differ, so check the manual for your model number (on a label on the back of the TV).
 
 ## TV still won't turn on at all?
 
