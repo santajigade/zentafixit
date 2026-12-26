@@ -1,12 +1,13 @@
 ---
 title: "Condensation on Windows in Winter? Causes and Fixes"
-description: "Water or frost on the inside of your windows means indoor air is too humid for the cold glass. Learn what causes it and how to stop it before mold starts."
+description: "Water or frost on the inside of your windows means indoor air is too humid for the cold glass. See the humidity chart by outdoor temperature and 7 fixes."
 pubDate: 2026-12-04
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-04
+updatedDate: 2026-12-26
 category: hvac
 subcategory: air-filters-and-air-quality
-tags: [condensation, windows, humidity, winter, mold, frost, exhaust fan, humidifier]
+tags: [condensation, windows, humidity, winter, mold, frost, exhaust fan, humidifier, dehumidifier, sweating windows]
 image: { src: /images/featured/condensation-on-windows.webp, alt: "Illustration of a window with water droplets running down the inside of the glass" }
 difficulty: easy
 time: 10 to 60 min
@@ -25,25 +26,29 @@ faq:
   - q: "Is condensation on windows bad?"
     a: "A little fog on very cold mornings is common and harmless if it dries quickly. Water that runs down onto the sill every day can rot wood, peel paint and grow mold. That means indoor humidity is too high for the weather and should come down."
   - q: "What humidity stops window condensation?"
-    a: "There isn't one number, because it depends on how cold it is outside and how well your windows insulate. The EPA recommends keeping indoor humidity between 30 and 50 percent. In very cold weather, aim for the lower end of that range."
+    a: "It depends on how cold it is outside. The EPA recommends 30 to 50 percent indoors in general, but window makers advise lower limits in cold weather: about 40 percent when it's 20 to 40°F outside, 30 percent at 0 to 10°F, and 20 percent at -10 to -20°F. Use the chart in this guide."
   - q: "Why is there condensation on the outside of my windows?"
     a: "Outdoor condensation forms on cool mornings when the outside of the glass is colder than the moist outdoor air. It's common with energy efficient windows, because they keep indoor heat from warming the outer pane. It's not a problem and clears as the day warms."
   - q: "How do I fix condensation between double pane windows?"
     a: "Fog or moisture between the panes means the seal around the insulated glass has failed. Wiping or lowering humidity won't help. The glass unit needs to be replaced, which a window or glass shop can usually do without replacing the whole window."
+  - q: "Why do my new windows have more condensation than the old ones?"
+    a: "New windows and fresh air sealing stop the drafts that used to carry humid air out of the house, so indoor humidity rises. The new glass isn't defective. Run exhaust fans longer, lower any humidifier and check humidity with a hygrometer."
+  - q: "How do I stop condensation on windows overnight?"
+    a: "Before bed, run the bathroom fan after evening showers, turn the bedroom humidifier down or off, and leave blinds open a few inches at the bottom. Crack the bedroom door so moist air can mix with the rest of the house, and wipe any water off the sills in the morning."
 ---
 
-On cold mornings you might find **water running down the inside of your windows**, puddles on the sills, or even **frost on the glass**. It's one of the most common winter complaints, and it's a sign that your indoor air holds more moisture than the cold glass can handle.
+Condensation on the inside of your windows means your indoor air is **too humid for the cold glass**: when warm, moist air touches glass that's colder than its dew point, the moisture turns to water, or to **frost** if the glass is below freezing. To stop it, lower indoor humidity, keep warm air moving across the glass and make the window itself warmer.
 
-The usual causes are **high indoor humidity** (from showers, cooking, people, plants or a humidifier set too high), **poor air movement** across the glass, and **cold, poorly insulated windows**. Most fixes are free or cheap.
+The usual causes are **high indoor humidity** (from showers, cooking, people, plants or a humidifier set too high), **poor air movement** across the glass, **cold, poorly insulated windows** and, less often, **hidden moisture** from a damp crawlspace or basement. Most fixes are free or cheap.
 
 <figure><img src="/images/posts/condensation-on-windows-why.svg" alt="Diagram of a window in winter: cold outside air chills the glass, warm moist indoor air touches the cold inner surface, and water droplets form and run down to the sill. Fixes listed: lower humidity, move air across the glass, insulate the window" width="640" height="400" loading="lazy" /><figcaption>Water forms when moist indoor air meets glass colder than its dew point.</figcaption></figure>
 
-<div class="key"><strong>Quick answer</strong><p>Measure indoor humidity and bring it down toward 30 to 40 percent on cold days by turning down humidifiers and running bath and kitchen exhaust fans longer. Open blinds and curtains so warm air reaches the glass. Wipe sills dry daily, and add insulating film or storm windows to very cold windows.</p></div>
+<div class="key"><strong>Quick answer</strong><p>Measure indoor humidity and bring it below the limit for your outdoor temperature (about 40 percent at 20 to 40°F, lower when colder) by turning down humidifiers and running bath and kitchen exhaust fans longer. Open blinds and curtains so warm air reaches the glass. Wipe sills dry daily, and add insulating film or storm windows to very cold windows.</p></div>
 
 ## How to tell what's causing it: quick test
 
 1. **Check where the water is.** Inside the room, outside, or between the panes? Each has a different cause.
-2. **Read a digital hygrometer** in the room for a day or two. Above about 40 percent on a very cold day often means condensation.
+2. **Read a digital hygrometer** in the room for a day or two and compare it with the chart below. Many smart thermostats also show indoor humidity.
 3. **Notice which windows fog.** All of them points to humidity. Only a bedroom, bathroom or kitchen points to a local moisture source.
 4. **Check humidifiers.** A portable or whole-house humidifier set too high is a common cause.
 5. **Look for hidden moisture sources** such as a wet basement or crawlspace, firewood stored indoors, or a dryer vent that isn't connected.
@@ -55,8 +60,24 @@ Warm air holds more moisture than cold air. When indoor air touches glass that's
 **Fix:**
 
 - Put a digital hygrometer in the main living area and the worst room.
-- Keep humidity within [the EPA's recommended 30 to 50 percent](https://www.epa.gov/mold/mold-course-chapter-2), and stay near 30 to 40 percent when it's very cold outside.
-- Turn down or switch off humidifiers until windows stay dry. Many whole-house humidifier controls should be lowered as outdoor temperatures drop. Follow the chart on your control or in its manual.
+- Keep humidity within [the EPA's recommended 30 to 50 percent](https://www.epa.gov/mold/mold-course-chapter-2), then lower it further as outdoor temperatures drop (see the chart below).
+- Turn down or switch off humidifiers until windows stay dry. Many whole-house humidifier controls should be lowered as outdoor temperatures drop. Follow the chart on your control or in its manual. If the humidifier won't turn down, see [humidifier not working](/hvac/humidifier-not-working/).
+- If humidity stays high with no humidifier running, run a **dehumidifier** in the worst area (often the basement) and empty or drain it regularly.
+
+### Maximum indoor humidity by outdoor temperature
+
+Window maker Simonton recommends these maximum indoor humidity levels in cold weather, based on University of Minnesota studies. The colder it gets outside, the drier the house needs to be.
+
+| Outdoor temperature | Keep indoor humidity at or below |
+|---|---|
+| 20 to 40°F | 40% |
+| 10 to 20°F | 35% |
+| 0 to 10°F | 30% |
+| -10 to 0°F | 25% |
+| -20 to -10°F | 20% |
+| -20°F or colder | 15% |
+
+Reading the hygrometer near the window? It can read a little differently from the middle of the room, so check both spots.
 
 ## 2. Bathroom and kitchen moisture
 
@@ -115,7 +136,20 @@ Older single pane windows, aluminum frames and drafty sashes get much colder tha
 - Apply a **window insulation film kit** on the inside. It adds an air layer that keeps the room side of the window warmer.
 - Add **storm windows** or interior window inserts.
 - Replace [worn weatherstripping and caulk gaps](https://www.energy.gov/energysaver/weatherize/air-sealing-your-home/weatherstripping) around trim to stop drafts.
-- If the frames are rotting or the glass is badly fogged, plan for replacement windows.
+- If the frames are rotting or the glass is badly fogged, plan for replacement windows. For drafts around the whole house, see [drafty house](/hvac/drafty-house/).
+
+**Just replaced your windows?** New, tight windows often show *more* condensation at first. The old drafty windows let humid air leak out; the new ones keep it in. That's a humidity issue, not a defect. Lower humidity using the steps above.
+
+## 7. Hidden moisture from the crawlspace, basement or new construction
+
+If humidity stays high even after you've cut obvious sources, moisture may be coming from below or from the building itself.
+
+**Fix:**
+
+- Look for a **bare dirt crawlspace**. Covering the soil with a plastic vapor barrier cuts the moisture it releases into the house.
+- Check that gutters and downspouts work and that the ground slopes away from the foundation, so rain doesn't soak into the basement.
+- Make sure the clothes dryer and any gas appliances vent outside, and that the attic and crawlspace vents aren't blocked.
+- In a newly built or remodeled home, lumber, drywall mud and concrete release moisture for the first heating season. Run fans and a dehumidifier, and expect it to ease after that winter.
 
 ## Condensation between the panes
 

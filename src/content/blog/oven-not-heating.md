@@ -1,9 +1,10 @@
 ---
 title: "Oven Not Heating? 8 Causes and Fixes (Electric and Gas)"
-description: "Why your electric or gas oven isn't heating: settings, a half-tripped 240 V breaker, a burned-out element, a weak igniter, the gas valve and more."
+description: "Oven not heating? Check lock and demo mode, a half-tripped 240 V breaker, a burned-out bake element, a weak gas igniter, the gas valve and calibration."
 pubDate: 2026-11-10
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-10
+updatedDate: 2026-12-26
 category: appliances
 subcategory: ovens-and-microwaves
 tags: [oven, range, stove, bake element, igniter, gas oven, electric oven]
@@ -30,11 +31,15 @@ faq:
     a: "A good element glows red within a few minutes on BAKE or BROIL. A bad one stays dark, or shows a visible break, a bulge or a blistered spot. With the power off and the wires disconnected, a multimeter resistance check that reads open or far from the value in your service sheet confirms it."
   - q: "Why did my oven stop heating after a self-clean cycle?"
     a: "Self-clean runs the oven much hotter than normal baking. That heat can blow a thermal fuse, trip a high-limit switch, or stress the control board or an element that was already weak. Check the element first, then call a technician if the fuse or board is the likely cause."
+  - q: "Why does my oven heat but not get hot enough?"
+    a: "Check that the door closes fully and the gasket is in place, and that the temperature sensor isn't touching the oven wall. If food still bakes slow, many ovens let you adjust the temperature up to 35°F hotter or cooler from the controls. If it is off by more than that, the sensor or control likely needs service."
+  - q: "Why won't my new gas range oven heat?"
+    a: "On a new install, check that the gas shutoff valve behind the range is open and that the pressure regulator lever on the range itself is in the ON position. GE notes the lever can get bumped to OFF during installation. If the burners light but the oven doesn't, watch for the igniter glow."
 ---
 
-An oven that won't heat is usually one of a handful of things. On an **electric** oven, the most common causes are a **burned-out bake element** or **power missing on one side of the 240 V breaker**. On a **gas** oven, it's most often a **weak igniter** that glows but never lets gas flow, or a **closed gas valve** after the range was moved.
+If your oven won't heat, an **electric** oven most often has a **burned-out bake element** or **power missing on one side of its 240 V breaker**. A **gas** oven most often has a **weak igniter** that glows but never lets gas flow, or a **closed gas valve or regulator** after the range was installed or moved.
 
-Rule out the simple stuff first: a **delay-start timer, a control lock or a demo mode** can make a perfectly good oven look broken. Here's how to work through it in order.
+Rule out the simple stuff first: a **delay-start timer, a control lock or a demo mode** can make a perfectly good oven look broken, and an oven that heats but runs cool may only need **calibrating**. Here's how to work through it in order.
 
 <figure><img src="/images/posts/oven-not-heating-flow.svg" alt="Flowchart: rule out delay start, lock and demo mode, set the oven to bake and look inside; an electric oven with a dark element points to the breaker, element, thermal fuse or control board, while a gas oven with a glowing igniter and no flame points to the igniter, gas valve, thermal fuse or control board; heating to the wrong temperature points to the sensor" width="640" height="470" loading="lazy" /><figcaption>Electric and gas ovens fail in different places, so split the problem first.</figcaption></figure>
 
@@ -57,8 +62,10 @@ Many ovens have features that stop them from heating on purpose. A **delay start
 **Fix:**
 
 - Cancel any timer or delayed cook and start a plain BAKE.
-- Look for a lock symbol and unlock the controls.
-- If you suspect Sabbath or demo mode, check your manual for the exact way to turn it off. The button combinations differ between brands and models.
+- Look for a lock symbol or the words Control Lock (or LOC) and unlock the controls. On many models you press and hold the lock key for about 3 seconds.
+- On a self-cleaning oven, make sure the door lock has released after the last clean and the door is fully closed.
+- On a range with knobs, check the oven and temperature knobs are on the right shafts. Knobs swapped after cleaning can leave the oven set to OFF.
+- Demo mode often plays a short feature presentation on the display. On some Whirlpool ranges you press SETTINGS/CLOCK until DEMO MODE shows, then change the setting. Other models bury it in a menu, so check your manual for the exact way to turn off demo or Sabbath mode.
 - If there's an error code on the display, look it up in your manual. Our guide to [reading appliance error codes](/appliances/how-to-read-appliance-error-codes/) explains how to find the right meaning.
 
 ## 2. One side of the 240 V breaker is off (electric)
@@ -103,18 +110,29 @@ Behind most gas ranges there is a **shutoff valve** on the supply line. It's oft
 
 - If your gas cooktop burners light, gas is reaching the range, so skip to cause 4.
 - If nothing lights, check the shutoff valve. On a typical lever valve, the handle runs **in line with the pipe when open** and across it when closed.
+- On a **new install**, also check the **pressure regulator** on the range itself, usually at the back near where the gas line connects. GE notes its lever can get bumped to OFF during installation and spring back; if you can't find or move it, call for service.
 - Check that the propane tank isn't empty.
 - If the gas was off at the meter or the range was just moved, and anything seems wrong with the connection, call your gas utility or a licensed plumber. **Any gas smell means leave and call from outside.**
+- If a cooktop burner won't light either, see our guide to a [gas stove burner not lighting](/appliances/gas-stove-burner-not-lighting/).
 
-## 6. A faulty oven temperature sensor
+## 6. Runs cold: temperature sensor, door or calibration
 
-Most modern ovens use a thin **temperature sensor probe** on the back wall to tell the control board how hot it is. If the sensor fails or its wiring is damaged, the oven may heat too much, too little or not at all, and many ovens show an error code.
+Most modern ovens use a thin **temperature sensor probe** on the back wall to tell the control board how hot it is. If the sensor fails or its wiring is damaged, the oven may heat too much, too little or not at all, and many ovens show an error code. An oven that heats but bakes slowly can also be losing heat past the door, or simply be out of calibration.
 
 **Fix:**
 
+- Make sure the door closes fully and the gasket around the opening is in place, not torn or pulled loose.
 - Check that the sensor isn't bent or touching the oven wall. Straighten it gently if your manual allows.
 - With the power off, the sensor can be checked with a multimeter on resistance. Compare the reading with the value listed in your service sheet or manual for room temperature.
 - A sensor is usually held by two screws and is a common DIY swap.
+- If the parts check out but food is still undercooked, adjust the oven's temperature offset. Many digital ovens let you shift it [up to 35°F hotter or cooler](https://products.geappliances.com/appliance/gea-support-search-content?contentId=19109) from the keypad. The button combination varies by model, for example:
+
+| Brand (example controls) | How to open the adjustment | Range |
+|---|---|---|
+| GE (Up/Down or +/- pads) | Hold BAKE and BROIL HI/LO for 2 seconds until SF shows, then press BAKE | 35°F hotter or cooler |
+| Samsung | Settings or Options menu, Thermostat Adjustment; or hold two keys (such as Broil and 1) until ADJ 0 shows | 35°F hotter or cooler |
+
+- Samsung recommends judging the result with a familiar recipe rather than a cheap oven thermometer. If you need more than 35°F of adjustment, have the sensor and control checked.
 
 ## 7. A blown thermal fuse or high-limit switch
 
@@ -133,6 +151,7 @@ The **control board** switches the elements or the igniter on through small rela
 **Fix:**
 
 - Rule out causes 1 to 7 first.
+- Turn off the range breaker for a few minutes, then back on. This resets the control and can clear a glitch after a power surge or outage.
 - Look up any error code in your manual.
 - Board replacement is possible for confident DIYers with the exact part number, but diagnosing a board usually takes live voltage tests, which are best left to a technician.
 

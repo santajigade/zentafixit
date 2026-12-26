@@ -1,9 +1,10 @@
 ---
 title: "Toilet Leaking at the Base? Causes and Fixes"
-description: "Water around the base of your toilet? Find the source with a dry and dye test, then fix condensation, the supply line, tank bolts, a loose toilet or wax ring."
+description: "Toilet leaking at the base? Find the source with a dry and dye test, then fix condensation, the supply line, tank bolts, a loose toilet, a clog or the wax ring."
 pubDate: 2026-11-23
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-23
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: toilets
 tags: [toilet, toilet leak, wax ring, tank bolts, supply line, condensation, water damage]
@@ -32,11 +33,15 @@ faq:
     a: "Many homeowners do. It means shutting off the water, removing the toilet, scraping off the old wax, setting a new ring and reinstalling the toilet. A toilet is heavy and the porcelain cracks easily, so have a helper and take your time."
   - q: "Why does my toilet only leak in summer?"
     a: "That is usually condensation. Cold water in the tank makes moisture in warm, humid air form droplets on the outside, which drip to the floor. It isn't a real leak, but the constant dripping can still damage the floor."
+  - q: "Why does my toilet leak at the base only when I flush?"
+    a: "During a flush, a few gallons of water rush through the seal between the toilet and the drain. If the wax ring is worn or out of place, or a partial clog in the drain makes water back up against it, some escapes under the toilet. Water that leaks all the time, flush or not, usually comes from the tank or supply line instead."
+  - q: "What if the toilet flange sits below the floor?"
+    a: "This often happens after thicker tile goes down over old vinyl. A standard wax ring may not reach far enough to seal. Use an extra-thick wax ring, or add a flange spacer ring so the flange ends up flush with or slightly above the finished floor."
 ---
 
-Water around the base of a toilet can come from a few different places. It might seep out from under the toilet itself, or it might start higher up and run down the porcelain before it pools on the floor.
+A toilet leaking at the base usually has **a failed wax ring or a loose toilet** that has broken the seal to the drain. If the water starts higher up, it is **condensation on the tank, a leaking supply line, or loose tank-to-bowl bolts**, and it simply runs down and pools at the base.
 
-The usual suspects are **a failed wax ring, a loose toilet, condensation on the tank, a leaking supply line, or loose tank-to-bowl bolts**. A few minutes with towels and [food coloring](https://www.epa.gov/watersense/fix-leak-week) will usually tell you which one you have.
+Less often, a **partly clogged drain** pushes water past the seal, or the porcelain has a hairline crack. A few minutes with towels and [food coloring](https://www.epa.gov/watersense/fix-leak-week) will usually tell you which one you have.
 
 <figure><img src="/images/posts/toilet-leaking-at-base-leak-points.svg" alt="Side view of a toilet showing where it can leak: the tank, the tank-to-bowl bolts and gasket, the supply line and its nuts, the shut-off valve, the closet bolt that holds the toilet down, and the wax ring and flange under the base" width="640" height="470" loading="lazy" /><figcaption>Water from any of these spots can end up at the base.</figcaption></figure>
 
@@ -53,6 +58,16 @@ The usual suspects are **a failed wax ring, a loose toilet, condensation on the 
 3. **Lay paper towels** around the base and under the supply line. They show even a small drip.
 4. **Wait 15 to 30 minutes and look.** Feel the outside of the tank and run a dry paper towel along the supply line nuts, the valve, and the bolts under the tank. Colored water under the tank points to the tank bolts or a crack.
 5. **Flush a few times and watch the base.** Water that seeps out from under the toilet right after flushing points to the wax ring or a loose toilet.
+6. **Dye the bowl if it's still unclear.** Add a few drops of food coloring to the bowl water and flush. Colored water at the base means it's coming from the drain seal, not the tank.
+
+| Where and when you see water | Most likely cause |
+|---|---|
+| Beads all over the tank, worse on humid days | Condensation |
+| Drips at the valve or along the supply line | Supply line nuts, the line, or the valve |
+| Drips under the tank, often right after a flush | Tank-to-bowl bolts, washers or gasket |
+| Seeps from under the toilet after a flush | Wax ring, loose toilet, or a clog behind the seal |
+| Toilet rocks or shifts when you sit | Loose closet bolts or an uneven floor |
+| Slow seep even when the toilet sits unused | A hairline crack, or a leak higher up |
 
 ## 1. Condensation on the tank
 
@@ -85,7 +100,8 @@ The tank sits on the bowl with a large rubber gasket and is held down by two or 
 1. Look under the tank with a flashlight. Note which bolt is wet.
 2. Turn the water off and flush to empty the tank.
 3. Snug each nut a little at a time, alternating sides so the tank sits level. Stop as soon as it feels firm. **Overtightening can crack the tank.**
-4. If it still drips, replace the gasket, bolts and washers with a tank-to-bowl kit that fits your toilet. That means lifting the tank off, which is a manageable job with a helper.
+4. If it still drips, replace the gasket, bolts and washers with a tank-to-bowl kit that fits your toilet. The big gasket around the flush valve opening often hardens or crumbles over the years, especially with hard water. Replacing it means lifting the tank off, which is a manageable job with a helper.
+5. Also check the plastic nut where the supply line meets the fill valve under the tank. A loose fill valve connection drips in the same spot and is easy to mistake for a bolt leak.
 
 ## 4. A loose or rocking toilet
 
@@ -93,9 +109,10 @@ The toilet is held to the floor flange by two closet bolts. If the nuts loosen o
 
 **Fix:**
 
-1. Pop off the plastic caps at the base and tighten each nut a little at a time, alternating sides. Firm is enough. Too much force can crack the base.
-2. If the toilet still rocks because the floor isn't level, slide plastic toilet shims under the low spots, then tighten again and trim the shims.
-3. If it rocked for a while before you tightened it, the wax ring may already be damaged. Flush a few times and watch the base. If water still appears, replace the ring (step 5).
+1. Pop off the plastic caps at the base and tighten each nut a little at a time, alternating sides. Firm is enough. Kohler's own instructions warn [do not overtighten the nuts](https://techcomm.kohler.com/techcomm/pdf/1365041-9.pdf), because the porcelain base can crack.
+2. If a bolt just spins, or the bolt head has slipped out of its slot in the flange, the bolt or the flange needs replacing. Tightening won't help.
+3. If the toilet still rocks because the floor isn't level, slide plastic toilet shims under the low spots, then tighten again and trim the shims.
+4. If it rocked for a while before you tightened it, the wax ring may already be damaged. Flush a few times and watch the base. If water still appears, replace the ring (step 5).
 
 ## 5. A failed wax ring
 
@@ -109,14 +126,26 @@ A wax ring seals the toilet's outlet to the drain flange in the floor. Over time
 4. **Rock the toilet gently to break the seal**, then lift it straight up with a helper and set it on an old towel or cardboard. It's heavy and the porcelain chips easily.
 5. **Stuff a rag in the drain opening** to block sewer gas and stop anything from falling in.
 6. **Scrape off the old wax** from the flange and the bottom of the toilet with a putty knife.
-7. **Check the flange.** If it's cracked, broken or rusted through, it needs repairing before a new ring will seal. Repair rings and kits exist, but this is a common point to call a plumber.
-8. **Fit new closet bolts and a new wax ring** (or a wax-free seal). Remove the rag.
-9. **Lower the toilet straight down** over the bolts, then press down firmly with your body weight to set the ring. Don't rock it or lift it again, or you'll need another new ring.
-10. **Tighten the nuts** a little at a time, alternating sides, until firm. Reconnect the supply line, turn the water on and flush several times while you check for leaks.
+7. **Check the flange.** If it's cracked, broken or rusted through, it needs repairing before a new ring will seal. A metal repair ring or strap screwed to the subfloor can fix a broken bolt slot, but this is a common point to call a plumber. Also check that the flange is screwed down firmly to the floor.
+8. **Check the flange height.** It should sit flush with the finished floor or a little above it. If it sits below the floor, for example after new tile, use an extra-thick wax ring or add a flange spacer ring so the toilet seals properly.
+9. **Fit new closet bolts and a new wax ring** (or a wax-free seal). Measure the outlet on the bottom of the toilet: wax rings come for 3-inch and 4-inch drains. Remove the rag.
+10. **Lower the toilet straight down** over the bolts, then press down firmly with your body weight to set the ring. Don't rock it or lift it again, or you'll need another new ring.
+11. **Tighten the nuts** a little at a time, alternating sides, until firm. Reconnect the supply line, turn the water on and flush several times while you check for leaks. Check again an hour later and the next day.
 
-If you caulk around the base afterward, many plumbers leave a small gap at the back so any future leak shows up quickly instead of staying hidden.
+Plumbers disagree on caulking the base, and some local codes require it. If you caulk, leave a small gap at the back so any future leak shows up quickly instead of staying hidden under the toilet.
 
-## 6. A cracked tank or bowl
+## 6. A partly clogged drain pushing past the seal
+
+If the drain beyond the toilet is partly blocked, the water from a flush can't get away fast enough. It backs up and pushes against the wax ring, and some squeezes out at the base. Signs include a bowl that fills high or drains slowly after a flush, gurgling, or other fixtures on the same line draining slowly.
+
+**Fix:**
+
+1. Plunge the toilet with a flange-style plunger (the kind with a rubber sleeve on the bottom) and flush to test.
+2. If that doesn't clear it, a toilet auger (closet auger) reaches clogs in the trap without scratching the bowl.
+3. If several drains in the house are slow or back up together, the main line is likely blocked. Call a plumber.
+4. Once the drain flows freely, flush a few times and watch the base. A ring that was pushed out of place may still need replacing.
+
+## 7. A cracked tank or bowl
 
 A hairline crack in the porcelain can let water seep out slowly. Cracks can be hard to see, so look closely with a flashlight, especially if the tank, bolts, supply line and base all test dry but water keeps appearing.
 
@@ -129,6 +158,7 @@ A spongy floor, loose tiles, or dark stains around the base mean water has been 
 - **Stop using the toilet** and turn off its water until it's fixed.
 - **Pull the toilet** and check the flange and subfloor. Soft or crumbling wood needs to be cut out and replaced before a new wax ring will hold.
 - **Look for mold** and dry the area fully. A fan and dehumidifier help.
+- **Check the ceiling below** if the bathroom is upstairs. A stain or sag there means water has been travelling for a while. If it's dripping, [shut off the water](/plumbing/how-to-shut-off-water-to-house/) to the toilet or the whole house until it's fixed.
 
 Subfloor repair is usually a job for a plumber or a flooring contractor. If you aren't sure how long a slow drip has been running, this [water leak calculator](https://zentacalculator.com/ecology/water-leak/) can give you a rough idea of how much water it has been wasting.
 
@@ -141,5 +171,6 @@ Call a plumber if:
 - You've replaced the wax ring and it still leaks.
 - The tank or bowl is cracked and you'd rather not install a new toilet yourself.
 - Water is showing up on the ceiling below the bathroom.
+- Several drains back up at once, which points to a main line clog.
 
 If the toilet also keeps running or refilling on its own, see [toilet keeps running](/plumbing/toilet-keeps-running/). For flushing problems, see [toilet won't flush](/plumbing/toilet-wont-flush/).

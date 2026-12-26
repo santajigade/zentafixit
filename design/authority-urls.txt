@@ -445,3 +445,9 @@ https://rd.usda.gov/sites/default/files/UEP_Bulletin_1724D-113.pdf  # lights-fli
 https://www.samsung.com/us/support/troubleshoot/TSG10003479/  # freezer-not-freezing
 https://www.lg.com/us/support/help-library/lg-microwave-why-is-my-microwave-arcing-or-sparking--1430169363778  # microwave-sparking
 https://www.lg.com/us/support/help-library/lg-tv-audio-and-video-out-of-sync-CT10000018-20153218948779  # tv-sound-out-of-sync
+https://assets.danfoss.com/documents/53171/BC135086455383en-010101.pdf  # radiator-not-heating
+https://techcomm.kohler.com/techcomm/pdf/1365041-9.pdf  # toilet-leaking-at-base
+https://support.jbl.com/howto/charge-5-reset-procedure-us/000016733.html  # bluetooth-speaker-not-connecting
+https://afdc.energy.gov/fuels/ethanol-e15  # snow-blower-wont-start
+https://support.google.com/googlenest/answer/9317473?hl=en-CA  # doorbell-not-ringing
+https://products.geappliances.com/appliance/gea-support-search-content?contentId=19109  # oven-not-heating

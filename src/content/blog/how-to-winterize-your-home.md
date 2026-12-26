@@ -1,9 +1,10 @@
 ---
-title: "How to Winterize Your Home: A Checklist"
+title: "How to Winterize Your Home: Complete Winter Checklist"
 description: "A practical winter checklist for US homes: outdoor water, pipes, heating, drafts, roof and gutters, safety alarms, and extra steps if the house will sit empty."
 pubDate: 2026-12-22
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-22
+updatedDate: 2026-12-26
 category: hvac
 subcategory: seasonal-maintenance
 tags: [winterize, winter checklist, frozen pipes, weatherstripping, furnace, vacant home, cold weather]
@@ -31,9 +32,13 @@ faq:
     a: "Not for a normal winter at home. Draining is only part of a full shutdown for a house that will be empty and unheated. That job has several steps that depend on your system, so a plumber is the safer choice."
   - q: "Do I need to cover my outdoor AC unit in winter?"
     a: "Check your manual first. Many makers say a cover isn't needed, and a full wrap can trap moisture. Never cover a heat pump, because it runs all winter. Keep both clear of snow, leaves and ice falling from the roof."
+  - q: "When should I winterize my house?"
+    a: "Early to mid fall is best, before the first hard freeze, while it's still comfortable to work outside and on ladders. Gutters are best cleaned after most leaves have fallen. Indoor jobs like alarms, filters and draft sealing can be done any time."
+  - q: "Which way should a ceiling fan turn in winter?"
+    a: "Clockwise, on the lowest speed, when you look up at it. That gently pushes the warm air that collects near the ceiling back down without creating a cooling breeze. Most fans have a small direction switch on the motor housing; turn the fan off before flipping it."
 ---
 
-Winterizing means getting the house ready for freezing weather so pipes don't burst, heat stays inside and the heating equipment runs safely. Most of it is simple and cheap, and you can do it in an afternoon.
+To winterize your home, protect the plumbing first (disconnect hoses, drain outdoor faucets, insulate exposed pipes), then get the heating system checked, seal drafts, clear the gutters and test every smoke and CO alarm. Most of it is cheap DIY work you can finish in an afternoon, ideally in early fall before the first hard freeze.
 
 The jobs that matter most are **the water** (outdoor faucets and exposed pipes), **the heat** (filter, vents and a working system), **the drafts**, and **the alarms**. If the house will sit empty, there is an extra list at the end.
 
@@ -74,6 +79,7 @@ Pipes freeze where cold air reaches them: crawl spaces, garages, attics, unheate
 - **Close crawl space vents** in winter if your home is built for that, and seal holes where cold air blows onto pipes.
 - **Keep the garage door closed** if water lines run through the garage.
 - **On very cold nights,** open kitchen and bathroom cabinet doors on outside walls and let a faucet on that wall drip.
+- **Use heat tape** on a pipe that freezes every year and can't be reached for insulation. See [heat tape for pipes](/plumbing/heat-tape-for-pipes/) for how to use it safely.
 - **Know where your main shutoff is** before you need it. Our guide on [how to shut off water to your house](/plumbing/how-to-shut-off-water-to-house/) shows the common spots.
 
 If a pipe does freeze, see [frozen pipes](/plumbing/frozen-pipes/) for how to thaw it safely, without an open flame.
@@ -88,6 +94,8 @@ A heating system that has been idle all summer should get a check before it has 
 4. **Check outdoor vent pipes** on high-efficiency furnaces. They must stay clear of leaves, nests and snow.
 5. **Test-run the heat** on a mild day so you can fix a problem before a cold snap.
 6. **Book a tune-up** if it has been a year or more since the last one.
+7. **Set a sensible schedule.** The Department of Energy suggests about 68°F while you're home and awake, and a lower setting while you sleep or are away. With a heat pump, keep setbacks small or use a thermostat made for heat pumps, because a big setback can make it run less efficiently. Our guide to the [best thermostat setting in winter](/hvac/best-thermostat-setting-winter/) explains why.
+8. **Replace thermostat batteries** if yours uses them, so it doesn't go blank and stop calling for heat.
 
 Our full [furnace maintenance checklist](/hvac/furnace-maintenance-checklist/) goes through each step. For a heat pump, keep the outdoor unit clear of snow and leaves, and don't cover it.
 
@@ -102,7 +110,10 @@ Cold air leaking in makes the heat run longer and leaves rooms feeling chilly ev
 - **Weatherstrip what moves.** The Department of Energy's guidance is that [weatherstripping is for movable parts](https://www.energy.gov/energysaver/weatherize/air-sealing-your-home/weatherstripping) like doors and operable windows, and caulk is for stationary gaps.
 - **Add a door sweep** if you can see light under an exterior door.
 - **Seal the attic hatch** with weatherstripping and a layer of rigid insulation on top.
-- **Use window insulation film** on old single-pane windows for the season.
+- **Use window insulation film** on old single-pane windows for the season, and put up storm windows if you have them.
+- **Close curtains at night** and open them on sunny windows during the day.
+- **Check the attic insulation.** If it looks thin or patchy, a home energy audit (many utilities offer one) can tell you how much to add. Seal gaps around pipes and wires first; it also keeps mice out.
+- **Reverse ceiling fans.** Set them to turn clockwise on low so they push warm air down from the ceiling. The switch is usually on the motor housing.
 
 Our guide to a [drafty house](/hvac/drafty-house/) has more tests and which sealer fits which gap.
 
@@ -114,7 +125,10 @@ Water that can't drain off the roof freezes, and ice can back up under shingles.
 - **Trim branches** that hang over the roof or power lines to the house. Leave branches near lines to the utility.
 - **Look for loose or missing shingles** from the ground with binoculars. Call a roofer for repairs.
 - **Store patio furniture and cushions.** Keep the grill propane tank outdoors, never in the house or garage.
-- **Mark the driveway edges and the furnace vent pipes** with stakes before snow buries them.
+- **Mark the driveway edges and the furnace vent pipes** with stakes before snow buries them. A vent buried in snow can shut the furnace down.
+- **Fix loose steps and railings,** and light outdoor stairs well before they get icy.
+- **Stock a snow shovel and ice melt** before the first storm, and test-start the snow blower. Use a pet-safe or concrete-safe ice melt if salt is a concern.
+- **Test the sump pump** by pouring a bucket of water into the pit. It should start, empty the pit and shut off.
 
 If you've had icicles and water stains before, read about [ice dams on the roof](/home-safety/ice-dams-on-roof/). They usually point to heat and air leaking into the attic.
 
@@ -155,9 +169,12 @@ A vacation home, or a house you leave for weeks, needs more than the list above.
 1. **Keep the heat on.** Many plumbers suggest not going below about 55°F. Check your home insurance policy, because some set their own minimum or require someone to check the house.
 2. **Shut off the main water** and open the faucets to drain the lines, if the heat can't be counted on.
 3. **Turn the water heater to vacation mode** or the lowest setting, following its manual.
-4. **Unplug electronics** and small appliances.
-5. **Ask someone to check the house** after cold snaps and storms, or add a smart thermostat or a leak and temperature sensor that alerts your phone.
-6. **Have it fully drained** by a plumber if the house will be unheated. Draining the water heater, traps and toilets, and adding plumbing antifreeze where needed, has to be done in the right order for your system.
+4. **Close the supply valves** to the washing machine, dishwasher and ice maker if you leave the main on. These hoses are a common source of floods.
+5. **Leave interior doors and sink cabinets open** so heat reaches every wall with pipes in it.
+6. **Unplug electronics** and small appliances. If you unplug the refrigerator, empty it, clean it and prop the doors open so mold doesn't grow.
+7. **Remove food and trash** that draw mice, and put lights on timers so the house looks lived in.
+8. **Ask someone to check the house** after cold snaps and storms, or add a smart thermostat or a leak and temperature sensor that alerts your phone.
+9. **Have it fully drained** by a plumber if the house will be unheated. Draining the water heater, traps and toilets, and adding plumbing antifreeze where needed, has to be done in the right order for your system.
 
 ## When to call a pro
 

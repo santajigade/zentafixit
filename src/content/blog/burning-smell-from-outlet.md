@@ -1,9 +1,10 @@
 ---
-title: "Burning Smell From an Outlet? What to Do Now and 8 Causes"
-description: "Smell burning near an outlet? What to do right now, the 8 usual causes (loose wires, overload, bad plugs, aluminum wiring) and when to call an electrician."
+title: "Burning Smell From Outlet? What to Do Now and 9 Causes"
+description: "Burning smell from an outlet? What to do right now, 9 causes (loose wires, overload, bad plugs, dust, aluminum wiring), the fishy smell and when to call a pro."
 pubDate: 2026-11-24
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-24
+updatedDate: 2026-12-26
 category: home-safety
 subcategory: electrical-safety
 tags: [outlets, burning smell, electrical fire, loose wiring, aluminum wiring, afci, safety]
@@ -17,7 +18,7 @@ symptoms:
   - { label: "Smell with nothing plugged in", to: "1-a-loose-wire-or-backstabbed-connection" }
   - { label: "Power strip or cord is hot", to: "2-an-overloaded-outlet-power-strip-or-extension-cord" }
   - { label: "Only with one device plugged in", to: "6-a-failing-device-charger-heater-or-appliance" }
-  - { label: "Fishy or hot plastic smell", to: "8-lookalike-smells-and-one-that-isnt" }
+  - { label: "Fishy or hot plastic smell", to: "9-lookalike-smells-and-one-that-isnt" }
   - { label: "Smell stays with breaker off", to: "smell-wont-go-away-with-the-breaker-off" }
 faq:
   - q: "Is a burning smell from an outlet an emergency?"
@@ -26,6 +27,10 @@ faq:
     a: "A fishy or urine-like smell near an outlet, switch or panel is often overheating plastic. Some of the materials used in electrical devices give off that odor when they get too hot. Turn off the breaker and have an electrician check it."
   - q: "Can an outlet smell like burning and then stop?"
     a: "Yes. A loose connection can overheat, char a little and cool down again once the load is removed. The damage stays and usually gets worse each time, so a smell that went away still needs the outlet opened and inspected with the power off."
+  - q: "Can an outlet catch fire with nothing plugged in?"
+    a: "Yes. Current for other outlets and lights on the same circuit often passes through an outlet's terminals, so a loose or damaged connection can overheat with nothing plugged into it. A burning smell from an empty outlet points to the wiring, so turn off the breaker and call an electrician."
+  - q: "What does an electrical burning smell like?"
+    a: "Usually like hot or melting plastic, sometimes with a fishy or urine-like note from overheating plastic parts, or a sharp ozone smell from arcing. It's different from the brief dusty smell of a heater's first run of the season, which fades within minutes."
   - q: "Can I keep using an outlet that smelled like burning?"
     a: "No. Leave the breaker off and the outlet unused until you or an electrician has found the cause. If you must restore power to the rest of the circuit, leave that outlet empty and check it often, but it's safer to wait for the repair."
   - q: "Will a breaker trip before an outlet catches fire?"
@@ -34,7 +39,7 @@ faq:
     a: "Call 911 for smoke, flames, crackling you can't stop, or a burning smell that continues after the breaker is off. Firefighters can check inside walls for hidden heat. For a smell that stopped once you cut power, call a licensed electrician."
 ---
 
-A burning smell near an outlet means something is getting hot enough to scorch plastic, insulation or dust. Sometimes it's a device or cord. Sometimes it's the wiring behind the cover plate, and that's the kind that can start a fire inside a wall.
+If you smell burning from an outlet, turn off its breaker and stop using it right away, and if you see smoke, flames or scorch marks, get out and call 911. The smell means something is getting hot enough to scorch plastic, insulation or dust, either a device or cord, or the wiring behind the cover plate, which can start a fire inside a wall.
 
 The most common causes are **a loose wire connection**, **an overloaded outlet or power strip**, **a damaged plug or cheap adapter**, and **a worn-out receptacle**. Deal with the danger first, then find the cause.
 
@@ -47,6 +52,8 @@ The most common causes are **a loose wire connection**, **an overloaded outlet o
 3. **Turn off the breaker** for that outlet. If you're not sure which one it is, turn off the main breaker. Don't stand in water to do it.
 4. **Don't use the outlet** again until the cause is found and fixed. Tape over it or put a note on it so nobody else plugs in.
 5. **Smell still there, or getting stronger, with the power off?** Call 911. Heat can keep building inside a wall where you can't see it.
+
+**Small flames at the outlet?** Never use water on an electrical fire. Only fight it if the fire is small and confined to the outlet or plug, everyone is alerted, someone has called 911 and you have a clear way out. Use an extinguisher rated for Class C (electrical) fires, such as a common ABC model, and aim at the base. Our guide on [how to use a fire extinguisher](/home-safety/how-to-use-fire-extinguisher/) walks through the steps. If you're unsure, just leave.
 
 <div class="key"><strong>Quick answer</strong><p>A burning smell from an outlet usually comes from a loose wire connection, too much load, or a damaged plug or receptacle heating up. If there's smoke, flames or scorching, get out and call 911. Otherwise unplug, turn off the breaker and don't use the outlet until it's inspected.</p></div>
 
@@ -103,7 +110,7 @@ The metal contacts inside a receptacle are springs that grip the plug blades. Af
 **Fix:**
 
 - Replace the receptacle. It's a common DIY job, but only with the breaker off and the outlet **verified dead with a tester**.
-- Match the amp rating (15 or 20 amp, shown on the receptacle) and use the screw terminals, not the push-in holes.
+- Match the amp rating (15 or 20 amp, shown on the receptacle) and use the screw terminals, not the push-in holes. Our step-by-step guide on [how to replace an outlet](/electrical/how-to-replace-an-outlet/) covers the whole job.
 - Our guide to a [warm or hot outlet](/home-safety/outlet-warm-hot/) covers the same warning signs in more detail.
 - If you find scorching on the wires or inside the box, stop and call an electrician.
 
@@ -136,11 +143,23 @@ Arcing is electricity jumping a gap, for example at a loose connection, a nail t
 - Keep the breaker off and call an electrician. This isn't a DIY repair.
 - Ask whether your circuits have **AFCI (arc-fault circuit interrupter)** protection. AFCI breakers are designed to [recognize dangerous arcing and cut power](https://www.esfi.org/arc-fault-circuit-interrupter-afci-advanced-electrical-fire-protection-for-the-home/). Newer homes often have them on many circuits, and an electrician can tell you whether adding them makes sense in yours.
 
-## 8. Lookalike smells (and one that isn't)
+## 8. Dust, debris or damage after a power surge
+
+Dust, lint, pet hair or insect nests can collect inside an outlet box over the years, especially behind furniture or in garages. Heat from a connection that's already a bit loose can scorch that debris and give off a burning smell. A lightning strike or a surge when power comes back after an outage can also damage plugged-in electronics or a receptacle, and you may notice the smell right after the event.
+
+**Fix:**
+
+- With the breaker off and the outlet tested dead, remove the cover plate and look inside. Gently vacuum loose dust from the box. Don't poke at wires or terminals.
+- If you see scorching, melted plastic or a damaged receptacle, replace it or call an electrician (cause 4).
+- After a storm or outage, check each device that was plugged into that outlet before using it again. A charger or power brick that smells is done.
+- Use a listed surge protector for valuable electronics, and ask an electrician about [whole-house surge protection](/electrical/whole-house-surge-protector/) if surges are common where you live.
+
+## 9. Lookalike smells (and one that isn't)
 
 Not every burning smell near an outlet is electrical, but one well-known "strange" smell is.
 
 - **Fishy or urine-like smell:** often overheating plastic in an outlet, switch, breaker or device. This is electrical. Treat it like a burning smell.
+- **Sharp, metallic or ozone smell:** like the air after a lightning storm. It can come from sparking or arcing contacts. Treat it as electrical too (cause 7).
 - **Dusty burning smell from a heater:** a space heater, baseboard heater or furnace often smells briefly the first time it runs each season as dust burns off. It should fade quickly. If it doesn't, or the plug or outlet gets hot, it's not just dust.
 - **New appliance smell:** a new heater, oven or tool can smell for its first few uses. It shouldn't come from the plug or outlet.
 - **Rotten egg smell:** that's likely gas, a different emergency. Leave the house and call your gas utility or 911 from outside.
@@ -152,6 +171,14 @@ If the smell continues, gets stronger, or you notice warm spots on the wall, dis
 - **Call 911.** Firefighters can check inside walls for hidden heat. Get everyone out while you wait if there's any sign of smoke.
 - Don't cut into the wall or remove more cover plates yourself.
 - Once the fire department says it's safe, leave the power off to that area and have an electrician inspect before anything is reset.
+
+## How to keep it from happening again
+
+- Give heaters, hair dryers and other high-wattage appliances their own wall outlet, and unplug them when you're done.
+- Replace receptacles that hold plugs loosely and cords with frayed jackets or damaged plugs.
+- Once in a while, look at cover plates and plugs for browning, warping or melted spots, and feel for outlets that run warm.
+- Keep furniture from crushing plugs and cords against the wall.
+- Test your smoke alarms monthly so a hidden problem in a wall gets noticed early.
 
 ## When to call an electrician
 

@@ -4,6 +4,7 @@ description: "Run an accurate internet speed test, then read the results: downlo
 pubDate: 2026-11-20
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-20
+updatedDate: 2026-12-26
 category: networking
 subcategory: slow-internet-fixes
 tags: [internet speed, speed test, wifi, ethernet, ping, latency, bandwidth]
@@ -31,11 +32,17 @@ faq:
     a: "Lower is better. As a rough guide, a ping under about 50 ms feels responsive for most things, and gamers often aim lower. Ping also depends on how far away the test server is, so compare results using the same server."
   - q: "Is a wired or Wi-Fi speed test more accurate?"
     a: "A wired test shows what your internet service is actually delivering to your home. A Wi-Fi test shows what one device gets in one spot. Run both: if wired is fast and Wi-Fi is slow, the problem is your Wi-Fi, not your provider."
+  - q: "How do I test my internet speed on my phone?"
+    a: "Connect the phone to your home Wi-Fi, then open a speed test app or website, or search Google for internet speed test and tap Run Speed Test. To test your cellular service instead, turn Wi-Fi off first. A phone test shows Wi-Fi speed in that spot, not the full speed of your plan."
+  - q: "Is Google's speed test accurate for fast plans?"
+    a: "Google's test, run with Measurement Lab, can measure up to about 700 Mbps. On a faster plan, such as 1 Gbps, it may show a lower number than your line really delivers, so use another test for gigabit service."
   - q: "Do speed test results vary between sites?"
     a: "Yes, somewhat. Each test uses different servers and methods, so results can differ by a noticeable amount. Pick one test, use it consistently, and run it a few times rather than trusting a single result."
 ---
 
-An internet speed test sends data between your device and a test server and times how fast it moves. You get four main numbers: **download speed**, **upload speed**, **ping** (also called latency) and often **jitter**. Download and upload are measured in **Mbps**, ping and jitter in **milliseconds (ms)**.
+To test your internet speed, open a free test such as Speedtest by Ookla, Fast.com or Google's built-in test (search "internet speed test"), click the start button and wait about 30 seconds. For a result you can trust, run it on a computer plugged into your router with an Ethernet cable, with other devices paused, three times.
+
+The test sends data between your device and a test server and times how fast it moves. You get four main numbers: **download speed**, **upload speed**, **ping** (also called latency) and often **jitter**. Download and upload are measured in **Mbps**, ping and jitter in **milliseconds (ms)**.
 
 [A single test over Wi-Fi](https://www.fcc.gov/sites/default/files/fcc_speed_test_app_tip_sheet.pdf) tells you very little. To get numbers you can trust, **test on a wired connection**, **pause everything else on the network**, **run it a few times at different times of day**, and **compare the results with the speed on your plan**.
 
@@ -59,7 +66,7 @@ Anything else using the internet during the test takes a share of the bandwidth,
 
 - Pause streaming, large downloads, cloud backups, game and system updates on all devices, including smart TVs and game consoles.
 - Turn off any **VPN** on the test device. A VPN routes traffic through another server and usually lowers speed and raises ping.
-- Close other browser tabs and apps on the test device.
+- Close other browser tabs and apps on the test device. To spot hidden activity, open **Task Manager** (Ctrl+Shift+Esc) on Windows and sort the Processes tab by the Network column, or open **Activity Monitor** on a Mac and click the Network tab.
 - If the connection has been flaky, restart the modem and router first and give them a few minutes to come back online. Our [guide to resetting a router](/networking/how-to-reset-router/) explains the difference between a restart and a factory reset, so you don't wipe your settings by mistake.
 
 ## 2. Test on a wired connection first
@@ -78,7 +85,14 @@ Wi-Fi speed drops with distance, walls, floors and interference from neighbors' 
 
 ## 3. Run the test and save the results
 
-Well-known free tests include Speedtest by Ookla, Fast.com and Cloudflare's speed test. Many providers also have a test in their app. They use different servers and methods, so **pick one and stick with it** when comparing results.
+Well-known free tests include Speedtest by Ookla, Fast.com and Cloudflare's speed test. They use different servers and methods, so **pick one and stick with it** when comparing results.
+
+A few options behave differently:
+
+- **Google's test:** search Google for "internet speed test" and click **Run Speed Test**. It's run with Measurement Lab (M-Lab), takes about 30 seconds and shares your IP address with M-Lab, which publishes results for research. Google says it measures up to about **700 Mbps**, so it can under-read gigabit plans.
+- **Your provider's test or app:** handy, but also run one test that your provider doesn't operate, so you have an independent number.
+- **Your router's app:** many mesh and router apps (eero, Nest, Xfinity and others) test the speed at the router itself. That shows what reaches your home with Wi-Fi taken out, which is useful when you have no computer with an Ethernet port.
+- **FCC Speed Test app:** a free iPhone and Android app that measures download, upload, latency, jitter and packet loss over Wi-Fi or cellular and keeps charts of your results.
 
 **How:**
 
@@ -86,6 +100,8 @@ Well-known free tests include Speedtest by Ookla, Fast.com and Cloudflare's spee
 2. Run it **three times** and use the typical result, not the best or worst.
 3. Note **download, upload, ping and jitter**. Some tests show only download until you open more details.
 4. Repeat over Wi-Fi: first in the same room as the router, then where you usually use the internet.
+
+**Testing on a phone or tablet:** make sure it's on your home Wi-Fi, not cellular data. To test your cellular signal instead, turn Wi-Fi off. Phone results show what that phone gets in that spot. Older phones and weak Wi-Fi often show far less than your plan, which doesn't mean the line is slow. Tests also use data, so mind your limit if you test on cellular.
 
 ## 4. What download and upload speed mean
 
@@ -131,14 +147,15 @@ Your connection shares capacity with other homes in your area. Speeds can dip in
 - Run your wired test at a few different times, for example morning, early evening and late evening, on more than one day.
 - Write down the results and the time of each.
 - If speed is fine during the day but drops every evening, that pattern is useful evidence when you talk to your provider.
+
 ## 8. Compare your results to your plan
 
-Find your plan's download and upload speeds on your bill or in your online account. Internet plans are usually advertised as **"up to"** a certain speed, so results somewhat below it are common.
+Find your plan's download and upload speeds on your bill or in your online account. Internet plans are usually advertised as **"up to"** a certain speed, so results somewhat below it are common. Providers must also publish a **broadband label** for each plan, usually on their website, which lists the plan's **typical** download speed, upload speed and latency. The typical figure is a fairer yardstick than the "up to" number.
 
 **Use these rough rules:**
 
 - **Wired results close to your plan:** your service is fine. If things still feel slow, look at Wi-Fi coverage, router placement or the device itself.
-- **Wired fine, Wi-Fi much slower:** test near the router. If it's fast there, it's a coverage problem; if it's slow everywhere, it may be the router or the device. Phones and laptops with older Wi-Fi can't reach high plan speeds.
+- **Wired fine, Wi-Fi much slower:** test near the router. If it's fast there, it's a coverage problem (see our [mesh Wi-Fi placement guide](/networking/mesh-wifi-placement/)); if it's slow everywhere, it may be the router or the device. Phones and laptops with older Wi-Fi can't reach high plan speeds.
 - **Wired results well below your plan on every test:** restart the modem and router, test again, then contact your provider with your notes.
 
 The FCC's broadband benchmark, adopted in March 2024, is **100 Mbps download and 20 Mbps upload**. It's a reference point for what counts as broadband, not a promise of what your plan delivers.
@@ -148,7 +165,7 @@ The FCC's broadband benchmark, adopted in March 2024, is **100 Mbps download and
 Work through these before you call:
 
 - **Restart** the modem and router, wait a few minutes, and test wired again.
-- **Check the modem's lights.** A light that is blinking or a different color than usual can mean a signal problem on the provider's side. Your modem's manual explains its lights.
+- **Check the modem's lights.** A light that is blinking or a different color than usual can mean a signal problem on the provider's side. Your modem's manual explains its lights, or see our guide to [modem lights meaning](/networking/modem-lights-meaning/).
 - **Try a different cable and port**, and another computer if you have one.
 - **Connect directly to the modem** if you have a separate modem and router (power-cycle the modem when you swap devices). If the speed is fine there but not through the router, the router is the bottleneck.
 - **Check for an old modem or router.** Equipment that is several years old may not support the speed tier you're now paying for. Your provider can tell you whether your modem is approved for your plan.

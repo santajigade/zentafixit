@@ -1,9 +1,10 @@
 ---
-title: "Drafty House in Winter? How to Find and Seal Air Leaks"
-description: "Where winter drafts really come from, three free tests to find them, which sealer fits which gap, and the gas appliance check to do before you seal tight."
+title: "Drafty House? How to Find and Fix Drafts in Winter"
+description: "Why your house is drafty, three free tests to find leaks, which sealer fits each gap, quick window and door fixes, and the safety check before you seal tight."
 pubDate: 2026-12-11
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-11
+updatedDate: 2026-12-26
 category: hvac
 subcategory: seasonal-maintenance
 tags: [drafts, air sealing, weatherstripping, caulk, winter, energy saving, insulation]
@@ -17,12 +18,27 @@ symptoms:
   - { label: "Where do drafts come from?", to: "where-the-leaks-are-by-the-numbers" }
   - { label: "How do I find a leak?", to: "three-draft-tests-that-cost-nothing" }
   - { label: "Caulk, foam or weatherstrip?", to: "matching-the-gap-to-the-right-sealer" }
+  - { label: "Attic hatch, fireplace or basement", to: "seal-the-big-hidden-leaks-first" }
+  - { label: "Renting or need a quick fix", to: "quick-fixes-for-windows-and-doors" }
   - { label: "I have a gas furnace or water heater", to: "before-you-seal-it-tight" }
+faq:
+  - q: "Why is my house so drafty even with the windows closed?"
+    a: "Closed windows can still leak around the sash and frame, but most air comes in through hidden gaps: the attic floor, plumbing and wiring holes, the basement rim joist, an open fireplace damper and ducts. In winter, warm air escaping at the top of the house pulls cold air in through those lower gaps."
+  - q: "Why are drafts worse on cold, windy days?"
+    a: "Wind pushes outside air through every gap on the windward side, and the bigger the temperature difference between inside and outside, the harder rising warm air pulls cold air in near the floor. A leak you barely notice in fall can feel like a breeze in January."
+  - q: "What is the fastest way to stop a draft from a window?"
+    a: "Lock the window so the sash is pulled tight, then add a shrink-to-fit plastic film kit over the frame. ENERGY STAR describes these kits as a cheap, one-day project that reduces drafts and comes off in spring. Re-caulk the outside trim and replace worn weatherstripping when the weather allows."
+  - q: "How do I stop a draft under a door?"
+    a: "Do the dollar bill test along the bottom. If air gets through, install a door sweep or adjust the threshold if it has adjustment screws, and replace worn weatherstripping on the sides and top. A fabric draft snake works as a temporary fix, especially for renters."
+  - q: "Does a fireplace make a house drafty?"
+    a: "Yes, an open damper acts like an open window. Keep the damper closed whenever there is no fire, and check that it closes snugly. If you never use the fireplace, DOE suggests having an expert plug and seal the flue. Never close the damper while embers are still glowing."
+  - q: "Is a drafty house a sign of bad insulation?"
+    a: "Usually it's a sign of air leaks, not missing insulation. Insulation slows heat moving through walls and ceilings, but air passes straight through most fluffy insulation. Seal the leaks first, then add insulation, especially in the attic."
 ---
 
-A cold spot by the couch or a door you can feel from across the room usually is not the furnace's fault. Outside air is getting in through gaps, and warm air is leaving through others. The windows get blamed first, but they are rarely the biggest culprit.
+A drafty house means outside air is getting in through gaps while warm air leaks out through others, and you fix it by finding those gaps and sealing each one with the right material. Windows and doors get blamed first, but the biggest leaks are usually hidden in the attic floor, the basement, plumbing holes and an open fireplace damper.
 
-This guide starts with where leaks actually are, then shows how to find yours with things already in a kitchen drawer, and how to pick the right material for each gap.
+This guide starts with where leaks actually are, then shows how to find yours with things already in a kitchen drawer, how to pick the right material for each gap, and quick fixes you can do this weekend, even as a renter.
 
 ## Where the leaks are, by the numbers
 
@@ -35,6 +51,8 @@ Two things stand out. First, ceilings, walls, floors and plumbing holes add up t
 [That changes the order of work](https://www.energy.gov/energysaver/do-it-yourself-savings-project-seal-air-leaks-caulk). Weatherstripping a door helps, but if your attic hatch, plumbing holes and fireplace are wide open, the drafts will keep coming. ENERGY STAR also links attic air leaks to ice dams, so if you have had those (see our guide to [ice dams on the roof](/home-safety/ice-dams-on-roof/)), the attic floor moves to the top of your list.
 
 Gaps add up faster than you'd think. Virginia Cooperative Extension gives the example of a pair of 6 foot 8 inch exterior doors with a 1/4 inch gap where they meet: "This ¼" gap adds up to a 20-square-inch opening to the outside." That is the same area as a 4 by 5 inch index card, open all winter.
+
+Why does it feel worst near the floor? ENERGY STAR describes a "stack effect": in winter, warm air rises like smoke in a chimney and escapes through leaks in the attic, and that pulls cold air in around windows, doors and holes in the basement. So the cold air you feel downstairs is often caused by holes you can't see upstairs. Cold window glass adds to it, because it chills the air next to it and that air sinks toward the floor.
 
 ## Three draft tests that cost nothing
 
@@ -69,6 +87,32 @@ The rule from [DOE's weatherstripping page](https://www.energy.gov/energysaver/w
 | Door sweep | Bottom of a door | Moderate to high cost; can drag on carpet |
 
 For exterior doors, Virginia Cooperative Extension recommends fitting the weatherstrip on the door jamb so it seals against the outside face of the door along the top and both sides. A sweep or threshold handles the bottom.
+
+## Seal the big hidden leaks first
+
+These spots take a little more effort than a door sweep, but they are where the largest shares in the chart above come from.
+
+**Attic hatch or pull-down stairs.** ENERGY STAR's do-it-yourself guide says to put self-sticking weatherstripping around the hatch, add hook-and-eye latches positioned so they squeeze the weatherstrip slightly when closed, and glue or nail a piece of rigid foam board or fiberglass insulation, cut to size, to the back of the hatch. Pull-down stairs get the same treatment, or a pre-made insulated stair cover. Treat the attic door like an exterior door.
+
+**Fireplace.** DOE says to keep the damper closed unless a fire is burning, because an open damper is like a window left wide open all winter. Check that the damper seals snugly. If you never use the fireplace, DOE suggests having an expert plug and seal the flue. Our [fireplace safety guide](/home-safety/fireplace-safety/) covers safe use when you do light it.
+
+**Basement rim joist.** In a basement, a common leak runs along the top of the foundation wall, where concrete or block meets the wood framing and the floor joists end. In unfinished areas you can usually see these gaps and seal them with caulk or foam using the gap sizes above.
+
+**Plumbing, wiring and the attic floor.** Holes around pipes under sinks, wires and vent stacks, plus recessed lights and dropped soffits that open into the attic, are common hidden paths. Sealing the attic floor is a bigger job, and recessed light housings and flues need materials rated for heat, so this is a good place to bring in a pro (see below).
+
+## Quick fixes for windows and doors
+
+These cost little, work in a rental and can all come off in spring.
+
+1. **Lock every window.** On double-hung windows, the sash lock pulls the two sashes together against the weatherstripping. A window that won't lock may be off its track.
+2. **Add plastic window film.** ENERGY STAR describes shrink-to-fit film kits as an inexpensive, one-day project that reduces drafts and condensation. You clean the frame, apply the double-sided tape, press the film on and tighten it with a hair dryer. If the film covers the trim, it seals leaks there too, and the tape comes off without damaging the trim.
+3. **Use your curtains.** DOE suggests opening south-facing curtains on sunny days and closing them at night to cut the chill from cold windows. Tight-fitting, insulating drapes or shades help on windows that still feel drafty after sealing.
+4. **Block the bottom of doors.** A fabric draft snake is the no-tools fix. A door sweep is the lasting one, and some thresholds have screws that raise them to meet the door.
+5. **Try removable caulk.** Rope-style or peelable caulk fills gaps around a window sash for the winter and pulls off later. Remember the sash won't open while it's in place, so leave bedroom egress windows free.
+
+## Still cold with no drafts you can find?
+
+If the tests above come up empty and rooms still feel chilly, the problem may be the heating, not leaks. Check that supply vents and return grilles aren't blocked by furniture, rugs or curtains, and that the filter is clean. Our guide to a [furnace running but the house still cold](/hvac/furnace-running-house-still-cold/) walks through the heating side.
 
 ## Before you seal it tight
 

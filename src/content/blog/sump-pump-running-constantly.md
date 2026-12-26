@@ -1,9 +1,10 @@
 ---
-title: "Sump Pump Running Constantly? 7 Causes and Fixes"
-description: "Sump pump keeps running or cycling? Check for a stuck float, a failed check valve, a blocked discharge line, a worn pump or a high water table, and what to do."
+title: "Sump Pump Running Constantly or Cycling? 9 Causes and Fixes"
+description: "Sump pump keeps running or cycling on and off? Check the float switch, check valve, discharge line, air lock and water table, with simple tests and fixes."
 pubDate: 2026-11-19
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-19
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: sump-pumps
 tags: [sump pump, basement, float switch, check valve, discharge line, water table]
@@ -30,11 +31,15 @@ faq:
     a: "Listen and watch after the pump shuts off. If you hear water rushing back down the pipe and the pit level rises quickly, the check valve is letting water flow back. The pump then turns on again within a short time."
   - q: "Should I unplug a sump pump that won't stop running?"
     a: "Only for a short time, while you check the float and pit, and only if the water level is low. Keep an eye on the pit and plug it back in before water gets near the top. Never leave it unplugged in wet weather."
+  - q: "Why does my sump pump hum but not pump water?"
+    a: "The most common reasons are an air lock, a clogged intake or impeller, or a check valve stuck closed. Pentair and Zoeller both call for a small vent hole in the discharge pipe between the pump and the check valve to let trapped air out. Check that it exists and isn't clogged, then unplug the pump and clear the intake."
+  - q: "How long does a sump pump float switch last?"
+    a: "Zoeller gives an average switch life of 4 to 7 years, and Pentair says the float switch is usually the first part to fail. Frequent short cycling wears a switch out sooner. On pumps with a separate piggyback switch, you can often replace just the switch."
 ---
 
-A sump pump that runs all the time, or switches on and off every few minutes, is either working hard against a lot of water or stuck in a fault. Either way it's worth checking, because constant running wears out the motor, and a pump that fails during a storm can flood your basement.
+A sump pump that runs constantly usually has **a float switch stuck in the on position**, **a failed check valve** that lets water fall back into the pit, or **a blocked discharge line**. If it only runs nonstop during heavy rain or snowmelt and the pit isn't overflowing, it is most likely just keeping up with **groundwater**, which is normal.
 
-The most common causes are **a float switch stuck in the on position, a failed check valve that lets water flow back into the pit, a blocked discharge line, or simply a lot of groundwater** after heavy rain. Here's how to tell which.
+It's still worth checking, because constant running or rapid cycling wears out the motor and switch, and a pump that fails during a storm can flood your basement. Less common causes are an air-locked pump, a switch range too short for the pit, and a plumbing leak. Here's how to tell which you have.
 
 <figure><img src="/images/posts/sump-pump-running-constantly-pit.svg" alt="Cross-section of a sump pit: the pump sits on the bottom with a float switch beside it, the discharge pipe rises through a check valve and out through the wall; the float, check valve and discharge line are marked as the three places to check" width="640" height="440" loading="lazy" /><figcaption>Most constant running comes from the float, the check valve or the discharge line.</figcaption></figure>
 
@@ -50,7 +55,8 @@ The most common causes are **a float switch stuck in the on position, a failed c
 2. **Look in the pit while the pump runs.** If the pit is empty or nearly empty and the pump keeps going, the float or switch is the problem (cause 1).
 3. **Go outside** and see whether water is coming out of the discharge pipe. If the pump runs but no water comes out, the line is blocked or frozen, or the pump is clogged (causes 3, 5).
 4. **Watch the pit after the pump shuts off.** If you hear water rush back down the pipe and the level jumps up, the check valve has failed (cause 2).
-5. **Time the refill.** If the pit fills quickly with no rain, look for another source, such as discharge water flowing back toward the house (cause 4) or a plumbing leak (cause 7).
+5. **Time the refill.** If the pit fills quickly with no rain, look for another source, such as discharge water flowing back toward the house (cause 4) or a plumbing leak (cause 7). If it refills slowly but the pump starts and stops every minute or so with only a little water each time, see cause 9.
+6. **Listen to the pump.** Humming with little water moving points to an air lock or clog (cause 8). A grinding or gravel sound points to a worn pump (cause 5).
 
 ## 1. The float switch is stuck on
 
@@ -64,6 +70,10 @@ The float rises with the water and turns the pump on, then drops and turns it of
 4. Plug the pump back in and slowly pour a bucket of water into the pit. It should turn on, empty the pit and shut off.
 5. If it still runs with the float down, the switch has failed. Many pumps use a replaceable switch; on others the whole pump is replaced.
 
+**Separate the pump from the switch.** Many pumps plug into a **piggyback plug** on the back of the float switch's plug. Pentair suggests unplugging the switch and plugging the pump straight into the wall for a few minutes: if the pump runs fine, the switch is the faulty part. To test a switch in a dry pit, lift the float with something that doesn't conduct electricity, such as a broom handle.
+
+**Check the float setting.** A tethered float (one that hangs on a cord) needs enough free cord to swing; Pentair calls for at least 3 inches between the float and its clip. A vertical float slides on a rod and stops on a rubber stopper near the bottom, which can slip out of place. Your pump's manual gives the correct setting.
+
 ## 2. A failed check valve
 
 [The check valve](https://www.fema.gov/pdf/hazard/flood/2010/1935/Basement_Flood_Mitigation.pdf) on the discharge pipe lets water out but stops it from flowing back. If it fails, the water in the pipe pours back into the pit each time the pump stops, so the pump turns on again within a short time and keeps cycling.
@@ -73,7 +83,9 @@ The float rises with the water and turns the pump on, then drops and turns it of
 - Listen for a rush of water and watch for the level to rise right after the pump stops.
 - Look for an arrow on the valve body. It should point up, away from the pump.
 - Replacing a check valve is a common DIY job on PVC lines that use rubber couplings with hose clamps. Unplug the pump first and have a bucket and towels ready, because the water in the pipe will drain out.
-- If there's no check valve at all, ask a plumber whether one should be added for your setup.
+- Check that it isn't **stuck closed**. That makes the pump hum and move little water.
+- A loud **bang** just after the pump stops is the valve slamming shut. Pentair suggests a short length of flexible rubber hose between the pump and the pipe; Zoeller sells a quiet check valve for this.
+- If there's no check valve at all, ask a plumber whether one should be added for your setup. Zoeller says a check valve helps reduce short cycling and is usually recommended for submersible sump systems.
 
 ## 3. A blocked or frozen discharge line
 
@@ -124,9 +136,40 @@ If the pit keeps filling in dry weather and the water looks clear, it may be com
 
 **Fix:**
 
-- Check what drains into the pit. Some homes route a softener, dehumidifier or washer drain there by design.
+- Check what drains into the pit. Some homes route a softener, dehumidifier or washer drain there by design. Laundry water leaves soap scum that can jam a vertical float, and Pentair says only an effluent pump with a tethered switch should handle it.
 - Turn off all water fixtures and watch the water meter for 30 minutes. If it moves, you may have a leak.
-- Call a plumber to track down a hidden supply line leak.
+- Call a plumber to track down a hidden supply line leak. If water is spraying or pooling, [shut off the water to the house](/plumbing/how-to-shut-off-water-to-house/) first.
+
+## 8. An air-locked or clogged pump
+
+If the pump hums and runs but little water comes out, air may be trapped in the pump housing below the check valve. The pump spins without moving water, so the pit never empties and it keeps running.
+
+**Fix:**
+
+1. Unplug the pump.
+2. Look for a small **vent (anti-airlock) hole** in the discharge pipe between the pump and the check valve. Clear it with a piece of wire if it's clogged.
+3. If there's no hole, one can be drilled. Hole size and position vary by brand (see the table below), so follow your pump's manual.
+4. If air isn't the problem, lift the pump out and check that the impeller turns freely and the intake isn't packed with debris (cause 5).
+
+## 9. The switch range is too short for the pit
+
+If the pump turns on, runs for a few seconds, shuts off and repeats every minute or two, the gap between its on and off levels may be too small for the size of the pit. Zoeller notes that short cycling depends on the basin's width and the switch's on/off range, and that it shortens switch life.
+
+**Fix:**
+
+- On a pump with an **adjustable float**, reset it to the widest range the manual allows, keeping it clear of the pit wall and cords.
+- Many pumps with a built-in switch can't be adjusted. Zoeller offers a long-cycle kit or a piggyback variable-level switch to widen the range on some models.
+- Make sure a check valve is fitted (cause 2), since backflow makes short cycling worse.
+- A pit is rarely enlarged, so a plumber usually solves this with a different switch rather than digging.
+
+**What two pump makers specify:**
+
+| Item | Pentair | Zoeller |
+|---|---|---|
+| Anti-airlock vent hole | 1/16 to 1/8 inch, just above the pump discharge and below the check valve | 3/16 inch (5 mm), between pump and check valve, a few inches above the pump's on level |
+| Float or switch range | Tethered float: at least 3 inches of cord between float and bracket | Fixed on self-contained automatic models; long-cycle kit or variable-level switch widens it |
+| Switch failure | Float switch is usually the first part to fail; replace only the switch if the pump runs on the piggyback plug | Average switch life 4 to 7 years; short cycling shortens it |
+| Check valve banging | Add a flexible rubber hose section at the pump | Quiet check valve available |
 
 ## Basement water rising right now?
 

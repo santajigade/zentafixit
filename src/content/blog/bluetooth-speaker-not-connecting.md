@@ -4,6 +4,7 @@ description: "Bluetooth speaker won't pair or keeps dropping? Put it in pairing 
 pubDate: 2026-11-21
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-21
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: soundbars-and-speakers
 tags: [bluetooth, speaker, pairing, portable speaker, windows, mac, tv]
@@ -30,11 +31,15 @@ faq:
     a: "Common causes are a low battery, too much distance or interference, the speaker switching to another paired device, or battery saving settings on the phone. Charge the speaker, move closer and forget other devices it remembers."
   - q: "Can I connect a Bluetooth speaker to my TV?"
     a: "Only if the TV has Bluetooth audio output, which many newer smart TVs do but not all. Check the TV's sound output settings. If there is no Bluetooth option, you need a Bluetooth transmitter plugged into the TV's audio output."
+  - q: "Why does my Android phone say the speaker is connected but play no music?"
+    a: "Media audio may be switched off for that speaker. Open Settings, then Connected devices, find the speaker under Saved devices or Bluetooth, tap the gear icon next to it and turn on Media audio."
+  - q: "What happens when I factory reset my Bluetooth speaker?"
+    a: "A reset erases the speaker's list of paired devices and its settings, so it acts like it just came out of the box. Remove it from your phone's Bluetooth list first, then pair it again as a new device after the reset."
 ---
 
-When a Bluetooth speaker won't connect, the speaker and your phone, computer or TV aren't completing the handshake that pairs them. Most of the time nothing is broken. The speaker just isn't ready to pair, or it's busy with another device.
+A Bluetooth speaker usually won't connect because it isn't in pairing mode, it's still linked to another phone or laptop, or your phone holds an old pairing record that needs to be forgotten. Fix it by turning off Bluetooth on your other devices, holding the speaker's Bluetooth button until the light flashes, then forgetting and re-pairing the speaker on your phone. Most of the time nothing is broken.
 
-The most common causes are **the speaker not being in pairing mode, the speaker connecting to another device it remembers, and an old pairing record that needs to be cleared**. Start with the quick test, then work through the fixes in order.
+The three usual culprits are **pairing mode not switched on, another remembered device grabbing the speaker, and a stale pairing record**. Low battery, distance and party modes cause the rest. Start with the quick test, then work through the fixes in order.
 
 <figure><img src="/images/posts/bluetooth-speaker-not-connecting-flow.svg" alt="Flowchart: put the speaker in pairing mode and look for it in your Bluetooth list; if it doesn't appear, turn off Bluetooth on other nearby devices and charge the speaker; if it appears but won't pair, forget it and pair again; if it pairs but cuts out, move closer and away from interference" width="640" height="430" loading="lazy" /><figcaption>Whether the speaker shows up in your list tells you where to start.</figcaption></figure>
 
@@ -42,12 +47,13 @@ The most common causes are **the speaker not being in pairing mode, the speaker 
 
 ## How to tell what's causing it: quick test
 
-1. **Turn the speaker on and watch its light.** A flashing light usually means it's ready to pair. A steady light often means it's already connected to something.
-2. **Open your Bluetooth settings** on the phone or computer and look for the speaker's name.
+1. **Check your phone first.** Make sure Bluetooth is on and Airplane Mode is off. Airplane Mode can switch Bluetooth off on many phones.
+2. **Turn the speaker on and watch its light.** A flashing light usually means it's ready to pair. A steady light often means it's already connected to something.
+3. **Open your Bluetooth settings** on the phone or computer and look for the speaker's name.
     - **Not in the list?** It isn't in pairing mode or is connected elsewhere (fixes 1 and 2).
     - **In the list but won't connect?** Clear the old pairing (fix 3).
     - **Connects but cuts out?** Battery or distance (fixes 4 and 5).
-3. **Try a different phone.** If another phone pairs fine, the problem is on your first phone's side (fixes 3 and 8).
+4. **Try a different phone.** If another phone pairs fine, the problem is on your first phone's side (fixes 3 and 8).
 
 ## 1. Put the speaker in pairing mode
 
@@ -78,8 +84,11 @@ A stale or corrupted pairing record is a common reason a speaker shows in the li
 
 **Fix:**
 
-1. On your phone or computer, open Bluetooth settings and tap the speaker name or its info icon.
-2. Choose **Forget**, **Unpair** or **Remove device**.
+1. Open the speaker's entry in your Bluetooth settings:
+    - **iPhone or iPad:** Settings, then Bluetooth. Tap the **i** icon next to the speaker under My Devices.
+    - **Android:** Settings, then Connected devices, then Saved devices (or Bluetooth). Tap the gear icon next to the speaker. Menu names vary a little by phone brand.
+    - **Windows or Mac:** see fix 7.
+2. Choose **Forget This Device**, **Forget**, **Unpair** or **Remove device**.
 3. Turn Bluetooth off and on again.
 4. Put the speaker back in pairing mode (fix 1) and select it from the list.
 
@@ -125,7 +134,7 @@ Computers and TVs often need an extra step, and not every TV can send sound over
 
 - **Windows 11:** open Settings, then Bluetooth & devices, turn Bluetooth on, and [choose Add device, then Bluetooth](https://support.microsoft.com/en-US/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242). Put the speaker in pairing mode and pick it.
 - **Mac:** open System Settings, then Bluetooth, put the speaker in pairing mode and click Connect next to its name.
-- **TV:** look in the TV's sound output or Bluetooth settings. If there's no Bluetooth audio option, the TV can't do it on its own, and you'd need a Bluetooth transmitter connected to the TV's audio output.
+- **TV:** look in the TV's sound output or Bluetooth settings. If there's no Bluetooth audio option, the TV can't do it on its own, and you'd need a Bluetooth transmitter connected to the TV's audio output. Bluetooth can add a small delay, so if voices lag behind lips, see our guide to [TV sound out of sync](/tv-audio/tv-sound-out-of-sync/). For a wired soundbar instead, see [soundbar no sound from TV](/tv-audio/soundbar-no-sound/).
 - If a Windows PC can't see any Bluetooth devices, its Bluetooth driver may need an update. See our guide on how to [update drivers in Windows 11](/pc-laptops/update-drivers-windows-11/).
 
 ## 8. Update and reset the speaker
@@ -135,13 +144,26 @@ Speakers with an app can get firmware updates that fix connection bugs. A reset 
 **Fix:**
 
 1. Update your phone's software and, if your speaker has an app, the speaker's firmware.
-2. Reset the speaker using the steps in its manual or on the maker's support page. Button combinations differ by model.
-3. Forget the speaker on your phone, then pair it again as new.
+2. Forget the speaker on your phone and any other device it knows, before you reset it.
+3. Reset the speaker. Button combinations differ by model, so use the table below or the maker's support page for your exact speaker.
+4. Turn it back on and pair it as a new device.
+
+| Speaker | Factory reset (speaker switched on) |
+|---|---|
+| JBL Charge 5, Charge Essential, Charge Essential 2 | Hold **Volume +** and **Play/Pause** together for about 2 seconds. It goes into pairing mode the next time it powers on. |
+| JBL Go series | Hold **Volume +** and **Bluetooth** together for 3 to 5 seconds until it turns off. |
+| Bose SoundLink Flex | Hold **Power** for 10 seconds until it turns off and the lights go out. |
+| Ultimate Ears WONDERBOOM | Hold **Volume -** and **Power** together for about 10 to 15 seconds. You hear a tone and it turns off. |
+| Anker Soundcore Motion+ | Hold **Bluetooth** and **Volume +** together for about 8 to 10 seconds until a voice prompt confirms it. |
+
+Other models in the same family may use a different combination. JBL's own page for the [Charge 5 reset procedure](https://support.jbl.com/howto/charge-5-reset-procedure-us/000016733.html) also reminds you to remove the speaker from your phones first. Sony speakers call this "initializing", and Sony notes it deletes all pairing information, so check your model's Help Guide for the buttons.
 
 ## Connected but no sound?
 
 - Turn up the volume on both the phone and the speaker. They often have separate levels.
 - Check the audio output. On a computer, choose the speaker as the output device in the sound settings. On a phone, check the audio output picker in the media player or control panel.
+- **Android:** tap the gear icon next to the speaker in Bluetooth settings and make sure **Media audio** is turned on.
+- Press Play on the speaker itself. Some speakers need a nudge before audio starts.
 - Make sure the speaker isn't set to another input, such as AUX or USB, if it has one.
 - Forget and re-pair (fix 3), which fixes many "connected, no audio" cases.
 

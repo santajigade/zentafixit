@@ -1,9 +1,10 @@
 ---
-title: "Portable Generator Safety: Where to Run It and How to Connect It"
-description: "Run a portable generator safely in a winter outage: how far from the house, CO alarms, rain, refueling, extension cords, transfer switches and backfeed risks."
+title: "Portable Generator Safety: Distance, Rain, Cords and CO"
+description: "Portable generator safety rules: how far from the house, CO alarms, running it in rain or snow, refueling, which extension cord gauge, and transfer switches."
 pubDate: 2026-12-08
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-08
+updatedDate: 2026-12-26
 category: electrical
 subcategory: generators-and-transfer-switches
 tags: [generator, portable generator, generator safety, carbon monoxide, power outage, transfer switch, winter storm]
@@ -32,12 +33,14 @@ faq:
   - q: "Do I need to ground a portable generator?"
     a: "It depends on the generator and how it is connected. Many portable generators do not need a separate ground rod when used with cords, but some setups do. Follow the grounding instructions in your manual, and ask your electrician when a transfer switch is installed."
   - q: "Do generators have carbon monoxide shutoff?"
-    a: "Many newer portable generators have a built-in CO sensor that shuts the engine off if CO builds up around it. It is a useful backup, but it does not replace safe placement outdoors or working CO alarms inside your home."
+    a: "Many newer portable generators have a built-in CO sensor that shuts the engine off if CO builds up around it. The CPSC suggests looking for models certified to PGMA G300 or UL 2201. It is a useful backup, but it does not replace safe placement outdoors or working CO alarms inside your home."
+  - q: "What gauge extension cord do I need for a generator?"
+    a: "It depends on the amps and the cord length. For a 120 V load of about 15 amps, a 12-gauge outdoor cord covers runs up to 100 feet; a 20 amp load at 100 feet needs 10-gauge. Lower gauge numbers are thicker wire. Check the cord's amp or watt rating is higher than the load you plug into it."
 ---
 
-A portable generator can keep your furnace, fridge and lights going through a winter storm. It also produces **carbon monoxide (CO)**, a gas you can't see or smell, and it makes enough electricity to kill. Most generator injuries come from a handful of mistakes: running it **in or near the house**, **no CO alarms inside**, **refueling a hot engine**, and **plugging it into a wall outlet**.
+To use a portable generator safely, run it outdoors only, at least 20 feet from doors, windows and vents with the exhaust pointing away, and keep battery CO alarms working inside. Refuel only when it is off and cool, plug appliances in with heavy-duty outdoor cords, and never plug the generator into a wall outlet.
 
-This guide covers where to put the generator, how to keep it dry in rain or snow, how to refuel, which extension cords to use, and the only safe way to power house circuits. Set it up right once and the rest of the outage is easy.
+Those rules matter because a generator makes **carbon monoxide (CO)**, a gas you can't see or smell, and enough electricity to kill. Most generator injuries come from a handful of mistakes: running it **in or near the house**, **no CO alarms inside**, **refueling a hot engine**, and **plugging it into a wall outlet**. This guide covers where to put the generator, how to keep it dry in rain or snow, how to refuel, which extension cords to use, and the only safe way to power house circuits. Set it up right once and the rest of the outage is easy.
 
 <figure><img src="/images/posts/portable-generator-safety-placement.svg" alt="Overhead view of a house and yard. The generator sits outside at least 20 feet from the house, away from doors, windows and vents, with its exhaust pointing away. An extension cord runs to the house. CO alarms are shown inside near bedrooms. Running the generator in the garage, basement or by an open window is crossed out" width="640" height="420" loading="lazy" /><figcaption>Outside, far away, exhaust pointing away, alarms on inside.</figcaption></figure>
 
@@ -62,7 +65,9 @@ Distance is the single most important safety step. Exhaust drifts toward the hou
 - Place the generator **outdoors, at least 20 feet** from doors, windows and vents, [as the CDC advises](https://www.cdc.gov/natural-disasters/psa-toolkit/use-a-generator-safely.html). Point the exhaust away from the house and away from any neighbor's home.
 - Never run it in a **garage, basement, crawl space, shed, carport or enclosed porch**, even with doors open. Opening a door or running a fan does not clear CO fast enough.
 - Keep it away from air intakes for your furnace or heat pump, and from windows that someone might open.
+- Set it on **level ground**. On a slope, oil pools to one side of the engine, which can make it run hot or trip the low-oil shutoff many generators have. If you can't avoid a slope, check your manual before blocking it level.
 - Keep children and pets away from it, and keep the area around it clear of snow, leaves and anything that can burn. The muffler gets very hot.
+- Turning the generator off doesn't clear the air right away. CO can linger in a garage or house for hours after the engine stops.
 - If you can't find a spot 20 feet away, consider a battery power station for small loads instead. A power station can run lights, phones and a small fridge for a while.
 
 ## 2. Keep it dry without boxing it in
@@ -71,8 +76,9 @@ Water and electricity are a bad mix, but enclosing a generator traps exhaust and
 
 **Do this:**
 
-- Set it on a **dry, level surface**, such as a paver, board or patch of cleared ground. Don't run it standing in water or slush.
-- In rain or snow, use a **generator tent or open canopy made for generators**, so it stays dry but open to air on the sides. Check your manual first.
+- Set it on a **dry, level surface** where water can't pool or drain underneath, such as a paver, board or patch of cleared ground. Don't run it standing in water or slush.
+- In rain or snow, use a **generator tent or open canopy made for generators**, so it stays dry but open to air on the sides. Check your manual first. A plain tarp draped over the engine traps heat and exhaust, so don't use one.
+- Use cords with **weatherproof or locking connections**, and clear snow away from the outlets and exhaust after every snowfall.
 - Don't build a box or cover around it, and don't run it under a deck or overhang that is attached to the house.
 - Dry your hands before touching the generator, its switches or plugs.
 - Keep plug connections off the ground, and out of puddles and snow.
@@ -84,7 +90,7 @@ A CO alarm is your warning if exhaust finds its way inside anyway.
 **Do this:**
 
 - Have a [**CO alarm on every level**](https://www.cpsc.gov/Newsroom/News-Releases/2026/Winter-Storms-Arent-Over-CPSC-Warns-of-Deadly-Carbon-Monoxide-Risks-and-Fires-During-Power-Outages) of the home and **outside sleeping areas**. Follow the alarm's instructions for placement.
-- Use **battery-powered alarms or plug-in alarms with battery backup**, because hardwired alarms without a backup battery stop working in an outage.
+- Use **battery-powered alarms or plug-in alarms with battery backup**, because hardwired alarms without a backup battery stop working in an outage. Look for alarms certified to **UL 2034**, the main US standard for home CO alarms.
 - Test them before every outage and replace any alarm past the end-of-life date printed on it.
 - If an alarm sounds, don't silence it and stay. Read our guide on [what to do when a CO alarm goes off](/home-safety/carbon-monoxide-alarm-going-off/).
 
@@ -109,8 +115,17 @@ Thin indoor cords overheat under generator loads and can start fires.
 
 **Do this:**
 
-- Use **heavy-duty, outdoor-rated extension cords** with three-prong plugs. Check the amp or watt rating printed on the cord, and make sure it is at least as high as what you plug into it.
-- Shorter, thicker cords carry more power safely. Don't chain several cords together.
+- Use **heavy-duty, outdoor-rated extension cords** with three-prong plugs. Outdoor cords have a **W** in the jacket code printed on them (for example SJTW). Check the amp or watt rating printed on the cord, and make sure it is higher than what you plug into it.
+- Pick the gauge by load and length. Lower gauge numbers mean thicker wire, and longer cords need thicker wire:
+
+| Load on the cord (120 V) | Up to 25 ft | Up to 50 ft | Up to 100 ft |
+|---|---|---|---|
+| 10 amps (about 1,200 W) | 14 gauge | 12 gauge | 12 gauge |
+| 15 amps (about 1,800 W) | 14 gauge | 12 gauge | 12 gauge |
+| 20 amps (about 2,400 W) | 12 gauge | 12 gauge | 10 gauge |
+
+- For a generator's 30 amp twist-lock outlet (usually NEMA L14-30, 120/240 V), use a matching 4-prong 10-gauge generator cord for runs up to 50 feet. This is the cord that feeds an inlet box.
+- Shorter, thicker cords carry more power safely. Don't chain several cords together. For more on cord ratings, see our [extension cord safety guide](/home-safety/extension-cord-safety/).
 - Inspect each cord for cuts, missing ground pins or damaged plugs, and throw out damaged ones.
 - Don't run cords under rugs, through closed doors that pinch them, or through windows you then can't close. A small gap in a door or window can also let exhaust in.
 - Plug appliances into the cords, not power strips piled onto one outlet.
@@ -121,7 +136,7 @@ If you want to run a furnace, well pump or hardwired circuits, the generator has
 
 **Do this:**
 
-- Never plug a generator into a wall outlet, dryer outlet or range outlet with a double-male cord. This **backfeeds** power onto the utility lines, where it can be stepped up and kill a line worker, and it can start a fire when utility power returns.
+- Never plug a generator into a wall outlet, dryer outlet or range outlet with a double-male cord. This **backfeeds** power onto the utility lines, where it can be stepped up and kill a line worker or a neighbor on the same transformer. It also bypasses your home's circuit protection and can start a fire when utility power returns.
 - Have a licensed electrician [install a **transfer switch**](https://www.osha.gov/Publications/OSHA3286.pdf) or a **panel interlock kit** with a generator inlet box. Most areas require a permit for this work.
 - Compare the two options in our guide to [transfer switches vs interlock kits](/electrical/generator-transfer-switch-explained/).
 - With a transfer switch or interlock, follow its switching order every time, usually main breaker off before generator power on.
@@ -147,7 +162,8 @@ A generator that won't start in a storm tempts people into rushed, risky fixes.
 - Run it for a short time every month or two under a small load, outside, following your manual.
 - Change the oil on the schedule in your manual. Many small engines need their first change early.
 - Use fresh fuel with stabilizer, or drain the fuel for long storage if your manual says to.
-- If it won't start, troubleshoot it in daylight, well before you need it.
+- If it won't start, troubleshoot it in daylight, well before you need it. Our guide to a [portable generator that won't start](/electrical/portable-generator-wont-start/) covers fuel, oil, choke and spark plug checks.
+- When buying or replacing one, look for a **CO shutoff** feature. The CPSC recommends models certified to **PGMA G300** or **UL 2201**, which turn the engine off when CO builds up around it.
 
 ## Signs of carbon monoxide poisoning: what to do
 

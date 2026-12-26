@@ -4,6 +4,7 @@ description: "Safe ways to stay warm when the power goes out in winter: pick one
 pubDate: 2026-12-07
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-07
+updatedDate: 2026-12-26
 category: home-safety
 subcategory: storm-and-outage-prep
 tags: [power outage, winter storm, staying warm, carbon monoxide, generator, frozen pipes, emergency]
@@ -33,9 +34,11 @@ faq:
     a: "If the house is getting cold and the water supply is still working, letting a cold water tap drip slowly and opening sink cabinet doors can help prevent frozen pipes. If the outage will be long and the house will drop below freezing, consider shutting off the main water valve and draining the pipes."
   - q: "Are indoor propane heaters safe?"
     a: "Only heaters that the maker clearly labels as safe for indoor use should ever be used inside, and only exactly as the manual says, with the ventilation it requires and a working CO alarm nearby. Outdoor heaters and camp heaters must never be used indoors."
+  - q: "Does a gas fireplace work when the power is out?"
+    a: "Often, but it depends on the ignition. A gas fireplace with a standing pilot (a small flame that stays lit) usually works without power. Many newer models light the pilot electrically and need a battery backup to run in an outage. The blower fan won't run either way. Check your manual."
 ---
 
-When the power goes out in winter, your furnace or heat pump usually goes out with it. Even most gas furnaces stop, because their blower, igniter and controls need electricity. The goal is to **slow heat loss**, **stay warm safely**, and **protect your pipes** until power comes back.
+To keep your house warm in a power outage, move everyone into one small room, close it off, block drafts, dress in layers and use only heat sources that are safe indoors. Your furnace or heat pump usually stops with the power, because even most gas furnaces need electricity for the blower, igniter and controls. The goal is to **slow heat loss**, **stay warm safely**, and **protect your pipes** until power comes back.
 
 The biggest danger isn't the cold itself, it's **carbon monoxide** from unsafe heat sources. Most of this guide is simple: pick one room, close it up, layer up, and use only safe backup heat.
 
@@ -44,6 +47,17 @@ The biggest danger isn't the cold itself, it's **carbon monoxide** from unsafe h
 <div class="key"><strong>Quick answer</strong><p>Move everyone into one small room with few windows, close the doors and block drafts, and dress in layers with hats and blankets. Never heat with a gas oven, grill, camp stove or generator indoors. Protect your pipes, keep a battery CO alarm on, and go to a warming center or a friend's home if the house gets too cold.</p></div>
 
 > **Safety first:** Carbon monoxide can kill within minutes and has no smell. Run generators outdoors only, well away from the house (the CDC advises at least 20 feet from doors, windows and vents). Never use a grill, camp stove, gas oven or patio heater indoors or in a garage. Keep a battery-powered CO alarm near sleeping areas. If it sounds, or anyone feels dizzy, sick or confused, get everyone outside and call 911.
+
+## Storm on the way? Do this before the power goes out
+
+If a winter storm is in the forecast, a few hours of prep makes an outage much easier.
+
+- **Warm the house up** a few degrees above normal while you still have heat. A warmer house takes longer to get cold.
+- **Charge** phones, power banks, laptops and any portable power station.
+- **Put flashlights, batteries, blankets and sleeping bags** in the room you plan to use.
+- **Bring in dry firewood** if you have a safe fireplace or wood stove, and check that you have fuel for any indoor-rated heater.
+- **Refill medicines** and plan for anyone who uses powered medical equipment.
+- **Test your CO alarm** and put fresh batteries in it.
 
 ## Quick check: the first 15 minutes
 
@@ -55,7 +69,7 @@ The biggest danger isn't the cold itself, it's **carbon monoxide** from unsafe h
 
 ## 1. Pick one warm room and close it off
 
-It's far easier to keep one small room warm than a whole house. Pick a room that's **on the south side** or **in the middle of the house**, has **few windows**, and has a door you can close. A room with a fireplace or wood stove that you know is safe to use is another good choice.
+It's far easier to keep one small room warm than a whole house. Pick a room that's **on the south side** or **in the middle of the house**, has **few windows**, and has a door you can close. In a two-story home, an interior room upstairs often holds heat better, since warm air rises. A room with a fireplace or wood stove that you know is safe to use is another good choice.
 
 **Steps:**
 
@@ -63,6 +77,7 @@ It's far easier to keep one small room warm than a whole house. Pick a room that
 - Bring blankets, sleeping bags, flashlights, water, snacks and medicines into the warm room.
 - If you have pets, bring them in too.
 - Spend the night there together. People and pets give off heat, and a small room holds it better.
+- For an even smaller space, set up a camping tent in the middle of the room and sleep inside it.
 
 ## 2. Trap the heat you have
 
@@ -76,11 +91,15 @@ Most heat escapes through windows, gaps under doors and drafty spots. Slowing th
 4. **Close the fireplace damper** if you aren't using the fireplace. An open damper lets warm air escape up the chimney.
 5. **Stay off the floor** where you can. Put rugs, blankets or a mattress down, since cold air settles low.
 
+**Don't seal the room airtight** if you're burning anything in it, such as a fireplace, wood stove or indoor-rated heater. Fuel-burning heat needs the air supply its manual calls for.
+
 ## 3. Keep your body warm
 
 Your body is the best heater you have. Keeping it warm is just as important as keeping the room warm.
 
-- **Dress in loose layers,** and wear a hat, gloves, warm socks and slippers, even indoors.
+- **Dress in loose layers,** and wear a hat, gloves, warm socks and slippers, even indoors. Wool or synthetic fabrics stay warm when damp; cotton doesn't.
+- **Don't overdress to the point of sweating.** Damp clothes pull heat from your body. Take a layer off before you get sweaty.
+- **Use hand and foot warmers** and emergency (Mylar) blankets if you have them. They're cheap and worth keeping in your kit.
 - **Sleep in sleeping bags** or under several blankets, and share a bed or space with family members.
 - **Eat regular meals and drink water** or warm drinks. Your body needs fuel to make heat. Avoid alcohol, which makes you lose heat faster.
 - **Stay dry.** Change out of damp clothes right away.
@@ -96,7 +115,7 @@ These are the heat sources that make winter outages deadly. They can release **c
 - **Charcoal or gas grills** and **camp stoves**, even in a garage or on a covered porch.
 - **Outdoor patio heaters** and other heaters not labeled for indoor use.
 - **Generators** inside the house, garage, basement, crawl space or shed.
-- **A car running in an attached garage,** even with the garage door open.
+- **A car running in an attached garage,** even with the garage door open. If you warm up or charge phones in a car parked outside, the CDC warns to make sure the tailpipe is clear of snow first, because a blocked tailpipe can fill the car with CO.
 
 If anyone gets a headache, dizziness, weakness, nausea or confusion, get everyone into fresh air and call 911. See [carbon monoxide alarm going off](/home-safety/carbon-monoxide-alarm-going-off/) for what to do if an alarm sounds.
 
@@ -105,6 +124,8 @@ If anyone gets a headache, dizziness, weakness, nausea or confusion, get everyon
 Some backup heat is safe when you use it the right way.
 
 - **Fireplace or wood stove:** Use it only if it's been inspected and is in good repair. Open the damper before lighting, keep a screen in place, never leave the fire unattended, and [keep anything that can burn](https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf) at least 3 feet away.
+- **Gas fireplace:** A model with a standing pilot (a small flame that stays lit) usually works without power. Many newer gas fireplaces light the pilot electrically and need a battery backup; Heat & Glo, for example, says its IntelliFire systems can run on batteries in an outage. The blower fan won't run, so heat comes off the glass only.
+- **Pellet stove:** Most can't help. They need electricity for the fan, controls and pellet feeder, and can let some smoke into the house when power cuts out unless they have a backup power supply.
 - **Heaters labeled for indoor use:** Some propane and kerosene heaters are made for indoor use. Follow the manual exactly, including any ventilation it calls for, refuel only outdoors after it cools, and keep a CO alarm in the room.
 - **Electric heat on backup power:** A typical space heater draws a lot of power, so it runs only a short time on a portable power station. An **electric blanket** or heated throw uses much less. See [what size power station do I need](/solar-power/what-size-power-station-do-i-need/). If you do run a space heater on a generator, follow [space heater safety](/home-safety/space-heater-safety/) rules.
 
@@ -115,6 +136,7 @@ A gas or propane furnace usually needs only a modest amount of electricity for i
 - **Never backfeed** by plugging a generator into a wall outlet or dryer outlet with a double male cord. It can electrocute utility workers and start fires.
 - Use a **transfer switch** or **interlock kit** installed by a licensed electrician. See [transfer switch vs interlock](/electrical/generator-transfer-switch-explained/).
 - Run the generator [**outdoors only**](https://www.ready.gov/home-fires), at least 20 feet from the house, with the exhaust pointed away.
+- For outages that happen often or last days, a **standby generator** wired in by an electrician, or a **home battery system**, can start on its own and run the heat. Both cost far more than a portable generator.
 - A heat pump or electric furnace needs much more power than a gas furnace. Check with an HVAC technician or electrician before trying to run one on a portable generator.
 
 ## 7. Protect your pipes
@@ -127,6 +149,13 @@ As the house cools, pipes in outside walls, crawl spaces and unheated areas can 
 2. **Let a cold water tap drip slowly** on faucets fed by exposed pipes, if your water is still working.
 3. If the outage will last a long time and the house will drop below freezing, **shut off the main water valve** and drain the pipes by opening faucets on the lowest and highest floors. See [how to shut off water to your house](/plumbing/how-to-shut-off-water-to-house/).
 4. If a pipe freezes anyway, follow the steps in [frozen pipes](/plumbing/frozen-pipes/) once you have heat again.
+
+## When the power comes back
+
+1. **Wait a few minutes,** then set the thermostat back to Heat. Plug electronics back in a few at a time.
+2. **Check the furnace vent pipes outside.** Snow or ice over the intake or exhaust can stop a high-efficiency furnace from starting. See [furnace vent blocked by snow](/hvac/furnace-vent-blocked-by-snow/).
+3. **Look for leaks** under sinks, in the basement and along outside walls as the pipes warm up. A cracked pipe often leaks only once it thaws.
+4. **Sort the food.** Ready.gov says to throw out food that has been at 40°F or warmer for 2 hours or more. Our guide on [fridge food after a power outage](/appliances/fridge-food-after-power-outage/) has the details.
 
 ## When to leave and get help
 

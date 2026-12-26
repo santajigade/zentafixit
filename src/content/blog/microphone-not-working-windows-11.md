@@ -1,9 +1,10 @@
 ---
 title: "Microphone Not Working on Windows 11? 9 Fixes"
-description: "Mic not working on Windows 11? Check privacy settings, the input device, volume, app settings, Bluetooth headset mode and drivers with these step-by-step fixes."
+description: "Mic not working on Windows 11? Fix privacy settings, the input device, app settings, Bluetooth headset mode and drivers, plus what to do after a Windows update."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: gadgets
 subcategory: mic-webcam-and-audio
 tags: [microphone, windows 11, headset, teams, zoom, audio, bluetooth]
@@ -28,11 +29,17 @@ faq:
     a: "Bluetooth headsets have a high-quality stereo mode with no microphone and a hands-free mode that includes the mic. If an app or Windows is using the stereo entry, the mic is off. Choose the entry with 'Headset' or 'Hands-Free' in its name as your input."
   - q: "Why can't Zoom or Teams hear me when other apps can?"
     a: "Each app has its own microphone setting, and it may still point to a webcam mic or a device you unplugged. Desktop apps also need 'Let desktop apps access your microphone' turned on in Windows privacy settings."
+  - q: "Why did my microphone stop working after a Windows update?"
+    a: "Big updates can replace the audio driver or reset your input device and privacy choices. Recheck Settings > Privacy & security > Microphone and your input under Settings > System > Sound. If the mic is still silent, roll back the audio driver in Device Manager and restart the Windows Audio services, as shown in the update section of this guide."
+  - q: "Why are my microphone settings grayed out?"
+    a: "If the privacy switches can't be changed, the PC is usually managed by a work or school account, and its policy controls the microphone. Ask that organization's IT team. On a home PC, check that you're signed in with an administrator account."
   - q: "Does Windows 11 have a microphone troubleshooter?"
-    a: "Yes. Windows 11 includes a recording audio troubleshooter. On newer versions it runs through the Get Help app. Search for Get Help from the Start menu and describe the problem, for example 'microphone not working'."
+    a: "Yes. Go to Settings > System > Sound, scroll to Advanced, select Troubleshoot common sound problems and choose Input devices. On some versions it opens in the Get Help app, where you can type 'microphone not working'."
 ---
 
-When your microphone stops working on Windows 11, the hardware is rarely broken. The cause is usually a **privacy setting blocking access**, **Windows using a different input device**, or **an app pointing at the wrong mic**. Less often it's a Bluetooth headset in the wrong mode or a driver problem.
+If your microphone isn't working on Windows 11, check three settings first: **microphone access** under Privacy & security, **the input device** selected in Sound settings, and **the mic chosen inside your call app**. Those cause most cases, and the hardware itself is rarely broken.
+
+Less often it's a mute switch, a Bluetooth headset in the wrong mode, a disabled device, or a driver that changed after a Windows update.
 
 Start with the quick test below. It tells you in a minute whether to look at Windows, the app or the hardware.
 
@@ -49,6 +56,16 @@ Start with the quick test below. It tells you in a minute whether to look at Win
     - **Listed, but the level doesn't move:** a mute, privacy or volume problem (fixes 1, 2, 4 and 9).
     - **Level moves, but your app can't hear you:** an app setting problem (fixes 2 and 5).
 4. **Still unsure?** Try the mic on another computer or phone. If it's silent there too, the mic or its cable is faulty.
+
+Each type of mic has its own usual suspect:
+
+| Mic type | Most common catch | Where to look |
+|---|---|---|
+| Built-in laptop mic | Keyboard mic mute key, or the driver | Fix 1, then fix 8 |
+| USB mic or USB headset | Mute button, USB hub or dock | Fix 1, plug straight into the PC |
+| 3.5 mm headset | Wrong jack, or one plug on a two-jack PC | Fix 1 |
+| Bluetooth headset or earbuds | Stereo entry chosen, so no mic | Fix 6 |
+| Webcam mic | Camera privacy switch is off | Fix 2 |
 
 ## 1. Check the mute switch, cable and connection
 
@@ -73,6 +90,9 @@ Windows 11 can [block the microphone](https://support.microsoft.com/en-us/window
 2. Turn on **Microphone access**.
 3. Turn on **Let apps access your microphone**, and check the app you need is switched on in the list below it.
 4. Scroll down and turn on **Let desktop apps access your microphone**. Most video call apps and games installed from a website or installer count as desktop apps.
+5. Using a webcam's built-in mic? Microsoft notes you should also turn on **Settings > Privacy & security > Camera**.
+
+If these switches are grayed out, a work or school account manages the PC, and its IT team controls the setting.
 
 ## 3. Choose the right input device
 
@@ -83,6 +103,9 @@ Windows may be listening to a webcam mic, a disconnected headset, or a "Stereo M
 1. Open **Settings > System > Sound**.
 2. Under **Input**, choose the mic you want to use.
 3. If there's an option on its properties page to allow the device, make sure it's allowed and not disabled.
+4. Don't see your mic? Go to **More sound settings**, open the **Recording** tab, right-click an empty spot and tick **Show Disabled Devices**. If your mic appears grayed out, right-click it and choose **Enable**.
+
+Virtual mics from apps like NVIDIA Broadcast, Krisp or OBS also show up as inputs. If one is selected and its app is closed, you'll send silence. Pick your real mic, or open the app that feeds the virtual one.
 
 You can also right-click the speaker icon on the taskbar and open **Sound settings** to get there faster.
 
@@ -126,10 +149,11 @@ Windows 11 has a built-in troubleshooter for recording problems. It checks for d
 
 **Fix:**
 
-- Open **Settings > System > Troubleshoot > Other troubleshooters** and run **Recording Audio** if it's listed.
+- Open **Settings > System > Sound**, scroll to **Advanced**, select **Troubleshoot common sound problems** and choose **Input devices**.
+- Or open **Settings > System > Troubleshoot > Other troubleshooters** and run **Recording Audio** if it's listed.
 - On newer versions of Windows 11, troubleshooters open in the **Get Help** app. You can also search for **Get Help** from the Start menu and type "microphone not working."
 
-## 8. Update or reinstall the audio driver
+## 8. Update, roll back or reinstall the audio driver
 
 A corrupted or outdated driver can make the mic vanish or stay silent, especially after a big Windows update.
 
@@ -138,10 +162,10 @@ A corrupted or outdated driver can make the mic vanish or stay silent, especiall
 1. Right-click **Start** and open **Device Manager**.
 2. Expand **Audio inputs and outputs** and find your microphone.
 3. Right-click it and choose **Update driver**, then **Search automatically for drivers**.
-4. If that doesn't help, right-click it, choose **Uninstall device**, and restart the PC. Windows reinstalls it automatically.
+4. If that doesn't help, right-click it, choose **Uninstall device**, tick **Attempt to remove the driver for this device** if you see it, and restart the PC. Windows reinstalls it automatically. If it doesn't come back, open the **Action** menu and choose **Scan for hardware changes**.
 5. For built-in laptop mics, also check **Sound, video and game controllers**, and get the latest audio driver from your PC maker's support site or app.
 
-Check **Windows Update**, including [**optional updates**](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers), too. PC makers often deliver audio driver fixes there.
+Check **Windows Update**, including [**optional updates**](https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers), too. PC makers often deliver audio driver fixes there. Our guide to [updating drivers on Windows 11](/pc-laptops/update-drivers-windows-11/) covers each method in more detail.
 
 ## 9. Turn off exclusive mode and audio enhancements
 
@@ -152,8 +176,18 @@ Two advanced settings can confuse some apps: **exclusive mode**, which lets one 
 1. Go to **Settings > System > Sound > More sound settings** and open the **Recording** tab.
 2. Right-click your mic and choose **Properties**.
 3. On the **Advanced** tab, untick **Allow applications to take exclusive control of this device**. Click **Apply**.
-4. Turn off audio enhancements for the mic. Depending on your PC, this is on the mic's properties page in Settings or in the PC maker's audio app.
+4. Turn off audio enhancements for the mic. Depending on your PC, this is on the mic's properties page in Settings or in the PC maker's audio app (on many laptops, Realtek Audio Console). While you're in that app, check it hasn't disabled the mic input or set an extreme mic boost.
 5. Test again. If the mic works, leave these off.
+
+## Mic stopped working after a Windows update?
+
+Feature updates can swap the audio driver or reset your choices. First recheck the privacy switches (fix 2) and your input device (fix 3). Then:
+
+1. **Check for updates.** Open **Settings > Windows Update**, select **Check for updates**, install everything and restart. A follow-up fix is often already out.
+2. **Roll back the driver.** In **Device Manager**, expand **Sound, video and game controllers**, right-click your audio device and choose **Properties**. On the **Driver** tab, select **Roll Back Driver** and restart. The button is grayed out if there's no older driver to go back to.
+3. **Restart the audio services.** Press Start, type **services.msc** and press Enter. Right-click **Windows Audio** and choose **Restart**, then do the same for **Windows Audio Endpoint Builder**.
+
+If your speakers went silent too, see [no sound on Windows 11](/pc-laptops/windows-11-no-sound/), since one audio driver often handles both.
 
 ## Mic not showing up at all?
 
