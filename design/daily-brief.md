@@ -7,10 +7,10 @@ Run this once per day. Work in the repo clone at /home/claude/zentafixit.
 2. Read `AUTHORING.md` and `design/batch2-brief.md` (the writing rules) in full, and two example posts: `src/content/blog/gfci-outlet-keeps-tripping.md` and `src/content/blog/breaker-keeps-tripping.md`.
 3. Every guide needs 2 or 3 authority links (AUTHORING.md "Authority links"; checked URLs in `design/authority-urls.txt`, verify any new one with WebFetch and add it there). Verified own-site link lists: `design/calc-urls.txt` and `design/ib-urls.txt` (use these paths instead of the /home/claude/... paths mentioned in older briefs). Internal links: only to guides that exist in `src/content/blog/` (URL `/<category>/<slug>/`).
 
-## 2. Pick today's topics (seasonal first)
-Santaji's decision (2026-11-30): put seasonal topics first so guides have a better chance in Google Discover.
-1. Check today's month (US seasons). Examples: Dec to Feb furnaces, heat pumps, frozen pipes, space heaters, generators, ice dams, holiday lights; Mar to May sump pumps, AC tune-ups, lawn equipment, allergies and air quality; Jun to Aug AC not cooling, dehumidifiers, storms and power outages, pools; Sep to Nov furnace startup, smoke and CO alarms, gutters, winterizing.
-2. Of today's 2 guides, make at least 1 fit the current season. (Santaji cut the daily count from 4 to 3 on 2026-11-30 and from 3 to 2 on 2026-12-09.) Take seasonal topics from anywhere in the unchecked lines of `design/topic-queue.md` first, then fill the rest with the first unchecked lines in order. Skip any line that is clearly out of season (for example AC topics in winter) and leave it unchecked for later.
+## 2. Pick today's topics (tech brand topics first, then seasonal)
+Santaji's decisions: seasonal topics help Google Discover (2026-11-30); brand-specific tech problems rank best for this site (2026-12-26).
+1. Read `design/topic-queue.md`.
+2. Of today's 2 guides, take at least 1 from the top of the `## Tech brand plus problem` section (never 2 of the same type on one day). The other is a seasonal topic if one fits the current US season, otherwise the next Tech brand line. (Daily count: 4 until 2026-11-30, 3 until 2026-12-09, 2 since.) Skip any line that is clearly out of season and leave it unchecked for later.
 3. If the queue has fewer than 2 unchecked seasonal topics, add new high-search-volume US seasonal problems to the `## Seasonal` section of the queue first (slugs must not clash with existing guides or subcategory slugs, categories must exist in `src/data/categories.ts`), then pick from them.
 4. If fewer than 2 unchecked lines remain overall, add new high-search-volume US home and tech problems to the queue (spread across categories).
 5. Keep titles plain and accurate (no clickbait): Discover penalizes sensational titles.

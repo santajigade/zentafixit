@@ -1,8 +1,47 @@
 # Topic queue (high search volume first)
 
-The daily writer picks 3 unchecked lines (at least 2 seasonal, see `design/daily-brief.md` step 2), writes them, then ticks them `[x]`.
+The daily writer picks 2 unchecked lines (at least 1 from "Tech brand plus problem", see `design/daily-brief.md` step 2), writes them, then ticks them `[x]`.
 Format: `- [ ] category/subcategory | slug | working title`
 Slugs must not equal any existing guide slug or any subcategory slug.
+
+## Tech brand plus problem (priority since 2026-12-26)
+Santaji's decision (2026-12-26): Search Console shows TV, streaming, smart home and networking guides rank far better than plumbing or HVAC head terms, and big sites cover brand-specific problems less. Take at least 1 guide a day from this section (top down), and never 2 of the same type on one day (for example two ISP light guides). Make each guide genuinely specific to the brand or device: its real menu names, light colors, reset steps and model differences from the maker's own support pages, linked as authority sources.
+- [ ] smart-home/smart-speakers | alexa-light-ring-colors | Alexa Light Ring Colors: What Red, Orange, Yellow and Blue Mean
+- [ ] tv-audio/streaming-problems | roku-remote-not-working | Roku Remote Not Working? Fixes for Simple and Voice Remotes
+- [ ] networking/isp-guides | xfinity-router-blinking-orange | Xfinity Router Blinking Orange? What It Means and Fixes
+- [ ] tv-audio/smart-tvs | samsung-tv-red-light-blinking | Samsung TV Red Light Blinking? What It Means and Fixes
+- [ ] smart-home/smart-thermostats | nest-no-power-to-rh-wire | Nest Thermostat Says No Power to Rh Wire? Fixes
+- [ ] tv-audio/streaming-problems | fire-stick-remote-not-working | Fire TV Stick Remote Not Working? Fixes
+- [ ] smart-home/smart-lighting-and-plugs | philips-hue-lights-unreachable | Philips Hue Lights Unreachable? Fixes
+- [ ] networking/isp-guides | spectrum-modem-blinking-blue | Spectrum Modem Blinking Blue or White? Fixes
+- [ ] tv-audio/smart-tvs | tv-remote-not-working | TV Remote Not Working? Fixes for Any Brand
+- [ ] phones-tablets/iphone-problems | iphone-stuck-on-apple-logo | iPhone Stuck on the Apple Logo? Fixes
+- [ ] smart-home/cameras-and-doorbells | ring-doorbell-not-charging | Ring Doorbell Battery Not Charging? Fixes
+- [ ] tv-audio/hdmi-and-connectivity | hdmi-cec-not-working | HDMI-CEC Not Working? Fix One-Remote Control on Any TV
+- [ ] networking/routers-and-modems | dns-server-not-responding | DNS Server Not Responding? Fixes for Windows and Mac
+- [ ] smart-home/smart-thermostats | ecobee-aux-heat-on | Ecobee Aux Heat On? What It Means and When to Worry
+- [ ] tv-audio/streaming-problems | chromecast-not-working | Chromecast or Google TV Streamer Not Working? Fixes
+- [ ] gadgets/gaming-controllers | ps5-controller-wont-charge | PS5 Controller Won't Charge? Fixes
+- [ ] networking/isp-guides | att-router-red-light | AT&T Router Red Light? What It Means and Fixes
+- [ ] smart-home/smart-speakers | alexa-wont-play-music | Alexa Won't Play Music? Fixes for Amazon Music and Spotify
+- [ ] tv-audio/streaming-problems | apple-tv-not-working | Apple TV Not Working? Fixes for No Picture, Wi-Fi and Remote
+- [ ] phones-tablets/android-problems | phone-says-no-sim | Phone Says No SIM? Fixes for iPhone and Android
+- [ ] smart-home/smart-thermostats | honeywell-thermostat-not-working | Honeywell Thermostat Not Working? Fixes
+- [ ] tv-audio/hdmi-and-connectivity | airplay-not-working | AirPlay Not Working on Your TV? Fixes
+- [ ] gadgets/gaming-controllers | nintendo-switch-wont-charge | Nintendo Switch Won't Charge or Turn On? Fixes
+- [ ] smart-home/cameras-and-doorbells | ring-live-view-not-working | Ring Live View Not Working? Fixes
+- [ ] networking/routers-and-modems | nat-type-strict | NAT Type Strict on Xbox or PlayStation? How to Fix It
+- [ ] pc-laptops/mac-problems | mac-wont-connect-to-wifi | Mac Won't Connect to Wi-Fi? Fixes
+- [ ] tv-audio/streaming-problems | fire-stick-keeps-restarting | Fire TV Stick Keeps Restarting? Fixes
+- [ ] phones-tablets/iphone-problems | apple-watch-wont-pair | Apple Watch Won't Pair With iPhone? Fixes
+- [ ] networking/isp-guides | verizon-router-yellow-light | Verizon Fios Router Yellow Light? Fixes
+- [ ] smart-home/cameras-and-doorbells | wifi-camera-keeps-going-offline | Wi-Fi Security Camera Keeps Going Offline? Fixes for Wyze, Blink and More
+- [ ] gadgets/gaming-controllers | xbox-controller-keeps-disconnecting | Xbox Controller Keeps Disconnecting? Fixes
+- [ ] pc-laptops/windows-problems | laptop-fan-loud | Laptop Fan Loud All the Time? Causes and Fixes
+- [ ] tv-audio/soundbars-and-speakers | sonos-speaker-not-found | Sonos Speaker Not Found in the App? Fixes
+- [ ] pc-laptops/windows-problems | chromebook-wont-turn-on | Chromebook Won't Turn On? Fixes
+- [ ] phones-tablets/charging-and-battery | ipad-not-charging | iPad Not Charging? Fixes
+- [ ] tv-audio/streaming-problems | youtube-tv-not-working | YouTube TV Not Working on Your TV? Fixes
 
 ## Week 1
 - [x] hvac/air-conditioners | ac-not-turning-on | AC Not Turning On? Causes and Fixes
