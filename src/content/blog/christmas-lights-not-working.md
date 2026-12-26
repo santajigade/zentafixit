@@ -1,9 +1,10 @@
 ---
-title: "Christmas Lights Not Working? 8 Fixes for Dead or Half-Lit Strands"
+title: "Christmas Lights Not Working or Half Out? 9 Fixes"
 description: "Christmas lights out or half the strand dark? Check the outlet and GFCI, replace the plug fuses, find the loose bulb and avoid overloading the circuit."
 pubDate: 2026-12-01
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-01
+updatedDate: 2026-12-26
 category: electrical
 subcategory: lighting-and-ceiling-fans
 tags: [christmas lights, holiday lights, string lights, mini lights, fuse, gfci, led lights]
@@ -32,9 +33,11 @@ faq:
     a: "No. Use lights marked for outdoor use outside, plug them into a GFCI-protected outdoor outlet with a weatherproof cover, and use an outdoor-rated extension cord."
   - q: "Can I use a different bulb in my light strand?"
     a: "Use the spare bulbs that came with that strand, or bulbs with the same voltage rating, which is usually printed on the tag. Mini bulbs look alike but come in different voltages, and the wrong one can burn out quickly or make the strand run hot."
+  - q: "Why is one section of my pre-lit tree not lighting?"
+    a: "Check the foot pedal or switch, then reseat the pole sections by turning them gently until they drop fully into place. Then make sure the dark strand is plugged in at the pole and to the next strand, and look for a pinched wire, a master bulb or a blown fuse."
 ---
 
-When holiday lights won't come on, the fault is usually simple. A strand that's **completely dark** usually has **no power at the outlet**, a **tripped GFCI** or **blown fuses** in the plug. A strand that's **half lit** almost always has a **loose, missing or broken bulb** in the dark section.
+Christmas lights that are **completely dark** usually have **no power at the outlet**, a **tripped GFCI** or **blown fuses** in the plug. If **half the strand** or one section is out, the cause is almost always a **loose, missing or broken bulb** in the dark section, and on a pre-lit tree it can also be a **loose section plug** or pole joint.
 
 That's because most mini light strands are wired in **sections**, and the bulbs in each section are wired in series. Break the circuit anywhere in a section and every bulb in it goes out. The trick is finding the one spot that's open.
 
@@ -51,7 +54,7 @@ That's because most mini light strands are wired in **sections**, and the bulbs 
 1. **Note what's dark.** The whole strand, one section (often half), or just a single bulb?
 2. **Test the outlet** by plugging in a lamp or phone charger you know works.
 3. **Check what's plugged into it.** If the strand is the last of several connected end to end, unplug it and plug it straight into the outlet.
-4. **Whole strand dark** points to power, a GFCI or timer, or fuses (causes 1, 2). **One section dark** points to a bulb (causes 3, 4). **A single bulb out** with the rest lit is just a burned-out bulb. Replace it when you can.
+4. **Whole strand dark** points to power, a GFCI or timer, or fuses (causes 1, 2). **One section dark** points to a bulb (causes 3, 4). **A single bulb out** with the rest lit is just a burned-out bulb. Replace it when you can. **A tier of a pre-lit tree dark** points to a plug or pole joint (cause 9).
 
 ## 1. No power at the outlet, GFCI or timer
 
@@ -74,8 +77,9 @@ Most strands have two small fuses in the **male plug**. They blow when too many 
 2. Slide open the small door on top of the plug with a small flathead screwdriver or your fingernail. Some doors slide toward the prongs.
 3. Pry out both fuses gently. A blown fuse often has a dark or broken wire inside.
 4. Replace them with spares from the box or the bag taped to the cord. Use the **same rating** printed on the fuse or the tag.
-5. Close the door and plug the strand straight into the wall to test.
-6. If the new fuses blow right away, look for damaged wire or a broken bulb, and don't keep replacing fuses. Retire the strand.
+5. Never fit a higher-rated fuse to stop it blowing; that removes the protection and lets the wire overheat.
+6. Close the door and plug the strand straight into the wall to test.
+7. If the new fuses blow right away, look for damaged wire or a broken bulb, and don't keep replacing fuses. Retire the strand.
 
 ## 3. A loose, missing or broken bulb
 
@@ -119,7 +123,7 @@ Rain, snow and melted ice get into plugs, sockets and connections. The GFCI sees
 
 **Fix:**
 
-- Unplug all strands, reset the GFCI, then plug them back in one at a time to find the one that trips it.
+- Unplug all strands, reset the GFCI, then plug them back in one at a time to find the one that trips it. Our guide to [outdoor lights tripping the GFCI in rain](/electrical/outdoor-lights-tripping-gfci-rain/) covers drying and sealing connections in more detail.
 - Keep connections off the ground. Raise them on stakes or wrap them in a weatherproof connection box, and point plugs down so water runs off.
 - Use a weatherproof "in-use" cover on the outlet.
 - If a **breaker** trips instead, the circuit is overloaded. Move some lights to a different circuit. See [breaker keeps tripping](/electrical/breaker-keeps-tripping/).
@@ -134,6 +138,8 @@ LED strands are also wired in sections, so loose bulbs and fuses cause the same 
 - If there's a controller box or plug-in adapter, check its connections and try a different function button. A strand stuck on a flashing mode can look like flickering.
 - Battery-powered strands: replace the batteries and clean the contacts.
 - Flickering on a strand plugged into a dimmer or old timer can be a compatibility problem. Plug it straight into an outlet to test.
+- On some LED sets, sections join with plug-in connectors partway along the strand. Unplug, reseat and check each one for a bent pin or moisture.
+- **App-controlled lights** that work from the controller button but not from your phone have a connection problem, not a wiring fault. Unplug the controller, wait a moment and plug it back in, keep your phone close, check the app for a firmware update, and check whether the app needs a 2.4 GHz Wi-Fi network. The steps for a [smart plug that won't connect](/smart-home/smart-plug-wont-connect/) work the same way.
 
 ## 8. Damaged wire, chewed cord or melted socket
 
@@ -141,13 +147,35 @@ Squirrels, staples, ladders and car doors damage light strands. Heat damage show
 
 **Fix:**
 
-- Inspect the whole strand before you hang it. If you find bare copper, cracked insulation, melted plastic or a scorched plug, throw the strand away. Taping it isn't a safe repair.
+- Inspect the whole strand before you hang it. Look at the plug prongs and the end connector too: green or white crust is corrosion from moisture and can stop power reaching the strand. If you find bare copper, cracked insulation, melted plastic or a scorched plug, throw the strand away. Taping it isn't a safe repair.
 - Hang lights with [insulated hooks or clips, not nails](https://www.nps.gov/articles/p52-deck-the-halls-safely.htm) or staples through the wire.
+
+## 9. Pre-lit tree with a dark section
+
+A pre-lit artificial tree has several light strands, and each one gets power through a plug at the trunk or through the pole joints. So a whole tier going dark is usually a connection, not the bulbs.
+
+**Fix:**
+
+1. **Check the switch first.** Many trees turn on with a foot pedal or an in-line switch, and some use a remote. Replace the remote's battery and press the pedal once more.
+2. **Seat the pole sections.** Lift the upper section and set it back down, turning it gently until it drops fully into place. A joint that isn't fully seated can leave that section dark.
+3. **Follow the dark strand** to both ends. It should be plugged in firmly at the pole and to the next strand. Moving branches loosens these plugs.
+4. **Free any pinched wire** caught in a branch hinge or between branches.
+5. **Look for a master bulb.** Some trees have one bulb in a larger plastic housing on each strand. Replace it from the tree's spare kit if the strand is dark.
+6. **Check the plug fuses** as in cause 2. On some trees only one of the two is active and the other is a spare.
+
+Light strands on most pre-lit trees can't be replaced. If one section won't come back, string a separate set of lights over that area, and follow these [Christmas tree fire safety](/home-safety/christmas-tree-fire-safety/) tips for any extra cords.
 
 ## Still won't light?
 
 - **Try it alone, indoors.** Plug the strand straight into a known-good indoor outlet with nothing else connected. If it still won't light, the fault is in the strand.
 - **Test the section with the spare bulbs** one by one. If you run out of patience, a new strand often costs less than an hour of searching. LED sets also use far less power; the [LED savings calculator](https://zentacalculator.com/ecology/led-savings/) can estimate the difference.
+
+## How to keep them working next year
+
+- **Test every strand before you hang it**, while it's easy to reach.
+- **Unplug by the plug**, not the cord, and take lights down by hand rather than pulling them off the gutter.
+- **Wrap loosely** around a reel, a piece of cardboard or the original box. Tight wraps bend bulb wires and crack sockets.
+- **Store them dry**, with the spare bulbs and fuses taped near the plug, away from damp basements and rodents.
 
 ## When to call an electrician
 

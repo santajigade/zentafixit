@@ -451,3 +451,9 @@ https://support.jbl.com/howto/charge-5-reset-procedure-us/000016733.html  # blue
 https://afdc.energy.gov/fuels/ethanol-e15  # snow-blower-wont-start
 https://support.google.com/googlenest/answer/9317473?hl=en-CA  # doorbell-not-ringing
 https://products.geappliances.com/appliance/gea-support-search-content?contentId=19109  # oven-not-heating
+https://trane.com/residential/en/resources/blog/hvac-smells-and-noises-explained/  # ac-making-noise
+https://www.philips-hue.com/en-us/support/article/how-to-factory-reset-philips-hue-lights/000004  # smart-bulb-not-connecting
+https://support.logi.com/hc/en-us/articles/4969903989271-Are-Logi-Bolt-devices-compatible-with-Unifying-USB-receiver  # mouse-not-working
+https://bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain  # dishwasher-not-draining
+https://www.lg.com/us/support/help-library/lg-washer-how-to-clean-the-tub-of-your-lg-washing-machine--20150635948425  # washer-smells-bad
+https://www.epa.gov/septic/how-care-your-septic-system  # shower-drain-clogged

@@ -1,9 +1,10 @@
 ---
-title: "Outdoor Lights Tripping the GFCI When It Rains or Snows? Fixes"
-description: "Why outdoor lights trip a GFCI in rain or snow: wet plug connections, indoor-rated cords, damaged strands, a missing in-use cover and too many sets on one GFCI."
+title: "Outdoor Lights Tripping GFCI in Rain? 7 Causes and Fixes"
+description: "Outdoor or Christmas lights tripping the GFCI when it rains or snows? Find the wet plug, bad strand or open outlet cover, fix it and stop the nuisance trips."
 pubDate: 2026-12-24
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-24
+updatedDate: 2026-12-26
 category: electrical
 subcategory: lighting-and-ceiling-fans
 tags: [gfci, outdoor lights, christmas lights, holiday lights, rain, snow, outdoor outlet, extension cord]
@@ -30,9 +31,15 @@ faq:
     a: "Follow the maximum connected sets printed on the light set's tag or box, and don't exceed the cord's amp rating. Even within those limits, every strand and cord leaks a tiny amount of current in wet weather, and with many sets that leakage can add up enough to trip a GFCI. Splitting the load across two GFCI-protected outlets often helps."
   - q: "Will a weatherproof cover stop the GFCI tripping?"
     a: "It helps when water is getting into the outlet itself. An in-use cover, often called a bubble cover, stays closed with cords plugged in. It won't help if the problem is a wet connection out in the yard."
+  - q: "Why does the GFCI trip in light rain, fog or heavy dew?"
+    a: "It takes very little moisture. A film of dew or mist inside an open plug joint, a socket or an outlet face can leak enough current to trip a GFCI, and the leakage from many sets adds up. Lifting and covering connections and closing the outlet cover usually fixes it."
+  - q: "Should I wrap light connections in plastic bags or electrical tape?"
+    a: "No. A bag or tape wrap rarely seals completely, so rain gets in and then can't drain or dry, and the joint stays wet for days. Use a weatherproof cord connection cover made for outdoor cords, and keep the joint up off the ground."
+  - q: "Why did some indoor outlets lose power when my outdoor GFCI tripped?"
+    a: "A GFCI also cuts power to any outlets wired downstream of it, and the outdoor outlet is often fed from a GFCI in a garage, bathroom or basement. Find the GFCI that tripped, fix the outdoor cause and press RESET to bring them all back."
 ---
 
-Your outdoor lights work fine on a dry night, then the first rain or wet snow knocks them out and the GFCI outlet has tripped. That's frustrating, but it's the GFCI doing its job: water is giving electricity a path it shouldn't have, and the outlet is cutting power before that path runs through a person.
+Outdoor lights trip a GFCI in rain or snow because water gets into a plug connection, a socket, a cord or the outlet and lets a small current leak to ground. The GFCI senses that leak and cuts the power, which is its job, so the fix is to find and dry or replace the wet or damaged part, never to remove the GFCI.
 
 The usual causes are **plug connections lying on wet ground or in snow**, **lights or cords that aren't rated for outdoor use**, **a damaged strand** and **water getting into the outlet** itself. Less often, it's **too many sets on one GFCI**, a **worn-out GFCI** or a **wiring fault**. You can sort out most of these yourself in under an hour, once things dry out.
 
@@ -64,6 +71,9 @@ The Electrical Safety Foundation advises that you [keep extension cords and ligh
 - **Make a drip loop** in the cord just before each connection and before the outlet, so water drips off the low point of the loop instead of running into the plug.
 - **Cover the connections** with a weatherproof cord connection box or cover made for outdoor cords.
 - **Dry everything out** before you plug back in. Pull connections apart, shake out water and let them air dry.
+- **Don't wrap joints in plastic bags or tape.** They trap water against the plug, and the joint stays wet long after the rain stops.
+- **Fully push plugs together** so no metal prong shows, and fit a cap or outlet plug cover into any unused end connector on the last strand.
+- **Check your sprinklers.** Irrigation spraying the outlet, the connections or the shrubs with lights on them causes the same trips. Turn the zone off or set it to run when the lights are off.
 
 ## 2. Lights or cords not rated for outdoor use
 
@@ -85,6 +95,7 @@ Cracked sockets, cuts in the insulation and bare wire let rain reach live parts.
 2. Look for **cracked or broken sockets**, **frayed or bare wire**, **loose connections** and **chewed spots** (squirrels love light strands).
 3. Replace any damaged set rather than taping it. Electrical tape won't keep out rain.
 4. Check the plug for a cracked body or bent prongs, and check for missing or loose bulbs that leave an open socket.
+5. Look closely wherever the strand was attached. A staple, nail or tight clip can pierce or pinch the insulation, so hang lights with plastic clips that hold the wire without piercing it.
 
 If one set trips the GFCI even on a dry day, it's faulty. Throw it out.
 
@@ -93,7 +104,7 @@ If one set trips the GFCI even on a dry day, it's faulty. Throw it out.
 A flip-up cover only protects the outlet when nothing is plugged in. With a cord in it, the cover sits open and rain runs straight into the outlet face. Water inside the box will trip the GFCI with or without lights attached.
 
 **Fix:**
-- Fit an **in-use cover** (often called a bubble cover) that closes over the plug while the cord is plugged in. Current US codes call for this type of cover on outdoor outlets in wet locations.
+- Fit an **in-use cover** (often called a bubble cover) that closes over the plug while the cord is plugged in. Current US codes call for this type of cover on outdoor outlets in wet locations. See [GFCI and AFCI requirements](/electrical/gfci-afci-requirements/) for where GFCI protection is needed.
 - Turn the plug so the cord exits the cover from the bottom opening.
 - If the outlet has water inside it, turn off the breaker and let it dry fully before you reset it. A GFCI that has been soaked may need replacing.
 - Look for a **cracked cover, missing gasket or gaps** around the box where it meets the siding. A pro can seal these.
@@ -117,6 +128,7 @@ Plug-in timers, smart plugs, light controllers and landscape lighting transforme
 - Mount it off the ground and inside the in-use cover or a weatherproof box made for it.
 - Test the GFCI with the lights plugged in directly, bypassing the timer. If it stops tripping, the timer or controller is the problem.
 - For low-voltage landscape lights, a wet transformer or a damaged buried cable can be the cause. Check the transformer's manual for its outdoor rating.
+- Use an outdoor-rated timer or photocell to switch the lights off overnight. The longer wet lights stay on, the more chances they have to trip, and ESFI advises turning decorations off before you go to sleep or leave home.
 
 ## 7. A wiring fault in the outlet or circuit
 
@@ -131,7 +143,7 @@ A GFCI [shuts off power when it senses current leaking](https://esfi.org/ground-
 
 ## GFCI won't reset at all?
 
-1. **Make sure it has power.** Check the breaker panel for a tripped breaker, and check for another GFCI upstream, often in a garage, bathroom or basement, that feeds the outdoor outlet.
+1. **Make sure it has power.** Check the breaker panel for a tripped breaker, and check for another GFCI upstream, often in a garage, bathroom or basement, that feeds the outdoor outlet. The protection can also be a GFCI breaker in the panel, which has its own TEST button. See [breaker won't reset](/electrical/breaker-wont-reset/) if that breaker won't stay on.
 2. **Unplug everything** from it and from any outlets it protects.
 3. **Let it dry.** If water got into the box, turn off the breaker and give it a day of dry weather.
 4. **Press RESET firmly** until it clicks. If it still won't hold, the GFCI may be damaged or there's a fault on the circuit.

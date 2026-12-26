@@ -1,9 +1,10 @@
 ---
-title: "Phone Charging Slowly? 9 Causes and Fixes for iPhone and Android"
-description: "Phone charging slowly? Find the slow link: a weak adapter, a worn cable, lint in the port, heat, battery settings or an aging battery, and fix it step by step."
+title: "Phone Charging Slowly? 9 Fixes for iPhone and Android"
+description: "Phone charging slowly? Fix the weak link: a low-watt adapter, worn cable, lint in the port, heat, an 80% limit or the Fast charging switch on iPhone or Android."
 pubDate: 2026-11-30
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-30
+updatedDate: 2026-12-26
 category: phones-tablets
 subcategory: charging-and-battery
 tags: [phone, charging, battery, iphone, android, usb-c, wireless-charging]
@@ -32,9 +33,13 @@ faq:
     a: "Generally, yes. Wireless charging loses some energy as heat and is sensitive to alignment and thick cases. A good cable and wall adapter is almost always the faster option."
   - q: "Can a bad battery make a phone charge slowly?"
     a: "It can contribute. An aging battery may charge unevenly, run warmer, or show a percentage that stalls or jumps. Check the battery health section in your phone's battery settings, or ask the maker's support for a battery test."
+  - q: "What does the Slow Charger message on my iPhone mean?"
+    a: "On iOS 18 and later, iPhone shows Slow Charger on the Lock Screen and in Settings > Battery when a higher-wattage charger would charge it faster. Apple says it does not mean the phone or charger is faulty. Switch to a USB-C Power Delivery adapter and a USB-C cable."
+  - q: "Why is my Samsung Galaxy not fast charging?"
+    a: "Check Settings > Battery > Charging settings and make sure Fast charging is on. Then use a 25W or higher USB-C adapter with a USB-C cable rated for the current your model needs. Fast charging may not work from a computer or a basic USB port."
 ---
 
-A phone that takes hours to charge is almost never broken. Charging speed depends on a chain of parts: the outlet or port you plug into, the power adapter, the cable, your phone's charging port and the phone itself. The slowest link in that chain sets the speed.
+A phone usually charges slowly because something in the charging chain is holding it back: a low-watt adapter, a worn cable, lint in the port, heat or a battery setting, not because the phone is broken. Find the slowest link, which can be the outlet or port, the adapter, the cable, the phone's port or the phone itself, and you fix the speed.
 
 The usual culprits are **a weak or old power adapter**, **a worn or low-quality cable**, **lint in the charging port** and **heat**. Battery-saving settings, heavy use while charging, wireless pads and an aging battery come next. Here's how to find yours on an iPhone or an Android phone.
 
@@ -54,6 +59,16 @@ The usual culprits are **a weak or old power adapter**, **a worn or low-quality 
 
 Many Android phones show a short note on the lock screen while plugged in, such as charging slowly or fast charging. The wording varies by maker, but it's a quick hint about whether the charger is the bottleneck.
 
+## What your phone's charging message means
+
+| Message | Phone | What it means and what to do |
+|---|---|---|
+| Slow Charger | iPhone (iOS 18 and later) | A higher-wattage charger would be faster. Nothing is broken. Use a USB-C PD adapter (cause 1). |
+| Incompatible Charger | iPhone (iOS 26) | Shown in Settings > Battery when a charger is connected but not charging. Swap the adapter and cable. |
+| Charging paused | iPhone | Charging stops in very hot or cold conditions and restarts once the battery is back in its normal range (cause 4). |
+| Check charging accessory | Pixel | The cable or adapter may be unsupported or faulty. Try a Google or USB PD adapter and another USB-C cable. |
+| Moisture detected | Samsung Galaxy | The port is wet. Unplug, wipe it with a soft cloth and let it dry in cool air before charging (cause 3). |
+
 ## 1. Use a stronger wall adapter
 
 Small, older cube adapters, computer USB ports, car sockets and some power banks supply much less power than a modern fast charger. Your phone will charge on them, just slowly.
@@ -61,9 +76,21 @@ Small, older cube adapters, computer USB ports, car sockets and some power banks
 **Fix:**
 
 - Charge from a **wall outlet** instead of a laptop, car or TV USB port when you want speed.
+- On a **multi-port charger**, the power is shared. Unplug the other devices, or use the port marked for fast charging, and see if the phone speeds up.
 - Look at the fine print on the adapter. The output is listed in volts (V) and amps (A), and sometimes watts (W). Multiply volts by amps to get watts, or use this [amps to watts calculator](https://zentacalculator.com/electrical/amps-to-watts/). A higher number usually means a faster charge, up to what your phone supports.
 - Most current iPhones and many Android phones fast charge with a **USB-C Power Delivery (USB PD)** adapter. Check your phone maker's support page for the exact standard and the adapter it recommends.
 - A good-quality adapter rated higher than your phone needs is fine to use. The phone only draws what it supports.
+
+What the big three makers say each phone needs:
+
+| Phone | Adapter for full speed | Cable | Slow combinations |
+|---|---|---|---|
+| iPhone 15 and later | USB-C Power Delivery adapter | USB-C to USB-C | A USB-A adapter limits it to 7.5W. Adapters of 7.5W or less are slow. |
+| iPhone 14 and earlier | USB-C Power Delivery adapter | USB-C to Lightning | Old USB-A cubes |
+| Samsung Galaxy, Super Fast Charging | 25W USB-C adapter | USB-C, 5A rated is best | A 3A cable may limit speed. A PC or basic USB port may not fast charge. |
+| Samsung Galaxy, Super Fast Charging 2.0 | 45W USB-C adapter | 5A rated USB-C | A 3A cable won't work well |
+| Google Pixel | Google USB-C fast charger, a PPS adapter of 30W or more, or a USB PD adapter of 15W or more | USB-C to USB-C | USB-A to USB-C cables charge more slowly |
+
 - Buy adapters from your phone maker or a reputable brand with a safety certification mark. Cheap no-name chargers can be slow and unsafe.
 
 ## 2. Swap the cable
@@ -91,7 +118,7 @@ When the plug clicks in firmly and doesn't wiggle, you're done. If the port look
 
 ## 4. Let the phone cool down
 
-Batteries don't like heat. When a phone gets warm, it [slows charging or pauses it](https://support.apple.com/en-us/118431) to protect the battery. Hot cars, direct sun, thick cases, charging under a pillow and gaming while plugged in all add heat.
+Batteries don't like heat. When a phone gets warm, it [slows charging or pauses it](https://support.apple.com/en-us/118431) to protect the battery. Hot cars, direct sun, thick cases, charging under a pillow and gaming while plugged in all add heat. Very cold rooms or cars can pause charging too. If heat is a regular problem, see our [iPhone overheating](/phones-tablets/iphone-overheating/) and [Android phone overheating](/phones-tablets/android-phone-overheating/) guides.
 
 **Fix:**
 
@@ -104,10 +131,11 @@ Batteries don't like heat. When a phone gets warm, it [slows charging or pauses 
 
 Some slowdowns are on purpose. Phones charge fastest when the battery is low, then taper off as it fills, especially over roughly the last 20%. On top of that, battery-saving features can hold the charge near 80% for a while or cap it there:
 
-- **iPhone:** [Optimized Battery Charging](https://support.apple.com/en-us/108055) learns your routine and may wait at 80% until closer to when you usually unplug. Some newer iPhones also offer a charge limit.
-- **Android:** many phones have similar features, often called adaptive charging or battery protection, and some let you set a charge limit. Some Android phones also have a switch that turns fast charging on or off.
+- **iPhone:** [Optimized Battery Charging](https://support.apple.com/en-us/108055) learns your routine and may wait at 80% until closer to when you usually unplug. Tap **Charge Now** on the Lock Screen notification to skip the wait. iPhone 15 and later also have a **Charge Limit** you can set from 80% to 100% in 5% steps, under Settings > Battery > Charging. On iPhone 14 and earlier, the switch is in Settings > Battery > Battery Health & Charging.
+- **Samsung Galaxy:** go to Settings > Battery > Charging settings and make sure **Fast charging** is on (and **Fast wireless charging** if you use a pad). On the Galaxy S23 series and later, Fast charging and Super fast charging are one switch. **Battery protection**, under Settings > Battery, can stop charging early or cap the maximum level. Menu names vary a little by model.
+- **Other Android phones:** many have similar features, often called adaptive charging or battery protection, and some let you set a charge limit.
 
-**Fix:** Check your phone's battery settings and look for options with names like these. If you need a full charge fast, turn the feature off temporarily, or look for a notification that lets you charge now. These features are designed to reduce battery wear, so many people leave them on.
+**Fix:** Check your phone's battery settings for the options above. If you need a full charge fast, turn the feature off temporarily, or look for a notification that lets you charge now. These features are designed to reduce battery wear, so many people leave them on.
 
 ## 6. Go easy on the phone while it charges
 
@@ -129,6 +157,8 @@ Wireless charging is convenient but is generally slower than a good cable, and s
 - Center the phone on the pad. Magnetic chargers made for your phone help it line up.
 - Remove thick cases, wallet cases, metal plates, ring holders and grips, which can slow or block charging.
 - Power the pad with the adapter its maker recommends. A weak adapter makes a slow pad.
+- On iPhone, unplug any USB-C or Lightning accessory while it charges on a pad. A wired accessory limits wireless charging to 7.5W.
+- Older Qi pads under 10W are slow. A MagSafe or Qi2-certified charger is faster on phones that support it.
 - Use a cable when you need a quick top-up.
 
 ## 8. Restart and update the phone
@@ -140,6 +170,7 @@ A software glitch or an app stuck running in the background can keep the phone b
 - Restart the phone.
 - Install any pending system updates, then give it a day to settle.
 - Check the battery section of your settings for apps using an unusual amount of battery, and update or remove them.
+- **Samsung Galaxy:** the Samsung Members app can test charging. Tap Support, then Get Started, then Cable charging, and read the result.
 
 ## 9. Check battery health
 

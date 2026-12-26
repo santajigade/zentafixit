@@ -4,6 +4,7 @@ description: "Lock down your home Wi-Fi router in 10 steps: admin password, WPA3
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: networking
 subcategory: network-security
 tags: [router, wi-fi, security, wpa3, guest network, firmware, smart home]
@@ -31,11 +32,15 @@ faq:
     a: "On most routers a guest network can reach the internet but not the devices on your main network, which limits what a hacked gadget could reach. Check that the setting that blocks guests from seeing each other or the local network is turned on."
   - q: "Do I need to secure a router my internet provider gave me?"
     a: "Yes. Many provider gateways update their firmware automatically, but you should still set a strong Wi-Fi password, check the encryption setting, turn off WPS if you can and review connected devices. Use the provider's app or the gateway's web page."
+  - q: "What address do I type to log in to my router?"
+    a: "Check the label on the router first. Common addresses are 192.168.0.1, 192.168.1.1 and 10.0.0.1, and some brands use a name instead, such as routerlogin.net for NETGEAR. Mesh systems like eero and Google Nest Wifi are managed only in their phone apps."
+  - q: "Should I turn on MAC address filtering?"
+    a: "It's usually not worth it at home. Device addresses are easy to fake, and phones and laptops now often use a private address for each network, so an allow list can lock out your own devices. WPA3 or WPA2-AES with a strong password does the real work."
 ---
 
-Your router is the front door to every phone, laptop, camera and smart plug in your home. Most routers work out of the box, but the default settings are often chosen for easy setup, not security.
+To secure your home Wi-Fi router, change its **admin password**, set **WPA3 or WPA2-AES encryption with a long Wi-Fi password**, and turn on **automatic firmware updates**. Then turn off WPS and remote management, put smart home gadgets on a **guest network**, and replace the router once it stops getting updates.
 
-The changes that matter most are **a new admin password**, **WPA3 or WPA2-AES encryption with a strong Wi-Fi password**, **automatic firmware updates**, and **a guest network for smart home gadgets**. None of them needs special tools, and most take a minute each in the router's app.
+Default settings are chosen for easy setup, not security. None of these changes needs special tools, and most take a minute each in the router's app or web page.
 
 <figure><img src="/images/posts/secure-home-wifi-router-encryption.svg" alt="Chart of Wi-Fi security modes from best to avoid: WPA3 best, WPA2 and WPA3 mixed mode good, WPA2 with AES acceptable, WPA2 with TKIP or WPA avoid, WEP or open never" width="640" height="380" loading="lazy" /><figcaption>Pick the highest mode all your devices can join.</figcaption></figure>
 
@@ -48,7 +53,16 @@ The changes that matter most are **a new admin password**, **WPA3 or WPA2-AES en
 3. **Use a wired or nearby connection.** Some changes (like the Wi-Fi password) disconnect every device. Be ready to reconnect.
 4. **Write down what you change**, or save it in a password manager.
 
-Menu names vary a lot between brands, so look for sections called Wireless, Security, Advanced, Administration or System. If you rent a gateway from your internet provider, some settings may be in the provider's app instead.
+If the label shows only an address, common ones are **192.168.0.1**, **192.168.1.1** and **10.0.0.1**. Menu names vary a lot between brands, so look for sections called Wireless, Security, Advanced, Administration or System. Where to find the Wi-Fi security setting on a few popular systems:
+
+| Router or gateway | Managed in | Wi-Fi security setting |
+|---|---|---|
+| eero | eero app | Settings > Network settings > Encryption (Standard WPA2, Hybrid WPA2 + WPA3, Enhanced WPA3) |
+| Google Nest Wifi, Google Wifi | Google Home app | Wifi > Settings gear > WPA3 switch (the network restarts) |
+| NETGEAR router | Browser at routerlogin.net, user name admin | Wireless (or Settings > Wireless Setup) > Security Options > Apply |
+| Xfinity rented gateway | Xfinity app | WiFi tab > WiFi details > Edit WiFi settings (name and password) |
+
+If you rent a gateway from another internet provider, look for the settings in that provider's app first.
 
 ## 1. Change the router's admin password
 
@@ -138,6 +152,7 @@ Some devices need to be on the **same network as your phone** to work, such as m
 
 - **Most secure:** turn UPnP **off**. If a console or app then reports a strict or limited connection, you can set up a specific port forward for it (check the console maker's support page for the ports).
 - **Balanced:** leave UPnP on if you game online or use apps that need it, but keep the router's firmware updated and smart devices on the guest network.
+- If a device needs UPnP only during setup, you can turn it on, finish setup, then turn it off again.
 - Never forward ports or put a device in the **DMZ** unless you know exactly why it needs it.
 
 ## 9. Review connected devices
@@ -162,11 +177,21 @@ Routers have a limited support life. Once the maker stops releasing firmware, ne
 - When you buy, choose a router that supports **WPA3** and **automatic updates**, and check how long the maker says it will support it.
 - If you rent your gateway, ask your provider whether it's still supported or can be swapped.
 
+## Extra protections worth checking
+
+These take a minute and close a few gaps the 10 steps don't cover:
+
+- **Make sure the firewall is on.** Most home routers have a basic firewall, often listed as SPI firewall, under Security or Advanced. Check that it's enabled.
+- **Keep the router out of easy reach.** Anyone who can press the reset button can return it to factory settings and log in with the defaults on the label. A closet shelf or a spot away from the front door is better than a shared hallway.
+- **Skip MAC address filtering.** It sounds strong but it's easy to fake, and Apple devices use a different private address for each Wi-Fi network by default, so an allow list can lock out your own phone.
+- **Secure the devices too.** Update phones, laptops and smart gadgets, and change any default passwords on cameras and other devices that have their own login.
+
 ## Think someone is already on your network?
 
+- **Check the device list** (step 9). Our guide to [unknown devices on your Wi-Fi](/networking/unknown-devices-on-wifi/) explains how to identify them.
 - **Change the Wi-Fi password** (step 3) and the **admin password** (step 1). Everyone, including the unwanted guest, gets kicked off, and only those you give the new password can rejoin.
 - **Update the firmware** (step 4) and check that remote management is off (step 6).
-- If settings keep changing on their own, or the router shows settings you didn't make, **factory reset** it, update the firmware, and set it up from scratch with new passwords. A reset erases everything, so note your settings first.
+- If settings keep changing on their own, or the router shows settings you didn't make, **factory reset** it, update the firmware, and set it up from scratch with new passwords. A reset erases everything, so note your settings first. See [how to reset a router](/networking/how-to-reset-router/) for the steps.
 - Run a malware scan on your computers if you see other warning signs, like browser redirects.
 
 ## When to call a pro

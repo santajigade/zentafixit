@@ -1,9 +1,10 @@
 ---
-title: "Game Controller Not Connecting to PC? 8 Fixes That Work"
-description: "Controller won't connect to your PC? Try a data USB cable, put it in pairing mode, remove old Bluetooth pairings, update firmware and check Steam Input."
+title: "Controller Not Connecting to PC? 8 Fixes for Xbox and PS5"
+description: "Xbox or PS5 controller not connecting to your PC? Use a USB data cable, pair it the right way, clear old Bluetooth pairings, update firmware and check Steam."
 pubDate: 2026-11-25
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-25
+updatedDate: 2026-12-26
 category: gadgets
 subcategory: gaming-controllers
 tags: [controller, gamepad, pc gaming, bluetooth, usb, steam, windows 11]
@@ -27,12 +28,16 @@ faq:
   - q: "Can I use a PlayStation controller on a PC?"
     a: "Yes. PlayStation controllers connect over USB or Bluetooth. Windows sees them as a game controller, but not every game supports them directly. Steam can translate the controls for games in your Steam library, which usually solves it."
   - q: "Why does my controller stop working on my console after I pair it to my PC?"
-    a: "Many controllers remember only one Bluetooth device at a time, so pairing to the PC can replace the console pairing. Plugging the controller into the console with a USB cable usually pairs it back to the console."
+    a: "Many controllers remember only one Bluetooth device at a time, so pairing to the PC can replace the console pairing. Plugging the controller into the console with a USB cable usually pairs it back. A DualSense can store up to four pairings in separate slots, so you can give the PC its own slot instead."
+  - q: "Why is my Xbox controller blinking but not connecting to my PC?"
+    a: "A flashing Xbox button means the controller is searching but hasn't found a device it is paired with. Remove the controller under Bluetooth and devices, hold the Pair button until it flashes quickly, then add it again. If it still won't link, connect it with a USB data cable."
+  - q: "Why does my PS5 controller connect to my PC but have no haptics or headset sound?"
+    a: "Sony says DualSense haptic feedback on PC needs a USB connection, and the headset jack only works wired. Over Bluetooth the controller still works for buttons and sticks. Adaptive triggers and haptics also depend on the game supporting them."
   - q: "Do I need a wireless adapter for my controller?"
     a: "Not if your controller and PC both have Bluetooth. Some controllers also work with their own USB wireless adapter, which can be steadier than Bluetooth. Older Xbox One controllers without Bluetooth need a USB cable or the Xbox Wireless Adapter for Windows."
 ---
 
-When a game controller won't connect to your PC, it either never shows up at all, pairs but won't reconnect, or connects in Windows while your game ignores it. Each of those points to a different fix, so start by noticing which one you have.
+Most controllers that won't connect to a PC start working once you plug them in with a USB cable that carries data, or remove the old Bluetooth pairing and pair again in pairing mode. If Windows sees the controller but your game ignores it, the fix is in the game's controller setting or Steam Input.
 
 The usual causes are a **charge-only USB cable**, a controller that **isn't in pairing mode**, an **old Bluetooth pairing** getting in the way, **out-of-date firmware**, or a **game or Steam setting** that is looking for a different kind of controller.
 
@@ -47,6 +52,7 @@ The usual causes are a **charge-only USB cable**, a controller that **isn't in p
     - **Works wired?** The controller is fine. The problem is wireless pairing (causes 2 to 5).
     - **Not detected wired either?** Try another cable and port (cause 1), then reset the controller (cause 6).
 3. **Check Windows itself.** Press Windows + R, type `joy.cpl` and press Enter. If the controller appears in the Game Controllers list and responds on its Properties tab, Windows sees it, and the problem is the game (cause 7).
+4. **Look in Device Manager.** Right-click Start and choose **Device Manager**. An Xbox controller usually appears under **Xbox Peripherals**, others under **Human Interface Devices** or **Sound, video and game controllers**. A yellow warning icon points to a driver problem (cause 4).
 
 ## 1. Use a USB cable that carries data
 
@@ -58,6 +64,9 @@ Many USB cables, especially ones bundled with cheap gadgets, are charge-only. Th
 - Plug straight into a USB port on the PC. On a desktop, the ports on the back (on the motherboard) are usually more reliable than front ports or a hub.
 - Try a different port. If one port works and another doesn't, the port or hub is the problem.
 - Listen for the Windows connect sound. If you hear it, the cable and port are fine.
+- No sound at all? In Device Manager, choose **Action**, then **Scan for hardware changes** with the controller plugged in.
+
+If other USB gadgets also fail in the same ports, the problem is the PC, not the controller. Our guide to [USB device not recognized](/gadgets/usb-not-recognized/) covers port and USB driver fixes.
 
 ## 2. Put the controller in pairing mode
 
@@ -65,12 +74,19 @@ Turning a controller on is not the same as pairing mode. It must be actively loo
 
 **Fix:**
 
-- **Xbox controllers (with Bluetooth):** turn it on, then hold the small pair button on the top edge, near the USB port, until the Xbox button flashes quickly.
+- **Xbox controllers (with Bluetooth):** press the Xbox button to turn it on, then hold the small Pair button on the top edge, near the USB port, for about 3 seconds until the Xbox button flashes quickly.
 - **PlayStation DualShock 4:** hold the Share and PS buttons together until the light bar flashes.
-- **PlayStation DualSense:** hold the Create and PS buttons together until the lights around the touch pad flash.
+- **PlayStation DualSense:** unplug any USB cable and make sure the player light is off (hold the PS button until it goes out). Then hold Create, and hold PS as well, until the light bar blinks.
 - **Other controllers:** check the manual. Many use a dedicated sync button or a button combination held for a few seconds.
 
 Then, on Windows 11, open **Settings**, then **Bluetooth and devices**, make sure Bluetooth is on, [choose **Add device**, then **Bluetooth**](https://support.microsoft.com/en-US/windows/pair-a-bluetooth-device-in-windows-2be7b51f-6ae9-b757-a3b9-95ee40c3e242), and pick the controller from the list. Pairing mode only lasts a short time, so start the search on the PC first if it keeps timing out.
+
+Not every controller can use Bluetooth. The first Xbox One controllers have no Bluetooth radio and need a USB cable or the Xbox Wireless Adapter for Windows. Xbox Bluetooth also needs Windows 10 with the Anniversary Update or later.
+
+| Controller | Ways to connect to a PC | Pairing mode | Firmware updates on a PC |
+|---|---|---|---|
+| Xbox Wireless Controller (Bluetooth models) | USB cable or Bluetooth | Hold Pair about 3 seconds until the Xbox button flashes | Xbox Accessories app, controller on USB |
+| PlayStation DualSense (PS5) | USB-C cable or Bluetooth | Player light off, hold Create, then PS, until the light bar blinks | PlayStation Accessories app (Windows 10 64-bit or Windows 11) |
 
 ## 3. Remove the old pairing and start again
 
@@ -83,6 +99,10 @@ If the controller was paired before, Windows may hold a stale record that blocks
 3. Add it again from **Add device**.
 4. If you also use it on a console, plug it into the console with a USB cable later to pair it back there.
 
+**Still listed twice or greyed out?** In Device Manager, choose **View**, then **Show hidden devices**, and uninstall faded entries for the controller under Bluetooth or Human Interface Devices. Restart, then pair again.
+
+**DualSense tip:** Sony's controller can store up to four pairings, one per slot. To give the PC its own slot, hold one action button (triangle, circle, cross or square) with PS for more than 5 seconds, then pair. Later, hold that same button with PS for about 3 seconds to switch to the PC.
+
 For general Bluetooth problems that affect other devices too, see our guide to [Bluetooth that won't connect](/phones-tablets/bluetooth-wont-connect/).
 
 ## 4. Update the controller firmware and Windows
@@ -92,9 +112,10 @@ Controllers get firmware updates that fix connection bugs, and older firmware ca
 **Fix:**
 
 - **Xbox controllers:** install the Xbox Accessories app from the Microsoft Store, connect the controller with USB, and check for an update.
-- **PlayStation controllers:** firmware updates usually come through a PlayStation console, or through [a firmware update tool](https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/) from the maker for some models. Check the maker's support site.
+- **PlayStation controllers:** a DualSense can be updated on a PC with Sony's [PlayStation Accessories app](https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/) over USB. Other models usually update through a PlayStation console.
 - Run **Windows Update** and install optional driver updates if any are listed for Bluetooth.
 - Update your PC's Bluetooth driver from the PC or motherboard maker's support page if Windows has nothing new.
+- If the controller shows a yellow warning in Device Manager, right-click it, choose **Uninstall device**, then unplug it and plug it back in so Windows reinstalls the driver. Our guide on [how to update drivers in Windows 11](/pc-laptops/update-drivers-windows-11/) walks through the safe options.
 
 ## 5. Fix dropouts and interference
 
@@ -128,9 +149,11 @@ If Windows sees the controller in `joy.cpl` but a game ignores it, the game may 
 **Fix:**
 
 - Look in the game's settings for a controller or input option and make sure it is turned on.
+- Check the game's Steam store page. It shows **Full Controller Support** or **Partial Controller Support**. With partial support, menus or some modes may still need a mouse.
 - In **Steam**, open **Settings**, then **Controller**, and turn on support for your controller type (for example, PlayStation or Nintendo). Steam then translates it into a controller the game understands.
 - If the controller works in the Steam menus but the game behaves strangely, try turning Steam Input off for that one game in the game's properties, or on if it was off.
 - Close other controller tools or remapping apps you have installed, then test again. Two programs translating the same controller can cause doubled or missing input.
+- If the sticks register but aim feels off, recalibrate in `joy.cpl`: select the controller and choose **Properties**. If there is a **Settings** tab, use **Calibrate** there.
 - Make sure only one controller is set as player one. Unplug any extra gamepads, racing wheels or flight sticks while you test.
 
 ## 8. Rule out a hardware fault

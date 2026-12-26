@@ -1,10 +1,10 @@
 ---
 title: "Dryer Taking Too Long to Dry? 8 Causes and Fixes"
-description: "Dryer taking two cycles to dry? Find the cause step by step: lint screen, vent, wet loads, sensors, breaker or gas burner, plus when to call a pro."
+description: "Dryer taking two cycles to dry? Check the lint screen, vent, wet or small loads, Eco settings, sensors, breaker and gas burner, plus when to call a pro."
 pubDate: 2026-11-20
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-20
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: appliances
 subcategory: washers-and-dryers
 tags: [dryer, slow drying, dryer vent, lint, moisture sensor, gas dryer, laundry]
@@ -33,9 +33,15 @@ faq:
     a: "It depends on the dryer, the load and how well the washer spun it, so check your manual for typical cycle times. A useful test is to compare with how your dryer performed when it was working well. If a load that used to dry in one cycle now needs two, something has changed."
   - q: "Should I replace my dryer if it takes too long?"
     a: "Usually not at first. Most slow drying is fixed by cleaning the lint screen and vent, which costs little or nothing. Consider a technician or replacement only if airflow is strong, the load is normal and the dryer still doesn't get properly hot."
+  - q: "Does Eco Dry make a dryer take longer?"
+    a: "Yes. Eco or energy-saving options lower the heat or stretch the cycle to use less energy, so loads take longer and may come out slightly damp. Turn the option off and use a regular or timed cycle when you need clothes dry quickly."
+  - q: "How long can a dryer vent be?"
+    a: "It depends on the model, so check the installation instructions. Whirlpool says many of its dryers work best with a total equivalent vent length under 35 feet, and Samsung says each 90 degree turn cuts the allowed length by 6 feet. Shorter and straighter always dries faster."
 ---
 
-When a dryer takes two or three cycles to finish a load, it's almost never a mystery part failing. A dryer works by heating air, pushing it through the tumbling clothes and blowing the wet air outside. If any part of that path slows down, the moisture has nowhere to go and the clothes stay damp.
+A dryer that takes too long to dry almost always has an airflow problem: a clogged lint screen or a blocked, crushed or too-long vent traps the wet air inside the drum. Clean the lint screen, then check for strong, warm air at the outdoor vent while the dryer runs; that finds the cause in most homes.
+
+A dryer works by heating air, pushing it through the tumbling clothes and blowing the wet air outside. If any part of that path slows down, the moisture has nowhere to go and the clothes stay damp.
 
 The most common causes are a **clogged lint screen**, a **blocked or crushed vent**, and **clothes that are too wet or too crowded** when they go in. Heating problems on electric or gas dryers come after those. Start with the free checks.
 
@@ -80,6 +86,8 @@ This is the most common cause of slow drying and the most important one to fix. 
 4. Clean the **outdoor hood** and make sure [the flap opens freely](https://www.usfa.fema.gov/downloads/pdf/publications/clothes_dryer_fire_safety_flyer.pdf).
 5. Reconnect, push the dryer back without crushing the hose, and repeat the airflow test.
 
+**Is the vent run too long?** Every foot of duct and every elbow adds resistance. Whirlpool says many of its dryers perform best with a total equivalent vent length under 35 feet, and Samsung says each 90 degree turn reduces the maximum length by 6 feet. GE recommends 4-inch solid metal duct and notes that flexible metal duct works but adds drying time. A brand-new dryer connected to an old, long or lint-filled vent will still dry slowly, so check your model's installation instructions for its exact limits.
+
 Our step-by-step [dryer vent cleaning guide](/home-safety/dryer-vent-cleaning/) covers each step and which duct types are safe. Very long or complicated duct runs, or ones through the roof, are worth handing to a professional vent cleaner.
 
 ## 3. Clothes are too wet from the washer
@@ -90,17 +98,19 @@ If the washer isn't spinning water out properly, the dryer has to evaporate far 
 
 - Check that the washer actually finishes its spin. A drain problem or an unbalanced load can make it skip or shorten the spin.
 - Pick a **higher spin speed** if your washer offers one, especially for towels and jeans.
-- If clothes are sopping wet every time, the washer needs attention, not the dryer.
+- If clothes are sopping wet every time, the washer needs attention, not the dryer. See [washer not spinning](/appliances/washer-not-spinning/) for the usual causes.
 
-## 4. An overloaded or tangled load
+## 4. An overloaded, tangled or very small load
 
-Clothes need room to tumble so air can move between them. An overstuffed drum, or a load where sheets wrap everything into a ball, leaves damp patches in the middle.
+Clothes need room to tumble so air can move between them. An overstuffed drum, or a load where sheets wrap everything into a ball, leaves damp patches in the middle. A load that's too small causes trouble too: a few items don't tumble well and may not touch the moisture sensors.
 
 **Fix:**
 
 - [Leave room for clothes](https://www.energystar.gov/products/clothes_dryers) to tumble freely. Many manuals suggest filling the drum no more than about **three quarters full**, so check yours.
 - Dry sheets with a few smaller items, and untangle them halfway through if they ball up.
 - Dry heavy items like towels and jeans separately from light ones, so the light items aren't overdried while the heavy ones stay wet.
+- Dry one wash load at a time. Don't combine two washer loads in one dryer load.
+- For just a few items, add some similar items or use a **timed** cycle. GE suggests timed dry for fewer than 5 items, and Samsung lists a minimum sensor load of about four bath towels.
 
 ## 5. Wrong cycle or dirty moisture sensors
 
@@ -111,6 +121,16 @@ Auto or sensor dry cycles stop when the dryer thinks the clothes are dry. Many d
 - Make sure you're not on a low-heat, delicate or air-only setting by mistake. Try a timed cycle on high.
 - Find the sensor bars (check your manual) and wipe them with a soft cloth. Many manufacturers suggest a little rubbing alcohol on the cloth. Unplug the dryer first.
 - Set the dryness level higher (for example "more dry") if your model has that option.
+- Turn off **Eco Dry**, **EcoBoost** or any energy-saving option. These lower the heat or lengthen the cycle on purpose.
+- Check that the dryer sits **level**. On some sensor models the clothes need to fall against sensors at the lower front of the drum.
+
+What the big US brands say about slow drying:
+
+| Brand | Setting that slows drying | Built-in help or vent advice |
+|---|---|---|
+| Samsung | Eco Dry lengthens cycles and lowers heat | Vent blockage test: CLg, Cg, C80 or C90 means a clog |
+| Whirlpool | EcoBoost (Regular/Normal cycle) adds about 40 minutes | Rigid or semi-rigid metal vent, ideally under 35 equivalent feet |
+| GE | Eco Dry (eDry) may leave clothes slightly damp | 4-inch solid metal vent; keep the dryer level for sensor dry |
 - If timed cycles work but sensor cycles never do, the sensor or control may need a technician.
 
 ## 6. Electric dryer: weak heat from the breaker or supply
@@ -120,7 +140,8 @@ An electric dryer heats with a 240 V element, while the drum motor runs on 120 V
 **Fix:**
 
 - At the panel, push the dryer breaker **fully to OFF**, then back to ON. A half-tripped breaker can look like it's on.
-- If the breaker keeps tripping, stop and call an electrician.
+- If the breaker keeps tripping, stop and call an electrician. Our [breaker keeps tripping](/electrical/breaker-keeps-tripping/) guide explains why.
+- An electric dryer must be on a 240 V circuit. GE notes that one wrongly hooked to 120 V can take up to three times longer to dry.
 - If you're not sure what voltage your building has, check the dryer's rating label and ask your landlord or an electrician.
 - If the breaker is fine and the dryer gives no heat at all, jump to the no-heat section below.
 
@@ -141,6 +162,7 @@ On older dryers, heat can drop off slowly. A cycling thermostat may shut the hea
 **Fix:**
 
 - If airflow outside is strong but the air is only lukewarm, a technician can test the thermostats and element.
+- Look at the felt seals around the drum opening and the door gasket. Worn or torn seals let heated air leak out so the dryer works harder. A technician can replace them.
 - Have the cabinet and blower housing cleaned out if the dryer is several years old and has never been opened, or if you've had a vent blockage before.
 - Don't bypass a thermostat or thermal fuse to "test" it in use. They protect against overheating and fire.
 

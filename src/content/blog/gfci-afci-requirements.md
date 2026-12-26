@@ -1,9 +1,10 @@
 ---
-title: "Where Are GFCI and AFCI Required? A Plain-English Guide"
-description: "Where GFCI and AFCI protection is typically required in US homes, how the two differ, dual-function devices, older homes and why local code rules vary."
+title: "GFCI and AFCI Requirements by Room: A Plain-English Guide"
+description: "Where GFCI and AFCI protection is required in US homes under recent NEC editions: room by room, dryers and ranges, older homes and why local rules vary."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: electrical
 subcategory: electrical-codes
 tags: [gfci, afci, electrical code, nec, outlets, breakers]
@@ -29,13 +30,17 @@ faq:
     a: "Generally, existing wiring that met code when installed can stay. But when you replace outlets or extend circuits, many codes require the new work to meet current GFCI and AFCI rules. Adding GFCI protection in wet areas is a cheap, worthwhile safety upgrade either way."
   - q: "Can one device provide both GFCI and AFCI protection?"
     a: "Yes. Dual-function breakers and dual-function outlets combine both. They're a common choice for kitchens and laundry areas, where both types of protection are typically required."
+  - q: "Does a refrigerator need to be on a GFCI?"
+    a: "Under the 2023 NEC, GFCI protection covers kitchen receptacles generally, not just the countertop ones, so a new or replaced refrigerator outlet in a kitchen usually needs it. A fridge in a garage, basement or laundry area also sits in a GFCI location. Older editions and some local amendments differ, so check what your area enforces."
+  - q: "Does a dryer or electric range need GFCI protection?"
+    a: "Under the 2023 NEC, yes in most cases. Circuits or outlets for dryers, electric ranges, wall ovens, cooktops, microwaves, dishwashers and sump pumps rated 60 amps or less need GFCI protection, including 240 V circuits. Homes wired to earlier editions usually don't have it, and that's allowed until the circuit is changed."
   - q: "Does a GFCI outlet protect against overloads?"
     a: "No. A GFCI outlet only responds to current leaking to ground. Overload and short-circuit protection come from the circuit breaker. GFCI and AFCI breakers include standard overload protection as well."
 ---
 
-US homes use two kinds of special protection on top of ordinary circuit breakers. A **GFCI** (ground-fault circuit interrupter) protects **people from shock**. An **AFCI** (arc-fault circuit interrupter) protects the **house from fires** caused by arcing wires.
+Under recent editions of the National Electrical Code (NEC), **GFCI** protection is required where water and electricity meet: bathrooms, kitchens, laundry areas, garages, outdoors, basements, crawl spaces and within 6 feet of a sink, tub or shower. **AFCI** protection is required on most 120 V, 15 and 20 amp circuits in living spaces: bedrooms, living and family rooms, dining rooms, kitchens, laundry areas, hallways, closets and similar rooms.
 
-Where each one is required depends on the **room**, the **code edition your area has adopted**, and **when the work was done**. This guide covers the typical requirements under recent editions of the National Electrical Code (NEC), in plain English.
+A GFCI (ground-fault circuit interrupter) protects **people from shock**. An AFCI (arc-fault circuit interrupter) protects the **house from fires** caused by arcing wires. Exactly what your home needs depends on the **room**, the **code edition your area has adopted**, and **when the work was done**.
 
 <figure><img src="/images/posts/gfci-afci-requirements-rooms.svg" alt="Room-by-room chart of typical requirements: bedrooms, living rooms, dining rooms, family rooms, hallways and closets need AFCI; bathrooms, garages, outdoors, basements and areas near sinks need GFCI; kitchens and laundry areas need both" width="640" height="420" loading="lazy" /><figcaption>Typical for recent code editions. Your local rules may differ.</figcaption></figure>
 
@@ -71,10 +76,21 @@ Under recent NEC editions, GFCI protection is typically required for outlets in:
 - **Basements:** unfinished basements for many years, and newer editions include finished basements too.
 - **Crawl spaces** at or below ground level.
 - **Laundry areas.**
-- **Near sinks:** outlets within 6 feet of the edge of a sink, and near bathtubs and showers.
+- **Near sinks:** outlets within 6 feet of the outer edge of a sink, bathtub or shower stall. The 2023 edition also covers any area with a sink and a permanent spot for preparing food or drinks, such as a wet bar.
+- **Indoor damp and wet locations.**
 - **Pools, hot tubs and boathouses**, which have their own detailed rules.
 
-Recent editions also extend GFCI rules in these areas beyond standard 120 V outlets to many **240 V outlets**, such as a dryer outlet in a laundry room or a 240 V outlet in a garage. If a GFCI keeps cutting out once installed, see [why a GFCI outlet keeps tripping](/electrical/gfci-outlet-keeps-tripping/).
+Recent editions also extend GFCI rules in these areas beyond standard 120 V outlets to receptacles up to **250 V**, such as a 240 V outlet in a garage. If a GFCI keeps cutting out once installed, see [why a GFCI outlet keeps tripping](/electrical/gfci-outlet-keeps-tripping/).
+
+### Appliances, outdoor equipment and other newer rules
+
+- **Big appliances (2023 NEC):** circuits or outlets supplying a **dishwasher, electric range, wall oven, cooktop, clothes dryer, microwave or sump pump** need GFCI protection when rated 150 V or less to ground and 60 amps or less. That covers ordinary 240 V dryer and range circuits, wherever the appliance is, and it usually means a 2-pole GFCI breaker in the panel.
+- **Outdoor outlets:** recent editions cover outdoor outlets beyond plain receptacles, which can include hardwired equipment such as an air conditioner or heat pump outdoor unit. The 2026 edition raises the limit for outdoor outlets from 50 to 60 amps.
+- **HVAC service receptacles**, the outlet required near heating and cooling equipment so a technician can plug in tools.
+- **Crawl space lighting outlets** at 120 V (2023 edition).
+- **Bath exhaust fans** installed over a tub or shower may need GFCI protection if the fan's instructions call for it.
+
+A GFCI also has to be **readily accessible** so you can test and reset it. If the outlet sits behind a fridge, washer or dryer, the protection usually goes in a GFCI breaker or a GFCI outlet in an open spot that feeds it.
 
 ## 3. Where AFCI protection is typically required
 
@@ -88,7 +104,7 @@ AFCI rules started with [bedroom circuits](https://www.esfi.org/arc-fault-circui
 - **Hallways and closets**
 - **Sunrooms, recreation rooms** and similar rooms
 
-Note that this covers the whole **circuit**, including lights and smoke alarms on it, not just the outlets. Bathrooms, garages and outdoor circuits usually need GFCI but often aren't on the AFCI list. Check your local rules.
+Note that this covers the whole **circuit**, including lights, smoke alarms, dishwashers and disposals on it, not just the outlets. The AFCI itself also has to be in a readily accessible place, which is why it's usually a breaker in the panel. Bathrooms, garages and outdoor circuits usually need GFCI but often aren't on the AFCI list. Check your local rules.
 
 ## 4. Breaker, outlet or both? Your options
 
@@ -111,19 +127,20 @@ But replacing or extending things can trigger current rules:
 
 - **Replacing an outlet** in a location where today's code requires GFCI protection usually means the replacement must be GFCI protected.
 - **Replacing an outlet or extending a circuit** in an area that now requires AFCI often triggers AFCI protection, with some exceptions. Ask your electrician or building department.
-- **Two-prong outlets with no ground wire** can often be replaced with a GFCI outlet labeled "No equipment ground". This adds shock protection, but it doesn't create a real ground.
+- **Two-prong outlets with no ground wire** can often be replaced with a GFCI outlet labeled "No equipment ground". This adds shock protection, but it doesn't create a real ground. Where AFCI also applies, the 2023 NEC allows a **dual-function AFCI/GFCI outlet** as the replacement. See [how to replace an outlet](/electrical/how-to-replace-an-outlet/) for the basic steps.
 
 Even where it isn't required, adding GFCI protection in wet areas of an older home is one of the cheapest safety upgrades you can make.
 
 ## 7. Why the rules vary by state and city
 
-The NEC is updated every three years, but it isn't law until a state or city adopts it, and each one does that on its own timeline. Some adopt a new edition quickly, some stay on an older one for years, and many make local amendments, sometimes to GFCI and AFCI rules specifically.
+The NEC is updated every three years (the newest is the 2026 edition), but it isn't law until a state or city adopts it, and each one does that on its own timeline. Some adopt a new edition quickly, some stay on an older one for years, and many make local amendments, sometimes to GFCI and AFCI rules specifically.
 
 So a house built in one town in a given year might have different requirements than one built across the state line. **Your local building department** can tell you which edition and amendments apply, and a permit inspection confirms the work meets them.
 
 ## Testing GFCI and AFCI devices
 
-- **GFCI outlets and breakers:** press TEST. Power should cut off, and RESET or switching the breaker back on restores it. Most manufacturers recommend [testing monthly](https://www.esfi.org/5-easy-steps-to-a-safer-home/). If it doesn't trip, replace it.
+- **GFCI outlets and breakers:** press TEST. Power should cut off, and RESET or switching the breaker back on restores it. Most manufacturers recommend [testing monthly](https://www.esfi.org/5-easy-steps-to-a-safer-home/). If it doesn't trip, replace it. Step by step help is in [how to reset a GFCI outlet](/electrical/how-to-reset-gfci-outlet/).
+- **Self-testing GFCIs:** GFCI outlets made in recent years check themselves automatically and usually show a light or refuse to reset when they fail. A manual test is still worth doing.
 - **AFCI breakers:** press TEST with the breaker on. It should trip. Switch it fully OFF, then ON to reset. Check the label for the recommended interval.
 - A plug-in tester's GFCI button won't trip a GFCI that has no ground wire, so use the device's own TEST button there.
 - An AFCI that trips repeatedly may be catching a real wiring fault or reacting to certain motors or older appliances. Don't swap it for a standard breaker. Have an electrician find the cause.

@@ -1,9 +1,10 @@
 ---
 title: "AC Making Noise? What Each Sound Means and How to Fix It"
-description: "AC making noise? Learn what buzzing, rattling, clicking, squealing, banging, hissing and gurgling mean, what you can fix safely and when to call a pro."
+description: "AC making noise? Learn what buzzing, rattling, clicking, squealing, grinding, banging and hissing mean, which sounds are normal and what you can fix safely."
 pubDate: 2026-11-23
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-23
+updatedDate: 2026-12-26
 category: hvac
 subcategory: air-conditioners
 tags: [ac, air conditioner, central air, noise, buzzing, rattling, squealing, hvac]
@@ -32,17 +33,33 @@ faq:
     a: "Many modern motors have sealed bearings and no oil ports, so there is nothing to oil. Some older motors do have ports. Check the label on the motor or your manual, and leave it to a technician if you are not sure. A squealing sealed motor usually needs replacing."
   - q: "Should I turn off my AC if it is making a loud noise?"
     a: "Yes, if the noise is loud banging, grinding, screeching or a high-pitched scream, or it comes with a burning smell. Turn the system off at the thermostat and leave it off until it is checked. Running it can turn a small repair into a compressor replacement."
+  - q: "Why does my AC make a noise when it turns off?"
+    a: "A short whoosh, click or gurgle as the compressor stops and the pressures even out is normal. A loud clunk or bang every time it stops, or a shutdown sound that is new or getting louder, can mean worn compressor mounts or a failing part. Have a technician check it."
+  - q: "Can a dirty air filter make my AC noisy?"
+    a: "Yes. A clogged filter starves the blower of air, which can cause whistling at the return grille, a louder blower and, over time, a frozen indoor coil. If the noise drops when you take the dirty filter out, put in a new one of the right size."
 ---
 
-Your central air conditioner always makes some noise, but a new rattle, buzz or screech is the system telling you something has changed. The sound itself is one of the best clues to what is wrong and how urgent it is.
+An AC making a new noise usually has **a loose panel or debris, a failing capacitor or contactor, worn fan or blower motor bearings, a clogged condensate drain or a refrigerant problem**. The type of sound points to the cause: rattles and gurgles are often DIY fixes, while buzzing, grinding, banging, hissing or screaming mean turn the system off and call a pro.
 
-The most common causes are **loose panels or debris, a failing capacitor or contactor, worn fan motor bearings and a clogged condensate drain**. Some of these you can fix in a few minutes. Others involve high voltage or refrigerant and are strictly a job for an HVAC technician.
+A soft hum, a click at startup and the whoosh of moving air are normal. Anything involving 240 V parts or refrigerant is a job for an HVAC technician.
 
 <figure><img src="/images/posts/ac-making-noise-sounds.svg" alt="Chart matching AC sounds to likely causes: rattling means loose panels or debris, buzzing means the capacitor, contactor or a motor, clicking means the thermostat or contactor, squealing means fan motor bearings, banging means a loose or broken part, hissing or screaming means refrigerant or pressure, gurgling means the condensate drain, and whether each is a DIY check or a pro job" width="640" height="480" loading="lazy" /><figcaption>Match the sound first, then go to that section.</figcaption></figure>
 
 <div class="key"><strong>Quick answer</strong><p>Rattling is usually a loose panel, screw or debris, and gurgling is usually the condensate drain: both are often DIY fixes. Buzzing, squealing, banging, hissing or screaming usually point to an electrical part, a motor, the compressor or refrigerant. Turn the system off and call an HVAC technician for those.</p></div>
 
 > **Safety first:** Central AC runs on 240 V. Before you touch anything, turn the system **off at the thermostat**, then switch off the **outdoor disconnect** (the box on the wall near the condenser) and the AC breaker in your panel. Never open the electrical access panel on the outdoor unit: the **capacitor** inside can hold a dangerous charge even with the power off. Refrigerant work is for EPA-certified technicians only.
+
+## Normal AC sounds vs warning sounds
+
+| Sound | Usually normal when | Warning sign when |
+|---|---|---|
+| Click | Once at startup and once at shutdown | Rapid or repeated clicking, unit doesn't start |
+| Hum or whir | Steady, from the running outdoor unit | Loud buzz, or hum with the fan not spinning |
+| Whoosh of air | Air moving through the vents while running | Whistling at a vent or the return grille |
+| Pinging or popping in ducts | Ducts expanding and cooling as the system starts or stops | Loud banging every cycle |
+| Heat pump hum with fan stopped | During a winter defrost cycle, settling in a few minutes | Lasts long or happens outside defrost |
+
+Trane notes that a unit that gets [noticeably louder than usual](https://trane.com/residential/en/resources/blog/hvac-smells-and-noises-explained/) often has a failing capacitor or compressor.
 
 ## How to tell what's causing it: quick test
 
@@ -62,8 +79,9 @@ Rattling is the most common AC noise and often the easiest to fix. Sticks, leave
 2. Wearing gloves, look through the top grille and the side fins for debris. Remove what you can reach without taking the unit apart.
 3. Tighten any loose screws on the outer cabinet panels (not the electrical access panel).
 4. Clear plants and clutter back at least 2 feet from all sides so nothing touches the cabinet.
-5. Check the indoor unit too: a loose furnace or air handler door, or a loose duct, can rattle.
-6. If the unit rocks or sits crooked on its pad, a technician can level it. If the rattle comes from inside the cabinet, call a pro.
+5. Check the copper refrigerant lines where they enter the house. If they vibrate against the wall, siding or cabinet, they can rattle or buzz. Ask a technician to secure or pad them rather than bending them yourself.
+6. Check the indoor unit too: a loose furnace or air handler door, or a loose duct, can rattle.
+7. If the unit rocks or sits crooked on its pad, a technician can level it. If the rattle comes from inside the cabinet, call a pro.
 
 ## 2. Buzzing or humming: electrical parts (pro only)
 
@@ -130,6 +148,28 @@ Whistling at the vents or the return grille usually means air is being forced th
 - Make sure the filter fits its slot and the slot cover is in place.
 - If one duct joint whistles, a technician can seal it. Foil tape made for ducts is also sold for small gaps.
 
+## 9. Grinding, thumping or thwapping: blower or fan
+
+**Grinding** is metal on metal, usually worn bearings in the outdoor fan motor or the indoor blower motor, and sometimes a failing compressor. **Thwapping** (a rhythmic slap) often means something is touching the fan or blower blades: a stick, a loose piece of insulation or a bent blade. **Thumping** inside can be a loose blower wheel or a filter that is flexing against the return grille.
+
+**Fix:**
+
+- With the thermostat, disconnect and breaker off, look outdoors through the top grille for anything touching the blades and remove it with gloves on.
+- Indoors, check that the filter is the right size and seated in its slot. A filter that is sucked into the grille can thump or flap.
+- For grinding, or a thump or slap that comes from inside the blower compartment, call a technician. A worn motor or loose blower wheel needs repair before it damages the housing.
+
+## Loud only when it starts or stops?
+
+Some outdoor units, especially heat pumps, are naturally louder for a few seconds as the compressor starts or stops. A startup sound that is new or getting louder, a loud clunk, or a long hum before the fan spins points to a weak capacitor or a compressor that is struggling to start. A technician can test the capacitor and compressor. Ask whether a noise-reduction kit is made for your model. Don't keep restarting it to test.
+
+## How to make a noisy AC quieter
+
+Once any fault is fixed, these steps can lower normal running noise:
+
+- Ask your installer about a compressor **sound blanket** made for your model.
+- A fence or shrubs can block sound toward a patio or a neighbor, but keep them clear of the airflow space the installation manual calls for.
+- Replace the filter on schedule and keep vents open so the blower doesn't strain. Our [AC maintenance checklist](/hvac/ac-maintenance-checklist/) covers the rest of the seasonal care.
+
 ## Loud grinding, screaming or a burning smell?
 
 Turn the system **OFF** at the thermostat and leave it off if:
@@ -151,4 +191,4 @@ Call a licensed HVAC technician if:
 - You suspect a refrigerant leak or see ice or oily residue on the lines.
 - The noise is still there after you have cleared debris, tightened panels, changed the filter and cleared the drain.
 
-Tell them what the sound is, where it comes from and when it happens (startup, running or shutdown). A short phone recording of the noise can help them bring the right parts.
+Tell them what the sound is, where it comes from and when it happens (startup, running or shutdown). For winter noises from the indoor unit, see [furnace making noise](/hvac/furnace-making-noise/). A short phone recording of the noise can help them bring the right parts.

@@ -4,6 +4,7 @@ description: "Locked out by a dead smart lock battery? Use the key or a 9-volt b
 pubDate: 2026-12-21
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-21
+updatedDate: 2026-12-26
 category: smart-home
 subcategory: smart-locks
 tags: [smart lock, dead battery, 9-volt, locked out, keypad deadbolt, backup key]
@@ -31,11 +32,15 @@ faq:
     a: "Most smart locks store codes in memory that survives a battery change, so your code should work with the 9-volt battery and after new batteries go in. Check your manual, and test every code before you rely on it."
   - q: "Can I open a dead smart lock with my phone?"
     a: "No. The app needs the lock to have power, whether it connects by Bluetooth or Wi-Fi. Use the key, or power the lock from outside with a 9-volt battery if your model has contacts."
+  - q: "Can I jumpstart a Schlage Encode with a 9-volt battery?"
+    a: "No. Schlage says the Encode runs only on its internal AA batteries and has no 9-volt jumpstart, which is a Schlage Touch feature. Use the mechanical key that came with the lock."
+  - q: "Can I power a dead smart lock with a USB power bank?"
+    a: "Only if the lock has a USB backup port on the outside. Ultraloq lists the U-Bolt Pro, Lever and UL300 as models that wake up from a 5-volt power bank on a Micro-USB port. Locks without a port need the key or 9-volt contacts."
 ---
 
-The keypad is dark, the app says the lock is offline, and you're standing outside. A smart lock with no power can't read a code or answer your phone, but the door isn't broken. You need one of two things: **the backup key**, or **a new 9-volt battery** to hold against contacts on the outside of the lock.
+If your smart lock battery is dead, open the door with **the backup key**, or hold **a new 9-volt battery** against the two metal contacts on the outside of the lock and enter your code while you hold it. A few locks take **a USB power bank** instead, and the app can't help, because a lock with no power can't answer your phone.
 
-Which one works depends on the model. Some locks have a keyway and no contacts, some have contacts and no keyway, and a few have both. This guide helps you tell from the porch, then shows how to change the batteries so it doesn't happen again.
+Which way works depends on the model. Some locks have a keyway and no contacts, some have contacts and no keyway, and a few have both. This guide helps you tell from the porch, then shows how to change the batteries so it doesn't happen again.
 
 <figure><img src="/images/posts/smart-lock-battery-dead-flow.svg" alt="Flowchart: if the lock has a keyway and you have the key, use it. If not, look for two metal contacts under the keypad and hold a new alkaline 9-volt battery on them while you enter your code. If there are no contacts, try another door or someone with a key, then call a locksmith." width="640" height="430" loading="lazy" /><figcaption>Look for a keyway first, then for two metal contacts.</figcaption></figure>
 
@@ -45,7 +50,7 @@ Which one works depends on the model. Some locks have a keyway and no contacts, 
 
 1. **Wake the keypad.** Press your palm or several fingers on the touchscreen, or press the brand logo or top button. A lock that lights up, beeps or flashes red still has some power, so try your code twice.
 2. **Look for a keyway.** On some locks it's hidden behind a sliding or flip-up cover, or at the bottom edge. Any key that came with the lock will work with no battery at all.
-3. **Look for two metal contacts.** They are usually on the bottom edge or just under the keypad, sometimes behind a small rubber or plastic cover. They look like two dots or studs.
+3. **Look for two metal contacts or a USB port.** Contacts are usually on the bottom edge or just under the keypad, sometimes behind a small rubber or plastic cover. They look like two dots or studs. A small USB port in the same area means the lock takes a power bank (see below).
 4. **Try the other doors.** The garage keypad, a side door or a back door may be on a different lock with good batteries.
 5. **Call someone with a key**, such as a family member, a neighbor, or your landlord.
 6. **Call a locksmith** if none of that works. Ask for the full price before they come, and have ID ready.
@@ -77,7 +82,10 @@ These come from the makers' own guides. If your model isn't here, search its exa
 | Yale Assure Lock 2 Key-Free Touchscreen | 4 AA | 9-volt battery; it has no keyway |
 | Kwikset 905 | 4 AA alkaline | 9-volt battery on the terminals below the keypad, under a cover |
 | Schlage Touch deadbolt (BE375) | One 9-volt alkaline | New 9-volt battery on the contacts below the touchscreen |
+| Schlage Encode, Encode Plus | AA alkaline | Key only; it can't be powered with a 9-volt battery |
 | Schlage Sense | 4 AA alkaline | Key |
+| August Wi-Fi Smart Lock | 2 CR123 or CR123A lithium | Your original deadbolt key, since the lock fits on the inside only |
+| SimpliSafe Smart Lock | See your manual | The same key you used for the deadbolt before installing it |
 | Schlage keypad locks BE365, FE575, FE595 | One 9-volt alkaline | Key |
 
 Three details are worth knowing before you start:
@@ -86,7 +94,13 @@ Three details are worth knowing before you start:
 - **Schlage Touch:** listen for one long beep, then keep the battery in place while you enter the code and turn the thumbturn. Schlage warns that the door then stays unlocked until you change the battery or lock it from inside.
 - **Schlage BE365 deadbolt:** the key doesn't work like a normal one. Turn it 90 degrees toward the hinges, push the key and cylinder in, then turn the thumbturn.
 
+- **Schlage Encode:** people often look for 9-volt contacts on it and find none. Schlage says that jumpstart feature belongs to the Touch series, so the Encode needs its mechanical key.
+
 **Retrofit locks** that fit only on the inside of the door, over your old deadbolt, leave the outside unchanged. Your original house key still opens the door.
+
+### Locks with a USB power port
+
+Some Ultraloq locks have a Micro-USB backup power port instead of 9-volt contacts. Ultraloq lists the U-Bolt Pro (including the WiFi and Z-Wave versions), the Lever and the UL300. Plug a 5-volt phone power bank into that port to wake the lock, then unlock it the usual way and replace the batteries once you're in. You need the right cable, so if your lock has a USB port, keep a matching cable with the power bank in your car or bag.
 
 ## The 9-volt battery does nothing?
 
@@ -109,21 +123,21 @@ Do this as soon as you're in, with the door open, so a mistake can't lock you ou
 4. **Test with the door open.** Lock and unlock with a code, the app and the inside thumbturn.
 5. **Close the door and test again.** Check the app shows the right time and a full battery.
 
-**Don't assume lithium is an upgrade.** Schlage's keypad lock guide says it [doesn't recommend lithium batteries](https://www.schlage.com/content/dam/sch-us/documents/pdf/installation-manuals/23780042.pdf) because they give you little warning before the lock is completely dead. Kwikset says not to use rechargeable or lithium-ion batteries in its Obsidian lock. The low battery warning on many locks is set for the way alkaline batteries fade, so follow your own manual.
+**Don't assume lithium is an upgrade.** Schlage's keypad lock guide says it [doesn't recommend lithium batteries](https://www.schlage.com/content/dam/sch-us/documents/pdf/installation-manuals/23780042.pdf) because they give you little warning before the lock is completely dead. Kwikset says not to use rechargeable or lithium-ion batteries in its Obsidian lock. The exception is a lock built for lithium, such as the August Wi-Fi Smart Lock, which takes CR123 lithium cells. The low battery warning on many locks is set for the way alkaline batteries fade, so follow your own manual.
 
 Some newer locks use a removable rechargeable pack instead. Charge it with the cable and charger the maker specifies, and buy a second pack if you can't leave the lock without power for a few hours.
 
 ## Why the batteries died sooner than expected
 
-- **Cold weather.** Alkaline batteries deliver less power when they're cold. A set that was fine in October can fail on the first freezing night.
+- **Cold weather.** Alkaline batteries deliver less power when they're cold. A set that was fine in October can fail on the first freezing night, for the same reason a [phone dies in cold weather](/phones-tablets/phone-dies-in-cold-weather/).
 - **A bolt that rubs.** The motor works harder every time it pushes against the strike plate. If you have to pull the door to lock it by hand, fix that first.
-- **A weak Wi-Fi signal.** Locks with built-in Wi-Fi use more power when they keep trying to reconnect.
+- **A weak Wi-Fi signal.** Locks with built-in Wi-Fi use more power when they keep trying to reconnect. The fixes for a [video doorbell going offline](/smart-home/video-doorbell-offline/) also help a lock on the same door.
 - **Lots of traffic.** Holiday guests, auto-lock and auto-unlock all add motor cycles.
 - **Old or mixed batteries.** One weak cell pulls down the whole set.
 
 ## How to avoid another lockout
 
-- **Learn your lock's warning.** On the Schlage Encode, a flashing red battery icon means low, and a solid red icon means replace the batteries immediately. Other locks beep, flash or respond slowly.
+- **Learn your lock's warning.** On the Schlage Encode, the app logs a low battery alert first. When the batteries are critically low, the lock also flashes a red battery icon before it locks or unlocks, and that means replace them now. On Ultraloq locks, the LED flashes red three times with three beeps. Other locks beep, flash or respond slowly.
 - **Turn on battery alerts** in the app, and act on the first one.
 - **Change the batteries once a year**, on the same day you change the smoke alarm batteries. Do it before winter if the door faces the weather.
 - **Keep a real backup outside the house.** Leave a key with someone you trust. Don't hide it under a mat or a planter.

@@ -1,9 +1,10 @@
 ---
-title: "Washing Machine Smells Bad? How to Clean It and Stop the Odor"
+title: "Washing Machine Smells Bad? How to Clean It and Stop Odors"
 description: "Musty, sour or sewer smell from your washer? Clean the door gasket, dispenser and drain filter, run a cleaning cycle and check the standpipe trap."
 pubDate: 2026-11-24
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-24
+updatedDate: 2026-12-26
 category: appliances
 subcategory: washers-and-dryers
 tags: [washer, washing machine, smell, odor, mildew, front loader, top loader, cleaning]
@@ -30,9 +31,15 @@ faq:
     a: "Usually because detergent and fabric softener residue is building up in the machine and on the clothes, or wet laundry sat in the drum too long. Use the right amount of HE detergent if you have an HE washer, move clothes to the dryer promptly and clean the washer."
   - q: "Why does my laundry room smell like sewer or rotten eggs?"
     a: "A sewer smell usually means sewer gas is getting past a dry or missing P-trap on the washer standpipe or a nearby floor drain. A rotten egg smell only when you use hot water can come from the water heater instead. If you smell natural gas, leave the house and call your gas utility."
+  - q: "Is vinegar safe for cleaning a washing machine?"
+    a: "Use it sparingly, if at all. Whirlpool says vinegar can damage washer parts over time and doesn't recommend it as a washer cleaner. LG allows diluted vinegar on the door gasket instead of bleach. A washer cleaner or the bleach your manual allows is the safer choice for the cleaning cycle."
+  - q: "How long does a washer self-clean cycle take?"
+    a: "It depends on the washer. Samsung says its Self Clean cycle takes about 1 hour on top loaders and about 4 hours on front loaders. Check your manual or the time shown on the display when you start the cycle."
 ---
 
-A washing machine that smells bad is almost always growing something. Warm water, lint, hair and leftover detergent collect in places that never fully dry, and bacteria and mold turn that residue into a musty, sour or swampy smell that ends up on your clothes.
+Your washing machine smells because bacteria and mold are feeding on detergent residue, lint and water trapped in spots that never fully dry. Cleaning those spots, running a hot cleaning cycle and leaving the door open between loads fixes most washer smells within a day.
+
+Those spots include the door seal, the detergent drawer, the drain filter and the hidden outer tub, and the musty, sour or swampy smell they make ends up on your clothes.
 
 The most common causes are **a dirty door gasket, a slimy detergent dispenser, too much detergent or fabric softener, and keeping the door shut between loads**. A clogged drain filter or a dry drain trap can add a stronger, sewer-like smell. Here's how to find the source and clean each spot.
 
@@ -57,7 +64,7 @@ The thick rubber seal around a front loader's door has folds that hold water, li
 **Fix:**
 
 1. Open the door and gently pull back the gasket folds all the way around. Look closely at the bottom.
-2. Remove any debris, then wipe the folds with warm water and a little dish soap, or with the gasket cleaner or diluted bleach solution your manual recommends.
+2. Press down on the bottom of the gasket and check that nothing blocks the small drain holes behind it. Remove any debris, then wipe the folds with warm water and a little dish soap, or with the gasket cleaner or diluted bleach solution your manual recommends.
 3. Scrub stubborn spots with an old toothbrush. Don't use abrasive pads or anything sharp that could tear the rubber.
 4. Dry the folds with a towel.
 5. After every wash, give the bottom of the gasket a quick wipe and leave the door open.
@@ -89,7 +96,20 @@ The hidden outer tub collects a layer of detergent, softener and lint, especiall
 4. When it finishes, wipe the drum, the door glass and the gasket, then leave the door open to dry.
 5. For heavy buildup, repeat the cycle, or follow it with a rinse cycle before using any other product.
 
-Repeat about once a month, or as often as your manual says.
+Repeat about once a month, or as often as your manual says. If the washer already smells musty, LG suggests running its [Tub Clean cycle once a week](https://www.lg.com/us/support/help-library/lg-washer-how-to-clean-the-tub-of-your-lg-washing-machine--20150635948425) for 3 weeks in a row.
+
+## Cleaning cycles by brand
+
+Most newer washers have a dedicated cleaning cycle. Here's what the major US brands call it and what their support pages say to use. Menus vary by model, so confirm in your manual.
+
+| Brand | Cycle name | How often | What to add |
+|---|---|---|---|
+| Samsung | Self Clean, Self Clean+ or Pure Cycle | When there's a mildew smell or visible mold | Liquid chlorine bleach in the detergent compartment up to the max line, not the bleach compartment |
+| LG | Tub Clean | Monthly; weekly for 3 weeks if it already smells | Washer tub cleaner per the package (tablets go in the drum) |
+| Whirlpool | Clean Washer | About monthly or every 30 cycles | A washer cleaning tablet such as affresh, dropped in the drum |
+| GE | BasketClean | Once a month | 1 cup of bleach or a washer cleaner; no BasketClean? Run a large Heavy/Cotton cycle empty |
+
+Run the cycle with the drum empty, and never add a second product to the same cycle.
 
 ## 4. Too much or the wrong detergent
 
@@ -109,7 +129,7 @@ A closed washer stays damp inside for hours or days, which is exactly what mold 
 
 **Fix:**
 
-- Move clothes to the dryer or line as soon as the cycle ends.
+- Move clothes to the dryer or line as soon as the cycle ends. If loads come out soaking wet and start to sour, the washer may not be spinning properly; see [washer not spinning](/appliances/washer-not-spinning/).
 - [Leave the door or lid open](https://www.energystar.gov/products/clothes_washers) between loads so air can dry the drum. Pull the detergent drawer out a little too.
 - If you have small children or pets, keep the laundry room door closed instead of the washer door, and never let a child play inside a washer.
 
