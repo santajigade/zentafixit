@@ -1,9 +1,10 @@
 ---
 title: "Unknown Device on Your Wi-Fi? How to Check and Block It"
-description: "Spotted an unknown device on your Wi-Fi? Learn how to identify it, rule out your own gadgets, block it, and lock down your router so it can't come back."
+description: "Unknown device on your Wi-Fi? See who is connected, identify it by name and MAC address, block it in your router app (eero, Deco, Netgear) and lock it out."
 pubDate: 2026-11-23
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-23
+updatedDate: 2026-12-26
 category: networking
 subcategory: network-security
 tags: [wifi, router, network security, mac address, unknown device, wifi password, guest network]
@@ -27,6 +28,8 @@ faq:
     a: "Most modern iPhones and Android phones use a private (randomized) Wi-Fi address by default, so the router sees a MAC address that doesn't match the one printed in the phone's settings and often can't show a maker or name. Smart plugs, bulbs and TV sticks also tend to show up with odd or blank names."
   - q: "Can a neighbor use my Wi-Fi without the password?"
     a: "Not on a network secured with WPA2 or WPA3 and a strong password, unless they got the password some other way, for example from a guest, a shared photo of the router label or a weak or default password. Open networks and WPS push-button pairing are the common weak spots."
+  - q: "How do I kick someone off my Wi-Fi?"
+    a: "Block the device in your router app or admin page for a quick fix, then change your Wi-Fi password, which drops everyone who doesn't have the new one. Pausing a device usually only cuts its internet for a while, and removing it from the list doesn't stop it from rejoining."
   - q: "Does blocking a MAC address stop someone for good?"
     a: "No. Blocking a MAC address stops that device as it is, but MAC addresses are easy to change, so a determined person can get back on. Changing your Wi-Fi password is what actually locks out everyone you didn't give the new password to."
   - q: "Will changing my Wi-Fi password disconnect all my devices?"
@@ -35,9 +38,9 @@ faq:
     a: "Usually it turns out to be one of your own gadgets. A real stranger on your network can use your bandwidth and may be able to see shared folders or other devices on your home network, which is why you should identify it and change your password if you can't account for it."
 ---
 
-Seeing a device you don't recognize in your router's list is unsettling, but most of the time it's something you own. **Smart plugs, TV sticks, printers, game consoles and phones using private Wi-Fi addresses** often show up with blank names, odd model numbers or "unknown".
+To check an unknown device on your Wi-Fi, open your router's app or admin page, find the **connected devices list**, and match each entry to something in your home by **name, maker and MAC address**. If one is still left over, **block it and change your Wi-Fi password**, which locks out anyone who doesn't have the new one.
 
-The job is simple: **list every connected device**, **match each one to something in your home**, then **block anything you can't explain and change your Wi-Fi password**. You don't need any special tools, just your router's admin page or app.
+Most of the time the "stranger" is something you own. **Smart plugs, TV sticks, printers, game consoles and phones using private Wi-Fi addresses** often show up with blank names, odd model numbers or "unknown". You don't need special tools, just your router's admin page or app.
 
 <figure><img src="/images/posts/unknown-devices-on-wifi-flow.svg" alt="Flowchart: open the router's device list, check if the name or maker matches something you own, if yes check for a private Wi-Fi address on your phones, if no switch devices off one at a time, and if it still can't be explained, block it and change the Wi-Fi password" width="640" height="440" loading="lazy" /><figcaption>Most unknown devices turn out to be your own. Block and change the password only if one is left over.</figcaption></figure>
 
@@ -50,7 +53,8 @@ The job is simple: **list every connected device**, **match each one to somethin
 1. **Count what you own.** Walk through the house and list everything that uses Wi-Fi: phones, tablets, laptops, TVs, streaming sticks, game consoles, printers, smart speakers, doorbells, cameras, thermostats, plugs and bulbs. Most homes have more than people expect.
 2. **Open the device list** on your router (step 1 below) and count the entries. If the numbers roughly match, you probably have nothing to worry about.
 3. **Look for recent connections.** Many routers show when a device connected or how long it has been online. Something that appeared on the day a guest visited is easy to explain.
-4. **Check if it's online right now.** Some lists also show devices that were connected earlier. Focus first on anything that is active now and you can't account for.
+4. **Check if it's online right now.** Many lists also show devices that were connected earlier: Google's list covers the last 30 days, and eero drops a device after 7 days offline. Focus first on anything that is active now and you can't account for.
+5. **Notice the side effects.** Internet that slows down when nobody at home is using it can point to an extra user. Run a [speed test](/networking/how-to-test-internet-speed/) with your own devices idle to compare.
 
 ## 1. Open your router's connected devices list
 
@@ -62,6 +66,17 @@ Every router keeps a list of the devices it has handed an IP address to. Where y
 2. Otherwise, on a phone or computer connected to your Wi-Fi, open a web browser and type the router's address. It's printed on the router label and is often **192.168.0.1** or **192.168.1.1**.
 3. Log in with the admin username and password. If you never changed it, the default is usually on the **router label** or in the manual.
 4. Look for a section with a name like **Connected Devices**, **Attached Devices**, **Clients**, **Device List** or **DHCP Clients**.
+
+**Where it is in popular apps** (from each maker's own support pages):
+
+| System | See connected devices | Block a device |
+| --- | --- | --- |
+| Google Nest Wifi / Google Wifi | Google Home app: Home, then Wifi, then Devices (lists devices from the last 30 days) | Not offered on that screen; change the Wi-Fi password |
+| eero | eero app: Home tab, Devices (or the Devices tab) | Tap the device, the three-dot menu, then Block device |
+| TP-Link Deco | Deco app: Online Client page | More, then Block List, then +, then Select Clients or Add by MAC Address |
+| Netgear Nighthawk or Orbi (web page) | Log in at routerlogin.net, or orbilogin.com for Orbi | ADVANCED, then Security, then Access Control; tick Turn on Access Control, add the device to the blocked list, Apply |
+
+For an internet company's gateway or another brand, check its app or manual for a Devices or Clients screen.
 
 If you can't log in at all, see our guide on [how to reset a router](/networking/how-to-reset-router/), but treat a reset as a last resort, because it wipes your Wi-Fi name and password too.
 
@@ -111,7 +126,9 @@ If you've checked everything and one device is still unexplained, block it right
 1. In the router app or admin page, open the device's entry. Look for an option like **Block**, **Pause**, **Remove** or **Deny access**.
 2. Some routers only offer **MAC filtering** or an **access control** list. Add the unknown MAC address to the blocked list and save.
 3. Refresh the list to confirm the device is gone.
-4. Remember that **blocking by MAC address is not a lock**. [MAC addresses can be changed](https://support.apple.com/en-us/102766), so a determined person can rejoin. Treat the block as a stopgap and go straight to step 6.
+4. **Know what each button does.** "Pause" on most apps only cuts a device's internet for a while, often as a parental control. "Remove" or "Forget" just tidies the list, and the device can rejoin. "Block" keeps it off until you unblock it.
+5. Skip "Wi-Fi kick" apps that knock devices off from your phone, and don't rely on hiding your network name. Both are temporary at best, and some of those apps carry a malware risk.
+6. Remember that **blocking by MAC address is not a lock**. [MAC addresses can be changed](https://support.apple.com/en-us/102766), so a determined person can rejoin. Treat the block as a stopgap and change your Wi-Fi password next.
 
 ## 6. Change your Wi-Fi password the right way
 
@@ -134,7 +151,8 @@ A changed Wi-Fi password doesn't help if someone can still log in to the router 
 1. **Change the router admin password** from the default to something unique. This is different from the Wi-Fi password.
 2. **Update the firmware.** Look for a firmware or software update option, or turn on automatic updates if your router offers them.
 3. **Turn off remote management** (admin access from the internet) unless you actually use it.
-4. If your router is old and no longer gets updates, it may be time to replace it.
+4. **Turn on new device alerts** if your app offers them. In the Google Home app it's your profile picture, then Home settings, Notifications, Wifi notifications, New device.
+5. If your router is old and no longer gets updates, it may be time to replace it.
 
 For the full checklist, see our guide on [how to secure your home Wi-Fi router](/networking/secure-home-wifi-router/).
 
@@ -148,7 +166,7 @@ A guest network gives visitors internet access without putting them on the same 
 2. Give it [its own name and a separate strong password](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network).
 3. If your router offers it, turn on the option that **stops guests from reaching your local network** or other devices.
 4. Share the guest password with visitors. Change it now and then, especially after a party or a long stay.
-5. Some people also put smart plugs, bulbs and cameras on the guest network so a weak gadget can't reach their laptops. Check that the devices still work there, as some need to be on the same network as your phone during setup.
+5. Some people also put smart plugs, bulbs and cameras on the guest network so a weak gadget can't reach their laptops. Check that the devices still work there, as some need to be on the same network as your phone during setup. If a gadget won't rejoin after a password change, see [smart plug won't connect](/smart-home/smart-plug-wont-connect/).
 
 ## Think someone got into the router itself?
 

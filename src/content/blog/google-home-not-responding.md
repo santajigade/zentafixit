@@ -1,9 +1,10 @@
 ---
-title: "Google Home Not Responding? 9 Fixes for Nest Speakers and Displays"
-description: "Nest speaker or display ignoring Hey Google? Check the mic switch, Wi-Fi, wake word sensitivity, Downtime and placement, then restart or reset it."
+title: "Google Home Not Responding? 9 Fixes for Nest Speakers"
+description: "Google Home or Nest speaker not responding to Hey Google? Check the mic switch, Wi-Fi, wake word sensitivity and Downtime, then restart or reset it by model."
 pubDate: 2026-11-21
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-21
+updatedDate: 2026-12-26
 category: smart-home
 subcategory: smart-speakers
 tags: [google home, nest mini, nest audio, nest hub, hey google, smart speaker]
@@ -30,11 +31,15 @@ faq:
     a: "It heard the wake word but can't reach Google's servers, the volume is turned all the way down, or the reply is going to another speaker or a Bluetooth device. Check the internet connection, raise the volume and check the audio output."
   - q: "Does a Google Nest speaker work without Wi-Fi?"
     a: "Not for voice requests. The speaker sends what you say to Google over the internet, so without a working connection it can't answer or control your other smart devices."
+  - q: "Why are the lights on my Nest Mini orange?"
+    a: "Orange lights on a Nest Mini, Nest Audio or the newer Google Home Speaker mean the microphone is switched off. Slide the mic switch back on (on the side of a Nest Mini, on the back of a Nest Audio) and the lights go back to white."
+  - q: "What does \"Something went wrong, try again in a few seconds\" mean?"
+    a: "The speaker heard you but couldn't reach Google. Wait a few minutes, then unplug it for 10 seconds and plug it back in. If the message keeps coming back, restart your router and move the speaker closer to it."
 ---
 
-When a Google Nest speaker or display stops answering "Hey Google," it is usually not broken. Something between your voice and Google's servers has been cut off: the microphone, the Wi-Fi, the wake word, or a setting in the Google Home app.
+If your Google Home or Nest speaker isn't responding, the cause is usually **the microphone switch being off, a lost Wi-Fi connection, or the speaker not hearing "Hey Google" over noise**. Check for orange lights first, then test your Wi-Fi and unplug the speaker for a minute, which fixes most cases without a reset.
 
-The most common causes are **the microphone switch turned off, a dropped Wi-Fi connection, and the speaker not hearing you over noise**. Work through the quick test below, then the numbered fixes in order.
+The speaker itself is rarely broken. Something between your voice and Google's servers has been cut off: the microphone, the Wi-Fi, the wake word, or a setting in the Google Home app. Work through the quick test below, then the numbered fixes in order.
 
 <figure><img src="/images/posts/google-home-not-responding-flow.svg" alt="Flowchart: say Hey Google from close by and watch the lights; if nothing lights up, check the mic switch and power; if it lights up but doesn't answer, check Wi-Fi and the internet; if it answers but you hear nothing, check the volume and audio output" width="640" height="430" loading="lazy" /><figcaption>What the speaker does when you say the wake word narrows down the cause.</figcaption></figure>
 
@@ -43,30 +48,42 @@ The most common causes are **the microphone switch turned off, a dropped Wi-Fi c
 ## How to tell what's causing it: quick test
 
 1. **Look at the lights or screen.** Orange or red lights, or a crossed-out microphone icon on a display, usually mean the mic is off (fix 1). No lights at all point to power (see the last section).
-2. **Stand close and say "Hey Google, what time is it?"** in a normal voice. If it lights up but doesn't answer, suspect the internet (fix 2). If it doesn't light up, suspect the mic or the wake word (fixes 1 and 3).
-3. **Open the Google Home app.** If the speaker shows as offline or unavailable, it has lost Wi-Fi (fix 2).
-4. **Test another speaker or your phone's assistant.** If everything in the house stopped at once, the problem is your internet or Google's service, not this speaker.
+2. **Stand close and say "Hey Google, what time is it?"** in a normal voice. A speaker that heard you shows moving or blinking light dots, a Nest display shows four colored dots in the top corner, and the Google Home Speaker glows solid white. If it lights up but doesn't answer, suspect the internet (fix 2). If it doesn't light up, suspect the mic or the wake word (fixes 1 and 3).
+3. **Ask "Hey Google, repeat the question."** If it answers some questions but not one in particular, this tells you what it actually heard. Rephrase or speak more slowly.
+4. **Open the Google Home app.** If the speaker shows as offline or unavailable, it has lost Wi-Fi (fix 2).
+5. **Test another speaker or your phone's assistant.** If everything in the house stopped at once, the problem is your internet or Google's service, not this speaker. Connection problems on Google's side often clear up within minutes, so wait before resetting anything.
 
 ## 1. Turn the microphone back on
 
-Every Nest speaker and display has a [physical microphone switch](https://support.google.com/googlehome/answer/7212130?hl=en), usually on the side or back. When it's off, the speaker can't hear you at all, and most models show orange or red lights or a mic icon to warn you.
+Every Nest speaker and display has a [physical microphone switch](https://support.google.com/googlehome/answer/7212130?hl=en) or button. When it's off, the speaker can't hear you at all, and most models show orange or red lights or a mic icon to warn you. Where it sits depends on the model:
+
+| Model | Mic switch or button |
+| --- | --- |
+| Google Home Speaker (2026) | Switch on the bottom, next to the power cord. A solid orange light ring means the mic is off. |
+| Nest Audio | Switch on the back, next to the power cord |
+| Nest Mini (2nd gen) and Home Mini (1st gen) | Switch on the side |
+| Original Google Home | Mute button on the back |
+| Nest Hub, Nest Hub Max and other Nest displays | Switch on the back |
 
 **Fix:**
 
-- Find the switch near the power cable or on the back of the device and slide it to the on position.
+- Slide the switch to the on position (or press the mute button once on an original Google Home). Most models also say out loud whether the mic is on or off.
 - Watch for the warning lights to go off, then try the wake word again.
 - If small children or pets reach the speaker, check the switch first whenever it stops listening.
+- If the switch is on and it still hears you poorly, look at the small mic holes on the top or front. Gently clear dust with a dry, soft brush. Never push anything into the holes or use liquid cleaners.
 
 ## 2. Check Wi-Fi and the internet
 
-The speaker sends your voice to Google over the internet. If your Wi-Fi is down, the speaker is too far from the router, or the router changed (new password, new network name, new router), it can't answer. It may say it's having trouble connecting.
+The speaker sends your voice to Google over the internet. If your Wi-Fi is down, the speaker is too far from the router, or the router changed (new password, new network name, new router), it can't answer. Typical replies are "Something went wrong. Try again in a few seconds" or "There was a glitch. Try again in a few seconds."
 
 **Fix:**
 
 1. Check that the internet works on your phone while connected to the same Wi-Fi.
-2. Restart your modem and router: unplug them for about 30 seconds, then plug them back in and wait a few minutes.
-3. If you changed your Wi-Fi name or password, open the Google Home app, find the speaker and update its Wi-Fi network in the device settings. You may need to set it up again.
-4. If the speaker is far from the router, [move it closer](https://support.google.com/googlenest/answer/10248641?hl=en-GB) or add a mesh point nearby.
+2. If you got one of the messages above, wait a few minutes, then unplug the speaker for 10 seconds and plug it back in.
+3. Restart your modem and router: unplug them for about 30 seconds, then plug them back in and wait a few minutes. Our guide on [how to reset your router](/networking/how-to-reset-router/) covers the difference between a restart and a full reset.
+4. If you changed your Wi-Fi name or password, open the Google Home app, find the speaker and update its Wi-Fi network in the device settings. You may need to set it up again.
+5. Keep the speaker away from things that crowd the 2.4 GHz band, such as a microwave oven, baby monitor or other wireless speakers.
+6. If the errors are frequent, [move it closer to the router](https://support.google.com/googlenest/answer/10248641?hl=en-GB) or add a mesh point nearby. If they still continue, ask your internet provider about a router firmware update or a faster plan.
 
 If your phone says it's connected to Wi-Fi but nothing loads, our guide to [Wi-Fi connected but no internet](/networking/wifi-connected-no-internet/) walks through the fixes.
 
@@ -74,13 +91,17 @@ If your phone says it's connected to Wi-Fi but nothing loads, our guide to [Wi-F
 
 ## 3. Adjust Hey Google sensitivity and Voice Match
 
-If it responds sometimes but misses the wake word other times, it may not be hearing "Hey Google" clearly. On many Nest speakers and displays you can change how sensitive it is to the wake word in the Google Home app. Voice Match helps it recognize the people who use it.
+If it responds sometimes but misses the wake word other times, it may not be hearing "Hey Google" clearly. Most Nest speakers and displays let you change how sensitive they are to the wake word in the Google Home app. Voice Match helps it recognize the people who use it.
 
 **Fix:**
 
-- In the Google Home app, open the speaker's settings and look for a Hey Google sensitivity option. Raise it a step and test again.
-- Retrain Voice Match in the app's Assistant settings if it answers other people but not you.
-- Say the wake word clearly and pause briefly before the rest of the request.
+1. In the Google Home app, tap your profile picture or initial at the top right, then **Home settings**.
+2. Tap **Google Assistant** (or **Gemini for Home voice assistant** if your home has switched to Gemini), then **"Hey Google" sensitivity**.
+3. Pick the speaker and move it toward more sensitive. Test again from across the room.
+4. If it now wakes up when nobody said anything, lower it a step. The setting applies to everyone who uses that speaker, and only home members with settings access can change it.
+5. If it answers other people but not you, retrain Voice Match in the same Assistant settings.
+
+Sensitivity does not decide which speaker answers when you have several in range, so a nearby speaker in another room may reply instead. Say the wake word clearly and pause briefly before the rest of the request.
 
 ## 4. Move it away from noise and walls
 
@@ -122,7 +143,7 @@ Digital Wellbeing settings in the Google Home app can include Downtime, which pa
 
 - In the Google Home app, check Digital Wellbeing for Downtime or filters on that device and adjust the schedule.
 - Make sure the speaker appears in your home in the app and is signed in to the right Google account.
-- If it controls lights or plugs but those commands fail, check that the linked device still works in its own app.
+- If it controls lights or plugs but those commands fail, check that the linked device still works in its own app. If a whole routine stopped, see [smart home routines not working](/smart-home/smart-home-routines-not-working/).
 
 ## 8. Use the right power adapter and let it update
 
@@ -140,7 +161,18 @@ A factory reset clears all settings and links, so you have to set the speaker up
 
 **Fix:**
 
-- Each model resets differently, usually by holding a button or the top of the speaker for several seconds, sometimes with the mic switch off first. Follow [Google's reset steps](https://support.google.com/googlehome/answer/7073477?hl=en) for your exact model.
+You can't reset from the app or by voice. Each model uses its own buttons, per [Google's reset steps](https://support.google.com/googlehome/answer/7073477?hl=en):
+
+| Model | How to factory reset |
+| --- | --- |
+| Nest Mini (2nd gen) | Mic switch off (lights turn orange), then hold the center of the top about 15 seconds until a sound confirms |
+| Nest Audio | Mic switch off, then hold the center near the top about 15 seconds until a sound confirms |
+| Google Home Speaker (2026) | Mic switch off on the bottom, then hold the top center about 15 seconds until a sound confirms |
+| Home Mini (1st gen) | Hold the reset button in the etched circle on the bottom about 15 seconds |
+| Original Google Home | Hold the mic mute button on the back about 15 seconds |
+| Nest Hub (2nd gen) and Nest Hub Max | Hold both volume buttons on the back about 10 seconds |
+
+- On a Nest Hub (2nd gen), review your Sleep Sensing data first. On a Nest Hub Max, save any video history you need and remove it from the Google Home app first.
 - After the reset, set it up again in the Google Home app and update the Wi-Fi details.
 
 If you also have an Amazon speaker that's acting up, see our guide to an [Alexa that's not responding](/smart-home/alexa-not-responding/).

@@ -1,9 +1,10 @@
 ---
-title: "Best Way to Keep Wi-Fi On During a Power Outage"
-description: "Keep your Wi-Fi running in a power outage: what needs backup power, UPS vs DC mini UPS vs power station, and how to size it for hours of runtime."
+title: "UPS for Wi-Fi Router: Keep Internet On in a Power Outage"
+description: "Keep Wi-Fi on in a power outage with a UPS for your router and modem. What to plug in, real wattage, runtime math, DC mini UPS vs power station, battery care."
 pubDate: 2026-11-15
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-15
+updatedDate: 2026-12-26
 category: solar-power
 subcategory: ups
 tags: [ups, wifi, router, modem, power outage, battery backup, power station]
@@ -30,9 +31,13 @@ faq:
     a: "It's a small battery pack that sits between your router's power adapter and the router, and outputs DC power directly, often 12 V through a barrel plug. It skips the AC conversion, so it's efficient. The output voltage, plug size, polarity and amp rating must match your device."
   - q: "Can I use my phone as a backup for Wi-Fi?"
     a: "Yes. A phone hotspot shares your cellular data with laptops and tablets. Cell towers often stay up in short outages, but heavy use drains your phone battery and data plan, so keep a charged power bank handy."
+  - q: "What size UPS do I need for a router and modem?"
+    a: "Network gear is a light load, often 10 to 40 W in total, so almost any desktop UPS can handle the watts. Pick by battery size and the maker's runtime chart instead, and keep the total load well under the UPS watt rating."
+  - q: "How often should I replace a UPS battery?"
+    a: "APC says most of its batteries last three to five years, less in a hot room. Replace it when the UPS flags a battery fault or your tested runtime drops noticeably, and recycle the old one at a battery drop-off."
 ---
 
-When the power goes out, your Wi-Fi dies because the boxes that make it need electricity. To keep it running, you need to power **every box on the path**: the **modem or fiber ONT**, the **router**, and any **mesh nodes or PoE switch**. Even then, your internet only works if your provider's equipment down the street still has power.
+To keep Wi-Fi on during a power outage, plug your **modem or fiber ONT**, **router** and any **mesh nodes or PoE switch** into a battery backup such as a small **UPS**. Every box on that path needs power, and your internet only works if your provider's equipment down the street still has power too.
 
 The best fit for most homes is a **small UPS** or a **DC mini UPS** for short outages, and a **portable power station** if outages run for hours. The trick is sizing it from your gear's real wattage, not guesses.
 
@@ -52,6 +57,8 @@ Walk through your setup and list each box. You need all of them on backup power:
 4. **A PoE switch or PoE injector**, if your access points get power over their Ethernet cable.
 5. **A fiber ONT battery unit**, if you have one. On some fiber installs, the ONT has its own battery backup unit, often meant mainly to keep phone service working. Ask your provider what it covers before relying on it.
 
+If the ONT or modem sits in a different room from the router, you need a backup at each spot, or one unit near both with the boxes moved together. A battery feeding only the router does nothing if the modem goes dark.
+
 If you're not sure which box is which, the [guide to modem lights](/networking/modem-lights-meaning/) helps you identify the gear.
 
 ## 1. Find out how much power your network gear uses
@@ -61,7 +68,7 @@ Every power adapter has a label. Look for the **output** line, written like "12V
 **Fix:**
 
 - Write down the output watts for each box and add them up. That's your worst-case load.
-- Real draw is usually lower than the label maximum. Small routers are often in the range of about 10 to 20 W, but check your own.
+- Real draw is usually lower than the label maximum. Small routers are often in the range of about 10 to 20 W, but check your own. Mesh nodes can be much lower: eero lists typical draws of about 4 to 8 W for most of its models, and around 22 W for the larger eero Max 7.
 - For a real number, plug the adapters into a **[plug-in power meter](https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use)** for a few minutes during normal use and note the watts.
 - Gear powered over PoE counts too. Measure at the PoE switch or injector, which includes the devices it feeds.
 
@@ -97,6 +104,8 @@ A power station is a large battery with AC outlets, USB ports and often a 12 V D
 - If you want it to take over automatically, check its spec for a **UPS or pass-through mode** and its **switchover time**. Not all models switch fast enough to keep a router from rebooting.
 - The AC inverter uses some power just being on. Using the **12 V DC port** with a matching cable is more efficient where your gear allows it.
 - For help picking a size, see [what size power station you need](/solar-power/what-size-power-station-do-i-need/).
+
+A cheaper cousin is a small **battery inverter** that runs on cordless tool batteries you already own. It's handy for long outages because you can swap in a charged pack, but most have no automatic switchover, so the modem and router reboot when you plug them in.
 
 ## 5. Home battery backup
 
@@ -137,6 +146,17 @@ For a UPS, the maker's runtime chart is more reliable than the formula, because 
 - Unplug or turn off mesh nodes in rooms you won't use during the outage.
 - Test it once: unplug the UPS or power station from the wall and confirm the Wi-Fi stays up.
 - Keep the backup charged and plugged in, and recheck it every few months.
+- Add a reminder to your [power outage checklist](/home-safety/power-outage-checklist/) so the test actually happens.
+
+## 8. Keep the UPS battery healthy
+
+A UPS battery wears out even if the power never fails. [APC says most of its batteries](https://www.se.com/us/en/faqs/FA158934/) last three to five years, and heat shortens that a lot: their guidance is that every 15°F rise above about 68 to 77°F roughly halves battery life.
+
+**Fix:**
+
+- Keep the UPS in a cool, ventilated spot, not in a closed cabinet or next to a heat vent.
+- Unplug it from the wall twice a year with only the network gear connected, and time how long Wi-Fi stays up. A big drop from last time means the battery is fading.
+- Replace the battery when the UPS shows a battery fault or keeps beeping on wall power. Our guide to [why a UPS is beeping](/solar-power/ups-beeping/) explains the common alarm patterns.
 
 ## Internet still down on backup power?
 
@@ -144,6 +164,7 @@ If your router and modem have power but there's no internet, the outage is proba
 
 - Check the modem lights. A connection light that won't go solid usually means no signal from the provider.
 - Check your provider's outage page or app over cellular data.
+- Ask your provider whether it offers a **cellular backup** for your gateway. Some plans switch to a mobile network automatically when the wired line fails, but the gateway still needs power from your battery.
 - **Use your phone's hotspot** as a fallback for laptops and tablets. It runs on your cellular data plan and drains the phone battery, so keep a charged power bank nearby.
 
 ## When to call a pro

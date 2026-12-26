@@ -1,9 +1,10 @@
 ---
 title: "Water Softener Not Working? 7 Causes and Fixes"
-description: "Hard water again? Check the salt level, salt bridges, the bypass valve, the clock after an outage and the hardness setting, then test with strips."
+description: "Water softener not working or not using salt? Check the salt level, salt bridges, bypass valve, clock, brine line and drain hose, then test with strips."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: water-filters-and-softeners
 tags: [water softener, hard water, salt bridge, brine tank, regeneration, plumbing]
@@ -23,18 +24,22 @@ faq:
   - q: "How do I know if my water softener is working?"
     a: "Test a cold softened tap with a hardness test strip. Softened water should read at or near zero. Also check that the salt level drops slowly over the weeks. If the strip shows hardness and the salt never goes down, the softener is not regenerating properly."
   - q: "How much salt should be in a water softener?"
-    a: "Most manufacturers suggest keeping the brine tank at least a quarter to half full, with the salt sitting a few inches above the water. Don't fill it to the very top, as that makes salt bridges more likely. Check your manual for your model's recommended level."
+    a: "Keep the brine tank at least a quarter full, with loose salt sitting above the water. Brands differ: GE recommends about three quarters full, while Whirlpool and Morton models use marked levels between #2 and #5. Don't pack it to the very top, as that makes salt bridges more likely."
   - q: "What is a salt bridge in a water softener?"
     a: "A salt bridge is a hard crust of salt that forms across the brine tank with an empty space underneath. The tank looks full, but the salt never touches the water, so no brine is made and the resin can't be cleaned. Break it up gently with a broom handle."
   - q: "Do I need to reset my water softener after a power outage?"
     a: "Often yes. Many softeners regenerate at a set time of night, and an outage can leave the clock wrong or blinking. Set the time of day again so it regenerates when no one is using water. Some newer models keep the time with a backup, but check the display anyway."
   - q: "How long does water softener resin last?"
     a: "Resin often lasts many years, commonly 10 to 15, but chlorine in city water, iron and sediment can shorten its life. If the salt is used, the settings are right and the water is still hard, worn resin is a likely cause."
+  - q: "Why is my water softener not using salt?"
+    a: "Usually a salt bridge is hiding an empty space, or the softener isn't regenerating because the clock, power or bypass is wrong. A clogged injector, a kinked brine line or a drain hose routed too high can also stop it drawing brine."
+  - q: "Should there be water in the brine tank?"
+    a: "Some water at the bottom is normal on most models, and your manual gives the normal level. Water standing above the salt is not: it usually means brine isn't being drawn out, so check the injector, brine line and drain hose."
 ---
 
-A water softener removes [calcium and magnesium](https://www.usgs.gov/water-science-school/science/hardness-water) (the minerals that make water "hard") using a tank of resin beads. Every so often it **regenerates**: it rinses the resin with salty brine from the salt tank, which recharges the beads. When that cycle stops working, hard water comes straight back: spots on dishes, scale on faucets, soap that won't lather.
+If your water softener is not working, the cause is usually **low salt**, **a salt bridge**, **a bypass valve left open** or **a clock reset by a power outage**. Check the brine tank, the bypass valve and the clock, run a manual regeneration, then test a cold softened tap with a hardness strip.
 
-The usual causes are simple: **the salt ran out**, **a salt bridge is blocking the brine**, **the bypass valve was left open**, or **the clock is wrong after a power outage**. Here's how to find which one.
+A water softener removes [calcium and magnesium](https://www.usgs.gov/water-science-school/science/hardness-water) (the minerals that make water "hard") using a tank of resin beads. Every so often it **regenerates**: it rinses the resin with salty brine from the salt tank, which recharges the beads. When that cycle stops working, hard water comes straight back: spots on dishes, scale on faucets, stiff laundry, soap that won't lather. Here's how to find which part failed.
 
 <figure><img src="/images/posts/water-softener-not-working-parts.svg" alt="Diagram of a two-tank water softener: a tall resin tank with a control head on top, a bypass valve on the pipes behind it, a brine line to a salt tank, and a salt bridge crust above the water in the salt tank" width="640" height="460" loading="lazy" /><figcaption>Most problems are in the salt tank or at the control head and bypass valve.</figcaption></figure>
 
@@ -49,9 +54,20 @@ The usual causes are simple: **the salt ran out**, **a salt bridge is blocking t
 1. **Test the water.** Use a hardness test strip on a cold tap inside the house. For comparison, test an outdoor spigot too, since those are often plumbed before the softener (not always, so check your pipes).
 2. **Look at the control head.** Is the display on, and does it show the right time of day? Note any blinking or error message and look it up in your manual.
 3. **Look in the brine tank.** Is there loose salt, and does it sit above the water?
-4. **Run a manual regeneration** (most models have a "Regen" or "Recharge" button, see your manual). Test again after it finishes.
+4. **Check the meter** on demand models. On many Whirlpool and Morton units, hold **Program/Select** until "000" shows, then run a hot tap: the number should count up. If it doesn't, check the bypass first.
+5. **Run a manual regeneration** (most models have a "Regen" or "Recharge" button, see the table below). Test a cold tap again after it finishes. Hot taps can stay hard for up to a day while the water heater flushes out.
     - **Salt level never drops over a few weeks?** Salt isn't being used: check causes 2, 4 and 6.
     - **Salt drops, but the water stays hard?** Check causes 3, 5 and 7.
+
+### Manual regeneration and bypass by brand
+
+| Brand | Start a manual regeneration | Bypass in the service (soft) position | Salt level |
+|---|---|---|---|
+| GE | Press and hold the touch-hold pad until "RECHARGE NOW" flashes | Knob marked "push for bypass" pulled out | At least 1/4 full, about 3/4 recommended |
+| Whirlpool | Hold **Recharge** until you hear the motor start | Bypass pulled out | Between the #2 and #5 marks |
+| Morton | Hold **Recharge** until you hear the motor start | Bypass pulled out | Between the #2 and #5 marks |
+
+For other brands, look for a "Regen", "Recharge" or "Regenerate Now" option in the manual.
 
 ## 1. The salt is low or empty
 
@@ -60,7 +76,7 @@ This is the most common reason a softener stops working. With no salt, the brine
 **Fix:**
 
 - Refill with softener salt. Pellets or evaporated salt crystals are cleaner than rock salt, which leaves more insoluble grit in the tank.
-- Keep the tank about a quarter to half full, with salt a few inches above the water line, unless your manual says otherwise.
+- Keep the tank at least a quarter full, with salt a few inches above the water line, or at the level your manual gives (see the table above).
 - Wait a couple of hours for brine to form, then run a manual regeneration.
 - If you switch to potassium chloride instead of sodium chloride, check the manual. Some models need a different salt setting.
 
@@ -71,7 +87,7 @@ A **salt bridge** is a hard crust that forms across the tank, often in humid bas
 **Fix:**
 
 1. Push a broom handle or wooden dowel gently down through the salt. If it hits a hard layer, you've found the bridge.
-2. Tap around the crust to break it into pieces. Don't use metal tools or hammer hard.
+2. Tap around the crust to break it into pieces. Don't use metal tools or pound on the tank walls. For a stubborn bridge, [GE suggests pouring in about a gallon](https://products.geappliances.com/appliance/gea-support-search-content?contentId=21058) of warm (not hot) water to help dissolve it.
 3. If there's sludge at the bottom, scoop it out or use a wet/dry vacuum, then rinse the tank and refill.
 4. Use good quality pellets, and avoid filling right to the top, to lower the chance it happens again.
 
@@ -85,6 +101,7 @@ Every softener has a **bypass valve** where it joins the house plumbing. In bypa
 - Set it to **service** (sometimes marked "soft" or "in service"). Your manual shows which position is which.
 - Some homes have a three-valve loop of separate shutoffs instead. In that case, the inlet and outlet valves should be open and the middle bypass valve closed.
 - Open a cold tap for a few minutes, then test again with a strip.
+- On a new install, check the pipes are not reversed. Facing a GE unit, hard water should come in on the right and soft water leave on the left toward the water heater. If they're swapped, call the installer.
 
 ## 4. The clock is wrong after a power outage
 
@@ -110,11 +127,12 @@ Many softeners regenerate in the early morning hours, when nobody uses water. Af
 
 ## 6. A clogged brine line or injector
 
-During regeneration the softener sucks brine out of the salt tank through a small tube and a tiny nozzle called the **injector** (or venturi). If it's blocked by sediment or salt grit, the brine isn't drawn up. Signs include water rising high in the brine tank, or salt that never goes down even with no bridge.
+During regeneration the softener sucks brine out of the salt tank through a small tube and a tiny nozzle called the **injector** (or venturi). If it's blocked by sediment or salt grit, the brine isn't drawn up. Signs include water standing above the salt in the brine tank, or salt that never goes down even with no bridge. Some water at the bottom of the tank is normal; your manual gives the usual level.
 
 **Fix:**
 
 - Check the brine line between the tanks for kinks or a loose fitting.
+- Check the **drain hose** too. If it's pinched, plugged or routed too high above the softener, the injector can't pull brine during regeneration.
 - Clean out the bottom of the brine tank if there's sludge (see cause 2).
 - The injector usually sits in the control head and can often be removed and rinsed. Follow your manual exactly, and put the softener in bypass and relieve pressure first.
 - If you're not comfortable opening the control head, this is a good job for a water treatment technician.
@@ -134,10 +152,11 @@ A clogged resin bed or sediment can also cut flow through the house. If you've n
 
 ## Softener won't regenerate at all?
 
-- **No display or power:** check the plug, the outlet and any switch or GFCI that feeds it.
+- **No display or power:** check the plug, the low-voltage transformer in the outlet, any wall switch, and any GFCI that feeds it. If a GFCI keeps cutting power, see [why a GFCI outlet keeps tripping](/electrical/gfci-outlet-keeps-tripping/).
 - **Display shows an error:** look the code up in your manual. Don't guess, as codes differ by brand.
 - **Motor hums but nothing turns, or it stops partway through a cycle:** the drive motor, gears or valve may be failing. Set the bypass valve to bypass so you still have water, then call for service.
 - **Water won't stop running to the drain:** put it in bypass and call a technician. A stuck valve can waste a lot of water.
+- **Leaking from a tank or fitting:** set it to bypass, and if water keeps coming, [shut off the water to the house](/plumbing/how-to-shut-off-water-to-house/) until it's fixed.
 
 ## When to call a plumber
 

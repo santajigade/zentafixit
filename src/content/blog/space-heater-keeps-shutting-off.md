@@ -1,9 +1,10 @@
 ---
-title: "Space Heater Keeps Shutting Off? Causes and Fixes"
+title: "Space Heater Keeps Shutting Off? 8 Causes and Fixes"
 description: "Why a space heater turns itself off: tip-over switch, overheat protection, thermostat, timer, tripped breaker or a worn outlet, and how to fix each one safely."
 pubDate: 2026-12-22
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-22
+updatedDate: 2026-12-26
 category: hvac
 subcategory: seasonal-maintenance
 tags: [space heater, electric heater, overheat protection, tip-over switch, breaker tripping, winter heating]
@@ -26,13 +27,17 @@ faq:
     a: "Turn it off, unplug it and let it cool. Many manuals say to wait several minutes or longer before plugging it back in. Clear anything blocking the front and back and clean the grilles before you try again. Your manual gives the exact reset steps for your model."
   - q: "Is it normal for a space heater to cycle on and off?"
     a: "Yes, if it has a thermostat. It heats until the room reaches the setting, turns the element off, then comes back on when the room cools. Normal cycling is quiet and the fan or element simply pauses. A heater that cuts out with a warning light or won't restart is not cycling."
+  - q: "How long should I wait before turning a space heater back on?"
+    a: "Unplug it and let it cool. Vornado and Dr Infrared manuals say to wait 5 to 10 minutes, De'Longhi says 10 minutes and Lasko says 10 to 15 minutes. Clear anything blocking the heater before you plug it back in, and check your own manual for your model."
+  - q: "Why does my space heater keep tripping a GFCI outlet?"
+    a: "Moisture or a fault inside the heater can trip a GFCI, and some makers say GFCIs may trip with their heaters even when nothing is wrong. Vornado's manual says GFCIs aren't recommended for its heaters and may nuisance trip. Try a regular wall outlet in a dry room. If it trips there or trips a breaker on its own circuit, stop using it."
   - q: "Can a space heater trip a breaker?"
     a: "Yes. A typical 1,500 watt heater draws about 12.5 amps, which is most of what a 15 amp circuit can carry. A hair dryer, microwave or second heater on the same circuit can push it over and trip the breaker."
   - q: "Should I keep using a heater that shuts off with a burning smell?"
     a: "No. Unplug it and stop using it. A burning smell along with shutdowns can mean overheating parts inside, a damaged cord or a failing outlet. Replace the heater, and have an electrician look at the outlet if it is discolored or warm."
 ---
 
-Your space heater runs for a while, then goes quiet. Sometimes a light blinks, sometimes it just stops. In most cases the heater is protecting itself: **a tip-over switch**, **overheat protection** or **the thermostat** is doing its job.
+A space heater that keeps shutting off is usually protecting itself: **the tip-over switch**, **overheat protection** or **the thermostat** has turned it off. Set it on a hard, level floor with 3 feet of clear space, clean the grilles or filter, and plug it straight into a wall outlet, and most heaters run normally again.
 
 The other causes are electrical. **A tripped breaker**, **a loose outlet**, **an extension cord** or a built-in **auto-off timer** can all cut the power. Work through the quick test below before you decide the heater is broken.
 
@@ -55,7 +60,9 @@ Most modern heaters have a switch underneath that cuts power if the heater tilts
 
 **Fix:**
 - Set the heater on a **hard, flat surface**. A floor tile or a flat board works under it on carpet.
-- Lift the heater and press the button or plunger on the base by hand. It should move freely and spring back.
+- Lift the heater and press the button or plunger on the base by hand. It should move freely and spring back. Vornado's manual says to press the plunger 4 or 5 times if a heater has power but no heat.
+- Make sure the power cord isn't tucked under the base, where it can tilt the heater or hold the plunger.
+- Some heaters warn you. A Dr Infrared DR968, for example, beeps and flashes its display when it tips. Vornado's VH10 cuts power once it tilts more than 10 degrees.
 - Wipe away dust or pet hair around the switch so it isn't held halfway down.
 - If it shuts off on a level floor with no bumps, the switch may be faulty. Stop using the heater rather than taping the switch down.
 
@@ -66,10 +73,19 @@ An overheat sensor turns the heater off when its inside gets too hot. The usual 
 **Fix:**
 1. Turn it off, unplug it and let it cool fully.
 2. Move it so nothing is close on any side. The U.S. Fire Administration advises keeping anything that can burn [at least 3 feet from heat sources](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating).
-3. Clean the intake and outlet grilles with a soft brush or a vacuum brush tool. Some models have a washable filter, so check your manual.
+3. Clean the intake and outlet grilles with a soft brush or a vacuum brush tool. Many heaters also have a filter, often on the back. Dr Infrared, for example, says to vacuum its rear filter once a month or whenever dust shows.
 4. Plug it back in and run it on a lower setting first.
 
-Many heaters need to be unplugged and cooled before the overheat circuit resets. Your manual gives the wait time and steps. If it overheats again with good clearance and clean grilles, the fan or the sensor may be failing.
+Most heaters have to be unplugged and cooled before the overheat protection resets. A flashing alarm light usually means this protection tripped, so don't keep restarting the heater until you've found what blocked it. Wait times from the makers' own instructions:
+
+| Brand (source) | How to reset after an overheat shutoff |
+|---|---|
+| Lasko (support page) | Turn off, unplug for 10 to 15 minutes, then plug straight into a wall outlet, ideally in another room. No extension cord or surge protector. |
+| Vornado (VH10 manual) | Turn off, unplug, remove whatever was blocking airflow, wait 5 to 10 minutes, then plug in and press Power. |
+| Dr Infrared (DR968 manual) | Turn off, unplug, wait 5 to 10 minutes to cool, then plug in and turn on. Don't run it while the alarm is flashing. |
+| De'Longhi fan heaters (support page) | Unplug, wait 10 minutes, plug back in, and keep 3 feet around the heater clear. |
+
+If it overheats again with good clearance, a clean filter and clean grilles, the fan or the sensor may be failing.
 
 ## 3. The thermostat reached its setting
 
@@ -79,6 +95,7 @@ A heater with a thermostat turns its element off when the air around it reaches 
 - Turn the thermostat dial up a step or set a higher number on a digital model.
 - Keep the heater away from a cold window, which can make it run longer than you expect, or right next to you, which can make it cycle quickly.
 - Remember that many heaters read the air right around them, not the far side of the room. Cycling like this is normal and not a fault.
+- On a heater with an auto or thermostat mode, the display may stay lit while the heat stops. The Dr Infrared DR968, for example, goes to standby at the set temperature and checks the room again every 5 minutes.
 
 ## 4. A timer or energy saving mode
 
@@ -87,7 +104,8 @@ Many digital heaters have an **auto-off timer**, a **sleep mode** or an **eco mo
 **Fix:**
 - Look for a timer, clock or moon icon on the display.
 - Cancel the timer or set it longer, following the manual.
-- Turn off eco mode if the room feels cold and the heater keeps pausing.
+- Turn off eco mode if the room feels cold and the heater keeps pausing. De'Longhi says its ECO plus mode can drop to a lower power a few times an hour, which is normal.
+- Timers can come on by default. On the Dr Infrared DR968, the remote's timer starts at 3 hours and you cancel it by setting it to 0.
 
 ## 5. The breaker trips
 
@@ -97,8 +115,11 @@ A typical 1,500 watt heater draws about 12.5 amps at 120 volts. You can check yo
 1. Unplug the heater and anything else on that circuit.
 2. Reset the breaker by pushing the handle fully to off, then back to on. Our guide to a [breaker that keeps tripping](/electrical/breaker-keeps-tripping/) explains how to find which outlets share it.
 3. Run the heater on a circuit with nothing else large on it.
+4. Note whether other things shut off with the heater. If they do, the circuit is overloaded. If the heater trips a breaker even when it's alone on the circuit, Lasko's advice is to contact the maker, since the heater itself may be faulty.
 
-Some bathroom heaters have a plug with a test and reset button, and bathroom outlets are often GFCI protected. If that kind of device trips, press reset once. If it trips again right away, stop using the heater. Moisture or a fault inside it is likely.
+Running on low helps too. Lasko lists most of its heaters at about 900 watts (roughly 7.5 amps) on low, compared with 1,500 watts on high.
+
+Some bathroom heaters have a plug with a test and reset button, and bathroom outlets are often GFCI protected. If that kind of device trips, press reset once. If it trips again right away, stop using the heater. Moisture or a fault inside it is likely. Some makers, including Vornado, say a GFCI outlet may nuisance trip with their heaters, so try a regular outlet in a dry room. Our guide to a [GFCI outlet that keeps tripping](/electrical/gfci-outlet-keeps-tripping/) explains the other causes.
 
 <figure><img src="/images/posts/space-heater-keeps-shutting-off-plug.svg" alt="Comparison of three ways to power a space heater. Plugged straight into a wall outlet is marked correct. Plugged into a power strip and plugged into a thin extension cord are both marked wrong because they can overheat and cut power." width="640" height="380" loading="lazy" /><figcaption>Plug the heater straight into a wall outlet, not a strip or cord.</figcaption></figure>
 

@@ -4,6 +4,7 @@ description: "Power strip vs surge protector: what each does, how to tell them a
 pubDate: 2026-11-24
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-24
+updatedDate: 2026-12-26
 category: electrical
 subcategory: surge-protection
 tags: [surge protector, power strip, joules, vpr, ul 1449, electronics, electrical safety]
@@ -25,6 +26,10 @@ faq:
     a: "No. A basic power strip only turns one outlet into several. A surge protector does that too, but it also contains parts that absorb brief voltage spikes. Every surge protector is a kind of power strip, but many power strips have no surge protection at all."
   - q: "How do I know if my power strip is a surge protector?"
     a: "Read the label on the back or bottom. A surge protector says so and lists UL 1449, a joule rating and a VPR (voltage protection rating). Most also have a light marked 'protected' or similar. If none of those are there, treat it as a plain power strip."
+  - q: "Is a power strip with USB ports a surge protector?"
+    a: "Not necessarily. USB ports, a timer or smart features say nothing about surge protection. It's only a surge protector if the label or spec sheet says so and lists a UL 1449 listing, a joule rating and a VPR."
+  - q: "What's the difference between a surge protector and a UPS?"
+    a: "A surge protector absorbs short voltage spikes but does nothing when the power goes out. A UPS (uninterruptible power supply) has a battery that keeps devices running for a few minutes during an outage, and many models also include surge protection on their outlets (check the label)."
   - q: "How many joules do I need in a surge protector?"
     a: "There's no official minimum. Budget strips often list a few hundred joules, while models sold for computers and home theater commonly list somewhere around 1,000 to 3,000 or more. More joules generally means more capacity, but compare within a brand, because there's no single standard test behind the number."
   - q: "How often should I replace a surge protector?"
@@ -35,7 +40,7 @@ faq:
     a: "Don't. Plugging strips into each other (daisy chaining) makes it easy to overload the first one and the wall outlet behind it. Manufacturers' instructions generally prohibit it. If you need more outlets, use one longer strip with enough outlets, or have an electrician add an outlet."
 ---
 
-A **power strip** and a **surge protector** look almost the same: a block of outlets on a cord. The difference is inside. A plain power strip just **splits one outlet into several**. A surge protector does that too, but it also has parts that **absorb brief voltage spikes** before they reach your TV, computer or router.
+A **power strip** only **splits one wall outlet into several**, while a **surge protector** does that and also **absorbs brief voltage spikes** before they reach your TV, computer or router. Every surge protector is a power strip, but many power strips have no surge protection at all, even though the two look almost the same from the outside.
 
 You can usually tell which one you have in a minute by reading the **label** and checking the **indicator lights**. Both share the same safety rules: **no daisy chaining**, **no space heaters**, and **stay under the amp rating**.
 
@@ -52,7 +57,7 @@ You can usually tell which one you have in a minute by reading the **label** and
 3. **Look for indicator lights** marked "protected" and "grounded" (or similar). A plain strip usually only has a lit on/off switch.
 4. **Check the amp rating**, often 15 A for household strips. You'll need this for safe use either way.
 
-If the label says only something like "power tap" or "relocatable power tap" with no surge ratings, it's a power strip with no surge protection.
+If the label says only something like "power tap" or "relocatable power tap" with no surge ratings, it's a power strip with no surge protection. The same goes for strips sold as **"USB power strips"** or **"smart strips"**: USB ports, a timer or an app don't mean surge protection unless the label lists a joule rating and UL 1449. Lost the label? Search the **model number** printed on the strip and check the maker's spec page.
 
 ## 1. What a power strip does
 
@@ -81,6 +86,7 @@ Every surge an MOV absorbs wears it down a little, and one large surge can use i
 | Label item | What it means | What to look for |
 | --- | --- | --- |
 | **UL 1449** | The US safety standard for surge protective devices | Must be listed. Skip unlisted strips |
+| **Type 3 SPD** | Point-of-use surge protective device (plug-in strip, wall tap or outlet) | Normal for any plug-in surge protector |
 | **Joules** | How much surge energy it can absorb before it wears out | Higher is generally better |
 | **VPR** | Voltage let through during a standard UL test surge | Lower is better: 330 V is the lowest rating |
 | **Amps / watts** | Maximum continuous load for the whole strip | Often 15 A; stay well under it |
@@ -90,6 +96,7 @@ A few notes:
 - **Joules** have no single standard test behind them, so compare within a brand rather than across brands. Budget strips often list a few hundred joules; models for computers and home theater commonly list somewhere around 1,000 to 3,000 or more.
 - **VPR** comes from UL 1449 testing. For 120 V strips you'll typically see **330 V, 400 V or 500 V**. Marketing may call it "clamping voltage", but VPR is the standardized number.
 - **Connected equipment warranties** vary a lot. Read the terms before relying on one.
+- **Extras** such as coax, Ethernet or phone jacks, a long cord, widely spaced outlets for bulky adapters, or USB ports are about convenience and coverage of other lines. They don't change the joule rating or VPR.
 
 ## 5. Protected and grounded lights
 
@@ -124,7 +131,7 @@ A worn-out surge protector often keeps working as a plain power strip, so "it st
 
 ## 8. Safe use rules for both
 
-1. **Don't daisy chain.** Never plug a strip into another strip or into an extension cord. It's [easy to overload the first one](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/) and the wall outlet behind it.
+1. **Don't daisy chain.** Never plug a strip into another strip or into an extension cord. It's [easy to overload the first one](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/) and the wall outlet behind it. Our [extension cord safety guide](/home-safety/extension-cord-safety/) covers cord gauge and what not to plug in.
 2. **No space heaters or other high-wattage heaters.** Plug space heaters, portable heaters, toaster ovens and similar loads **directly into a wall outlet**.
 3. **Don't run cords under rugs**, carpets or furniture, or through doorways where they get pinched. Heat can't escape and damage goes unseen.
 4. **Check the amp rating** and add up what you plug in. Many household strips are rated **15 A**, but the wall circuit is shared with other outlets too.
@@ -137,7 +144,21 @@ A warm strip or plug is a warning sign; see [why an outlet feels warm or hot](/h
 
 A plug-in surge protector only protects what's plugged into it. A [**whole-house surge protector**](https://www.esfi.org/home-surge-protective-devices) mounts at your electrical panel and handles larger surges coming in from the utility, including for hardwired loads like HVAC equipment that can't use a strip.
 
+In UL 1449 terms, panel units are **Type 1** or **Type 2** devices, permanently wired in, while cord-connected strips, plug-in wall taps and surge outlets are **Type 3** (point of use).
+
 The two work best together: the panel device takes the big hits, and plug-in units catch what gets past it plus smaller surges created inside the home. Neither one can promise protection from a **direct lightning strike**, and neither keeps power on during an outage (that's a UPS). For the panel side, see [whole-house surge protectors explained](/electrical/whole-house-surge-protector/).
+
+## 10. Surge protector vs UPS vs smart power strip
+
+| Device | Adds outlets | Absorbs surges | Keeps power on in an outage | Cuts standby power |
+| --- | --- | --- | --- | --- |
+| Plain power strip | Yes | No | No | Only with its switch |
+| Surge protector | Yes | Yes | No | Only with its switch |
+| UPS (battery backup) | Yes | Many models; check the label | Yes, for a short time | No |
+| Smart or advanced power strip | Yes | Only if the label lists surge ratings | No | Yes |
+
+- A **UPS** has a battery that takes over the instant power drops, giving you a few minutes to save work and shut down a PC, or to keep a modem and router running. Check which outlets are battery-backed and which are surge-only. See [choosing a UPS for a Wi-Fi router](/solar-power/ups-for-wifi-router/).
+- A **smart (advanced) power strip** has a control outlet for your TV or computer. When that device is turned off, the strip cuts power to the switched outlets for things like a game console or speakers, while "always on" outlets stay powered for a DVR or router. That saves standby power, but it's not surge protection by itself.
 
 ## Already had a surge or a hot strip?
 

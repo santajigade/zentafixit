@@ -1,9 +1,10 @@
 ---
-title: "Shower Faucet Dripping? 7 Causes and Fixes"
-description: "Shower head dripping after you turn it off? Find out if it's normal, a worn cartridge or washer, mineral buildup or the tub diverter, and how to fix it."
+title: "Leaking Shower Faucet? 7 Causes and How to Fix It"
+description: "Shower faucet dripping after you turn it off? Find the cause (cartridge, washer, scale or diverter), match Moen and Delta parts, and fix it step by step."
 pubDate: 2026-11-21
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-21
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: leaks-and-drips
 tags: [shower, faucet, dripping, cartridge, leak, tub spout]
@@ -28,13 +29,17 @@ faq:
     a: "Look for the brand on the handle, trim plate or valve, then take the old cartridge to the store or match it on the maker's parts page. Cartridges that look alike often don't fit each other, so bring the old one with you."
   - q: "Why does my shower have no hot water after I replaced the cartridge?"
     a: "The new cartridge may be rotated the wrong way, or the handle's rotation limit stop needs adjusting. Turn the water off, check the instructions for which side faces hot, and reinstall or adjust it."
+  - q: "Why does my shower head spray while I fill the tub?"
+    a: "Water coming from the shower head while the tub spout runs is not a valve leak. Moen calls it stacking. It is usually a damaged or clogged tub spout or diverter, and in new installs it can come from the spout sitting too far below the valve, the wrong pipe size or extra elbows. Try a new tub spout first."
+  - q: "Will the manufacturer replace a leaking shower cartridge for free?"
+    a: "Sometimes. Moen's Lifetime Limited Warranty covers leaks and drips on many faucets and showers for as long as the original buyer owns the home. Other brands have their own terms, so check the maker's warranty page or call support with your model before you buy a part."
   - q: "Can a dripping shower faucet raise my water bill?"
     a: "Yes. A steady drip runs all day and night, and if the drip is hot, you also pay to heat it. Fixing it is usually a small part and an hour or so of work."
 ---
 
-A shower faucet that keeps dripping after you turn it off has a valve that no longer seals tightly. Water pressure pushes a little past a worn part and comes out of the shower head or the tub spout. Even a slow drip adds up: the EPA says [a showerhead leaking at 10 drips per minute](https://www.epa.gov/watersense/fix-leak-week) wastes more than 500 gallons a year.
+A shower faucet that keeps dripping after you turn it off almost always has a worn part inside the valve: the **cartridge** on a one-handle shower, or the **washers and seats** on a two or three handle shower. Replace that part and the drip stops, but if the shower head only drips for a minute or two and then stops, that's just leftover water draining out and nothing is wrong.
 
-The usual cause is **a worn or gritty cartridge in a single-handle valve, or a hardened rubber washer in an older two or three handle valve**. Before you take anything apart, make sure the drip isn't just leftover water draining out, which is normal.
+Water pressure pushes a little past a hardened, gritty or scaled seal and comes out of the shower head or the tub spout. Even a slow drip adds up: the EPA says [a showerhead leaking at 10 drips per minute](https://www.epa.gov/watersense/fix-leak-week) wastes more than 500 gallons a year. Before you take anything apart, wait 5 minutes to rule out normal draining.
 
 <figure><img src="/images/posts/leaking-shower-faucet-flow.svg" alt="Flowchart: wait 5 minutes after shutting off the shower; if the drip stops it is leftover water and normal; if it keeps going, check where the water comes out: the shower head or tub spout points to the cartridge or washer, water around the handle points to O-rings or the trim seal, and a ceiling stain below means call a plumber" width="640" height="440" loading="lazy" /><figcaption>Where the water comes out tells you which part to check.</figcaption></figure>
 
@@ -52,7 +57,7 @@ The usual cause is **a worn or gritty cartridge in a single-handle valve, or a h
 
 ## 1. Leftover water draining (often normal)
 
-When you shut off the water, some stays in the pipe above the valve, the shower arm and the head. It drains out as drips for a minute or two, sometimes longer with a large rain-style head.
+When you shut off the water, some stays in the pipe above the valve, the shower arm and the head. It drains out as drips for a minute or two, sometimes longer with a large rain-style head. Delta's own support answer says a head that drips for about a minute after shutoff is simply emptying and nothing is wrong.
 
 **Fix:**
 
@@ -68,12 +73,28 @@ Most modern showers use one handle that controls flow and temperature through a 
 
 **Fix:**
 
-1. Shut off the water. Look for built-in stops on the valve once the trim is off, or use the main shutoff.
-2. Pop off the handle cap, remove the handle screw or set screw, and take off the handle and trim plate.
+1. Shut off the water. Look for built-in stops on the valve once the trim is off, or use the [main water shutoff](/plumbing/how-to-shut-off-water-to-house/). Open the shower to drain the pressure.
+2. Pop off the handle cap, remove the handle screw or set screw, and take off the handle and trim plate. A handle stuck on with scale often loosens after a minute of warm air from a hair dryer, or use a handle puller.
 3. Note which way the cartridge faces (take a photo), then pull the **retaining clip** with pliers or unscrew the **retaining nut**.
 4. Pull the cartridge straight out. A stuck one may need a cartridge puller made for your brand.
 5. Take the old cartridge to the store to match it. Put a thin coat of plumber's grease on the new seals and install it facing the same way.
 6. Turn the water back on slowly and test hot, cold and off before you put the trim back.
+
+### Which cartridge or repair part do you need?
+
+Big brands tell their valves apart by how the handle moves and where the trim plate screws sit. For example, Moen says a [Posi-Temp valve has a rotate-only handle](https://solutions.moen.com/Article_Library/Shower_Faucet:_Leaking-_PosiTemp_Valve) and trim screws at about 2 and 7 o'clock. Use this table to narrow it down, then confirm with the maker's parts finder or your old part.
+
+| Brand and valve | How to recognize it | Part for a drip when off |
+| --- | --- | --- |
+| Moen Posi-Temp | Handle only rotates; trim plate screws at 2 and 7 o'clock | 1222 cartridge |
+| Moen standard valve | Push/pull handle; trim plate screws at 5 and 7 o'clock | 1225 (or 1200) cartridge |
+| Moen M-CORE 2 Series | Handle only rotates, one flow level | 1212 cartridge |
+| Moen M-CORE 3 Series | Handle rotates and also pushes in and out for flow | 1213 cartridge |
+| Delta Monitor 13 or 14 Series | Series shown in your model number | RP14414 O-rings for the cartridge "feet" |
+| Delta 1500 or 1700 dual function cartridge | Model number or old cartridge | RP28603 seats, springs and quad rings |
+| Delta MultiChoice 17 Series | Series shown in your model number | RP46073 cartridge adapter seals |
+
+On a new Moen M-CORE install that drips, Moen says to tighten the cartridge nut hand tight plus a quarter turn with a wrench before you replace anything. Moen and Delta both offer a photo or question-based product identifier on their support sites if you can't find a model number.
 
 ## 3. Worn washer or seat (two or three handles)
 
@@ -109,6 +130,8 @@ In a tub and shower combination, a diverter sends water up to the shower head. I
 - **Lift-gate diverter on the spout:** the usual fix is a new tub spout. Some slip on with a set screw underneath, others thread onto the pipe. Check which you have before buying one.
 - **Separate diverter handle or button on the valve:** the diverter cartridge or stem needs replacing, the same way as cause 2 or 3.
 
+**The reverse: the shower head sprays while you fill the tub.** Moen calls this shared flow "stacking", and it only happens while the water is on, so it isn't a valve leak. Common causes are debris in or damage to the tub spout or diverter, and on new installs a spout mounted more than 11 inches below the valve, anything other than 1/2-inch metal pipe feeding the spout, more than one elbow, or a valve installed upside down. Pull off the spout first: if the problem goes away, a new spout fixes it. Piping mistakes need a plumber.
+
 ## 6. Leaking around the handle or trim plate
 
 Water seeping out around the handle usually means a worn O-ring on the cartridge or stem. Water running behind the trim plate when you shower can come from cracked caulk or a missing gasket that lets shower spray get into the wall opening.
@@ -135,7 +158,7 @@ A stain or drip on the ceiling under a bathroom, soft drywall next to the shower
 
 - Stop using that shower if you can, and dry the area.
 - If you can reach an access panel behind the valve, look for drips with a flashlight while someone runs the water.
-- Call a plumber soon. Hidden leaks can rot framing and grow mold.
+- Call a plumber soon. Hidden leaks can rot framing and grow mold. If you hear water running in the wall when nothing is on, see our guide to [running water sounds in walls](/plumbing/running-water-sound-in-walls/).
 
 To get a feel for how much water a steady drip adds up to, try this [water leak calculator](https://zentacalculator.com/ecology/water-leak/).
 

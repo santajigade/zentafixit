@@ -1,9 +1,10 @@
 ---
-title: "Router Not Working? 8 Causes and Fixes for a Dead Router"
-description: "Router not working, with no lights, a red light or no Wi-Fi? Find out if it is the power, the modem, your ISP or the router itself, and how to fix it."
+title: "Router Not Working? 9 Causes and Fixes by Light Color"
+description: "Router not working, with no lights, a red or orange light, or no internet? Learn what the lights mean and test the power, modem, cables and ISP step by step."
 pubDate: 2026-11-18
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-18
+updatedDate: 2026-12-26
 category: networking
 subcategory: routers-and-modems
 tags: [router, wifi, modem, no lights, red light, power adapter, firmware, isp outage]
@@ -19,6 +20,7 @@ symptoms:
   - { label: "My Wi-Fi name disappeared", to: "5-wi-fi-name-not-showing-up" }
   - { label: "Can't open the admin page", to: "6-cant-reach-the-admin-page" }
   - { label: "Router feels hot", to: "7-the-router-is-overheating" }
+  - { label: "Internet light is off", to: "9-bad-cable-wrong-port-or-a-faulty-device" }
 faq:
   - q: "How do I know if my router is broken or it's my internet?"
     a: "Plug a laptop straight into the modem with an Ethernet cable, bypassing the router. If the laptop gets online, the router is the problem. If it doesn't, the modem or your ISP is the problem. Restart the modem first if you swap devices, because some modems only talk to one device until rebooted."
@@ -28,11 +30,13 @@ faq:
     a: "Yes. A failing adapter can give no power at all, or just enough to light the LEDs while the router keeps rebooting. Test with an adapter that matches the original exactly in voltage, amps, plug size and polarity, which are printed on the label."
   - q: "How long do routers usually last?"
     a: "There's no fixed lifespan. Many work for years, but heat, power surges and missing firmware updates shorten that. If yours no longer gets security updates from the maker, it's worth replacing even if it still works."
+  - q: "Why is the internet light on my router off?"
+    a: "The router isn't seeing a working connection on its WAN (internet) port. Check that an Ethernet cable, not a thinner phone cable, runs from the modem to the WAN port, try a different cable, and restart the modem. If a laptop plugged into the modem gets online but the light stays off, the router's WAN port or settings are the problem."
   - q: "Should I factory reset a router that isn't working?"
     a: "Only after you've ruled out power, the modem and your ISP. A factory reset erases your Wi-Fi name, password and settings, so it's a later step, not the first one. It can fix a corrupted configuration but won't fix dead hardware."
 ---
 
-When your router stops working, nothing in the house can get online, and it's hard to tell whether the router itself has died or something upstream of it has failed. The fix depends on which one it is, so the first job is to narrow it down.
+A router that stops working is usually not getting power, not getting internet from the modem, or has crashed and needs a proper restart. Look at the lights first: no lights means a power problem, and lights on means you should plug a laptop into the modem to see whether the router or your ISP is at fault.
 
 The most common causes are **a power problem (outlet, power strip or adapter)**, **the modem or your ISP being down**, and **a router that has overheated or crashed after a firmware glitch**. A truly dead router is less common than it feels. Here's how to work out which you have.
 
@@ -45,7 +49,7 @@ The most common causes are **a power problem (outlet, power strip or adapter)**,
 1. **Look at the lights.** No lights at all means a power problem (causes 1 and 2). Lights on means the router has power and the problem is elsewhere.
 2. **Check for an outage.** Turn off Wi-Fi on your phone and use mobile data to open your ISP's app or website, or call them. If there's an outage in your area, wait it out (cause 3).
 3. **Restart in order.** Unplug the modem and router for 30 seconds. Plug in the modem first, wait until its lights settle, then plug in the router and give it 2 to 3 minutes.
-4. **Bypass the router.** Connect a laptop to the modem with an Ethernet cable. Internet works? The router is at fault (causes 4 to 8). No internet? The modem or ISP is (cause 3).
+4. **Bypass the router.** Connect a laptop to the modem with an Ethernet cable. Internet works? The router is at fault (causes 4 to 9). No internet? The modem or ISP is (cause 3).
 
 ## 1. No power reaching the router
 
@@ -93,6 +97,18 @@ Many routers use a red, orange or amber light to signal a problem, but the meani
 - Restart the modem and router in order, as in the quick test.
 - If the light stays red with a working modem, see causes 7 and 8.
 
+Here's what the main warning lights mean on some popular brands, according to each maker's support pages. Other models and ISP gateways differ, so check yours.
+
+| Brand | Light | What it means |
+|---|---|---|
+| eero | Solid red | Offline, no internet |
+| eero | Flashing yellow or orange | Power supply problem |
+| Google Nest Wifi | Pulsing yellow | Network error: check the Ethernet link to the modem |
+| Google Nest Wifi | Solid red | Fault: factory reset, then contact Google if it stays red |
+| Google Wifi | Pulsing orange | No internet: check the Ethernet link to the modem |
+| Netgear | Power light amber | Normal while booting; a problem if it stays amber or blinks for a long time |
+| TP-Link | Internet light off | No usable connection on the WAN port |
+
 ## 5. Wi-Fi name not showing up
 
 Sometimes the router is working but its Wi-Fi isn't broadcasting. Wired devices still get online, but your Wi-Fi name (SSID) has vanished from phones and laptops.
@@ -136,7 +152,20 @@ Firmware is the router's built-in software. A bug, a crash or an update interrup
 - Restart it once and wait a full 5 minutes. A router finishing an update can take longer than usual to boot.
 - If it starts, [update the firmware](https://www.cisa.gov/tips/st15-002) from the app or admin page, and don't unplug it while it updates.
 - If it never finishes booting, do a factory reset. Our guide on [how to reset your router](/networking/how-to-reset-router/) shows how long to hold the button and what you'll lose.
-- Some routers have a recovery mode for a failed update. Check the maker's support site for your exact model rather than guessing.
+- Some routers have a recovery mode for a failed update. Netgear, for example, lets you reload firmware from a computer using a TFTP program. Check the maker's support site for your exact model rather than guessing.
+
+## 9. Bad cable, wrong port or a faulty device
+
+A worn or wrong cable between the modem and router, or a faulty device plugged into the router, can kill the internet light or stop the router from booting cleanly. A cable looped between two of the router's own ports can do the same.
+
+**Fix:**
+
+- Make sure the modem connects to the router's **WAN** or **Internet** port, not a numbered LAN port.
+- Use a proper Ethernet cable (Cat5e or better). A thinner phone cable with a smaller plug fits loosely and won't work.
+- Swap in a different Ethernet cable before blaming the router.
+- Unplug every other cable from the router's LAN ports and restart it. If it now boots normally, plug devices back in one at a time to find the one causing trouble.
+- On some TP-Link models with an internet light that stays off, setting the WAN speed to 100 Mbps full duplex under **Advanced > Internet** can bring the link up. Check your model's support page first.
+- If only one device can't get online, the router is probably fine. See our guides on [Wi-Fi connected but no internet](/networking/wifi-connected-no-internet/) and [Ethernet not working](/networking/ethernet-not-working/).
 
 ## Router still completely dead?
 
@@ -157,5 +186,7 @@ Replace the router if:
 - It has no power with a known-good outlet and adapter.
 - It keeps overheating in a cool, open spot.
 - A factory reset doesn't stop it rebooting or freezing.
+
+If it works but keeps dropping out every so often, see [internet keeps disconnecting](/networking/internet-keeps-disconnecting/) instead.
 
 Unplug it right away and don't use it again if it smells of burning, shows scorch marks or the case has melted.

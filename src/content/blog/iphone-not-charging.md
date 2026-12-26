@@ -1,9 +1,10 @@
 ---
-title: "iPhone Not Charging? 9 Fixes to Try"
-description: "iPhone not charging or stuck at 80%? Check the cable and adapter, clean the port safely, handle heat and liquid alerts, and check battery health step by step."
+title: "iPhone Not Charging When Plugged In? 9 Fixes"
+description: "iPhone not charging, stuck at 80% or saying accessory not supported? Test the cable and adapter, clean the port, clear heat and liquid alerts, check battery."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: phones-tablets
 subcategory: charging-and-battery
 tags: [iphone, charging, battery, lightning, usb-c, magsafe, ios]
@@ -30,9 +31,13 @@ faq:
     a: "iPhone 15 and later models use USB-C. iPhone 14 and earlier models use Lightning. Use the matching cable, and check the cable is in good condition."
   - q: "Should I put my iPhone in rice if it says liquid detected?"
     a: "No. Apple advises against putting a wet iPhone in rice, because small particles can get into the phone. Unplug it, tap it gently with the connector facing down, and leave it somewhere dry with some airflow before trying again."
+  - q: "Why does my iPhone say this accessory may not be supported?"
+    a: "The cable or charger may be damaged, not Apple-certified, or not made for your model, or the iPhone's port may be dirty or damaged. Unplug and reconnect, clean the port, restart, try another cable and charger, and update iOS. If the alert shows with nothing connected, the phone may need service."
+  - q: "How long should I charge a dead iPhone before it turns on?"
+    a: "Apple suggests charging for about half an hour. If it still won't turn on or only shows a battery icon, force restart it and charge for another half hour. If it still won't respond, contact Apple Support."
 ---
 
-When an iPhone won't charge, the fault is usually outside the phone: a **worn cable or adapter**, **lint packed into the charging port**, or a **setting that pauses charging** at 80%. Heat, liquid in the port and software glitches are the next most common causes. A failed battery or port is less likely than you'd think.
+If your iPhone won't charge when plugged in, try a different cable and power adapter in a wall outlet first, then clean lint out of the charging port. The fault is usually one of those, or a **setting that pauses charging** at 80%, rather than the phone itself: a **worn cable or adapter** and **lint packed into the port** top the list. Heat, liquid in the port and software glitches are the next most common causes. A failed battery or port is less likely than you'd think.
 
 First, check which connector your phone has. **iPhone 15 and later use USB-C. iPhone 14 and earlier use Lightning.** The fixes are the same, but you need the right cable.
 
@@ -47,6 +52,14 @@ First, check which connector your phone has. **iPhone 15 and later use USB-C. iP
 3. **Check the battery icon.** If it charges to 80% then stops, see fix 3. If it doesn't show a lightning bolt at all, check the port (fix 2).
 4. **Try wireless charging** if your iPhone supports it. If wireless works but the cable doesn't, the port is the likely problem.
 
+| What you see | What it means | Go to |
+|---|---|---|
+| "This accessory may not be supported" | Damaged, uncertified or incompatible cable or charger, or a dirty port | Fix 1 |
+| "Charging On Hold" | iPhone is temporarily too hot or too cold to charge | Fix 4 |
+| Liquid detected, charging not available | Moisture in the Lightning or USB-C port | Fix 7 |
+| Stops at 80% with a "charge now" option | Optimized Battery Charging is holding the charge | Fix 3 |
+| Black screen or a battery icon only | Battery is fully drained | Won't charge at all section |
+
 <figure><img src="/images/posts/iphone-not-charging-symptoms.svg" alt="Chart matching what you see to a fix: no response when plugged in, try fixes 1, 2 and 5; stops at 80%, fix 3; charging on hold, fix 4; wireless charger does nothing, fix 6; liquid detected, fix 7; drains fast or Service message, fix 9" width="640" height="420" loading="lazy" /><figcaption>Match what your iPhone shows to the fix most likely to help.</figcaption></figure>
 
 ## 1. Try a different cable and power adapter
@@ -58,7 +71,19 @@ Cables wear out at the ends, often where the cable bends. Cheap uncertified cabl
 - Use the cable that came with the phone, or one from Apple or a reputable brand. For Lightning, look for Apple's **MFi ("Made for iPhone")** certification on the packaging.
 - [Plug the adapter into a **wall outlet**](https://support.apple.com/en-us/108805), not a power strip, a car socket or a sleeping computer.
 - Check the cable for fraying, kinks or bent connectors, and the adapter for damaged prongs.
-- For faster charging, Apple recommends a USB-C power adapter rated **20 W or more**. A small 5 W cube works but is slow.
+- For faster charging, Apple recommends a USB-C power adapter rated **20 W or more**. A small 5 W cube works but is slow. If it charges but crawls, see our guide to a [phone charging slowly](/phones-tablets/phone-charging-slowly/).
+- Charging from a computer? Keep the computer on and awake, and plug into a port on the computer itself rather than a keyboard or unpowered hub.
+
+### "This accessory may not be supported" alert
+
+This alert means the iPhone doesn't trust what's plugged in. The usual reasons are a damaged or uncertified cable, a USB charger not designed to charge phones, an accessory not made for your model, or a dirty or damaged port.
+
+1. Unplug the accessory and plug it back in, **straight into the charger** with no adapters or extension cables in between.
+2. Clean the port (fix 2) and check the cable's connector for bent pins or debris.
+3. Restart the iPhone, then try a different cable and charger.
+4. Update iOS (fix 8). Some accessories need the latest version.
+
+If the alert pops up with **nothing plugged in**, the port may be damaged or still holding moisture, and the phone may need service.
 
 ## 2. Clean lint out of the charging port
 
@@ -84,7 +109,7 @@ If your iPhone always stops at 80%, it's probably a battery-saving feature, not 
 
 ## 4. Let it cool down if charging is on hold
 
-An iPhone stops or slows charging when its battery is too warm. You may see a **"Charging On Hold"** message, or it may simply pause above 80%. Apple says the iPhone works best between 32°F and 95°F ambient temperature.
+An iPhone stops or slows charging when its battery is too warm, and it can also hold off charging when it's very cold. You may see a **"Charging On Hold"** message, or it may simply pause above 80%. Apple says the iPhone works best between 32°F and 95°F ambient temperature.
 
 **Fix:**
 
@@ -149,9 +174,10 @@ A battery replacement from Apple or an authorized service provider usually bring
 
 ## iPhone won't turn on or charge at all?
 
-- **Leave it on a known-good charger for up to an hour.** A fully drained battery may take a while to show anything, sometimes just a red battery icon with a cable.
-- **Force restart while plugged in** (fix 5).
+- **Charge it for about 30 minutes on a known-good wall charger.** A fully drained battery may show nothing at first, or just a red battery icon with a cable.
+- **Still black or stuck on the battery icon? Force restart it while plugged in** (fix 5), then charge for another 30 minutes.
 - **Try a different wall outlet, cable and adapter**, and wireless charging if supported.
+- For a phone that charges but won't boot, see [iPhone won't turn on](/phones-tablets/iphone-wont-turn-on/).
 - If the screen stays black but the phone vibrates or makes sounds, the display may be the problem, not charging.
 
 ## When to contact Apple Support

@@ -1,9 +1,10 @@
 ---
-title: "Dryer Vent Cleaning: Why It Matters and How to Do It"
-description: "How to clean a dryer vent step by step, the signs of a clogged vent, which duct is safe (metal, not foil or plastic) and how often to do it."
+title: "Dryer Vent Cleaning: How to Clean a Dryer Vent Yourself"
+description: "How to clean a dryer vent step by step, signs of a clog, what Check Vent and airflow warnings mean, which duct is safe and how often to clean it."
 pubDate: 2026-11-16
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-16
+updatedDate: 2026-12-26
 category: home-safety
 subcategory: fire-safety
 tags: [dryer-vent, dryer, lint, fire-safety, laundry, maintenance]
@@ -12,14 +13,14 @@ fixcheck: false
 difficulty: easy
 time: 30 to 90 min
 risk: caution
-tools: [Dryer vent brush kit with flexible rods, Cordless drill (optional, for rotary brushes), Shop vacuum or vacuum with a crevice tool, Nut driver or screwdriver, Metal foil tape, Duct clamps, Flashlight, Work gloves]
+tools: [Dryer vent brush kit with flexible rods, Cordless drill (optional, for rotary brushes), Shop vacuum or vacuum with a crevice tool, Dust mask, Nut driver or screwdriver, Metal foil tape, Duct clamps, Flashlight, Work gloves]
 symptoms:
   - { label: "Is my vent clogged?", to: "signs-your-dryer-vent-is-clogged-quick-check" }
   - { label: "How do I clean it?", to: "4-brush-out-the-vent-run" }
   - { label: "Is my foil duct safe?", to: "foil-plastic-or-metal-which-duct-is-safe" }
   - { label: "Outside flap won't open", to: "5-clean-the-outdoor-vent-hood-and-flap" }
   - { label: "How often should I clean it?", to: "how-often-should-you-clean-a-dryer-vent" }
-  - { label: "Still slow after cleaning", to: "still-drying-slowly-after-cleaning" }
+  - { label: "Check Vent light is on", to: "check-vent-light-or-airflow-code-on-your-dryer" }
 faq:
   - q: "How do I know if my dryer vent is clogged?"
     a: "Common signs are clothes that need more than one cycle to dry, a dryer or laundry room that feels unusually hot or humid, a burning smell, lint around the outdoor vent, and an outdoor flap that barely opens while the dryer runs."
@@ -33,17 +34,23 @@ faq:
     a: "No. A screen over a dryer exhaust catches lint and clogs quickly. The outdoor hood should have a flap or damper that opens when the dryer runs and closes when it stops, to keep out weather and pests."
   - q: "Does a clogged vent matter on a gas dryer?"
     a: "Yes, even more so. A gas dryer sends combustion gases out through the vent, so a blocked vent can push them back into your home. Keep the vent clear and have a working carbon monoxide alarm near the laundry area."
+  - q: "What does the Check Vent light on my dryer mean?"
+    a: "It means the dryer's sensor has found restricted airflow, usually lint, a crushed duct or a blocked outdoor hood. Whirlpool, Maytag and GE use a Check Vent light or alert, LG shows d80, d90 or d95, and some Samsung models have a vent blockage test. Clean the full vent and check the duct for crushing."
+  - q: "Can I clean a dryer vent with a leaf blower?"
+    a: "It can help on a short, straight run once the duct is disconnected from the dryer: blow from inside toward the outdoor hood so lint leaves the house. It won't scrub off packed or sticky lint, so brush the duct first and finish with a vacuum."
 ---
+
+To clean a dryer vent, unplug the dryer (and shut the gas on a gas model), disconnect the duct, brush and vacuum it from both ends, and clear the outdoor hood so its flap swings freely. Do the full vent at least once a year, more often if drying slows or your dryer shows a Check Vent warning.
 
 Every load of laundry leaves lint behind. The lint screen catches most of it, but some always slips past and builds up in the **vent duct**, the **outdoor vent hood** and the **lint trap housing** inside the dryer. Lint is very flammable, and a clogged vent traps hot air right where that lint sits. That's why [dryer vent cleaning is a fire safety job](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical), not just a way to dry clothes faster.
 
-The good news: most vents take under an hour to clean with a brush kit and a vacuum. The keys are **cutting power (and gas) first**, cleaning **the whole path from the dryer to the outside**, and making sure the duct itself is the **right kind of metal**.
+Most vents take under an hour with a brush kit and a vacuum. The keys are **cutting power (and gas) first**, cleaning **the whole path from the dryer to the outside**, and making sure the duct itself is the **right kind of metal**.
 
 <figure><img src="/images/posts/dryer-vent-cleaning-airflow-path.svg" alt="Side view of a dryer vent path: lint screen inside the dryer, semi-rigid metal transition duct behind the dryer, rigid metal duct through the wall, and an outdoor hood with a flap and no screen, with the spots where lint builds up marked" width="640" height="400" loading="lazy" /><figcaption>Lint collects along the whole path, not just in the screen.</figcaption></figure>
 
 <div class="key"><strong>Quick answer</strong><p>Unplug the dryer (and shut the gas valve on a gas dryer), pull it out, and disconnect the duct. Brush and vacuum the duct from both ends, clear the outdoor hood so its flap swings freely, vacuum the lint trap housing, then reconnect with metal duct and check for strong airflow outside. Do it at least once a year.</p></div>
 
-> **Safety first:** Unplug an electric dryer before you touch the duct. Most US electric dryers run on **240 V**, so if you can't reach the plug, turn off the dryer's breaker. On a **gas dryer**, close the gas shutoff valve and move the dryer gently so you don't kink or strain the gas line. If you ever **smell gas**, don't touch any switches: leave the house and call your gas utility or 911 from outside. Wear gloves, since duct edges are sharp.
+> **Safety first:** Unplug an electric dryer before you touch the duct. Most US electric dryers run on **240 V**, so if you can't reach the plug, turn off the dryer's breaker. On a **gas dryer**, close the gas shutoff valve and move the dryer gently so you don't kink or strain the gas line. If you ever **smell gas**, don't touch any switches: leave the house and call your gas utility or 911 from outside. Wear gloves, since duct edges are sharp, and a dust mask, since you'll stir up a lot of fine lint.
 
 ## Signs your dryer vent is clogged: quick check
 
@@ -51,7 +58,7 @@ The good news: most vents take under an hour to clean with a brush kit and a vac
 2. **Feel the dryer and the room.** A dryer top or front that's unusually hot, or a laundry room that gets hot and humid, points to air that can't escape.
 3. **Go outside while the dryer runs.** The [flap on the outdoor hood should open](https://www.usfa.fema.gov/downloads/pdf/publications/clothes_dryer_fire_safety_flyer.pdf) and you should feel a strong stream of warm air. A weak puff, or a flap that doesn't move, means a blockage.
 4. **Look for lint.** Lint piled around the outdoor hood, behind the dryer or stuck in the flap is a clear sign.
-5. **Notice any smell.** A **burning smell** while drying means stop using the dryer until you've cleaned the vent and lint trap housing. Some newer dryers also show a vent or airflow warning: check your manual for what yours means.
+5. **Notice any smell.** A **burning smell** while drying means stop using the dryer until you've cleaned the vent and lint trap housing. Many newer dryers also warn you directly: see [Check Vent light or airflow code](#check-vent-light-or-airflow-code-on-your-dryer) below.
 
 ## 1. Clean the lint screen every load
 
@@ -96,13 +103,17 @@ This is the main job. A **dryer vent brush kit** has a round brush and flexible 
 5. Go outside and brush in from the **outdoor hood** too. Brushing from both ends pushes lint out instead of packing it deeper.
 6. Keep going until the brush comes back clean.
 
+**Vent higher than the dryer?** If the duct rises to a second-floor or attic-level wall cap, brushing down from the outside end lets gravity help, and lint falls toward the dryer opening where you can vacuum it.
+
+**Leaf blower or shop vac blowing:** on a short, straight run you can finish by blowing air from the indoor opening out through the hood (hold the flap open). Brush first, because air alone won't move packed lint, and never blow lint back toward the dryer.
+
 ## 5. Clean the outdoor vent hood and flap
 
 The outdoor end clogs often, and you can see it, so it's easy to check.
 
 **How:**
 
-1. Pull lint, leaves and any nests out of the hood by hand (wear gloves).
+1. Pull lint, leaves and any nests out of the hood by hand (wear gloves). Birds and rodents like the warm opening, so look up into the duct with a flashlight. If you find an active nest or droppings deep in the run, a vent service can clear it and fit a pest-proof hood.
 2. Make sure the **flap or damper swings open and closed freely**. Clean or replace a hood whose flap sticks.
 3. Remove any **screen or mesh** over the opening. Screens catch lint and should not be used on a dryer exhaust. A hood with a flap keeps pests out without trapping lint.
 4. Keep plants, snow and stored items clear of the hood.
@@ -123,11 +134,29 @@ Lint also falls past the screen into the slot it sits in, and some builds up ins
 
 **How:**
 
-1. Reattach the transition duct with clamps at both ends. Keep it as **short and straight** as you can, with no sags or kinks when you push the dryer back.
+1. Reattach the transition duct with clamps at both ends. Keep it as **short and straight** as you can, with no sags or kinks when you push the dryer back. Whirlpool suggests leaving **at least 4 inches** behind the dryer so the duct doesn't get crushed again.
 2. Seal joints in metal duct with **metal foil tape**, not cloth duct tape, which dries out and peels.
 3. Don't join duct sections with **screws** that poke into the airflow. They snag lint and start new clogs.
 4. Plug the dryer back in (and reopen the gas valve on a gas dryer, then check the connection the way your manual says).
 5. Run the dryer on an air-only or heat setting for a few minutes, then go outside. The flap should open and you should feel **strong, steady airflow**.
+
+## Check Vent light or airflow code on your dryer?
+
+Many newer dryers measure exhaust airflow and warn you before the vent is fully blocked. The warning means the problem is almost always **outside the drum**: lint in the duct, a crushed transition duct or a blocked outdoor hood.
+
+| Brand | What you see | What it means |
+| --- | --- | --- |
+| Whirlpool, Maytag, Amana | **Check Vent** light on the console | Airflow through the dryer is restricted. Not the same as the Clean Lint Screen light |
+| GE | **Check Vent** alert | The sensor detected low airflow, usually a blocked vent |
+| LG | **Flow Sense** indicator with **d80**, **d90** or **d95** | Exhaust restricted by about 80, 90 or 95 percent |
+| Samsung (models with the test) | Vent blockage test result **C8/C80** or **C9/C90** | Duct about 80 or 90 percent clogged. **0** or **End** means the duct is clear |
+
+**What to do:**
+
+1. Clean the lint screen and run the full cleaning steps above, including the outdoor hood.
+2. Replace any crushed, plastic or foil duct with 4-inch metal duct.
+3. On a Samsung that has it, rerun the vent blockage test with the drum empty and the door closed. The exact button combination varies by model, so check your manual. On other brands, run a normal load and see if the warning returns.
+4. If the warning keeps coming back with a clean, short duct, the hidden run inside the wall may be the problem. That's a job for a vent cleaning service, since appliance technicians usually don't clean house ductwork. For other dryer codes, see [how to read appliance error codes](/appliances/how-to-read-appliance-error-codes/).
 
 ## Foil, plastic or metal: which duct is safe?
 
@@ -157,7 +186,7 @@ If your dryer's manual gives a stricter schedule, follow it.
 
 If airflow outside is strong now but clothes still take too long:
 
-- **Check the load and settings.** Overloading, very wet loads and low heat cycles all slow drying.
+- **Check the load and settings.** Overloading, very wet loads and low heat cycles all slow drying. Our guide to a [dryer that takes too long](/appliances/dryer-takes-too-long/) covers the other causes, from moisture sensors to the washer's spin speed.
 - **Check the heat.** If the drum tumbles but the air stays cool, the issue is in the dryer, not the vent. See [why a dryer is not heating](/appliances/dryer-not-heating/) for the breaker, thermal fuse, heating element and gas igniter checks.
 - **Weak airflow even with a clean duct** can mean a hidden crush in the wall, a bird nest high in the run, or a run that's simply too long. That needs a closer look.
 

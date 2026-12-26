@@ -4,6 +4,7 @@ description: "What to do in the first seconds of a stovetop grease fire, how lon
 pubDate: 2026-12-17
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-17
+updatedDate: 2026-12-26
 category: home-safety
 subcategory: fire-safety
 tags: [grease fire, kitchen fire, cooking safety, fire extinguisher, oven fire, holiday cooking]
@@ -18,11 +19,29 @@ symptoms:
   - { label: "Flames are gone, now what?", to: "after-the-flames-go-out-keep-it-covered" }
   - { label: "The lid did not work", to: "if-the-lid-does-not-work" }
   - { label: "Fire inside the oven or microwave", to: "oven-and-microwave-fires-keep-the-door-shut" }
+  - { label: "Oil is smoking, no flames yet", to: "oil-is-smoking-stop-it-before-it-lights" }
+faq:
+  - q: "Can you put out a grease fire with water?"
+    a: "No. Water sinks under the hot oil, turns to steam instantly and throws burning oil out of the pan, which spreads the fire to you and the kitchen. Cover the pan and turn off the burner instead."
+  - q: "Does baking soda put out a grease fire?"
+    a: "Yes, on a small fire, if you pour on a lot of it. Use baking soda or salt only. Flour, baking powder and other baking products are not substitutes and can make it worse. A lid is still the better first choice."
+  - q: "How long should I leave the lid on a grease fire?"
+    a: "Until the pan is completely cool, which can take a long time. Safety groups give no set number of minutes. Lifting the lid early lets air back onto oil that is still hot enough to reignite."
+  - q: "What kind of fire extinguisher is for grease fires?"
+    a: "Use one labeled at least B or K. Class B covers flammable liquids including grease, and Class K is made for cooking oils and fats (most often in commercial kitchens). An extinguisher labeled only A will not work on a grease fire."
+  - q: "Can I use a glass lid to put out a grease fire?"
+    a: "Use a metal lid or a metal baking sheet if you can. Glass lids can shatter from the sudden heat of the flames."
+  - q: "Should I call 911 if I put out a grease fire myself?"
+    a: "Call 911 right away if the fire spreads beyond the pan or the room fills with smoke, and call from outside. If you used an extinguisher, call the fire department even if the fire is out."
 ---
 
-A grease fire gives you very little time and punishes the instinctive move. Most people reach for water or try to carry the pan to the sink, and both spread the fire. The right response is short and works in the order below: cover, cut the heat, wait.
+To put out a grease fire, slide a metal lid or baking sheet over the pan, turn off the burner, and leave the pan covered until it is completely cool. Never throw water on it and never carry the pan, because both spread burning oil across the kitchen.
 
-It matters most this week. Cooking is the leading cause of US home fires: an NFPA analysis put it at **49 percent of reported home fires**, and the NFPA's most recent figures say "roughly half." The same body ranks Christmas Day and Christmas Eve second and third, after Thanksgiving, for home cooking fires.
+A grease fire gives you very little time and punishes the instinctive move. The right response is short and works in the order below: cover, cut the heat, wait.
+
+<div class="key"><strong>Quick answer</strong><p>Cover the pan with a metal lid or baking sheet, turn the burner off and leave it alone until cool. If you have no lid and the fire is small, dump on plenty of baking soda or salt, or use an extinguisher labeled B or K. If flames spread past the pan, get out and call 911.</p></div>
+
+It matters most around the holidays. Cooking is the leading cause of US home fires: an NFPA analysis put it at **49 percent of reported home fires**, and the NFPA's most recent figures say "roughly half." The same body ranks Christmas Day and Christmas Eve second and third, after Thanksgiving, for home cooking fires.
 
 > **Safety first:** If the fire is bigger than the pan, is climbing the wall or cabinets, or the kitchen is filling with smoke, get everyone out, close the door behind you and call 911 from outside. A pan is replaceable. Do not let the fire get between you and the way out.
 
@@ -32,7 +51,7 @@ It matters most this week. Cooking is the leading cause of US home fires: an NFP
 
 Fire needs oxygen, and a lid takes it away. The Consumer Product Safety Commission (CPSC) puts it in one sentence: "Slide a pan lid over flames to smother a grease or oil fire, then turn off the heat and leave the lid in place until the pan cools."
 
-1. **Grab the lid or a baking sheet.** A metal lid that fits is best. A flat baking sheet works on a pan whose lid is not handy. The U.S. Fire Administration (USFA) says to keep one of the two nearby whenever you cook for exactly this reason.
+1. **Grab the lid or a baking sheet.** A metal lid that fits is best. A flat baking sheet works on a pan whose lid is not handy. Avoid a glass lid if you have a choice, since the sudden heat can crack it. The U.S. Fire Administration (USFA) says to [keep one of the two nearby](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/) whenever you cook for exactly this reason.
 2. **Protect your hand.** Illinois Extension says to wear an oven mitt before you reach over the pan.
 3. **Slide it on from the side.** Sliding, rather than dropping it from above, keeps your arm out of the flames and avoids splashing burning oil.
 4. **Turn the burner off.** The lid stops the flames; turning off the heat stops the oil from getting any hotter.
@@ -49,7 +68,7 @@ None of the sources we read gives a number of minutes, and you should not trust 
 
 Sometimes there is no lid in reach, or flames have already spread past the rim. You have three options, in this order.
 
-**Baking soda or salt, for a small fire.** Illinois Extension says to "use salt or baking soda to extinguish small grease fires," and the CPSC recommends baking soda for food fires. Pour it on generously. This only works on a small fire, and it is not a substitute for the lid.
+**Baking soda or salt, for a small fire.** Illinois Extension says to "use salt or baking soda to extinguish small grease fires," and the CPSC recommends baking soda for food fires. Pour it on generously, by the handful or straight from the box. This only works on a small fire, and it is not a substitute for the lid. Make sure it really is baking soda: baking powder looks the same and does not do the job.
 
 **A fire extinguisher, if it is the right kind.** Illinois Extension says a kitchen extinguisher should be labeled "at least B or K," and warns that one with only a class A label "will not work on a grease fire." Use the [PASS method](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/) from at least 6 feet back: pull the pin, aim low at the base of the fire, squeeze slowly, and sweep side to side. Our guide on [how to use a fire extinguisher](/home-safety/how-to-use-fire-extinguisher/) covers the classes and placement.
 
@@ -59,16 +78,27 @@ Sometimes there is no lid in reach, or flames have already spread past the rim. 
 
 **Water.** Illinois Extension explains that water "vaporizes instantly, changing to superheated steam," which throws burning oil out of the pan. An NFPA report on home cooking fires describes a fatal fire in Maine where the occupant threw water on a cooking fire and "this caused the fire to spread."
 
-**Flour.** It sits in the same cupboard as baking soda, but it is not a substitute. The CPSC says plainly: "Never use water or flour on cooking fires."
+**Flour.** It sits in the same cupboard as baking soda, but it is not a substitute. The CPSC says plainly: "Never use water or flour on cooking fires." The same goes for baking powder and other baking products. Only baking soda and salt belong on a grease fire.
 
 **Carrying the pan.** The CPSC says "Never carry the pan outside." Burning oil sloshes onto you, the floor and anything you pass on the way.
+
+## Oil is smoking: stop it before it lights
+
+Grease fires almost never start without warning. Oil heats, starts to smoke, and if the heat stays on it can burst into flame. Animal fats such as lard start to smoke at a lower temperature than most vegetable oils, so a pan of bacon fat can reach that point sooner than you expect.
+
+**Do this when you see smoke:**
+
+- **Turn the burner off** and slide the pan to a cool burner if it is not burning. The USFA says to turn the burner off as soon as you see smoke or the grease starts to boil.
+- **Do not add food or water** to smoking oil. Water turns to steam in hot oil and throws the oil out of the pan.
+- **Keep the lid within reach** until the oil has cooled down.
+- **For deep frying in a pot,** use a heavy pot with a lid and a clip-on thermometer so you can see the temperature instead of guessing.
 
 ## Oven and microwave fires: keep the door shut
 
 These are easier than a pan fire, because the appliance is already a closed box. Opening the door is the mistake. Illinois Extension notes that opening the door of an oven or microwave "feeds oxygen to the fire."
 
 - **Oven or broiler:** turn off the heat and keep the door closed. If flames do not go out, call the fire department. The NFPA says to open the door only once you are confident the fire is completely out, and to stand to the side as you do.
-- **Microwave:** keep the door closed, turn it off and unplug it, per Illinois Extension.
+- **Microwave:** keep the door closed, turn it off and unplug it, per Illinois Extension. If yours sparks or flashes while it runs, even without a fire, see our guide to a [microwave sparking](/appliances/microwave-sparking/) before using it again.
 
 ## Before the next holiday meal
 

@@ -1,9 +1,10 @@
 ---
 title: "How Much Does It Cost to Run a Space Heater?"
-description: "Work out what your space heater really costs per hour, day and month with one simple formula, a cost table, honest comparisons and safety tips."
+description: "A 1,500 W space heater costs about 28 cents an hour at the US average rate. See the formula, cost by wattage and hours, and how it compares with central heat."
 pubDate: 2026-11-15
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-15
+updatedDate: 2026-12-26
 category: solar-power
 subcategory: electric-bill-reduction
 tags: [space heater, electricity cost, kwh, electric bill, heating, energy saving]
@@ -30,13 +31,15 @@ faq:
     a: "It can be, if you heat one small room and turn the whole house thermostat down. It's usually not cheaper per unit of heat than a heat pump, which can move 2 to 3 times more heat per kWh in mild weather. Comparing against gas depends on your local gas and electric prices."
   - q: "Are some space heaters more efficient than others?"
     a: "Almost every electric resistance heater, whether ceramic, oil-filled or infrared, turns close to 100% of its electricity into heat. A 1,500 W model of any type makes about the same heat. Differences in cost come from thermostats, timers and how well they spread heat where you sit."
+  - q: "How much does a space heater add to the monthly electric bill?"
+    a: "A 1,500 W heater on high uses 1.5 kWh an hour. At 4 hours a day for 30 days that's 180 kWh; at 8 hours a day it's 360 kWh. Multiply by your rate per kWh: at an example rate of $0.16 that's about $29 or $58 a month. A thermostat that cycles the element off brings the real number down."
   - q: "Does the low setting really save money?"
     a: "Yes, if the room stays warm enough. A low setting of about 750 W uses half the electricity per hour of a 1,500 W high setting. A built-in thermostat also saves money by switching the heating element off once the room reaches the set temperature."
 ---
 
-A plug-in space heater turns electricity straight into heat, so its running cost comes down to three numbers: **how many watts it draws**, **how many hours it actually heats**, and **what you pay per kilowatt-hour (kWh)**. Multiply them together and you have your answer.
+A typical 1,500 W space heater on high uses **1.5 kWh every hour**, which costs about **28 cents an hour** at the US average home electricity rate of roughly 18.6 cents per kWh (EIA, October 2026). Run it 8 hours a day and that's about **$2.24 a day**, or around **$67 a month** at full power.
 
-Most portable heaters max out at **1,500 W** on a standard 120 V outlet, which is **1.5 kWh for every hour** at full power. Whether that hour costs you a few cents or close to half a dollar depends on **the rate on your own bill**, so this guide shows the method, then worked examples with clearly stated example rates.
+Your real number comes down to three things: **how many watts it draws**, **how many hours the element actually heats**, and **what you pay per kilowatt-hour (kWh)**. Rates vary widely by state, so this guide shows the method, then worked examples and tables with clearly stated example rates.
 
 <figure><img src="/images/posts/cost-to-run-space-heater-formula.svg" alt="Four step formula: heater watts divided by 1,000 gives kilowatts, times hours gives kWh, times your rate per kWh gives cost. Example: 1,500 W is 1.5 kW, times 5 hours is 7.5 kWh, times an example rate of $0.16 is $1.20" width="640" height="360" loading="lazy" /><figcaption>Watts to kW, times hours, times your rate. The example uses an assumed $0.16 per kWh.</figcaption></figure>
 
@@ -67,7 +70,7 @@ If the label only lists amps, multiply amps by volts to get watts (12.5 A × 120
 
 ## 2. Find your electricity rate
 
-Look on your electric bill for the price per kWh. Rates vary a lot by state, utility and season, so don't rely on someone else's number.
+Look on your electric bill for the price per kWh. Rates vary a lot by state, utility and season, so don't rely on someone else's number. In the US Energy Information Administration's October 2026 figures, the average home rate was about 18.6 cents per kWh, but states ranged from under 13 cents (Utah) to over 30 cents (Rhode Island, California and Massachusetts), with Hawaii near 50 cents. The same heater can cost nearly three times as much to run in one state as in another.
 
 - **All-in rate:** many bills split the price into supply (generation) and delivery charges. For a realistic figure, divide the **total electric charges** by the **kWh used** that month. Leave out fixed monthly fees if you want to be precise.
 - **Tiered or time-of-use plans:** your rate may be higher in certain hours or above a monthly usage limit. Use the rate that applies when the heater runs.
@@ -103,13 +106,35 @@ These numbers assume the heater runs at **full 1,500 W the whole time**, so trea
 | 8 hours a day for a month | 360 | $43.20 | $57.60 | $72.00 | $108.00 |
 | 12 hours a day for a month | 540 | $64.80 | $86.40 | $108.00 | $162.00 |
 
-For a 750 W low setting, halve every number in the table.
+For a 750 W low setting, halve every number in the table. Over a heating season, the hours add up: 4 hours a day for 5 months (about 150 days) is 900 kWh, or **$144 at $0.16 per kWh**.
+
+## Cost by wattage (8 hours a day)
+
+Not every heater is 1,500 W. Small desk heaters and low settings draw less. This table uses an example rate of **$0.16 per kWh** and assumes the element runs the whole 8 hours.
+
+| Heater or setting | Per hour | Per day (8 h) | Per month (30 days) |
+| --- | --- | --- | --- |
+| 500 W (small personal heater) | $0.08 | $0.64 | $19.20 |
+| 750 W (typical low setting) | $0.12 | $0.96 | $28.80 |
+| 1,000 W | $0.16 | $1.28 | $38.40 |
+| 1,500 W (typical high setting) | $0.24 | $1.92 | $57.60 |
+
+A smaller heater only saves money if it keeps you warm enough. In a large or drafty room it may run nonstop and still leave you cold.
+
+## Does the type of heater change the cost?
+
+Not much per hour. Ceramic, oil-filled, infrared and fan heaters at the same wattage use the same electricity and make about the same heat. Claims that one model "cuts your bill in half" usually describe heating a smaller space or running less, not a more efficient element. What does change the cost is how the heat reaches you:
+
+- **Radiant (infrared) heaters** warm the people and objects in front of them, so the US Department of Energy notes they suit short stays when you can sit in their line of sight.
+- **Oil-filled radiators** store some heat in their fluid, so they cycle on and off less often and give steadier warmth.
+- **A built-in thermostat** matters more than the heater type: it stops the heater from overheating the room and wasting power.
+- **Right size for the room.** An oversized heater wastes energy; most manufacturers list the room size a model is meant for.
 
 ## 5. Compare it with your central heat
 
 Electric resistance heaters convert close to **100% of their electricity into heat**. That sounds ideal, but it doesn't make them the cheapest heat per unit. One kWh through a space heater gives you about 3,412 BTU of heat, and that's the ceiling.
 
-- **Heat pump:** a heat pump [moves heat from outside](https://www.energystar.gov/products/air_source_heat_pumps) rather than making it, so in mild weather it can deliver roughly **2 to 3 times more heat per kWh** than a space heater, sometimes more. The advantage shrinks in very cold weather. For heating the whole house, a working heat pump is usually cheaper per unit of heat.
+- **Heat pump:** a heat pump [moves heat from outside](https://www.energystar.gov/products/air_source_heat_pumps) rather than making it, so in mild weather it can deliver roughly **2 to 3 times more heat per kWh** than a space heater, sometimes more. The advantage shrinks in very cold weather. For heating the whole house, a working heat pump is usually cheaper per unit of heat. See [heat pump vs furnace](/hvac/heat-pump-vs-furnace/) for how the two compare.
 - **Electric furnace or baseboard heat:** these are also resistance heat, so the cost per unit of heat is about the same as a space heater.
 - **Gas furnace:** whether gas is cheaper depends on your local gas and electric prices. Compare using your own bills.
 
@@ -135,6 +160,8 @@ Electric resistance heaters convert close to **100% of their electricity into he
 5. **Don't leave it running unattended** or while you sleep, unless the manufacturer's instructions say that model is designed for it.
 6. **Place it on a hard, level floor**, away from walkways, water and wet areas such as bathrooms (unless it's rated for that use).
 7. **Check the plug and outlet.** If either feels hot after running a while, stop using that outlet. See [what to do about a warm or hot outlet](/home-safety/outlet-warm-hot/).
+
+For more placement and buying tips, see our full [space heater safety guide](/home-safety/space-heater-safety/).
 
 Because one heater uses most of a 15 A circuit, running a second heater, a microwave or a hair dryer on the same circuit can trip the breaker.
 

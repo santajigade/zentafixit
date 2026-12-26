@@ -462,3 +462,13 @@ https://www.samsung.com/us/support/troubleshoot/TSG10013631/  # android-battery-
 https://cadet.glendimplexamericas.com/en-us/support/technical-troubleshooting  # baseboard-heater-not-working
 https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows  # usb-not-recognized
 https://www.samsung.com/us/support/answer/ANS00060149/  # refrigerator-water-filter
+https://support.microsoft.com/en-us/windows/deployment/install-upgrade/fix-issues-by-reinstalling-the-current-version-of-windows  # windows-11-update-stuck
+https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/  # how-to-put-out-a-grease-fire
+https://www.energystar.gov/products/freezers  # garage-refrigerator-cold-weather
+https://www.hotwater.com/info-center/water-heater-leaking.html  # water-heater-leaking
+https://www.outagamie.gov/files/assets/county/v/1/hhs-ph/documents/preventing-and-thawing-frozen-pipes.pdf  # frozen-outdoor-faucet
+https://www.hotwater.com/info-center/how-to-light-a-pilot-light.html  # water-heater-pilot-light-out
+https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project  # ice-dams-on-roof
+https://solutions.moen.com/Article_Library/Shower_Faucet:_Leaking-_PosiTemp_Valve  # leaking-shower-faucet
+https://www.se.com/us/en/faqs/FA158934/  # ups-for-wifi-router
+https://products.geappliances.com/appliance/gea-support-search-content?contentId=21058  # water-softener-not-working

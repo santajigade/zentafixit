@@ -1,9 +1,10 @@
 ---
-title: "Water Heater Pilot Light Won't Stay Lit? 8 Causes and Fixes"
-description: "Why a gas water heater pilot light goes out or won't stay lit: hold time, a dirty flame, the thermocouple, vapor sensor, venting and gas supply."
+title: "Water Heater Pilot Light Keeps Going Out? 8 Fixes"
+description: "Why a gas water heater pilot light keeps going out or won't stay lit, how to relight it safely, and fixes for the thermocouple, air screen, vent and gas."
 pubDate: 2026-11-14
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-14
+updatedDate: 2026-12-26
 category: appliances
 subcategory: water-heaters
 tags: [water heater, pilot light, thermocouple, gas water heater, fvir, no hot water]
@@ -20,6 +21,8 @@ symptoms:
   - { label: "Goes out on windy days", to: "6-draft-or-venting-problems" }
   - { label: "No spark or no flame at all", to: "pilot-wont-light-at-all" }
 faq:
+  - q: "How do I relight a water heater pilot light?"
+    a: "Turn the gas control knob to OFF and wait the time on the tank label (often 5 to 10 minutes). Turn it to PILOT, push it in and hold it, light the pilot with the igniter button, keep holding for the time the label gives, then release slowly and turn the knob to ON. Never try if you smell gas."
   - q: "Is it dangerous if my water heater pilot light keeps going out?"
     a: "The heater is designed to shut off the gas when the pilot goes out, so a cold pilot alone is not a leak. The risk comes from relighting with gas in the air, or from a venting problem that also lets carbon monoxide into the house. If you smell gas, do not relight. Leave and call your gas utility from outside."
   - q: "How long should I hold the pilot button down?"
@@ -34,9 +37,9 @@ faq:
     a: "If the heater is near the end of its usual life (often around 8 to 12 years for a gas tank), is leaking, or needs a new gas control valve, replacement is often the better value. Ask your plumber to price both."
 ---
 
-A gas water heater's pilot is a small flame that stays lit to light the main burner. A safety device next to it, usually a **thermocouple**, tells the gas valve the flame is there. If the valve doesn't get that signal, it shuts off the gas, and the pilot won't stay lit.
+A water heater pilot light that keeps going out is most often caused by **a worn or misaligned thermocouple, a weak or dirty pilot flame, or not holding the pilot knob long enough** when you relight. On newer sealed heaters, a **tripped flammable vapor sensor or a clogged air intake screen** is also common, and drafts, venting and gas supply problems cover most of the rest.
 
-Most of the time the cause is simple: **not holding the pilot knob long enough, a dirty or weak pilot flame, or a worn or misaligned thermocouple**. On newer sealed heaters, a **tripped flammable vapor sensor or a clogged air intake screen** is also common. Drafts, venting and gas supply problems cover most of the rest.
+The pilot is a small flame that lights the main burner. A safety device next to it, usually a **thermocouple**, tells the gas valve the flame is there. If the valve doesn't get that signal, it shuts off the gas, so the pilot can't stay lit until the cause is fixed.
 
 <figure><img src="/images/posts/water-heater-pilot-light-out-parts.svg" alt="Diagram of a gas water heater pilot system: gas shutoff valve on the supply pipe, gas control valve with knob and pilot button on the tank, pilot tube and thermocouple running down to the burner, the pilot flame with the thermocouple tip in it, the main burner and the air intake screen at the base" width="640" height="440" loading="lazy" /><figcaption>The thermocouple tip has to sit in the pilot flame for the gas valve to stay open.</figcaption></figure>
 
@@ -56,6 +59,20 @@ Most of the time the cause is simple: **not holding the pilot knob long enough, 
     - **Lights but goes out when you release the knob?** Hold time, flame or thermocouple (causes 1, 2, 3 and 8).
     - **Stays lit, then goes out hours or days later?** Draft, venting, the vapor sensor or the air screen (causes 5 and 6).
 
+## How to relight a water heater pilot light
+
+The steps below are the usual sequence on a standard tank heater. Your **lighting label** is the final word, because wait times, hold times and knob markings differ by brand and model.
+
+1. **Smell around the heater first.** Any gas smell: stop, leave and call from outside.
+2. **Turn the gas control knob to OFF** and wait the full time on the label so leftover gas clears. A.O. Smith, for example, says to [wait at least 10 minutes](https://www.hotwater.com/info-center/how-to-light-a-pilot-light.html) on its heaters.
+3. **Turn the knob to PILOT and push it in.** On many valves it only turns to PILOT when pushed down slightly.
+4. **Light the pilot while holding the knob in.** Press the igniter (spark) button. On A.O. Smith heaters with electronic ignition you press the ignite button about once per second for up to 90 seconds, until the pilot lights or the status light starts flashing. On older heaters without an igniter, the label may tell you to use a long lighter through the lighting port.
+5. **Keep holding the knob** for the full time on the label (often about a minute), so the thermocouple heats up.
+6. **Release slowly** and check through the window that the pilot is still lit.
+7. **Turn the knob to ON** and set the temperature. You should hear the main burner light.
+
+If it won't light or stay lit after two or three tries, stop. Repeated attempts can let gas build up. Work through the causes below or call a pro.
+
 ## 1. Not holding the pilot knob long enough
 
 When you light the pilot, the thermocouple has to heat up before it makes enough signal to hold the gas valve open. Release the knob too soon and the pilot goes out, even when every part is fine.
@@ -66,7 +83,7 @@ When you light the pilot, the thermocouple has to heat up before it makes enough
 - If it goes out, turn the knob to OFF and wait the time the label gives before trying again. Don't keep clicking the igniter with gas flowing.
 - If it goes out every time after a proper hold, move on to causes 2 and 3.
 
-Once it holds, turn the knob from PILOT to ON and [set the temperature dial](https://basc.pnnl.gov/diy-guides/check-water-heater-temperature). For other reasons a tank runs cold, see our [no hot water troubleshooting guide](/appliances/no-hot-water/).
+Once it holds, turn the knob from PILOT to ON and [set the temperature dial](https://basc.pnnl.gov/diy-guides/check-water-heater-temperature). For other reasons a tank runs cold, see our [no hot water troubleshooting guide](/appliances/no-hot-water/), or our guide to a [water heater that's not hot enough](/appliances/water-heater-not-hot-enough/) if the pilot stays lit but showers run lukewarm.
 
 ## 2. A weak or dirty pilot flame
 
@@ -89,7 +106,7 @@ This is one of the most common reasons a pilot lights but won't stay lit. The th
 - Replacement thermocouples are inexpensive, usually under $30. On older open-door heaters, a handy homeowner can swap one with the gas off, following the part's instructions.
 - On most newer sealed heaters, the thermocouple is part of a burner or pilot assembly behind a gasketed door. Call a plumber or gas technician so the door is resealed correctly.
 
-Some newer heaters use a **thermopile** (a stronger version of a thermocouple) that powers an electronic gas valve. These often have a status light that blinks codes. Check your manual for what each pattern means.
+Some newer heaters use a **thermopile** (a stronger version of a thermocouple) that powers an electronic gas valve. These often have a status light that blinks codes. On A.O. Smith electronic models, a status light flashing about once per second is the normal "working" signal; other patterns point to a fault. Check your manual for what each pattern means on your brand.
 
 ## 4. A clogged pilot tube or orifice
 
@@ -111,11 +128,12 @@ Most newer tank gas heaters are **FVIR** (flammable vapor ignition resistant) mo
 
 ## 6. Draft or venting problems
 
-A gas heater needs a steady supply of combustion air and a vent that carries exhaust outside. Wind blowing down the vent, a missing vent cap, a door that slams nearby, or strong exhaust fans in a tight house can pull or push air the wrong way and snuff the pilot.
+A gas heater needs a steady supply of combustion air and a vent that carries exhaust outside. Wind blowing down the vent, a missing vent cap, a door that slams nearby, or strong exhaust fans in a tight house can pull or push air the wrong way and snuff the pilot. A heater squeezed into a small closet with no air openings can also run short of combustion air.
 
 **Fix:**
 
 - Note when it goes out. Windy days, a running clothes dryer or bathroom fans are strong clues.
+- Keep the area around the heater clear, and don't block louvers on a closet door or any combustion air openings.
 - Check that the vent pipe on top of the heater is connected, sloped upward and not rusted through, and that the vent cap outside is in place (look from the ground).
 - If you have a draft hood (the metal collar on top of the tank), a pro can check whether exhaust is being pulled up the vent or spilling into the room.
 
@@ -129,6 +147,8 @@ If gas isn't reaching the heater, the pilot can't light or stay lit.
 
 - Check the shutoff valve on the gas line to the heater. On a typical quarter-turn valve, the handle in line with the pipe means open.
 - See whether other gas appliances (stove, furnace) work. If none do, call your gas utility.
+- Look at the flexible gas connector behind the heater. If it's kinked or crushed, have it replaced.
+- **Low gas pressure** can give a weak pilot that dies when other gas appliances run. Only a gas technician or your utility can test pressure with a gauge.
 - On propane, check the tank level. An empty or nearly empty tank is a common cause. Many suppliers need to check the system for leaks after a tank runs empty.
 
 ## 8. A faulty gas control valve
@@ -154,4 +174,4 @@ Call a licensed plumber or gas technician if:
 - The thermocouple or burner sits behind a sealed combustion door.
 - You see soot, scorch marks or melted parts near the burner door or the vent.
 - Your CO alarm has sounded, or the pilot goes out with wind or fans running.
-- The heater is also leaking or is near the end of its life.
+- The heater is also [leaking from the tank or fittings](/appliances/water-heater-leaking/) or is near the end of its life.

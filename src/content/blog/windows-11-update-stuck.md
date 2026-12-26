@@ -1,9 +1,10 @@
 ---
-title: "Windows 11 Update Stuck? 8 Fixes That Work"
-description: "Windows 11 update stuck at a percentage or on Working on updates? Learn how long to wait, then free space, clear the update cache and use Safe Mode."
+title: "Windows 11 Update Stuck? 10 Fixes That Work"
+description: "Windows 11 update stuck at 0%, 100% or Working on updates? Learn how long to wait, then free space, clear the cache, repair system files and fix error codes."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: pc-laptops
 subcategory: windows-problems
 tags: [windows 11, windows update, stuck update, safe mode, troubleshooting, pc]
@@ -17,7 +18,7 @@ symptoms:
   - { label: "Download stuck in Settings", to: "4-pause-and-resume-updates" }
   - { label: "Fails with a low space warning", to: "2-free-up-disk-space" }
   - { label: "Same update fails again and again", to: "6-clear-the-windows-update-download-cache" }
-  - { label: "Stuck on Working on updates", to: "7-use-safe-mode-to-remove-a-bad-update" }
+  - { label: "Stuck on Working on updates", to: "8-use-safe-mode-to-remove-a-bad-update" }
   - { label: "Restart loop or won't boot", to: "stuck-in-a-restart-loop-or-wont-boot" }
 faq:
   - q: "How long should a Windows 11 update take?"
@@ -28,13 +29,17 @@ faq:
     a: "The most common reasons are too little free disk space, a corrupted download in the update cache, a connected device or driver that conflicts, or a third-party antivirus program. Free up space, clear the cache and try again with extra devices unplugged."
   - q: "Can I stop a Windows 11 update?"
     a: "While it's downloading, yes. Go to Settings, Windows Update and choose Pause updates. Once it's installing on the restart screen, you can't safely cancel it. Let it finish or roll back by itself."
+  - q: "Why is my Windows 11 update stuck at 0%?"
+    a: "An update that never leaves 0% usually can't download. Check your internet connection, turn off any VPN, make sure the date and time are set automatically and free up disk space. If it still sits at 0%, clear the update cache and check for updates again."
+  - q: "What does Reinstall now under Fix problems using Windows Update do?"
+    a: "It downloads and reinstalls the version of Windows 11 you already have, repairing system files and components. Microsoft says it keeps your apps, files and settings. Find it in Settings > System > Recovery. Keep the PC plugged in and online until it finishes."
   - q: "Will I lose my files if a Windows update fails?"
     a: "Normally no. A failed update rolls back and your files stay in place. Problems are rare, but that's exactly why it's smart to back up important files before any big update or repair."
 ---
 
-A Windows 11 update can look stuck in two places: in **Settings**, where the download or install percentage stops moving, or on the **blue restart screen** that says "Working on updates" or similar. Very often it isn't stuck at all, just slow.
+If your Windows 11 update is stuck, give it up to 2 hours with no progress, then restart the PC, free up disk space and clear the update download cache. Those three steps fix most stuck updates, and big feature updates are often just slow rather than frozen.
 
-When it really has stalled, the cause is usually **too little disk space**, a **corrupted download**, a **connected device getting in the way**, or a **bad update that needs removing**. Work through the fixes below in order.
+An update can stall in two places: in **Settings**, where the download or install percentage stops moving, or on the **blue restart screen** that says "Working on updates". When it really has stalled, the cause is usually **too little disk space**, a **corrupted download**, a **connected device getting in the way**, or a **bad update that needs removing**. Work through the fixes below in order.
 
 <figure><img src="/images/posts/windows-11-update-stuck-flow.svg" alt="Flowchart: first wait at least 2 hours with no change; if the update is stuck inside Settings, check space, pause and resume, run the troubleshooter and clear the cache; if it is stuck on the restart screen, force a restart, then use Safe Mode or remove the update" width="640" height="440" loading="lazy" /><figcaption>Where the update is stuck decides which fixes to try first.</figcaption></figure>
 
@@ -48,6 +53,15 @@ When it really has stalled, the cause is usually **too little disk space**, a **
 2. **Watch the drive activity light** if your PC has one. Flickering means it's still working.
 3. **On the restart screen**, a moving spinner alone doesn't prove progress, but a percentage that changes does.
 4. **Wait at least 2 hours** with no change at all, longer on an older PC with a hard drive. If nothing has moved by then, it's time to act.
+
+Where the number stops gives a clue to the cause:
+
+| Where it's stuck | What it usually means | Try first |
+|---|---|---|
+| Downloading at 0% | The download can't start: connection, VPN, wrong clock or low space | Fixes 1, 2 and 4 |
+| Somewhere from 1% to 99% | A slow or damaged download, or a big update still unpacking | Wait, then fixes 4, 5 and 6 |
+| 100% or "Working on updates" after a restart | Windows is installing or can't finish one step | Wait, then fixes 1, 3 and 8 |
+| Fails with an error code | A specific fault Windows has logged | See the error code table below |
 
 ## 1. Restart the PC properly
 
@@ -70,7 +84,7 @@ A restart clears a hung download or a background service that has stopped respon
 3. Check **Cleanup recommendations** for large unused files and apps.
 4. Move photos and videos to an external drive if you're still tight. As a rule of thumb, aim for 20 GB or more free before a feature update.
 
-## 3. Disconnect peripherals and external drives
+## 3. Disconnect devices, VPNs and extra security software
 
 External drives, USB sticks, SD cards, docks and some older accessories can [confuse an update](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows), especially a feature update that checks your hardware.
 
@@ -78,7 +92,9 @@ External drives, USB sticks, SD cards, docks and some older accessories can [con
 
 - Unplug everything except the keyboard, mouse and (for a desktop) the monitor.
 - Remove SD cards and disconnect docking stations.
-- Restart and try the update again. Plug things back in once it's done.
+- Disconnect from any VPN, and temporarily turn off third-party antivirus or firewall software. Windows Security can stay on.
+- Restart and try the update again. Plug things back in and turn your software back on once it's done.
+- Still failing? A **clean boot** starts Windows with only Microsoft services. Search Start for **System Configuration**, open the **Services** tab, tick **Hide all Microsoft services**, click **Disable all**, then restart and update. Undo these changes afterward.
 
 ## 4. Pause and resume updates
 
@@ -92,6 +108,8 @@ If the download is stuck at a percentage in Settings, pausing resets the downloa
 4. Go back to Windows Update, click **Resume updates**, then **Check for updates**.
 
 Also check your internet connection. A weak or metered connection can make a download crawl. You can see whether a connection is set as metered under **Settings > Network & internet**, then your Wi-Fi or Ethernet properties.
+
+Check the clock too. A wrong date or time can stop Windows from reaching the update servers. Open **Settings > Time & language > Date & time**, turn on **Set time automatically** and **Set time zone automatically**, then click **Sync now**.
 
 ## 5. Run the Windows Update troubleshooter
 
@@ -120,7 +138,35 @@ Windows stores update files in a folder before installing them. If a download is
 5. Back in Services, right-click **Windows Update** and choose **Start**.
 6. Restart, then go to Settings > Windows Update and click **Check for updates**.
 
-## 7. Use Safe Mode to remove a bad update
+## 7. Repair Windows system files
+
+If updates keep failing with errors like 0x80070057 or 0x80080005, damaged system files may be the cause. Windows has two built-in repair tools that fix them without touching your personal files.
+
+**Fix:**
+
+1. Search Start for **Terminal** (or Command Prompt), right-click it and choose **Run as administrator**.
+2. Type `DISM.exe /Online /Cleanup-image /Restorehealth` and press Enter. It can sit on one percentage for several minutes. Let it finish.
+3. Type `sfc /scannow` and press Enter. Wait for the verification to reach 100%.
+4. Restart, then check for updates again.
+
+If Windows also reports drive errors, run `chkdsk /f C:` from the same window and accept the offer to check the drive at the next restart.
+
+## Common Windows Update error codes
+
+If Windows Update shows a code instead of hanging silently, the code points you to the right fix. These are the causes Microsoft lists for the most common ones:
+
+| Error code | Usual cause | What to do |
+|---|---|---|
+| 0x800705b4 | Download timed out or was interrupted | Check the connection, turn off third-party antivirus briefly, restart (fixes 3 and 4) |
+| 0x8007000d | Corrupted update files | Run the troubleshooter and clear the cache (fixes 5 and 6) |
+| 0x80240034 | Update stuck installing | Make sure the Windows Update service is running, run the troubleshooter (fixes 5 and 6) |
+| 0x800f0922 | Low disk space or a VPN in the way | Free up space and disconnect the VPN (fixes 2 and 3) |
+| 0x80070057 or 0x80080005 | Damaged files or settings | Repair system files (fix 7) |
+| 0xC1900101 | A driver that isn't compatible | Update or remove the display and network drivers, try a clean boot (fix 3) |
+| 0x80070005 | Access denied | Sign in with an administrator account, pause antivirus briefly |
+| 0x80070002 | Install failed partway | Restart, run the troubleshooter, check disk space |
+
+## 8. Use Safe Mode to remove a bad update
 
 If Windows gets stuck on the restart screen every time, or starts but misbehaves after an update, Safe Mode loads only the basics so you can remove the update.
 
@@ -132,7 +178,7 @@ If Windows gets stuck on the restart screen every time, or starts but misbehaves
 4. In Safe Mode, you can remove an update from **Settings > Windows Update > Update history > Uninstall updates**.
 5. Restart normally. Pause updates for a week if the same update keeps causing trouble.
 
-## 8. Install the update manually
+## 9. Install the update manually
 
 If one update refuses to install through Windows Update, you can install it another way.
 
@@ -144,12 +190,26 @@ If one update refuses to install through Windows Update, you can install it anot
 
 Drivers can block updates too. See our guide on how to [update drivers in Windows 11](/pc-laptops/update-drivers-windows-11/).
 
+## 10. Reinstall your current version of Windows
+
+When updates keep failing and the fixes above haven't helped, Windows 11 can repair itself through Windows Update. Microsoft says [reinstalling the current version](https://support.microsoft.com/en-us/windows/deployment/install-upgrade/fix-issues-by-reinstalling-the-current-version-of-windows) keeps your apps, files and settings while it repairs system files and components.
+
+**Fix:**
+
+1. Open **Settings > System > Recovery**.
+2. Under **Fix problems using Windows Update**, click **Reinstall now**.
+3. Choose whether the PC should restart on its own after the install, then click **OK**.
+4. Keep the PC plugged in and online until it finishes. It's a large download, so expect it to take a while.
+
+If you don't see the option, your PC may be managed by work or school, or it may need newer updates first. Windows Update itself sometimes offers the same repair after a failed update, with a **Reinstall now** button.
+
 ## Stuck in a restart loop or won't boot?
 
-- Let the recovery screen appear (see fix 7), then go to **Troubleshoot > Advanced options**.
+- Let the recovery screen appear (see fix 8), then go to **Troubleshoot > Advanced options**.
 - Try **Uninstall Updates** first.
 - Try **System Restore** if it's available, and pick a restore point from before the update. Your personal files are not affected.
 - **Startup Repair** can fix some boot problems on its own.
+- If you see a blue error screen with a stop code, our [blue screen of death guide](/pc-laptops/blue-screen-of-death/) explains what to try next. For a blank screen after the update, see [Windows 11 black screen fixes](/pc-laptops/windows-11-black-screen/).
 - If none of those work, a reset may be needed. Choose the option to keep your files, but expect to reinstall apps.
 
 ## When to call a pro

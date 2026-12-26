@@ -1,9 +1,10 @@
 ---
-title: "iPhone Overheating? 8 Causes and Fixes"
-description: "Why your iPhone gets hot (charging, games, sun, a new update, weak signal or a busy app) and how to cool it down safely and stop it happening again."
+title: "iPhone Overheating or Getting Hot? 9 Causes and Fixes"
+description: "Why your iPhone gets hot while charging, gaming, in the sun or after an update, what each heat warning means, and 9 safe fixes to stop it overheating again."
 pubDate: 2026-11-11
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-11
+updatedDate: 2026-12-26
 category: phones-tablets
 subcategory: iphone-problems
 tags: [iphone, overheating, battery, charging, ios, temperature warning]
@@ -17,7 +18,7 @@ symptoms:
   - { label: "Hot in the car or sun", to: "2-sun-hot-cars-and-pockets" }
   - { label: "Hot after an update or new setup", to: "4-a-new-update-or-setup-still-finishing" }
   - { label: "Hot when doing nothing", to: "5-an-app-busy-in-the-background" }
-  - { label: "I see a temperature warning", to: "iphone-needs-to-cool-down-warning" }
+  - { label: "I see a temperature warning", to: "iphone-needs-to-cool-down-warning-and-other-heat-signs" }
   - { label: "Phone is bulging or the screen lifts", to: "swollen-battery-stop-using-the-iphone" }
 faq:
   - q: "Is it normal for an iPhone to get warm?"
@@ -30,11 +31,15 @@ faq:
     a: "After a major iOS update, the phone re-indexes your data and analyzes photos in the background. This can make it warm and use more battery for a day or two. Keep it on Wi-Fi and plugged in overnight so it can finish. If the heat lasts much longer, look at battery usage by app."
   - q: "Can overheating damage my iPhone?"
     a: "The iPhone shuts features down to protect itself, but repeated heat speeds up battery wear. Leaving it in a hot car or charging it under a pillow regularly is hard on the battery. A battery that swells must be replaced by Apple or an authorized service provider."
+  - q: "Why is the back of my iPhone hot?"
+    a: "Heat builds where the busy parts are: the main chip, the battery and, during wireless or MagSafe charging, the charging coil behind the back glass. A warm back while charging, gaming or filming is normal. If the back gets very hot while the phone sits idle, check Settings > Battery for a busy app, restart the phone, and get it checked if the heat keeps coming back."
+  - q: "Can I check my iPhone's temperature?"
+    a: "No. iOS has no temperature reading in Settings. The phone tells you when heat matters instead: Charging On Hold on the Lock Screen, a dimmed screen, or the temperature warning screen. Battery Health in Settings > Battery shows how worn the battery is, not how hot it is."
 ---
 
-An iPhone gets warm when it works hard: charging, gaming, streaming, filming or navigating. That is normal. It is **overheating** when it gets too hot to hold comfortably, gets hot while sitting idle, or shows a warning that it needs to cool down.
+Your iPhone overheats when it is doing too much at once or sitting somewhere too hot, most often **charging while you use it**, **direct sun or a hot car**, or **an iOS update or app working in the background**. Some warmth while charging, gaming, streaming, filming or navigating is normal; it is a problem when the phone is too hot to hold, gets hot while idle, or shows a warning that it needs to cool down.
 
-The usual causes are **charging while you use it**, **heat from the sun or a hot car**, **a thick case**, **an iOS update still finishing in the background** and **an app running when it shouldn't**. Weak cellular signal and an aging battery can add to it.
+Other common causes are **a thick case**, **weak cellular signal**, **a bright screen or long camera use**, **a poor charger** and **an aging battery**. Most of the time it is two or three of these together.
 
 <figure><img src="/images/posts/iphone-overheating-flow.svg" alt="Flowchart: when does the iPhone get hot? While charging points to charging during use, the charger or the case. In the sun or a car points to the environment. Hot while idle points to a background app or an update still finishing, so check battery usage by app. A bulging case or lifting screen means a swollen battery, so stop using the phone" width="640" height="440" loading="lazy" /><figcaption>When it gets hot points straight to the cause.</figcaption></figure>
 
@@ -122,6 +127,7 @@ Damaged cables and cheap uncertified chargers can charge poorly and run hot. Wir
 - Use the Apple charger and cable or a **certified** one (MFi for Lightning cables, and a reputable USB-C charger). Look for the **Qi or Qi2** mark on wireless chargers, or use MagSafe on models that have it.
 - Stop using any cable with fraying, bent plugs or burn marks.
 - **Center the phone** on a wireless pad and remove anything between the phone and the pad.
+- If heat makes charging crawl, see our guide to a [phone charging slowly](/phones-tablets/phone-charging-slowly/) for charger and cable checks.
 
 ## 8. An aging battery
 
@@ -133,14 +139,47 @@ All lithium-ion batteries wear out. An old battery can run warmer and drain fast
 - If service is recommended, a battery replacement from Apple or an authorized service provider usually helps.
 - Leave **Optimized Battery Charging** or a charge limit on if your model has one. It [reduces the time the battery spends full](https://support.apple.com/en-us/108055) and warm.
 
-## "iPhone needs to cool down" warning
+## 9. A bright screen, the camera and heavy games
 
-If the iPhone gets too hot, it can show a temperature screen saying it needs to cool down before you can use it. Before that, you may notice it charging slowly or not at all, the screen dimming, the camera flash turning off, or apps running slower. These are protections, not faults.
+The display at full brightness, long camera sessions (especially high-resolution video) and graphics-heavy or AR games all load the phone. Apple lists camera use and demanding games as normal reasons for warmth, and suggests limiting long navigation, gaming and camera use in heat or direct sun.
+
+**Fix:**
+
+- **Lower the brightness** from Control Center: swipe down from the top-right corner (Face ID models) or up from the bottom edge (Home button models) and drag the sun slider down.
+- **Turn on Low Power Mode.** On iPhone 15 and later go to **Settings > Battery > Power Mode**; on iPhone 14 and earlier it is a switch in **Settings > Battery**. It dims the screen, turns off Background App Refresh and pauses iCloud Photos and automatic downloads. It switches itself off once the battery charges to 80%.
+- Film in shorter clips on hot days and keep the phone in the shade between takes.
+- Take breaks from long gaming sessions, and don't game while charging.
+
+## "iPhone needs to cool down" warning and other heat signs
+
+When the iPhone gets too hot, it protects itself in stages. These are protections, not faults, and each one tells you something:
+
+| What you see | What it means |
+|---|---|
+| **Charging On Hold** on the Lock Screen | Charging (wired or wireless) is paused until the phone returns to normal temperature. |
+| Screen dims or goes black | The phone is cutting display power to shed heat. |
+| Fewer signal bars | The cellular radios have dropped into a low-power state. |
+| Camera flash unavailable | The flash and some camera features are switched off for now. |
+| Games stutter, exports take longer | Performance is reduced to lower heat. |
+| **Temperature: iPhone needs to cool down.** while navigating | The display turns off, but spoken directions continue and the screen lights up before each turn. |
+| **Restore Paused** while restoring from iCloud | The restore waits and resumes on its own once the phone cools. |
+| Full temperature warning screen | You can't use the phone until it cools. Emergency calls may still be possible. |
+
+What to do:
 
 - **Turn it off** or leave it alone, unplugged, in a shaded and cooler place.
 - Don't put it in a fridge, freezer or water, or in front of a fan blowing cold air from an air conditioner. Fast cooling can cause condensation inside.
-- Emergency calls may still be available from the warning screen.
 - It should return to normal once it cools. If the warning keeps coming back in normal room temperatures, contact Apple Support.
+
+## Still hot for no clear reason?
+
+If the phone runs hot while idle at room temperature, nothing stands out in battery usage, and iOS and your apps are up to date, work through these in order:
+
+1. **Force restart** it. On iPhone 8 and later: press and quickly release volume up, press and quickly release volume down, then press and hold the side button until the Apple logo appears.
+2. **Back up and erase** as a last software step: **Settings > General > Transfer or Reset iPhone > Erase All Content and Settings**. Expect it to run warm for a day or two while it restores, then judge.
+3. If it still overheats after an erase, the battery, a temperature sensor or the logic board may be at fault. That is a job for Apple or an authorized service provider.
+
+If the phone shut itself down from heat and won't come back on after cooling, see our guide to an [iPhone that won't turn on](/phones-tablets/iphone-wont-turn-on/).
 
 ## Swollen battery? Stop using the iPhone
 
