@@ -405,3 +405,15 @@ https://kb.netgear.com/000060399/What-do-the-LEDs-on-my-NETGEAR-cable-modem-mean
 https://www.kidde.com/home-safety/en/us/support/help-center/browse-articles/articles/why-is-my-carbon-monoxide-alarm-beeping-or-chirping.html  # carbon-monoxide-alarm-going-off
 https://support.google.com/googlenest/answer/9276120?hl=en  # heat-pump-emergency-heat
 https://solutions.moen.com/Article_Library/Tub_and_Shower_Drains  # bathtub-draining-slowly
+https://www.samsung.com/us/support/troubleshoot/TSG10007224/  # ice-maker-not-working
+https://www.samsung.com/us/support/answer/ANS10006962/  # hdmi-arc-vs-earc
+https://assist.kohler.com/en/toilets-and-seats/Toilet-Occasionally-Leaking-or-Running  # toilet-keeps-running
+https://www.samsung.com/us/support/troubleshoot/TSG10002209  # smart-tv-wont-connect-wifi
+https://www.epa.gov/saferchoice/products  # clogged-sink-drain
+https://www.eaton.com/us/en-us/catalog/surge-protection-devices/complete-home-surge-protection.html  # whole-house-surge-protector
+https://showers.waterpik.com/product-support/articles/why-does-my-shower-have-low-water-pressure  # low-water-pressure-shower
+https://leviton.com/support/literature/blogs/led-indicator-light-diagnosis  # gfci-outlet-keeps-tripping
+https://www.carrier.com/us/en/residential/hvac-resources/heat-pumps/heat-pump-troubleshooting/  # heat-pump-iced-over
+https://www.se.com/ca/en/faqs/FA158827/  # ups-beeping
+https://support.google.com/googlenest/answer/15765771  # smart-home-routines-not-working
+https://www.samsung.com/us/support/troubleshooting/TSG10007110/  # washer-wont-drain

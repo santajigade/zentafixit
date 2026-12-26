@@ -4,6 +4,7 @@ description: "Toilet keeps running or refills on its own? Find the leak with a d
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: toilets
 tags: [toilet, running toilet, flapper, fill valve, leaks, water bill]
@@ -17,7 +18,7 @@ symptoms:
   - { label: "Water runs into the overflow tube", to: "2-lower-the-water-level" }
   - { label: "Refills by itself every so often", to: "4-replace-the-flapper" }
   - { label: "Keeps running until I jiggle the handle", to: "1-adjust-the-flapper-chain" }
-  - { label: "Hissing and the tank won't fill", to: "6-replace-the-fill-valve" }
+  - { label: "Hissing and the tank won't fill", to: "6-flush-out-or-replace-the-fill-valve" }
   - { label: "Water won't shut off at all", to: "water-wont-stop-running-at-all" }
 faq:
   - q: "Why does my toilet keep running?"
@@ -30,9 +31,13 @@ faq:
     a: "It can. A silent leak past the flapper may go unnoticed for months, and a toilet that runs constantly wastes water all day. Toilet leaks are a common reason for an unexpectedly high water bill."
   - q: "How do I know what size flapper I need?"
     a: "Most US toilets use a 2-inch or 3-inch flapper. Measure the opening of the flush valve drain, check the toilet's model number inside the tank, or take the old flapper to the store to match it."
+  - q: "Will a running toilet stop on its own?"
+    a: "Sometimes it stops for a while, but the cause doesn't go away. A worn flapper or a float set too high keeps leaking, and a fill valve with grit in it usually gets worse. Fix it so you don't pay for wasted water."
+  - q: "Why does my toilet still run after I replaced the flapper?"
+    a: "The new flapper may be the wrong size or style, its chain may be too tight, or the flush valve seat under it may be rough or scaled. If the dye test is clear, the leak is at the fill valve or the water level instead."
 ---
 
-A running toilet means water is leaving the tank, so the fill valve keeps switching on to replace it. You may hear a constant trickle, a hiss, or a short refill every so often when nobody has used it.
+A toilet keeps running because water is escaping from the tank, either past a worn flapper into the bowl or over the top of the overflow tube, so the fill valve never gets to shut off. Most of the time you can stop it in under 30 minutes by adjusting the chain or float, or by fitting a new flapper. You may hear a constant trickle, a hiss, or a short refill every so often when nobody has used it.
 
 Almost every case comes down to **a flapper that doesn't seal, a chain that's the wrong length, or a water level set too high**. All three are easy fixes with parts from any hardware store.
 
@@ -45,7 +50,7 @@ Almost every case comes down to **a flapper that doesn't seal, a chain that's th
 <figure><img src="/images/posts/toilet-keeps-running-flow.svg" alt="Flowchart: lift the tank lid and check whether water spills into the overflow tube; if yes, lower the water level or replace the fill valve; if no, add food coloring and wait 15 to 30 minutes; color in the bowl means a flapper, chain or seat leak" width="640" height="440" loading="lazy" /><figcaption>Two checks tell you which part to fix.</figcaption></figure>
 
 1. **Lift the tank lid** and set it somewhere safe. It's heavy porcelain and breaks easily.
-2. **Watch the overflow tube** (the open pipe in the middle). If water is spilling into the top of it, the water level is too high or the fill valve won't shut off. Go to steps 2 and 6.
+2. **Watch the overflow tube** (the open pipe in the middle). If water is spilling into the top of it, gently lift the float by hand. Water stops: the level is set too high (step 2). Water keeps running: the fill valve isn't shutting off (step 6).
 3. **If not, [add a few drops of food coloring](https://www.epa.gov/watersense/fix-leak-week)** or a dye tablet to the tank water. Don't flush.
 4. **Wait 15 to 30 minutes**, then look in the bowl.
     - **Colored water in the bowl?** Water is leaking past the flapper. Go to steps 1, 4 and 5.
@@ -63,6 +68,8 @@ The chain links the flush handle to the flapper. Too short, and it holds the fla
 3. Move the clip to a different link on the handle arm to adjust it.
 4. Flush a few times and watch the flapper drop and seal each time. Trim excess chain so it can't fall under the flapper.
 
+If it only stops when you jiggle the handle, the handle may be sticking rather than the chain. Check that the handle arm isn't rubbing the tank lid or wall, and snug the nut inside the tank that holds the handle. Some handle nuts have a reverse thread, so if it won't tighten one way, try the other. Replace a handle that still sticks.
+
 ## 2. Lower the water level
 
 If the water level is set too high, it spills into the overflow tube and the fill valve never shuts off. The water should usually sit about **1 inch below the top of the overflow tube**, or at the fill line marked inside the tank.
@@ -72,6 +79,8 @@ If the water level is set too high, it spills into the overflow tube and the fil
 - **Float cup** (a cylinder that slides up and down the fill valve): turn the adjustment screw or squeeze the clip and slide the cup down a little.
 - **Float ball** (a ball on a long arm): turn the screw on top of the valve to lower the ball, or gently bend a metal arm down slightly.
 - Flush and let it refill. Repeat until the water stops about an inch below the top of the overflow tube.
+
+On an old float ball, give it a shake. If you hear water inside, or it sits low in the tank, it's cracked and waterlogged and won't lift high enough to shut the valve. Replace the ball, or swap the whole unit for a modern float cup fill valve (step 6).
 
 ## 3. Check the refill tube
 
@@ -94,6 +103,10 @@ The rubber flapper seals the hole at the bottom of the tank. Over time, chlorine
 4. **Take it to the store** to match it. Most US toilets use a 2-inch or 3-inch flapper. Some toilets use a different style, so check the model number stamped inside the tank.
 5. **Fit the new flapper**, attach the chain with about half an inch of slack, turn the water back on and test with dye again.
 
+Skip drop-in tank cleaning tablets afterward. Kohler notes that [**in-tank cleaners can wear out flappers**](https://assist.kohler.com/en/toilets-and-seats/Toilet-Occasionally-Leaking-or-Running) and seals, and chlorine tablets are a common reason a new one fails early.
+
+**No flapper in your tank?** Some toilets, including many Kohler models, use a **canister flush valve**: a tall plastic tower in the middle of the tank that lifts straight up. It seals with a rubber ring at its base instead of a flapper. When that seal wears, you get the same slow leak and phantom refills. Buy the seal kit for your toilet's model number and follow the maker's instructions to fit it.
+
 ## 5. Clean the flush valve seat
 
 If a new flapper still leaks, the problem may be the seat it presses against. Mineral deposits, grit or a rough spot on the rim of the drain opening can stop even a new flapper from sealing.
@@ -105,11 +118,18 @@ If a new flapper still leaks, the problem may be the seat it presses against. Mi
 3. Gently scrub the rim with a non-scratch scrub pad until it's smooth.
 4. If the seat is cracked or badly pitted, a seat repair kit can cover it, or the flush valve can be replaced. Replacing the flush valve means removing the tank, so many people call a plumber for that part.
 
-## 6. Replace the fill valve
+## 6. Flush out or replace the fill valve
 
-The fill valve refills the tank and should shut off fully when the float reaches the set level. If the water still runs or hisses after you lower the float, or the tank fills very slowly, the valve is worn or clogged with sediment.
+The fill valve refills the tank and should shut off fully when the float reaches the set level. If the water still runs or hisses after you lower the float, or the tank fills very slowly, the valve is worn or has grit stuck in it. Grit is common after a new install or after the water supply was shut off and turned back on.
 
-**Fix:**
+**Fix (flush it out first):**
+
+1. Turn off the water at the shut-off valve and flush.
+2. Remove the cap on top of the fill valve as shown in its instructions or on the maker's site.
+3. Hold an upside-down cup over the open valve so it doesn't spray you, and turn the water on and off a few times to wash out debris.
+4. Refit the cap, turn the water on and check whether the valve now shuts off cleanly.
+
+**Fix (replace it if it still runs):**
 
 1. Turn off the water and flush to empty the tank. Sponge out the rest.
 2. Put a towel down, then disconnect the supply line under the tank.
@@ -117,9 +137,9 @@ The fill valve refills the tank and should shut off fully when the float reaches
 4. Install a new fill valve following the package instructions. Universal valves adjust to fit most tanks.
 5. Reconnect the supply line hand-tight plus a small turn, turn on the water, set the water level and check for drips under the tank.
 
-## 7. Check for a cracked overflow tube
+## 7. Check for a cracked or short overflow tube
 
-Rarely, the overflow tube itself cracks below the water line. Water then drains into the bowl through the crack, even with a good flapper and the correct water level.
+Rarely, the overflow tube itself cracks below the water line. Water then drains into the bowl through the crack, even with a good flapper and the correct water level. A tube that sits too low for the tank, often after a mismatched repair, causes the same overflow running as a high float.
 
 **Fix:** Look closely at the tube for cracks, especially near the base. A cracked overflow tube is part of the flush valve, which means removing the tank to replace it. If you're not comfortable with that, call a plumber.
 
@@ -141,5 +161,8 @@ Call a plumber if:
 - The shut-off valve behind the toilet won't turn or drips.
 - The flush valve or overflow tube needs replacing and you'd rather not remove the tank.
 - You've replaced the flapper and fill valve and it still runs.
+- You have a pressure-assist toilet (a sealed tank inside the tank). The steps above don't apply to it, so contact the maker or a plumber.
+
+If water is collecting on the floor rather than running into the bowl, see [toilet leaking at the base](/plumbing/toilet-leaking-at-base/). If the flush is weak or the toilet won't flush after your repair, see [toilet won't flush](/plumbing/toilet-wont-flush/).
 
 For most running toilets, though, a new flapper or a quick chain or float adjustment is all it takes.

@@ -4,7 +4,7 @@ description: "ARC, eARC or CEC? See what each one does, when you need eARC for D
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: home-theater-setup
 tags: [hdmi, arc, earc, soundbar, receiver, dolby-atmos, hdmi-cec, home-theater]
@@ -32,13 +32,15 @@ faq:
     a: "Usually yes. ARC lets the TV remote control the soundbar and, on many TVs, carries formats optical can't, such as Dolby Digital Plus. Optical is a good fallback when ARC isn't available or won't work."
   - q: "Why does my soundbar show PCM instead of Dolby?"
     a: "The TV's digital audio output is probably set to PCM, or the source is sending stereo. Set the TV output to Auto, Bitstream or Passthrough and check that the soundbar supports the format."
+  - q: "Can I add eARC to a TV that only has ARC?"
+    a: "Only if the TV maker releases a firmware update that adds it. Otherwise, plug your Blu-ray player or console into an eARC receiver or a soundbar with HDMI inputs, so lossless audio never has to travel back from the TV."
   - q: "Do I need ARC, eARC and CEC to use one remote?"
     a: "For one remote to control power and volume, you need HDMI-CEC turned on in both the TV and the soundbar, plus an ARC or eARC connection between them. eARC isn't needed for one remote. It only matters for lossless audio and full Dolby Atmos."
 ---
 
-HDMI ARC (Audio Return Channel) lets your TV send its sound **back down the same HDMI cable** to a soundbar or AV receiver. One cable carries the picture into the TV and the sound out of it, and your TV remote can usually control the soundbar's volume too.
+The difference is bandwidth: **HDMI ARC** sends compressed TV sound (stereo, Dolby Digital 5.1 and usually streaming Dolby Atmos) to a soundbar, while **eARC** has enough room for [**lossless surround sound and lossless Dolby Atmos**](https://www.hdmi.org/spec2sub/enhancedaudioreturnchannel). **CEC** is a separate control feature that lets one TV remote handle power and volume for both devices, and it works with either one.
 
-**eARC** (enhanced ARC) is the newer version. The setup is the same, but eARC has **far more bandwidth**, so it can carry [**lossless surround sound and lossless Dolby Atmos**](https://www.hdmi.org/spec2sub/enhancedaudioreturnchannel) that regular ARC can't. Both ends must support eARC to get those extras.
+ARC (Audio Return Channel) sends your TV's sound **back down the same HDMI cable** that carries the picture in, so you need no extra audio cable. eARC (enhanced ARC) is set up the same way, but both ends must support eARC to get its extras.
 
 <figure><img src="/images/posts/hdmi-arc-vs-earc-connection.svg" alt="Connection diagram: a streaming box plugs into HDMI 1 on the TV, and an HDMI cable runs from the TV's HDMI 3 eARC port to the soundbar's HDMI OUT TV ARC or eARC port, with sound flowing back to the soundbar. A dashed optical cable is shown as a fallback." width="640" height="400" loading="lazy" /><figcaption>Video goes into the TV, and sound comes back out on the ARC or eARC cable.</figcaption></figure>
 
@@ -47,6 +49,16 @@ HDMI ARC (Audio Return Channel) lets your TV send its sound **back down the same
 ## What ARC and eARC can carry
 
 ARC arrived with **HDMI 1.4**. eARC came with **HDMI 2.1**, though some TVs and soundbars added eARC without supporting every other HDMI 2.1 feature, so check for the eARC label rather than the version number.
+
+| | ARC | eARC | CEC |
+|---|---|---|---|
+| What it does | Sends TV sound to a soundbar or receiver | Same job, with far more bandwidth | Lets devices control each other over HDMI |
+| Bandwidth | About 1 Mbps | About 37 Mbps | Not an audio link |
+| Best audio | Stereo PCM, Dolby Digital 5.1, often Dolby Digital Plus with Atmos | Uncompressed 5.1 and 7.1, Dolby TrueHD with Atmos, DTS-HD Master Audio, DTS:X | None on its own |
+| Lip sync correction | Optional, varies by brand | Built in | Not applicable |
+| Needed for one remote? | Needs CEC on | Needs CEC on | Yes |
+
+eARC can carry up to 32 channels of audio at up to 24-bit and 192 kHz. Home systems use far fewer channels, but the headroom is what lets lossless formats through untouched.
 
 <figure><img src="/images/posts/hdmi-arc-vs-earc-comparison.svg" alt="Comparison chart of ARC and eARC: ARC was added in HDMI 1.4, has low bandwidth, carries stereo and compressed 5.1, and on some TVs carries the streaming type of Dolby Atmos. eARC was added in HDMI 2.1, has much higher bandwidth, carries compressed or lossless 5.1 and 7.1, and carries Dolby TrueHD and DTS-HD Master Audio." width="640" height="400" loading="lazy" /><figcaption>eARC can do everything ARC does, plus lossless audio.</figcaption></figure>
 
@@ -58,7 +70,7 @@ In plain terms:
 - **Lossless audio** (Dolby TrueHD, Dolby Atmos in TrueHD, DTS-HD Master Audio, uncompressed 5.1 or 7.1 PCM): this mostly comes from 4K Blu-ray players and some game consoles. It **needs eARC** when it travels through the TV.
 - **DTS formats:** some TVs don't pass DTS over ARC or eARC at all. Check your TV's manual or audio specifications.
 
-eARC also builds lip sync correction into the standard, which helps keep voices matched to lips.
+eARC also builds lip sync correction into the standard, which helps keep voices matched to lips. If dialogue still lags with ARC, see [how to fix TV sound out of sync](/tv-audio/tv-sound-out-of-sync/).
 
 **Do you need eARC?** If you mostly stream, ARC is often enough. If you play 4K Blu-ray discs through the TV, or want the best quality Atmos from a capable system, eARC on both the TV and the soundbar or receiver is worth having.
 
@@ -112,7 +124,13 @@ ARC uses **HDMI-CEC** (Consumer Electronics Control) to let the TV and soundbar 
 
 - Look in your TV's settings for HDMI-CEC. Brands often give it their own name, such as Anynet+ (Samsung), SIMPLINK (LG), BRAVIA Sync (Sony) or CEC (many others). The exact menu path varies, so search your manual for "CEC".
 - Turn on the matching setting on the soundbar or receiver if it has one.
-- If the TV has a separate **eARC mode** setting, set it to Auto or On.
+- If the TV has a separate **eARC mode** setting, set it to Auto or On. It is often off by default.
+
+**Samsung TVs (2020 and later):** go to **Settings > General > External Device Manager** and turn on **Anynet+ (HDMI-CEC)**. Then open **Settings > Sound > Expert Settings** and set **HDMI eARC Mode** to **Auto**. Samsung notes that [**eARC Mode is off by default**](https://www.samsung.com/us/support/answer/ANS10006962/) and needs Anynet+ turned on first. On a Samsung soundbar, choose the **D.IN** source and it should switch to TV eARC.
+
+**AV receivers:** many have an **Audio Return Channel** item under **HDMI Settings** with eARC, ARC and Off choices. Pick eARC. Some receivers hide this item unless the TV input is set to Auto, so check the input settings if you can't find it.
+
+On LG, Sony, TCL, Hisense and Vizio TVs, look in the Sound or Audio menu for items named eARC, HDMI ARC or Digital Audio Out. Menu names change between model years, so search your TV's manual for "eARC" if you can't spot them.
 
 ## 5. Set the TV's audio output
 

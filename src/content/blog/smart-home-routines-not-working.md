@@ -1,9 +1,10 @@
 ---
-title: "Smart Home Routines Not Running? 8 Causes and Fixes"
-description: "Smart home routine or automation not running? Check offline devices, time zone, trigger conditions, conflicts, account links, hubs and app updates step by step."
+title: "Smart Home Routines Not Working? 9 Causes and Fixes"
+description: "Alexa, Google Home or Apple Home routine not working? Check that it is enabled, offline devices, time zone, triggers, conflicts, account links and hubs."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: smart-home
 subcategory: automation
 tags: [smart home, routines, automations, alexa, google home, apple home, smartthings, hub]
@@ -28,13 +29,17 @@ faq:
     a: "Sunrise and sunset times are worked out from the home address or location saved in your app. If that address, or the time zone on your hub or account, is wrong, the routine fires at the wrong time. Fix the home location and the time zone, then save the routine again."
   - q: "Can two routines cancel each other out?"
     a: "Yes. If one routine turns a light on and another turns it off at about the same time, or a device has its own schedule, the last command wins. It can look as if the routine never ran. Review all routines and device schedules that touch the same device."
+  - q: "Why did my Alexa routine stop working?"
+    a: "Open the Alexa app, tap More, then Routines, and check the routine still says Enabled. If it does, switch it to Disabled and back to Enabled. Then make sure the Echo is on Wi-Fi, its microphone is not muted, and every device in the routine shows as online in the app."
+  - q: "How do I see if a routine actually ran?"
+    a: "Most apps keep a log. In Google Home, open the Activity tab and look for a Routine started entry, which shows the time and what set it off. If there is no entry, the trigger never fired. Alexa and Apple Home keep less history, so test there by watching the device while the trigger happens."
   - q: "Do I need a hub for routines to work?"
     a: "Not always. Many speaker and app routines run in the cloud with no hub. Some systems do need one: for example, Apple Home automations need a home hub such as an Apple TV or HomePod, and Zigbee or Z-Wave devices need a compatible hub. Check what your system requires."
 ---
 
-A smart home routine (also called an automation or scene) has three parts: a **trigger** that starts it, optional **conditions** that must be true, and **actions** that control your devices. When a routine stops running, one of those three parts has broken, or the place where the routine runs (your hub or the cloud) can't reach the devices.
+When a smart home routine stops working, the cause is usually a device that has gone offline, a routine that has been switched off, a wrong time zone or home location, or a trigger or condition that never matches. Run the routine by hand from the app first: if it works that way, the trigger is the problem, and if it fails, a device or account link is.
 
-The most common causes are **a device that has gone offline**, **a wrong time zone or home location**, **a trigger or condition that never matches**, and **a routine that conflicts with another one**. Expired account links, hub or cloud outages and app updates make up most of the rest.
+A routine (also called an automation or scene) has three parts: a **trigger** that starts it, optional **conditions** that must be true, and **actions** that control your devices. When a routine stops running, one of those three parts has broken, or the place where the routine runs (your hub or the cloud) can't reach the devices. **Conflicting routines**, expired account links, hub or cloud outages and app updates make up most of the other cases.
 
 <figure><img src="/images/posts/smart-home-routines-not-working-anatomy.svg" alt="Diagram of a smart home routine: a trigger such as a time, sensor or voice command, then conditions such as only after sunset, then actions on devices, with the routine running on a hub or in the cloud" width="640" height="400" loading="lazy" /><figcaption>A routine fails when its trigger, a condition or a device action breaks.</figcaption></figure>
 
@@ -46,7 +51,17 @@ The most common causes are **a device that has gone offline**, **a wrong time zo
 2. **If nothing happens at all,** check the app for offline devices and any outage notice, then see causes 1, 5 and 6.
 3. **If some actions work and others don't,** the failing device is offline or unlinked (causes 1 and 5).
 4. **If everything works by hand,** the trigger or a condition is blocking it (causes 2, 3, 4 and 8).
-5. **Check the routine's history or activity log**, if your app has one. It often shows whether the routine fired and which step failed.
+5. **Check the routine's history or activity log**, if your app has one. It often shows whether the routine fired and which step failed. The table below shows where to look in the big three apps.
+
+## Where to check routines in Alexa, Google Home and Apple Home
+
+| App | Where routines live | On/off switch | Run it by hand | Activity log |
+|---|---|---|---|---|
+| Amazon Alexa | **More** > **Routines** | **Enabled** / **Disabled** on each routine | Play button on the routine | No full log: check each device under **Devices** |
+| Google Home | **Automations** tab (Household and Personal) | **Activate Routine** inside the routine | Play button on the routine | **Activity** tab, look for "Routine started" |
+| Apple Home | **Automation** tab (iPhone, iPad or Mac) | **Enable This Automation** | Not for automations: run the scene or accessory it uses | No full log: check each accessory in the app |
+
+If a routine shows as on but still never runs, switch it off and on again in the app, which re-saves it. Google's [automation troubleshooting page](https://support.google.com/googlenest/answer/15765771) also points to the Activity feed: each "Routine started" entry shows the time, the routine and the cause, so a missing entry tells you the starter never fired.
 
 <figure><img src="/images/posts/smart-home-routines-not-working-flow.svg" alt="Flowchart: run the routine by hand; if it works, check the trigger, time zone, conditions and conflicts; if it fails, check device status, account links and outages" width="640" height="380" loading="lazy" /><figcaption>Running it by hand splits the problem in two.</figcaption></figure>
 
@@ -86,7 +101,8 @@ The trigger must happen exactly as set, and every condition must be true at that
 - Remove conditions one at a time and test, then add back the ones you need.
 - Check sensors report correctly in the app. Walk past a motion sensor or open a contact sensor and watch its status change.
 - Some sensors have a **cooldown** after triggering and won't report again for a short time. Check the manual.
-- For voice-started routines, say the exact phrase saved in the routine.
+- For voice-started routines, say the exact phrase saved in the routine, and check the speaker's **microphone is not muted** (a red light ring or bar on Echo speakers).
+- In Alexa, check the **From** setting: a routine set to reply from one Echo won't speak on another. Choosing **The device you speak to** avoids this.
 
 ## 4. Two routines conflict
 
@@ -110,7 +126,7 @@ Voice assistants and hub apps often control devices through a **linked account**
 3. **[Unlink and link it again](https://support.google.com/googlenest/answer/9159862)**, signing in with the maker's account.
 4. Reopen the routine and reselect any devices that disappeared.
 
-If you use voice routines and the speaker itself has stopped answering, see [why Alexa is not responding](/smart-home/alexa-not-responding/).
+If you use voice routines and the speaker itself has stopped answering, see [why Alexa is not responding](/smart-home/alexa-not-responding/) or [Google Home not responding](/smart-home/google-home-not-responding/).
 
 ## 6. A hub or cloud service outage
 
@@ -146,9 +162,21 @@ Updates can change how triggers work, rename devices, move routines to a new sec
 - Make sure the person in the routine is signed in on the phone they carry.
 - Check the home location is correct (cause 2), and try a larger geofence radius if your app offers one.
 
+## 9. The routine belongs to another person or home
+
+Routines are tied to an account and a home. In Google Home, a **Personal** routine can only be edited and started by the person who made it, while a **Household** routine can be started by everyone in the home. A device that sits in a second home in the app (common after a move or a shared setup) won't show up as a starter or action at all.
+
+**Fix:**
+
+- In Google Home, open **Automations** and check whether the routine is under Household or Personal. If others need it, recreate it as a Household routine.
+- Check the device is in the same home as the routine. In Google Home, tap your profile picture, then **Home** and **All devices**. Move a stray device from its **Settings** > **Device information** > **Home**.
+- Google notes that **Matter devices need a Google Home hub** before they can be automated. If a Matter device is missing from routines, that is often why. See [Matter device won't pair](/smart-home/matter-device-wont-pair/) for setup help.
+- For Apple Home "arrive" or "leave" automations, everyone included must have **Share My Location** turned on in **Settings** > [your name] > **Find My**. A Mac can't trigger location automations.
+- If you uninstalled a third-party app, its automations may still run in Google Home. Open **Automations**, tap the one labeled with that app and delete it.
+
 ## Routine never runs at all?
 
-- **Check it is turned on.** Many apps have an enable toggle on each routine, and some turn routines off after errors.
+- **Check it is turned on.** Many apps have an enable toggle on each routine (see the table above), and some turn routines off after errors.
 - **Check who owns it.** Some routines only run for the account that made them, or only on one speaker or display.
 - **Rebuild it.** Delete the routine and create a fresh, simple one with one trigger and one action. If that works, add steps back one at a time.
 - **Restart everything:** the hub, the router and your phone.

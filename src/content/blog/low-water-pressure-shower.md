@@ -1,9 +1,10 @@
 ---
 title: "Low Water Pressure in the Shower? 8 Causes and Fixes"
-description: "Weak shower? Check the showerhead, inlet screen, flow restrictor, hose, diverter and valve cartridge, plus a simple bucket test to measure your flow."
+description: "Weak shower but the sink is fine? Check the showerhead, screen, restrictor, hose, diverter and valve cartridge, and use a bucket test to measure your flow."
 pubDate: 2026-11-12
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-12
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: water-pressure
 tags: [shower, water pressure, low pressure, showerhead, flow restrictor, shower cartridge, pressure balancing valve]
@@ -32,11 +33,15 @@ faq:
     a: "When water comes back on, it can carry rust, scale and sand that lodge in the showerhead screen or the valve cartridge. Clean the showerhead first, then the cartridge if it is still weak."
   - q: "Does a pressure balancing valve reduce water pressure?"
     a: "It can. To prevent scalding, it cuts the flow on one side when the other side's pressure drops. If the hot or cold supply is weak, or the spool inside is sticking, the whole shower can feel weak."
+  - q: "Why does my shower pressure drop when someone flushes the toilet?"
+    a: "The toilet pulls water from the same cold line, so cold pressure dips. A pressure-balancing shower valve then cuts the hot side to keep you from being scalded, and the flow drops for a few seconds. A big drop every time can point to narrow or clogged supply pipes."
+  - q: "Can a new showerhead increase water pressure?"
+    a: "It can't raise your home's pressure, but it can make the spray feel stronger. A clean head with fewer, smaller nozzles or a focused spray setting feels more forceful at the same flow. If the flow is weak with the head removed, a new head won't help."
 ---
 
-A weak shower usually has a simple cause. Start by finding out **whether the problem is only this shower or the whole house**. If every faucet is weak, read our guide to [low water pressure in the house](/plumbing/low-water-pressure/) instead.
+Low water pressure in the shower is usually caused by a clogged showerhead, a blocked inlet screen or flow restrictor, or a stuck valve cartridge. If the sinks are weak too, it's a whole-house problem such as the pressure regulator, a half-closed main valve or old pipes, and our guide to [low water pressure in the house](/plumbing/low-water-pressure/) is the place to start.
 
-If only the shower is weak, the most common causes are **a clogged showerhead or inlet screen, a low-flow restrictor, or a clogged or worn valve cartridge**. Most of them take less than an hour to fix.
+If only the shower is weak, the most likely culprits are **a clogged showerhead or inlet screen, a low-flow restrictor, or a clogged or worn valve cartridge**. Most of them take less than an hour to fix.
 
 <figure><img src="/images/posts/low-water-pressure-shower-flow.svg" alt="Flowchart: run a sink in another room. If it is weak too, it is a whole-house problem such as the pressure regulator, main valve or pipes. If not, and only the hot water is weak, check the water heater or the hot side of the valve. Otherwise remove the showerhead: strong flow without it means the head, screen or restrictor; still weak means the valve stops or cartridge" width="640" height="550" loading="lazy" /><figcaption>Three quick questions point you to the right part.</figcaption></figure>
 
@@ -49,7 +54,7 @@ If only the shower is weak, the most common causes are **a clogged showerhead or
 1. **Run a sink in another room.** If it is weak too, the problem is house-wide (cause 8).
 2. **Try hot and cold separately.** Turn the shower to full cold, then full hot. If only hot is weak, go to cause 7. If both are weak, keep going.
 3. **Remove the showerhead** (cover the nut with a rag and turn it counterclockwise) and run the water straight from the arm into a bucket. Strong flow means the head is the problem (causes 1 to 3). Still weak means the valve or the pipes (causes 5 to 8).
-4. **Handheld or tub and shower combo?** Check the hose and the diverter too (cause 4).
+4. **Handheld, shower filter or tub and shower combo?** Check the hose, any inline filter and the diverter too (causes 2 and 4).
 5. **Think back.** Did it start after a water shutoff, plumbing work or a new showerhead? That points to debris (causes 2 and 6) or a restrictor (cause 3).
 
 ## Measure your flow with a bucket test
@@ -89,6 +94,8 @@ Many showerheads have a small **mesh screen** inside the inlet, where the head t
 3. Before refitting the head, run the water for a few seconds with the head off to flush loose debris out of the arm.
 4. Wrap the arm threads with plumber's tape and refit the head hand tight, plus a small turn with a wrench over a rag.
 
+**Have a shower filter?** Inline and filtered showerheads (carbon, KDF or vitamin C types) hold a cartridge that slowly clogs with sediment and scale. If flow has faded over months, replace the cartridge on the maker's schedule, and test with the filter removed to confirm. If your home has a whole-house filter or softener, a clogged cartridge or a [softener problem](/plumbing/water-softener-not-working/) will weaken every faucet, not just the shower.
+
 ## 3. A low-flow restrictor
 
 Most showerheads contain a **flow restrictor**, a small plastic or rubber disc with a hole, usually behind the inlet screen. It limits the flow to the head's rating. Scale can narrow that hole, and a head with a very low rating may simply feel weak in your home.
@@ -106,6 +113,7 @@ On a **handheld shower**, the hose can kink or the hose washer can block the flo
 **Fix:**
 
 - Straighten the hose, check it for kinks, and look inside both ends for a screen or a misplaced washer.
+- Old hoses can collapse inside or fill with scale. A replacement hose is cheap and fits most handhelds with standard 1/2 inch connections, but check your model.
 - If water runs from the tub spout while the shower is on, the diverter is not sealing. On a pull-up spout diverter, replacing the whole spout is often the simplest fix.
 - A separate diverter valve or a switch on the handheld bracket can be cleaned or replaced. Check the maker's instructions.
 
@@ -125,7 +133,7 @@ The **cartridge** inside the shower valve controls flow and temperature. In a **
 
 **Fix:**
 
-1. Turn off the water at the stops or the main shutoff, then open the shower to drain the pressure.
+1. Turn off the water at the stops or the [main shutoff](/plumbing/how-to-shut-off-water-to-house/), then open the shower to drain the pressure.
 2. Remove the handle, trim and the retaining clip or nut. Note how the cartridge sits before you pull it, since hot and cold orientation matters.
 3. Pull the cartridge. A stuck one may need a cartridge puller made for your valve brand.
 4. Flush the valve body by briefly opening the water with a towel over it, then clean any screens and inspect the cartridge for scale or worn seals.
@@ -149,12 +157,16 @@ Showers on an upper floor get a little less pressure because the water has to cl
 **Fix:**
 
 - Test the house pressure with a gauge and check the main shutoff and PRV, as described in the whole-house guide linked above.
+- If the shower drops sharply whenever a toilet flushes or the washer fills, the supply pipes may be too small or partly clogged for several fixtures at once. A plumber can check pipe sizes and the branch that feeds the bathroom.
+- **On a private well**, weak or pulsing pressure often comes from the pressure switch or a waterlogged pressure tank. See the [well pump section](/plumbing/low-water-pressure/#6-well-pump-pressure-switch-or-tank) of the whole-house guide, and leave the switch to a pro if you're unsure, since it carries live current.
+- If your home's pressure is simply low even with a working regulator, a plumber can talk with you about a booster pump. It's a bigger job that needs proper sizing.
 - If you have galvanized pipes, brown water after a shutoff or pressure that gets worse each year, have a plumber assess repiping.
 
 ## Still weak after a new showerhead?
 
 - Run the bucket test with the head off. If it is still slow, the head was never the problem. Go to causes 5 to 8.
 - Check the new head's inlet for a screen clogged by debris from the old arm.
+- Look inside the shower arm. The [old head's rubber washer](https://showers.waterpik.com/product-support/articles/why-does-my-shower-have-low-water-pressure) can stay stuck in the arm and block the new one. Probe gently with a pencil and pull it out.
 - Compare the new head's gpm rating with the old one. A lower rated head will deliver less water.
 
 ## When to call a plumber

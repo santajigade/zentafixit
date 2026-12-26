@@ -4,6 +4,7 @@ description: "Why a circuit breaker keeps tripping (overload, short circuit, gro
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: electrical
 subcategory: breakers-and-panels
 tags: [breakers, electrical panel, tripping, overload, afci, gfci]
@@ -28,13 +29,25 @@ faq:
     a: "There is no safe number for repeated resets. If it trips once from an obvious overload, reset it after unplugging something. If it trips again with a light load, or trips the moment you reset it, stop and find the cause or call an electrician."
   - q: "Can a circuit breaker go bad?"
     a: "Yes. Breakers can wear out and trip at lower loads than they should, or develop a poor connection to the panel bus that makes them warm. A breaker that is hot, buzzing or scorched needs an electrician."
+  - q: "Why does my breaker trip at night when nothing is running?"
+    a: "Something on the circuit is still drawing power or arcing: a refrigerator, freezer or sump pump cycling on, a space heater on a thermostat, or a loose connection that heats and arcs. AFCI breakers often react to these. Note what cycles on at night, and call an electrician if it keeps happening with no clear cause."
+  - q: "Why does my breaker trip when the microwave or AC turns on?"
+    a: "Either the circuit is already loaded with other devices, or the appliance itself draws too much at startup or has a fault. Run it alone on that circuit, then on a different circuit. If it trips on both, the appliance needs repair. If it only trips on the shared circuit, move it or have a dedicated circuit added."
   - q: "Why does my breaker trip when it rains?"
     a: "Water is probably getting into an outdoor outlet, light fixture or buried cable, creating a ground fault. GFCI breakers react to this quickly. Use weatherproof covers and have damaged outdoor wiring repaired."
 ---
 
-A circuit breaker trips when it senses more current than the circuit's wiring can safely carry, or, for special breakers, a shock or arcing hazard. Each trip is the breaker doing its job: stopping the wire inside your walls from overheating.
+A breaker that keeps tripping is usually caused by **too many things running on one circuit**, a **short circuit or ground fault** in a device or the wiring, or an **AFCI or GFCI breaker** reacting to a real problem. Less often, a **worn-out breaker or a loose connection** is to blame, and those need an electrician.
 
-When one keeps tripping, the cause is usually **too many things running on one circuit**, a **short circuit or ground fault** in a device or the wiring, or a **sensitive AFCI or GFCI breaker** reacting to a real problem. Less often, the **breaker itself is worn out**.
+Each trip is the breaker doing its job: it cuts power when it senses more current than the wiring can safely carry, or, for special breakers, a shock or arcing hazard, so the wire inside your walls doesn't overheat. When it trips is your best clue.
+
+| When it trips | Most likely cause | Go to |
+|---|---|---|
+| After minutes with several things running | Overload | Cause 1 |
+| The instant you reset it, with a snap | Short circuit | Cause 2 |
+| In rain, or near water | Ground fault | Cause 3 |
+| Every time one appliance starts | That appliance | Cause 7 |
+| At random, even at night with little running | AFCI, loose connection or worn breaker | Causes 4, 6 and 8 |
 
 <figure><img src="/images/posts/breaker-keeps-tripping-flow.svg" alt="Flowchart: note when the breaker trips. Trips right away when reset points to a short circuit or ground fault. Trips after minutes of use points to an overload. A breaker with a TEST button that trips at random points to an AFCI or GFCI fault" width="640" height="440" loading="lazy" /><figcaption>When it trips tells you most of what you need to know.</figcaption></figure>
 
@@ -70,7 +83,8 @@ This is the most common cause. A standard 15 amp circuit at 120 V can supply abo
 **Fix:**
 
 - Find the wattage on each appliance's label and add them up. This [amps to watts calculator](https://zentacalculator.com/electrical/amps-to-watts/) helps if the label lists amps instead.
-- Move heaters, kettles, microwaves and hair dryers to **different circuits**. Find out which outlets are on which breaker by switching one off and checking.
+- Move heaters, kettles, microwaves and hair dryers to **different circuits**. Find out which outlets are on which breaker by switching one off and checking; our guide to [mapping and labeling your breaker panel](/electrical/breaker-panel-labels/) makes this a one-time job.
+- Watch for early overload signs: lights that **dim or flicker** when a heater or microwave kicks on, and plugs or cover plates that feel warm.
 - A common rule of thumb is to keep steady loads to about **80% of the breaker rating** (about 1,440 W on 15 A, 1,920 W on 20 A).
 - If you regularly need more power in one room, ask an electrician about adding a **new circuit**. Power strips don't add capacity.
 
@@ -81,7 +95,7 @@ A short happens when a hot wire touches a neutral wire, so current flows with al
 **Fix:**
 
 - Use the one-at-a-time test. If one device trips it immediately, inspect its **cord and plug** for damage, scorching or melted spots. Repair or replace the device.
-- If it trips with **nothing plugged in**, the short is in the wiring, an outlet, a switch or a light fixture. Leave the breaker off and call an electrician.
+- If it trips with **nothing plugged in**, the short is in the wiring, an outlet, a switch or a light fixture. Leave the breaker off and call an electrician. Recent drilling or nailing into a wall, and mice chewing cables in an attic or crawl space, are common reasons a wire gets damaged.
 - Check outlets for **black marks** or melted plastic. A burnt outlet must be replaced before the circuit is used.
 
 ## 3. A ground fault
@@ -124,6 +138,27 @@ Breakers are mechanical and can wear out, especially after many trips. A worn on
 - Feel the breaker face lightly with the back of your hand. **Warm is a warning, hot is a stop.** Also listen for buzzing.
 - If the breaker trips at light loads that the circuit handled for years, or it's hot, buzzing, discolored or smells burnt, **call an electrician**. Replacing breakers means removing the panel cover, which is not a DIY job.
 
+## 7. One appliance trips it every time
+
+If the breaker only trips when one specific appliance runs, even with nothing else on, that appliance is the place to look. Motors and compressors (refrigerators, freezers, window AC units, sump pumps, washers, garbage disposals) pull a short surge of current at startup. A healthy one starts without trouble; one with a failing motor, start part or worn bearings draws more, and a damaged heating element or cord can leak current to ground.
+
+**Fix:**
+
+1. Plug the appliance into an outlet on a **different circuit**, ideally in another room. If that breaker trips too, the appliance is faulty: stop using it and have it repaired or replaced.
+2. If it runs fine on the other circuit, the first circuit is probably overloaded (cause 1), or that outlet has a problem.
+3. Big appliances such as microwaves, refrigerators and window AC units often work best on a circuit of their own. Check the installation manual for its circuit requirements.
+4. Don't run a heater, AC unit or microwave through an extension cord or power strip.
+
+## 8. A loose connection or aging wiring
+
+A loose wire at an outlet, switch or splice heats up and can arc. That can trip an AFCI breaker at odd times, or make a standard breaker trip below its rating as the connection and breaker heat up. Outlets wired through the push-in "backstab" holes on the back loosen more often than ones wired around the side screws. Very old wiring with brittle insulation is another source of random trips.
+
+**Fix:**
+
+- Look for an outlet or switch that is **warm, discolored, crackles or loses power** when you wiggle the plug. Stop using it and see our guide to an [outlet that feels warm or hot](/home-safety/outlet-warm-hot/).
+- Tightening or replacing connections means working inside boxes, so turn the breaker off and confirm it's dead first, or have an electrician do it.
+- In an older home with frequent random trips on several circuits, ask an electrician to inspect the wiring and the panel.
+
 ## Never tape, hold or upsize a breaker
 
 It's tempting to tape a handle on, hold it in place, or swap a 15 amp breaker for a 20 amp one so it stops tripping. Don't. The breaker size is matched to the **wire gauge** (14-gauge copper is typically on 15 A, 12-gauge on 20 A). A bigger breaker lets the wire overheat inside the wall before anything trips, which is how electrical fires start. A breaker that can't trip can't protect you.
@@ -131,7 +166,7 @@ It's tempting to tape a handle on, hold it in place, or swap a 15 amp breaker fo
 ## Breaker trips instantly or won't reset?
 
 - **Nothing plugged in and it still trips?** There's a short or ground fault in the wiring, an outlet, a switch or a fixture. Leave it off.
-- **Handle feels loose or won't latch?** The breaker may be damaged.
+- **Handle feels loose or won't latch?** The breaker may be damaged. See [breaker won't reset](/electrical/breaker-wont-reset/) for what each situation means.
 - **Main breaker tripping?** The whole house is affected. Call an electrician, and your utility if you see damage at the meter.
 
 ## When to call an electrician

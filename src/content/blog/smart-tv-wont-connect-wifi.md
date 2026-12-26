@@ -1,10 +1,10 @@
 ---
-title: "Smart TV Won't Connect to Wi-Fi? 8 Quick Fixes That Work"
-description: "Smart TV won't connect to Wi-Fi? Restart the TV from the wall, check the router, password and band, fix DNS and date settings, update firmware or use Ethernet."
+title: "Smart TV Won't Connect to Wi-Fi? 9 Fixes (Samsung, LG, Roku)"
+description: "Smart TV won't connect to Wi-Fi? Restart it from the wall, check the password and band, reset network settings, fix DNS and router blocks. Menu paths by brand."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: smart-tvs
 tags: [smart tv, wifi, router, dns, ethernet, streaming]
@@ -31,11 +31,15 @@ faq:
     a: "The TV has joined your Wi-Fi but can't reach the internet. Check that other devices are online, restart the modem and router, check the TV's date and time, and try setting the DNS manually to a public DNS service."
   - q: "Does my smart TV support 5 GHz Wi-Fi?"
     a: "Many newer TVs do, but some older and budget models only support 2.4 GHz. Check the specifications in the manual or on the maker's website. If your router uses one combined network name, the TV picks a band automatically."
+  - q: "Why does my smart TV keep disconnecting from Wi-Fi?"
+    a: "Usually a weak signal, interference from a microwave or cordless phone, a mesh system handing the TV between nodes, or an energy-saving setting. On LG TVs, turning off Quick Start and unplugging the TV for a minute often helps. Moving the router closer or using Ethernet is the most reliable fix."
+  - q: "How can I tell if the TV or my router is the problem?"
+    a: "Turn on your phone's mobile hotspot and connect the TV to it. If the TV connects and apps work, the TV is fine and the problem is your router or its settings. If the TV can't see or join the hotspot either, the TV's Wi-Fi or software is the likely cause."
 ---
 
-A smart TV that won't join Wi-Fi is usually stuck, not broken. The most common causes are a TV that **never fully restarts**, a **router that needs a reboot**, a **mistyped password**, a **Wi-Fi band or security mode the TV doesn't support**, or wrong **DNS or date settings**.
+A smart TV that won't connect to Wi-Fi usually needs a **full restart from the wall**, a **router reboot**, the **password re-entered**, or a switch to the **2.4 GHz band**. If it joins but says no internet, the cause is often wrong **DNS or date settings** or a **router setting that blocks the TV**.
 
-Start with the restarts. Most TVs only go into standby when you press the power button, so the network chip never resets.
+Start with the restarts. Most TVs only go into standby when you press the power button, so the network chip never resets. The fixes below work on Samsung, LG, Roku TV, Google TV, Fire TV and other brands, and the table further down shows where each setting lives.
 
 <figure><img src="/images/posts/smart-tv-wont-connect-wifi-flow.svg" alt="Flowchart: does the TV see your network? If not, move closer, try the other band or check if the network is hidden. If it sees it but won't join, re-enter the password and check the router security mode. If it joins but has no internet, restart the router, check date and time and set DNS manually. If nothing works, use Ethernet" width="640" height="430" loading="lazy" /><figcaption>The step where it fails points to the fix.</figcaption></figure>
 
@@ -49,6 +53,21 @@ Start with the restarts. Most TVs only go into standby when you press the power 
     - **It's listed but won't join or says the password is wrong?** See fixes 3 and 4.
     - **It joins but says no internet, or apps won't load?** See fixes 5, 6 and 7.
 3. **Look for a network test** in the TV's settings. Many TVs have one, and the step where it fails is a useful clue.
+4. **Try your phone's hotspot.** Turn on the mobile hotspot and connect the TV to it. If that works, your router or its settings are the problem (see fix 9). If the TV can't see the hotspot either, the TV itself is the issue.
+
+## Where the network settings are on popular brands
+
+Menu names change with model year and software version, so treat these as a starting point and check your manual if yours differ.
+
+| TV platform | Wi-Fi and network test | Reset network or restart |
+|---|---|---|
+| Samsung (Tizen) | Settings > All Settings > Connection > Network > Network Status (older: General > Network) | Network > Reset Network |
+| LG (webOS) | Settings > All Settings > General > Network (older: Network or Connections) | Turn off Quick Start in General, then unplug for 1 minute |
+| Roku TV (TCL, Hisense and others) | Home > Settings > Network > Check connection | Settings > System > Advanced system settings > Network connection reset |
+| Google TV (Sony, TCL and others) | Settings > Network & Internet | Forget network, then Settings > System > Restart |
+| Fire TV | Settings > Network | Highlight network, press Menu, Forget This Network; Settings > My Fire TV > Restart |
+
+Two brand notes. On a Samsung TV, if Network Status reports that the **MAC address has failed**, Samsung says to reset the TV under General & Privacy > Reset (the default PIN is 0000), which erases its settings. On an LG TV, **Quick Start** keeps the TV in a low-power standby instead of fully off, so a network glitch can survive a "restart" until you turn it off.
 
 ## 1. Restart the TV fully from the wall
 
@@ -96,7 +115,8 @@ Most routers broadcast on two bands. **2.4 GHz** reaches farther and through mor
 - If the router uses **one combined name** for both bands and the TV won't join, check your router app for an option to split the bands or create a 2.4 GHz network, then connect the TV to that.
 - If your router is set to [**WPA3 only**](https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network), an older TV may not support it. A WPA2/WPA3 mixed (transition) mode lets older devices join. Check your router's app or manual.
 - If your network is **hidden** (not broadcasting its name), use the TV's option to add a network manually, or unhide it.
-- Move the router higher and closer to the TV, or add a mesh node nearby.
+- Move the router higher and closer to the TV, or add a mesh node nearby (see [mesh Wi-Fi placement](/networking/mesh-wifi-placement/)). LG suggests keeping the router within about 30 feet of the TV with no walls or electronics in between.
+- Keep the router away from microwaves, cordless phone bases and baby monitors, which can interfere with 2.4 GHz.
 
 ## 5. Check the date and time
 
@@ -140,6 +160,19 @@ If your TV has an Ethernet (LAN) port, a cable is the most reliable fix. It avoi
 - In the TV's network settings, choose **wired** connection.
 - If the router is in another room, a **mesh node** near the TV with an Ethernet port, or a pair of **powerline adapters**, can bring a wired connection to the TV without a long cable.
 
+## 9. Check router settings that block the TV
+
+If the TV works on a phone hotspot but not on your home Wi-Fi, the router may be turning it away. Samsung's Wi-Fi guide tells owners to [check router settings that might block](https://www.samsung.com/us/support/troubleshoot/TSG10002209) the TV.
+
+**Fix:** Open your router's app or admin page and check:
+
+- **MAC filtering or access control:** if it's on, add the TV or turn it off. The TV's MAC address is in its network status or "About" screen.
+- **Parental controls or blocked devices:** make sure the TV isn't paused or blocked.
+- **Device limit:** some routers cap the number of connected devices. Disconnect a few and try again.
+- **DHCP:** it should be on so the TV gets an address automatically. In the TV's IP settings, choose **automatic** unless you set a static IP on purpose.
+- **Guest network:** connect the TV to your main network, not a guest network, which can limit what devices can do.
+- **VPN on the TV:** if you installed a VPN app, turn it off and test again.
+
 ## Connected but apps won't load?
 
 - Check the date and time (fix 5) and DNS (fix 6) first.
@@ -158,4 +191,4 @@ Contact the TV maker or a TV repair service if:
 - Ethernet doesn't work either, and the cable and router port test fine with another device.
 - The TV is under warranty and the problem started on its own.
 
-Call your internet provider if no devices in the house can get online. For a TV out of warranty with a failed Wi-Fi chip, a streaming stick or Ethernet is usually cheaper than a repair.
+Call your internet provider if no devices in the house can get online, or if the TV drops off at the same time as other devices (see [internet keeps disconnecting](/networking/internet-keeps-disconnecting/)). For a TV out of warranty with a failed Wi-Fi chip, a streaming stick or Ethernet is usually cheaper than a repair.

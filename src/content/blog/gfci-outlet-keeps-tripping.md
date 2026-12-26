@@ -1,9 +1,10 @@
 ---
 title: "GFCI Outlet Keeps Tripping? 7 Causes and How to Fix Them"
-description: "Why your GFCI outlet keeps tripping (moisture, a faulty appliance, downstream wiring or a worn-out unit) and how to find the cause step by step."
+description: "Why a GFCI outlet keeps tripping, even with nothing plugged in or only in rain, and how to find the cause: moisture, an appliance, downstream wiring or wear."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: electrical
 subcategory: outlets-and-gfci
 tags: [gfci, outlets, tripping, bathroom, kitchen, outdoor]
@@ -28,13 +29,17 @@ faq:
     a: "Water is getting into an outdoor outlet, a buried cable splice or an exterior light fixture on the same circuit. Use a weatherproof 'in-use' cover and have damaged outdoor wiring repaired."
   - q: "Does a GFCI trip from too many things plugged in?"
     a: "No. A GFCI outlet reacts to current leaking to ground, not overload. If power cuts out from overload, it's the circuit breaker that tripped, unless you have a combination GFCI breaker, which does both."
+  - q: "Why does my GFCI trip with nothing plugged in?"
+    a: "With every outlet on it empty, the leak has to be in the wiring, in a wet or dirty box (often an outdoor outlet or fixture wired after it), or in the GFCI itself. Dry and inspect the downstream outlets first. If everything is dry and it still trips, replace the GFCI, and call an electrician if a new one trips too."
+  - q: "Can a refrigerator or freezer trip a GFCI?"
+    a: "Yes. An aging compressor, a defrost heater or a damaged cord can leak enough current to trip it, often at random times when the defrost cycle starts. Test the fridge on another GFCI. Don't move it to an unprotected outlet where code requires GFCI protection; have the appliance repaired instead."
   - q: "How often should I test a GFCI outlet?"
     a: "Most manufacturers recommend pressing TEST once a month. The outlet should click off; press RESET to restore power. If it doesn't trip, replace it."
 ---
 
-A GFCI (ground-fault circuit interrupter) outlet cuts power in a fraction of a second when it senses electricity leaking to ground, for example through water or a person. It trips at a tiny imbalance of around 5 milliamps, so it's sensitive by design.
+A GFCI outlet keeps tripping because it senses current leaking to ground, and the leak is usually **moisture in a box, a faulty appliance, or a problem on an outlet wired after it**. If it trips with nothing plugged in and everything is dry, the GFCI itself is often worn out or the wiring is at fault.
 
-When one keeps tripping, the cause is usually **moisture, a faulty appliance, or something wired downstream**. Here's how to find which.
+A GFCI (ground-fault circuit interrupter) cuts power in a fraction of a second when about 5 milliamps goes missing, for example through water or a person, so it's sensitive by design. Here's how to find which cause you have.
 
 <figure><img src="/images/posts/gfci-anatomy.svg" alt="Diagram of a GFCI outlet showing the TEST and RESET buttons, status light, hot slot, neutral slot and ground hole" width="640" height="420" loading="lazy" /><figcaption>Tap the diagram to enlarge. The TEST and RESET buttons sit between the two receptacles.</figcaption></figure>
 
@@ -54,6 +59,25 @@ It works by comparing the current going out on the hot wire with the current com
     - **Trips with nothing plugged in?** The problem is in the wiring, moisture, or the GFCI itself (causes 1, 3, 4, 5).
     - **Stays on?** Plug devices back in **one at a time**, waiting a few minutes after each. The one that makes it trip is your culprit (cause 2).
 
+| When it trips | Most likely cause | Check first |
+| --- | --- | --- |
+| Instantly on reset, nothing plugged in | Wiring fault, wet box or failed GFCI | Downstream outlets, then the GFCI (causes 1, 3, 4) |
+| Only when one device runs | That appliance or its cord | Try it on another GFCI (cause 2) |
+| Only in rain, snow or high humidity | Water in an outdoor outlet, fixture or cable | Covers and fixtures outside (cause 1) |
+| At random, often overnight | Fridge, freezer or sump pump on the circuit, or a worn GFCI | Unplug that appliance for a day (causes 2, 4) |
+| Right after new wiring work | Line/load mix-up or shared neutral | Call whoever did the work (cause 5) |
+
+## Which GFCI tripped? Check these spots
+
+One GFCI often protects outlets in other rooms, so the dead outlet in front of you may not be the one with the buttons. Look for a tripped GFCI (RESET button popped out, or a red or missing status light) in this order:
+
+- The nearest bathroom, then other bathrooms in the house. Older homes often have one GFCI feeding several bathrooms.
+- The garage, especially next to the door or the overhead opener.
+- The kitchen counter, basement, laundry area and outside walls.
+- The breaker panel. If no outlet has TEST and RESET buttons, the protection may be a **GFCI breaker**, which has its own TEST button and trips to a middle position.
+
+Our guide on [how to reset a GFCI outlet](/electrical/how-to-reset-gfci-outlet/) walks through the reset itself step by step.
+
 ## 1. Moisture in an outlet or box
 
 Water is the most common trigger, especially for **outdoor, bathroom, garage and basement** outlets. Rain, condensation, a leaking pipe or steam from a shower can create a small leakage path.
@@ -62,7 +86,9 @@ Water is the most common trigger, especially for **outdoor, bathroom, garage and
 
 - Check for water inside the outlet box (power off first) and let it dry fully.
 - Fit a weatherproof **"in-use" bubble cover** on outdoor outlets. These stay sealed even with a cord plugged in.
-- If it trips only during rain, the moisture may be in an exterior light fixture or buried cable on the same circuit. Have an electrician check it.
+- If it trips only during rain, the moisture may be in an exterior light fixture or buried cable on the same circuit. Have an electrician check it. Holiday lights and their plug connections are a common culprit; see [outdoor lights tripping the GFCI in rain](/electrical/outdoor-lights-tripping-gfci-rain/).
+- Look for dirt, spider webs, wasp nests or green corrosion in outdoor boxes. Debris holds moisture and creates a leakage path. Clean it out with the power off, and replace a corroded outlet.
+- In a bathroom, run the exhaust fan during and after showers so steam doesn't condense inside the box.
 
 ## 2. A faulty appliance or cord
 
@@ -73,6 +99,13 @@ Appliances with heating elements or motors (hair dryers, space heaters, kettles,
 - Use the one-at-a-time test above to find the device.
 - Try the suspect device on a different GFCI. If it trips that one too, the device is the problem.
 - Inspect its cord for cuts, crushed spots or burnt plug blades. Repair or replace the device. Don't plug it into a non-GFCI outlet to "solve" it.
+
+Some appliances have their own patterns:
+
+- **Refrigerators and freezers** (especially older garage units) tend to trip at random when the compressor or defrost heater kicks on. Food can spoil before you notice, so check the outlet daily while you test.
+- **Sump pumps** trip it when the motor starts or the pump sits in water with a damaged cord. Since a dead sump pump can flood a basement, plug in a water alarm until it's fixed.
+- **Hair dryers, curling irons and space heaters** trip it when their heating element or cord is damaged, or when water reaches them.
+- **Power tools, pressure washers and pool pumps** trip it when the cord or extension cord is nicked or lies in a puddle.
 
 ## 3. Something on the downstream (LOAD) side
 
@@ -95,6 +128,8 @@ GFCIs don't last forever. Older units can become oversensitive and trip randomly
 - Press **TEST**. If it doesn't click off, or won't reset after testing, replace it.
 - If it trips with nothing connected, no moisture, and nothing downstream, a worn unit is the likely cause.
 - Replacements cost roughly $15 to $30. Newer models self-test and show a warning light when they fail.
+
+**What the status light means:** colors vary by brand, so check the label or manual. On Leviton models, for example, solid green means power and protection are on, while a solid or [blinking red light can mean](https://leviton.com/support/literature/blogs/led-indicator-light-diagnosis) a failed self-test, an end-of-life condition or a wiring problem. No light can mean no power, a tripped breaker or a dead GFCI. If RESET doesn't clear a red light, stop using the outlet and replace it.
 
 ## 5. Wiring problems
 

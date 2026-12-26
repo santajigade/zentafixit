@@ -1,9 +1,10 @@
 ---
-title: "Internet Keeps Disconnecting? Fixes"
-description: "Internet keeps dropping out? Find out if it's Wi-Fi or the whole connection, then check modem lights and logs, coax splitters, heat, channels and power saving."
+title: "Internet Keeps Disconnecting? 10 Causes and Fixes"
+description: "Internet keeps dropping? Learn if it's Wi-Fi or the whole line, then fix modem signal, coax splitters, heat, channels, power saving and phone Wi-Fi settings."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: networking
 subcategory: isp-guides
 tags: [internet, disconnecting, modem, router, wi-fi, coax, isp]
@@ -30,9 +31,13 @@ faq:
     a: "Yes. Routers and modems that run hot, for example in a closed cabinet or stacked on each other, can freeze or restart. Give them open air on a hard surface and see whether the drops stop."
   - q: "Will my internet provider fix disconnects for free?"
     a: "Problems with the provider's line, the outside connection or a modem you rent are normally theirs to fix. Policies vary on wiring inside your home and on modems you own, so ask when you call."
+  - q: "Why does my internet disconnect at the same time every day?"
+    a: "Look for a schedule. Many routers and gateways have an automatic reboot or firmware update set for a fixed time, and busy evening hours can overload a weak connection. Check the router's schedule settings and compare your drop times with the modem's event log."
+  - q: "Why does my phone keep dropping Wi-Fi at home?"
+    a: "Phones leave Wi-Fi when the signal gets weak, and some switch to cellular data on their own. On an iPhone, check Connectivity Assist in Settings, Wi-Fi. On any phone, forget the network and rejoin it, and turn off battery saver to test."
 ---
 
-Few things are more annoying than an internet connection that works, drops, comes back and drops again. Video calls freeze, games disconnect and streaming stops.
+Internet that keeps disconnecting is usually caused by either your Wi-Fi link (weak signal, interference or a device saving power) or the modem losing its signal from your provider (loose or split coax, heat, an old modem or a line fault). A 5-minute wired test tells you which one, and the fixes below are in the order to try them.
 
 Most drops come down to **Wi-Fi problems** (interference, distance or a power-saving adapter) or **the whole connection going down** because of **loose or split coax cables**, **an overheating modem or router**, or **a problem on your provider's line**. The first step is telling those two apart.
 
@@ -42,10 +47,11 @@ Most drops come down to **Wi-Fi problems** (interference, distance or a power-sa
 
 ## How to tell what's dropping: quick test
 
-1. **Note what drops.** Does every device lose internet at the same time, or just one laptop or phone?
-2. **Plug a computer into the router with an Ethernet cable** and use it for a while. If the wired connection never drops, the problem is Wi-Fi (fixes 7 and 8).
-3. **If the wired connection drops too**, the problem is the modem, the line or your provider (fixes 2 to 6).
-4. **Write down when it happens.** Times, how long it lasts, and what the modem lights did. Your provider will ask.
+1. **Restart once, the right way.** Unplug the modem and router, wait about a minute, plug in the modem first, then the router once the modem is online. Our [router restart guide](/networking/how-to-reset-router/) has the details. If drops come back, keep going.
+2. **Note what drops.** Does every device lose internet at the same time, or just one laptop or phone?
+3. **Plug a computer into the router with an Ethernet cable** and use it for a while. If the wired connection never drops, the problem is Wi-Fi or the device (fixes 7, 8 and 10).
+4. **If the wired connection drops too**, the problem is the modem, the line, your provider or a busy network (fixes 2 to 6 and 9).
+5. **Write down when it happens.** Times, how long it lasts, and what the modem lights did. Your provider will ask.
 
 ## 1. Find out if it's Wi-Fi or the whole connection
 
@@ -147,13 +153,46 @@ When only one laptop drops, Windows may be turning off its Wi-Fi or Ethernet ada
 4. Update the adapter driver from your laptop maker's support page.
 5. Plug the laptop in and test. If drops stop only on AC power, power saving was the cause.
 
-Phones can do something similar. Turn off battery saver or low power mode briefly to test.
+**Fix on phones:**
+
+- Turn off **battery saver** or **Low Power Mode** for a while to test.
+- **iPhone:** recent iOS versions have **Connectivity Assist** under **Settings > Wi-Fi**. It uses cellular data when Wi-Fi is poor, which can look like Wi-Fi dropping. Turn it off to test.
+- **Android:** many phones have a similar option to switch to mobile data automatically when Wi-Fi is weak. Its name and location vary by brand, so look under Wi-Fi or connection settings.
+- **Forget the network and rejoin it** in the phone's Wi-Fi settings. On a Windows 11 laptop, the same fix is **Settings > Network & internet > Wi-Fi > Manage known networks**, select your network, then **Forget**.
+- If the phone keeps jumping between your network and another saved one (a neighbor's open network or an old router name), turn off auto-join for the network you don't want.
+
+## 9. Check for a busy or overloaded network
+
+Sometimes the connection isn't really dropping, it's choking. Big uploads, cloud backups, game downloads or many streams at once can freeze calls and games and look like a disconnect, especially in the evening when everyone is online.
+
+**Fix:**
+
+- Test your speed at a quiet time and again during the evening. A big drop at busy times points to congestion, either at home or on the provider's network.
+- Pause cloud backups and large downloads during calls. On Windows, **Task Manager** shows which apps are using the network.
+- Check the router's app for devices you don't recognize. Our guide to [unknown devices on your Wi-Fi](/networking/unknown-devices-on-wifi/) shows how to find and block them.
+- Make sure Wi-Fi has a strong password, so neighbors aren't sharing your connection.
+- If your plan is too slow for your household, no setting will fix it. Ask your provider about a faster tier.
+
+## 10. Rule out software: updates, VPN, security apps and IP settings
+
+If only one computer drops while everything else is fine, the cause is often software on that computer.
+
+**Fix on Windows 11:**
+
+1. **Install updates** for Windows and the network adapter driver from your laptop or PC maker's support page.
+2. **Pause your VPN** and any third-party firewall or security app, then test for a while. If drops stop, update the app or change its settings. Turn your protection back on afterward.
+3. **Renew the IP address.** Open **Command Prompt** as administrator and run `ipconfig /release`, then `ipconfig /renew`, then `ipconfig /flushdns`.
+4. **Reset the network settings** as a last step: **Settings > Network & internet > Advanced network settings > Network reset**, then **Reset now**. This removes saved Wi-Fi networks and may mean reinstalling VPN software.
+
+Update the router's firmware too. Router makers fix Wi-Fi and stability bugs in updates, and the router's app or admin page usually has a **Firmware** or **Update** option.
 
 ## Drops on every device, every day?
 
 - **Bypass the router.** Plug a computer straight into the modem for a day. If it still drops, the router is cleared and the problem is the modem or the line.
+- **Look for a schedule.** If drops happen at the same time every day, check the router or gateway for an automatic reboot or update time, and move it to the middle of the night.
 - **Check the modem's age.** Older cable modems may no longer be on your provider's approved list, or may not handle your plan well. Check the list on your provider's site, or ask them.
 - **Swap a rented modem.** Providers can usually replace one for free.
+- **Replace an aging router.** A router that is many years old may not cope with today's number of devices or newer Wi-Fi standards, even if it still powers on.
 - **Keep a log** of dates, times and lights. A pattern makes it much easier for the provider to find the fault.
 
 ## When to call your internet provider

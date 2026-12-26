@@ -1,9 +1,10 @@
 ---
-title: "Furnace Making Noise? What Each Sound Means"
-description: "Banging, squealing, rattling, clicking or humming from your furnace? Learn what each sound usually means, what you can safely check and when to call a pro."
+title: "Furnace Making Noise? What Each Sound Means and How to Fix"
+description: "Furnace banging, squealing, rattling, humming, thumping or whistling? See what each sound means, which fixes are safe to do yourself and when to call a pro."
 pubDate: 2026-12-02
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-02
+updatedDate: 2026-12-26
 category: hvac
 subcategory: furnaces
 tags: [furnace, noise, banging, squealing, rattling, blower motor, gas furnace, winter]
@@ -32,11 +33,15 @@ faq:
     a: "Yes. A clogged filter starves the blower of air, which can cause whistling at the filter slot or vents and make the blower work harder. Replace it and see if the noise goes away."
   - q: "Should I turn my furnace off if it's making a loud noise?"
     a: "Turn it off at the thermostat if you hear grinding, scraping, a loud boom or rumbling, or if the noise came with a burning smell or a carbon monoxide alarm. Then call an HVAC technician."
+  - q: "Why does my furnace make noise when it shuts off?"
+    a: "Light ticking or popping as the ducts cool is normal. A rattle when the blower stops often comes from a loose vent cover or duct strap. A rumble or roar after the burners should be off is not normal: turn the furnace off and call a technician."
+  - q: "Why does my furnace chirp or squeak at the start of winter?"
+    a: "A short chirp in the first few runs of the season can come from parts that sat idle all summer and often fades. If it keeps chirping or turns into a steady squeal, a blower or inducer motor bearing is likely wearing out and should be checked."
 ---
 
-A furnace is never silent. You'll hear a click as it starts, the **inducer motor** spin up, a soft whoosh as the burners light, and then the **blower** pushing warm air through the ducts. Those sounds are normal.
+A furnace making a new noise usually has **metal ducts expanding**, a **worn motor bearing or belt**, a **loose panel, screw or vent cover**, an **ignition problem** at the burners, or **restricted airflow** from a dirty filter. The type of sound and when it happens in the heating cycle tell you which one, and whether it's a quick fix or a job for a technician.
 
-New or louder sounds usually point to one of a few things: **metal ducts expanding**, a **worn motor bearing or belt**, a **loose panel or part**, an **ignition problem**, or **restricted airflow** from a dirty filter. The sound itself is often the best clue, so start by naming it.
+Some noise is normal. You'll hear a click as it starts, the **inducer motor** spin up, a soft whoosh as the burners light, and then the steady hum of the **blower** pushing warm air through the ducts. Bangs, squeals, grinding, thumps and rattles are the ones to track down.
 
 <figure><img src="/images/posts/furnace-making-noise-sound-chart.svg" alt="Chart matching furnace sounds to likely causes: bang at startup means delayed ignition, popping in ducts means metal expanding, squealing means a motor bearing or belt, rattling means a loose panel or screw, scraping means a blower wheel problem, clicking with no heat means an ignition problem, humming means a motor or electrical part, whistling means restricted airflow" width="640" height="460" loading="lazy" /><figcaption>Match the sound first. Red rows mean turn it off and call a pro.</figcaption></figure>
 
@@ -51,6 +56,18 @@ New or louder sounds usually point to one of a few things: **metal ducts expandi
 3. **Record it on your phone.** A short clip helps a technician diagnose it, especially if the sound comes and goes.
 4. **Check the filter.** A clogged filter causes several noises on this list and is the easiest fix.
 5. **Match the sound** to the sections below. If the furnace also smells of burning, shuts down early or your CO alarm sounds, call a pro.
+
+| Sound | When you hear it | Usually | Who fixes it |
+|---|---|---|---|
+| Click, whoosh, soft hum | Startup and while running | Normal operation | Nothing to fix |
+| Ticking or popping | Blower starts or stops | Ducts expanding or cooling | DIY checks |
+| Boom or loud bang | Burners light | Delayed ignition | HVAC technician |
+| Squeal or chirp | Inducer or blower starts | Motor bearing or belt | Technician (belt can be DIY) |
+| Rattle | While running or at shutoff | Loose panel, screw or vent cover | DIY first |
+| Thump or thud | Blower starts or runs | Blower wheel or motor mount | HVAC technician |
+| Grinding or scraping | Blower runs | Blower wheel or failed bearing | Turn off, call a pro |
+| Hissing | Anytime | Air leak, or a gas leak | Gas smell: leave and call |
+| Whistling | Blower runs | Dirty filter or blocked vents | DIY |
 
 ## 1. A loud bang or boom when the burners light
 
@@ -77,6 +94,7 @@ A high-pitched squeal usually comes from a **motor bearing** wearing out, either
 - Note whether the squeal starts with the inducer (just before the burners light) or with the blower (when warm air starts).
 - On a belt-driven blower, turn off the power and check the belt for cracks or slack. Replace it with the size printed on the old belt.
 - Most newer furnaces use a direct-drive blower motor, and many of these have sealed bearings. Some older motors have oil ports, so check your manual before adding oil. Have a technician check a squealing motor before it seizes.
+- A brief chirp during the first few heating cycles of the season, after the furnace sat idle all summer, often fades on its own. If it keeps chirping after a few days, treat it like a squeal.
 
 <figure><img src="/images/posts/furnace-making-noise-parts.svg" alt="Cutaway of a gas furnace showing where noises come from: the supply duct on top, burners and igniter in the middle, the inducer motor beside them, the blower and blower motor at the bottom, the air filter at the return, and the access panels" width="640" height="440" loading="lazy" /><figcaption>Most noises start at the burners, the inducer motor, the blower or the ducts.</figcaption></figure>
 
@@ -88,6 +106,7 @@ A rattle is often something simple: a **loose access panel**, a **loose screw**,
 
 - Turn off the power. Make sure both access panels are seated and their screws or latches are tight. Many furnaces won't run with the blower door open because of a safety switch.
 - Check exposed ducts for loose straps or screws and tighten them.
+- If the rattle comes from a room, check the floor or wall vent cover. Tighten its screws snugly without stripping them, or set a felt pad under a loose floor register.
 - If the rattle comes from inside the cabinet, or you notice soot, a burning smell or a CO alarm, turn the furnace off and call a technician.
 
 ## 5. Scraping or grinding
@@ -122,21 +141,45 @@ Whistling usually means air is squeezing through a small gap. Common causes are 
 - Open closed vents and move furniture or rugs off return grilles.
 - Seal leaky, accessible duct joints with [foil HVAC tape or duct mastic](https://www.energy.gov/energysaver/articles/tips-air-ducts), not cloth duct tape.
 
+## 9. Thumping or thudding
+
+A dull, rhythmic **thump** while the blower runs usually means the **blower wheel is out of balance** (often from a heavy coat of dust on its blades or a cracked blade), a **loose motor mount**, or something caught in the blower. A single thud as the blower starts can come from a duct panel flexing.
+
+**Fix:**
+
+- Turn off the power and remove the blower door. Look for debris, loose bolts on the motor bracket, or blades caked with dust.
+- Pick out any loose debris you can reach and tighten bracket bolts you can see.
+- Removing and cleaning or balancing the blower wheel is a technician job. If the thump gets louder or turns to scraping, stop running the furnace.
+
+## 10. Hissing
+
+First rule out gas. If the hiss is near the gas line, the gas valve or the burners, or you smell rotten eggs, **leave the house** and call your gas utility or 911 from outside. Don't use switches or your phone indoors.
+
+With no gas smell, a hiss is usually air escaping from a **leaky duct joint**, a **gap around the filter door**, or an **air filter slot cover** that is missing. These are the same airflow problems that cause whistling.
+
+**Fix:**
+
+- Make sure the filter door or slot cover is in place and the filter fits.
+- Feel along exposed duct joints near the furnace for escaping air and seal them with foil tape or mastic.
+- A steady hiss from inside the cabinet with no airflow cause needs a technician.
+
 ## Rumbling after the burners shut off?
 
 A rumble or roar that continues **after the burners should have shut off** can mean gas is still burning at the burners, or the burners are dirty and burning poorly. Both need prompt attention.
 
 - Turn the furnace off at the thermostat.
 - If you smell gas, leave and call your gas utility from outside.
-- Check that your [carbon monoxide alarms](https://www.cdc.gov/carbon-monoxide/about/index.html) work, and book an HVAC technician to inspect the burners and gas valve.
+- Check that your [carbon monoxide alarms](https://www.cdc.gov/carbon-monoxide/about/index.html) work, and book an HVAC technician to inspect the burners and gas valve. If an alarm is already sounding, follow our [carbon monoxide alarm steps](/home-safety/carbon-monoxide-alarm-going-off/).
+
+A soft rumble while the furnace runs at full output can be normal if you're in the room right above it. If the sound is new or loud, have the burners cleaned.
 
 ## When to call an HVAC technician
 
 Call a licensed HVAC technician if:
 
-- You hear a boom at ignition, grinding, scraping or rumbling after shutoff.
+- You hear a boom at ignition, grinding, scraping, thumping or rumbling after shutoff.
 - The noise comes with a burning smell, soot, or a carbon monoxide alarm.
 - It squeals or hums loudly and a new filter or tight panels don't help.
 - It clicks repeatedly and won't light, or starts and stops often (see [furnace short cycling](/hvac/furnace-short-cycling/)).
 
-Play them your recording and tell them when in the cycle the sound happens. That points them straight to the right part.
+Play them your recording and tell them when in the cycle the sound happens. That points them straight to the right part. A yearly tune-up, like the one in our [furnace maintenance checklist](/hvac/furnace-maintenance-checklist/), catches dirty burners and worn bearings before they get loud.
