@@ -4,6 +4,7 @@ description: "Why your furnace-mounted humidifier isn't adding moisture, from a 
 pubDate: 2026-12-09
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: hvac
 subcategory: air-filters-and-air-quality
 tags: [humidifier, whole-house humidifier, humidity, furnace, winter, water panel, humidistat]
@@ -30,11 +31,15 @@ faq:
     a: "The EPA recommends 30 to 50 percent indoor humidity. On very cold days, stay near the lower end so moisture doesn't condense on windows. Many humidistats lower the target automatically as the outdoor temperature drops."
   - q: "Why is my humidifier running but the house is still dry?"
     a: "The usual causes are a bypass damper left closed, a water panel crusted with minerals, a humidistat set low or in automatic mode on a cold day, or a house that leaks a lot of outdoor air. Mild weather also means the furnace, and the humidifier, run less."
+  - q: "Can a whole-house humidifier run on a tankless water heater?"
+    a: "It can be plumbed to one, but a bypass humidifier draws so little water that a tankless heater usually never fires, so the unit gets cold water. AprilAire, for example, says its hot-water models won't trigger tankless heaters. Cold water still works, just with less moisture output."
+  - q: "Should I repair or replace an old whole-house humidifier?"
+    a: "Water panels, strainers, solenoid valves and drain tubes are cheap, standard parts, so a unit in good shape is usually worth repairing. Bryant puts typical professional repairs at $150 to $400 and a typical lifespan at 8 to 15 years, so an old unit with a rusted housing or repeated failures is often better replaced."
 ---
 
-A whole-house humidifier sits on your furnace ductwork and adds moisture to the warm air going to every room. When it stops working, the house gets dry fast: static shocks, itchy skin and a hygrometer stuck in the 20s.
+A whole-house humidifier that isn't working almost always has one of a few problems: **a closed water valve or bypass damper**, **a water panel crusted with minerals**, **a clogged strainer or failed solenoid valve**, or **no 24 V power** reaching the unit. To find out which, turn the humidistat up while the furnace is heating and watch whether water runs out of the drain line.
 
-Most failures come down to a few simple things: **a closed bypass damper or water valve**, **a pad crusted with minerals**, **a clogged strainer or bad solenoid valve**, or **no 24 V power** reaching the unit. Here's how to find which one.
+The humidifier sits on your furnace ductwork and adds moisture to the warm air going to every room, so when it quits, the house gets dry fast: static shocks, itchy skin and a hygrometer stuck in the 20s. Here's how to track down the cause and fix it.
 
 <figure><img src="/images/posts/humidifier-not-working-types.svg" alt="Comparison of three furnace-mounted humidifiers: a bypass unit uses furnace air pressure and a bypass duct with a damper, a fan-powered unit uses its own fan and has no bypass duct, and a steam unit boils water in a canister and injects steam into the duct" width="640" height="420" loading="lazy" /><figcaption>Know which type you have before you start. Only bypass units have a damper.</figcaption></figure>
 
@@ -79,9 +84,10 @@ The humidifier gets water through a thin tube from a small valve on a nearby wat
 
 **Fix:**
 
-- Open the supply valve fully.
+- Open the supply valve fully. Forgetting to reopen it after summer is one of the most common reasons a unit "dies" in the fall.
 - With power off, disconnect the tube at the humidifier and hold it over a bucket. Open the valve briefly. Water should flow strongly.
 - No flow from an open saddle valve? Closing it fully and reopening it can sometimes clear the hole. Saddle valves are prone to clogging and leaks, so if it stays blocked or drips, have a plumber replace it with a proper tee and shutoff valve.
+- Fed from a hot water line? AprilAire recommends hot water for several bypass models but notes they don't draw enough water to trigger a tankless heater, so with a tankless system the water arrives cold and output drops.
 
 ## 4. Clogged inlet strainer or orifice
 
@@ -112,8 +118,18 @@ Bypass and fan-powered units use a **water panel** (also called an evaporator pa
 
 1. Power off, water off.
 2. Open the cover and lift out the panel and its frame. Note which way it faces.
-3. Fit a new panel of the exact size listed in your manual. Cleaning a heavily scaled panel rarely restores it.
+3. Fit a new panel of the exact size listed in your manual or on the old panel, facing the way the arrow or the carton instructions show. Cleaning a heavily scaled panel rarely restores it.
 4. While it's open, rinse the water distribution tray at the top so water spreads evenly across the new panel.
+
+If you have an AprilAire bypass unit, these are the panels AprilAire lists for its common models:
+
+| AprilAire model series | Water panel | Replace |
+|---|---|---|
+| 110, 220, 500, 550, 558 | No. 10 | Once per heating season |
+| 600 and 700 series | No. 35 | Once per heating season |
+| 400 series | No. 45 | Twice per heating season |
+
+For other brands, look for the panel or kit number on the label inside the cover or in the owner's manual.
 
 ## 7. No 24 V power to the humidifier
 
@@ -123,7 +139,7 @@ Also check **when** it's wired to run. Many bypass and fan-powered units are wir
 
 **Fix:**
 
-- Confirm the furnace itself runs normally. If it doesn't, fix that first, because the humidifier depends on it.
+- Confirm the furnace itself runs normally. If it doesn't, fix that first (see [furnace not turning on](/hvac/furnace-not-turning-on/)), because the humidifier depends on it.
 - With power off, check that the humidifier's wires are firmly attached at the humidistat, the valve and the furnace or transformer.
 - If a separate transformer is plugged into an outlet, make sure the outlet has power.
 - Measuring 24 V at the transformer and control terminals is a job for someone comfortable with a meter. Leave anything inside the furnace board to a technician if you're unsure.
@@ -145,9 +161,17 @@ Steam humidifiers boil water in a canister using electrodes or a heating element
 
 **Fix:**
 
-- Check the unit's status lights or display and look up what they mean in the manual.
+- Check the unit's status lights or display and look up what they mean in the manual. On an AprilAire 800, a flashing service light often appears while a new canister is still conditioning: if the steam hose is hot, let it keep running until the light goes out; if the hose stays cold, contact AprilAire support or your installer.
 - Let the unit cool, turn off its power and water, and replace the canister or clean the heating element as the manual describes.
 - Steam units usually have their own higher-voltage power supply. Leave electrical repairs on them to a technician.
+
+## Musty smell, humming or rattling?
+
+These point to a dirty unit or a worn part rather than a dead one.
+
+- **Musty or moldy smell:** mold and bacteria grow in standing water in the tray, the pad or a slow drain. Power and water off, then wash the tray and housing, replace the pad and flush the drain line. If the smell comes from the ducts themselves, call a technician.
+- **Humming but no water:** the solenoid coil is getting power but the valve isn't opening, or the strainer is blocked. See causes 4 and 5.
+- **Buzzing or rattling on a fan-powered unit:** debris in the fan or a loose cover or fan assembly. Turn the power off, clear the fan and tighten the screws. A fan that still grinds needs a new motor.
 
 ## Water running but house still dry?
 
@@ -156,6 +180,7 @@ If water flows to the drain and the pad looks good, the humidifier may simply be
 - **Mild weather** means short furnace cycles, so the humidifier runs less.
 - **Air leaks** [around doors, windows](https://www.energy.gov/energysaver/do-it-yourself-savings-project-seal-air-leaks-caulk) and the attic let dry outdoor air replace the moist air. Sealing drafts often helps more than turning the humidifier up.
 - **Leaky ductwork** in an attic or crawlspace can pull in outside air.
+- **A clogged furnace filter** cuts the airflow that carries moisture through the house. See [how often to change your furnace filter](/hvac/how-often-change-furnace-filter/).
 - **Your hygrometer** may be off by a few percent. Compare two if readings look odd.
 - **The unit may be undersized** for the house.
 

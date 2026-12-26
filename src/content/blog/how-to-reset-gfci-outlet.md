@@ -4,6 +4,7 @@ description: "Reset a GFCI outlet step by step: find the one protecting a dead o
 pubDate: 2026-11-10
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-10
+updatedDate: 2026-12-26
 category: electrical
 subcategory: outlets-and-gfci
 tags: [gfci, outlets, reset, bathroom, kitchen, garage, outdoor]
@@ -33,11 +34,15 @@ faq:
     a: "Press TEST on the GFCI, then check nearby outlets with a lamp or plug-in tester. Any that go dead are protected by it. Many GFCIs come with small 'GFCI Protected' stickers you can put on those outlets."
   - q: "Can a GFCI go bad without tripping?"
     a: "Yes. A failed GFCI can keep supplying power but stop protecting you. That's why manufacturers recommend pressing TEST regularly, usually once a month. If power doesn't cut off when you press TEST, replace the GFCI."
+  - q: "What does a red light on a GFCI outlet mean?"
+    a: "On Leviton GFCIs, a solid or blinking red light means the GFCI has detected a problem, such as a failed self-test, end of life or a possible wiring issue. Press RESET once. If the red light doesn't clear, stop using the outlet and have it replaced. Other brands use different colors, so check the label or instructions for yours."
+  - q: "Is it OK to leave a GFCI tripped?"
+    a: "A tripped GFCI is safe in itself, since it simply cuts power. The catch is that every outlet wired after it is dead too, which can quietly shut off a garage freezer, a sump pump or outdoor equipment. Find out why it tripped and reset it, or have the fault fixed, rather than leaving it off for weeks."
 ---
 
-A GFCI (ground-fault circuit interrupter) outlet [shuts off power when it senses current leaking](https://esfi.org/ground-fault-circuit-interrupter) where it shouldn't, such as through water or a person. Once it trips, it stays off until someone presses **RESET**. That's often why a bathroom, kitchen or outdoor outlet suddenly goes dead.
+To reset a GFCI outlet, unplug what's on it and press the **RESET** button between the two receptacles firmly until it clicks and stays in. If the dead outlet has no buttons, reset the GFCI that feeds it (often in a bathroom, kitchen, garage or outdoors), then check the breaker if RESET won't latch.
 
-Resetting takes seconds once you find the right GFCI. The tricky parts are that **one GFCI can protect several other outlets**, so the dead outlet may have no buttons at all, and that **a GFCI won't reset without power** or while a fault is still there.
+A GFCI (ground-fault circuit interrupter) [shuts off power when it senses current leaking](https://esfi.org/ground-fault-circuit-interrupter) where it shouldn't, such as through water or a person, and stays off until someone resets it. The tricky parts are that **one GFCI can protect several other outlets**, and that **a GFCI won't reset without power** or while a fault is still there.
 
 <figure><img src="/images/posts/how-to-reset-gfci-outlet-protection-chain.svg" alt="Diagram of a circuit: breaker panel feeds a GFCI outlet on its LINE side, and two regular outlets are wired after it on the LOAD side. When the GFCI trips, the regular outlets go dead too. Places to look for the GFCI: bathroom, kitchen, garage, outdoors, basement" width="640" height="410" loading="lazy" /><figcaption>A tripped GFCI also cuts power to every outlet wired after it.</figcaption></figure>
 
@@ -85,15 +90,25 @@ The two buttons sit between the receptacles. **TEST** trips the outlet on purpos
 1. Look at the RESET button. If it's sticking out, the GFCI has tripped.
 2. If you're not sure whether it tripped, press **TEST** first. You may hear a click and RESET may pop out. That puts it in a known state.
 3. Press **RESET** firmly and fully with your fingertip until you hear or feel a **click** and the button stays in. A light tap often isn't enough.
-4. If RESET pops right back out, stop and go to the "won't reset" section. Don't keep pressing it over and over.
+4. If RESET pops right back out, stop and go to the "won't reset" section. Don't keep pressing it over and over. Many GFCIs have a **reset lockout**: they refuse to turn back on while conditions aren't safe, so forcing the button won't help.
 
 ## 4. Check the indicator light
 
-Many GFCIs have a small status light, but what it means **varies by brand and model**. On some, a green light means power and protection are on. On others, a red or amber light means the outlet has tripped, and a flashing or steady red light can mean the GFCI has failed and needs replacing. Some have no light at all.
+Many GFCIs have a small status light, but what it means **varies by brand and model**. Some have no light at all. Leviton, one of the most common brands in US homes, publishes these meanings for its GFCIs:
+
+| Light | What it means (Leviton) | What to do |
+|---|---|---|
+| Solid green | Working normally, power and protection on | Nothing |
+| Solid white (Guidelight night-light models) | Working normally | Nothing |
+| Solid or blinking red | Fault: failed self-test, end of life or possible wiring problem | Press RESET once; if it stays red, stop using it and replace it |
+| No light | No power, a tripped breaker or a failed GFCI | Check the breaker, then press RESET |
+| Amber on (self-test models with two lights) | The GFCI has tripped | Press RESET fully; amber should go off and green stay on |
+
+Leviton's self-test models also flash red briefly at power-up and reset, which is normal.
 
 **How:**
 
-- Read the label or the printing on the outlet face, or look up the instructions for your model.
+- For other brands, read the printing on the outlet face or the instruction sheet for your model.
 - Don't rely on the light alone. Plug in a lamp or phone charger to confirm there's power.
 
 ## 5. Check the breaker, including GFCI breakers
@@ -105,7 +120,8 @@ If the GFCI won't reset, there may be no power reaching it. Most modern GFCIs ca
 1. Open the breaker panel and look for a breaker that's in the **OFF** position or sitting in the **middle**, between ON and OFF. A tripped breaker often sits in the middle.
 2. Push it **firmly to OFF**, then back to **ON**.
 3. Look for **GFCI breakers**. They have their own TEST button on the breaker and protect a whole circuit, often a bathroom, outdoor circuit, hot tub or pool equipment. Reset them the same way: fully OFF, then ON. Some breakers also combine GFCI and AFCI protection and may have an indicator; check the label on the breaker or panel door.
-4. Go back and press RESET on the GFCI outlet again.
+4. **Older home with fuses?** Look for a screw-in fuse with a dark or cloudy window or a broken metal strip. Replace it only with a fuse of the same type and amp rating, never a larger one.
+5. Go back and press RESET on the GFCI outlet again.
 
 If the breaker trips again right away or won't stay on, don't keep forcing it. See [what to do when a breaker won't reset](/electrical/breaker-wont-reset/).
 
@@ -133,7 +149,7 @@ Replacing a GFCI means working inside the box with the breaker off and the wires
 
 ## Resets but trips again?
 
-If the GFCI resets fine but trips again later, or every time you use a certain appliance, the reset procedure isn't the problem. Common causes are moisture, a faulty appliance, a fault on a downstream outlet or a worn-out unit. Our guide to [why a GFCI outlet keeps tripping](/electrical/gfci-outlet-keeps-tripping/) walks through each one.
+If the GFCI resets fine but trips again later, or every time you use a certain appliance, the reset procedure isn't the problem. Common causes are moisture, a faulty appliance, a fault on a downstream outlet or a worn-out unit. Our guide to [why a GFCI outlet keeps tripping](/electrical/gfci-outlet-keeps-tripping/) walks through each one. If it only trips in wet weather, see [outdoor lights tripping the GFCI when it rains](/electrical/outdoor-lights-tripping-gfci-rain/).
 
 A single trip during a storm or after a power outage can happen. If it resets and holds, there's usually nothing to fix.
 
@@ -156,6 +172,6 @@ Call a licensed electrician if:
 - The breaker trips again as soon as you reset it.
 - You see **scorch marks**, [feel **heat**, or smell **burning**](https://www.esfi.org/home-wiring-safety-tips/) at the outlet or panel.
 - A newly installed GFCI has never worked, or you suspect it's wired wrong.
-- Outlets are dead and you can't find any tripped GFCI or breaker.
+- Outlets are dead and you can't find any tripped GFCI or breaker. (Our [dead outlet troubleshooting guide](/electrical/outlet-not-working/) covers loose connections and other causes first.)
 
 Never replace a GFCI with a regular outlet to stop it from tripping. In places like bathrooms, kitchens, garages, outdoors and basements it's there to [protect people from shock](https://www.ul.com/insights/8-signs-you-may-have-problem-your-electrical-wiring).

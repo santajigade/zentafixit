@@ -1,9 +1,10 @@
 ---
-title: "Toilet Won't Flush Properly? 8 Causes and Fixes"
-description: "Toilet won't flush or flushes weakly? Check the water level, chain, flapper, rim jets, clogs and vent in a simple order, and know when to call a plumber."
+title: "Toilet Won't Flush? 9 Causes and Fixes (Weak Flush Too)"
+description: "Toilet won't flush or flushes weakly? Check the chain, water level, flapper, refill tube, rim jets and clogs, plus push-button and pressure-assist fixes."
 pubDate: 2026-11-08
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-08
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: toilets
 tags: [toilet, flush, weak flush, clog, flapper, plumbing]
@@ -30,11 +31,15 @@ faq:
     a: "The usual causes are a low tank water level, a flapper that drops shut too early, or partly blocked rim holes. Older low-flow toilets can also struggle. Work through the tank fixes first, since they are cheap and quick."
   - q: "When is a toilet that won't flush an emergency?"
     a: "If sewage backs up into a tub, shower or floor drain, or several fixtures gurgle and drain slowly at once, stop using water in the house and call a plumber. That points to a blocked main drain, not just the toilet."
+  - q: "Why is the water in my toilet bowl low after flushing?"
+    a: "The small refill tube from the fill valve is supposed to clip into the overflow tube and top up the bowl after each flush. If it has slipped out, the bowl stays low and the next flush is weak. A low bowl can also point to a blocked vent or a partial clog that siphons water out."
+  - q: "Why won't my push-button toilet flush?"
+    a: "On a dual-flush toilet, the rod or cable under the button may be too short or loose, so the button can't fully lift the flush valve. On in-wall toilets, a loose button frame can stop the buttons from working. Check the tank water level too, since it matters just as much as on a handle toilet."
 ---
 
-A toilet flush is simple: the handle lifts a flapper, a tank full of water rushes into the bowl, and that rush starts a siphon that pulls the bowl empty. When the toilet won't flush, or flushes weakly, one of those three steps isn't happening.
+A toilet that won't flush is usually caused by **a slack or broken chain, too little water in the tank, a flapper that closes too soon, or a partial clog**. Lift the tank lid and press the handle: if the flapper lifts and the tank is full but the bowl still won't clear, it's a clog or blocked rim holes; if not, the fix is inside the tank.
 
-The most common causes are **a slack or broken chain, too little water in the tank, a flapper that closes too soon, and a partial clog**. Mineral buildup in the rim holes and drain or vent problems come next. Start in the tank, since most fixes there take minutes and cost little.
+A flush is simple: the handle lifts a flapper, a tank full of water rushes into the bowl, and that rush starts a siphon that pulls the bowl empty. Mineral buildup in the rim holes, a loose refill tube, and drain or vent problems come next on the list. Start in the tank, since most fixes there take minutes and cost little.
 
 <figure><img src="/images/posts/toilet-wont-flush-tank-parts.svg" alt="Diagram of the inside of a toilet tank showing the handle and lift arm, the chain, the flapper over the flush valve, the overflow tube with the refill tube, the fill valve with its float, the water line and the shutoff valve below the tank" width="640" height="440" loading="lazy" /><figcaption>The handle, chain and flapper start the flush. The fill valve refills the tank.</figcaption></figure>
 
@@ -59,6 +64,7 @@ A tank that only fills partway can't push enough water into the bowl to start th
 
 - Turn the shutoff valve behind the toilet counterclockwise until it's fully open.
 - Raise the fill level. On most modern fill valves you turn an adjustment screw or slide a clip on the float up the shaft. On older ball floats, gently bend the float arm up a little.
+- Check the **refill tube**, the thin hose from the fill valve. It should be clipped so it empties into the overflow tube. If it has popped out, the bowl doesn't refill after a flush, sits low and gives a weak siphon next time. Push it back and clip it in place.
 - If the tank fills very slowly, the fill valve may be clogged with debris. Shut the water off, remove the valve cap (check the maker's instructions) and flush it out, or replace the fill valve. They cost roughly $10 to $25.
 
 ## 2. The chain or handle is disconnected
@@ -90,9 +96,10 @@ If the water in the bowl rises high and then drains slowly, something is stuck i
 **Fix:**
 
 1. Stop flushing so the bowl doesn't overflow. If the water keeps rising, lift the tank lid and push the flapper closed, then turn off the shutoff valve.
-2. Use a **flange plunger** (the kind with a soft rubber sleeve under the cup). Seat it firmly over the hole, keep it covered with water, and push and pull steadily 10 to 15 times.
-3. If plunging doesn't clear it, use a **toilet auger**. Feed the cable into the bowl, crank it through the trap, then pull it back out slowly. A toilet auger has a rubber sleeve that protects the porcelain.
-4. If you know a hard object went down, use the auger to try to snag it rather than pushing it deeper.
+2. For a soft clog of paper, add a good squirt of dish soap and then about a gallon of hot tap water (never boiling, which can crack porcelain). Wait 10 to 15 minutes and see if the water level drops before you flush again.
+3. Use a **flange plunger** (the kind with a soft rubber sleeve under the cup). Seat it firmly over the hole, keep it covered with water, and push and pull steadily 10 to 15 times.
+4. If plunging doesn't clear it, use a **toilet auger**. Feed the cable into the bowl, crank it through the trap, then pull it back out slowly. A toilet auger has a rubber sleeve that protects the porcelain.
+5. If you know a hard object went down, use the auger to try to snag it rather than pushing it deeper.
 
 Skip chemical drain cleaners here, since [drain cleaners contain very dangerous chemicals](https://medlineplus.gov/ency/article/002779.htm).
 
@@ -116,6 +123,7 @@ If the toilet clears for a moment and then backs up again, or other fixtures are
 - Check whether only one bathroom is affected or the whole house. One bathroom points to a branch line. The whole house points to the main sewer line.
 - [Stop running water until it's cleared](https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html), to avoid sewage backing up into the house.
 - A main line blockage needs a plumber with a drain machine or camera. Tree roots and collapsed pipes are common in older homes.
+- **On a septic system?** A full tank or failed system shows the same signs: backups from toilets and drains, gurgling, and slow tubs and sinks. The EPA suggests having the tank pumped every 3 to 5 years or as needed. Call a septic service if it's due or you see wet, smelly spots over the tank or drain field.
 
 ## 7. A blocked plumbing vent
 
@@ -132,9 +140,25 @@ Some [early low-flow toilets](https://www.epa.gov/watersense/residential-toilets
 
 **Fix:** A modern high-efficiency toilet with a well-reviewed flush design may solve it. Check the label inside the tank or behind the seat for the gallons per flush and model, and compare before you buy.
 
+## 9. Push-button, dual-flush or pressure-assist toilet
+
+Not every toilet has a handle and chain. These designs fail in their own ways, and the table below sums up what Kohler's troubleshooting guides check for each.
+
+| Toilet type | How to spot it | What to check when it won't flush or flushes weakly |
+|---|---|---|
+| Dual-flush (two buttons on the tank lid) | Separate half and full flush buttons | Rod length under the button, tank water at the waterline mark, rim holes clear |
+| In-wall tank (buttons on a wall plate) | Tank hidden in the wall, button plate above the bowl | Button frame secure, linkage slack adjusted so the rods engage the flush valve, rim-feed hose attached inside the overflow |
+| Pressure-assist | Sealed plastic tank inside the china tank, loud forceful flush | Supply valve fully open, enough house water pressure, inlet screen clean, actuator gap set per the manual |
+
+**Fix:**
+
+- **Dual-flush:** use the full-flush button for solids. Lift the lid and check that pressing the button actually raises the valve all the way. If the rod or cable is loose or too short, adjust it as the manual describes.
+- **In-wall:** take off the button plate (it usually pulls or clips off) and check that the frame is tight and the rods reach the flush valve.
+- **Pressure-assist:** these need good water pressure to charge the inner tank. Open the shutoff valve fully, then shut it again to clean the small inlet screen. If the flush is still weak, call the maker's support line with the model number from inside the tank.
+
 ## Toilet won't flush at all?
 
-- **No water in the tank:** the shutoff valve is closed, the house water is off, or the fill valve has failed. Check the valve and test another faucet.
+- **No water in the tank:** the shutoff valve is closed, the house water is off, or the fill valve has failed. Check the valve and test another faucet. If someone turned off the water at the main, see [how to shut off water to a house](/plumbing/how-to-shut-off-water-to-house/) to find and reopen it.
 - **Handle does nothing:** the chain or lift arm has come off (cause 2).
 - **Bowl is full and won't go down:** don't flush again. Plunge or auger it (cause 4).
 - **You need to flush now:** pour a bucket of water quickly into the bowl.
@@ -145,7 +169,7 @@ Call a licensed plumber if:
 
 - Plunging and a toilet auger don't clear the clog, or a hard object is stuck.
 - Several fixtures are slow or gurgling, or sewage comes up in a tub, shower or floor drain.
-- Water leaks from the base of the toilet when you flush. The wax ring seal may have failed.
+- Water leaks from the base of the toilet when you flush. The wax ring seal may have failed (see [toilet leaking at the base](/plumbing/toilet-leaking-at-base/)).
 - The tank or bowl is cracked.
 
 If water is leaking from the tank or a valve instead, see our guide on a [toilet that keeps running](/plumbing/toilet-keeps-running/), which covers the flapper and fill valve in more detail.

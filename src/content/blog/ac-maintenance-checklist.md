@@ -1,9 +1,10 @@
 ---
-title: "AC Maintenance Checklist Before Summer"
+title: "AC Maintenance Checklist: 8 Steps Before Summer"
 description: "A pre-summer AC maintenance checklist: change the filter, clear and rinse the outdoor unit, flush the drain, check line insulation and test the thermostat."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: hvac
 subcategory: seasonal-maintenance
 tags: [ac, air conditioner, maintenance, spring, condenser, filter, condensate drain]
@@ -27,13 +28,17 @@ faq:
     a: "Yes, with the power off at the disconnect and the breaker. Use a garden hose on a gentle setting and rinse the fins from the outside. Never use a pressure washer, and don't spray into the electrical panel."
   - q: "How often should central AC get a professional tune-up?"
     a: "Many manufacturers and technicians recommend a yearly check, usually in spring. Some equipment warranties also ask for regular maintenance, so check your warranty paperwork."
+  - q: "How much does an AC tune-up cost?"
+    a: "Trane estimates typical annual maintenance at about $100 to $350, depending on your area and the system's condition. Repairs, parts and extra coil cleaning usually cost more, so ask for the company's checklist and price before booking."
+  - q: "How long does AC maintenance take?"
+    a: "The homeowner checklist takes 1 to 2 hours. A professional tune-up usually takes about 1 to 2 hours as well, longer if the technician finds a repair."
   - q: "Should I cover my AC unit?"
-    a: "Most outdoor units are built to sit outside year-round. If you cover it in winter, use a cover that only protects the top and lets air through the sides, and always remove it before running the AC."
+    a: "Most outdoor units are built to sit outside year-round. If you cover it in winter, use a breathable cover that only protects the top and lets air through the sides. Avoid tarps or plastic wraps that trap moisture, and always remove the cover before running the AC."
   - q: "What can I put down my AC condensate drain?"
     a: "Many homeowners pour a cup of water or distilled white vinegar into the drain's access port to help keep it clear. Avoid bleach unless your equipment manual says it's fine, since it can damage some materials."
 ---
 
-A little work in spring keeps your central air running well when the first hot week arrives. Most of the checklist is simple: **a fresh filter, a clean and clear outdoor unit, a flowing condensate drain, intact pipe insulation and a thermostat test**. The parts that need gauges and training belong to a **yearly professional tune-up**.
+Before summer, a homeowner's AC maintenance checklist comes down to **a fresh filter, open vents, a clean and clear outdoor unit, a flowing condensate drain, intact pipe insulation and a thermostat test**. The checks that need gauges and training, such as refrigerant and electrical parts, belong to a **yearly professional tune-up** booked in spring.
 
 Set aside an hour or two on a mild day. If anything on this list turns up a problem, you still have time to get it fixed before you really need the AC.
 
@@ -45,7 +50,7 @@ Set aside an hour or two on a mild day. If anything on this list turns up a prob
 
 ## Your pre-summer checklist
 
-1. **Replace or check the air filter** at the indoor unit or return grille.
+1. **Replace the air filter** and make sure supply and return vents are open.
 2. **Turn off power** at the thermostat, disconnect and breaker.
 3. **Clear debris and plants** from around the outdoor unit.
 4. **Gently rinse the condenser coil** with a garden hose.
@@ -54,16 +59,18 @@ Set aside an hour or two on a mild day. If anything on this list turns up a prob
 7. **Restore power and test** the thermostat in COOL mode.
 8. **Book a professional tune-up** if it's been a year or more.
 
-## 1. Replace or check the air filter
+## 1. Replace the air filter and clear the vents
 
-A clogged filter cuts airflow across the indoor coil, which reduces cooling and can even freeze the coil. It's the single easiest thing on this list.
+A clogged filter cuts airflow across the indoor coil, which reduces cooling and can even [freeze the coil](/hvac/ac-unit-freezing-up/). It's the single easiest thing on this list.
 
 **How:**
 
 1. Set the thermostat to OFF.
 2. Slide out the filter at the indoor unit or behind the return grille. Note the size on the frame and the airflow arrow.
-3. Slide in a new one with the arrow pointing toward the indoor unit.
+3. Slide in a new one with the arrow pointing toward the indoor unit. If your home has more than one system, each one has its own filter.
+4. Walk through the house and move furniture, rugs or curtains that block **supply registers** (where cool air comes out) and **return grilles** (where air is pulled back in). Open any supply registers that were closed over the winter.
 
+Check the filter monthly during the cooling season and replace it when it looks gray and dusty. Many 1-inch filters last 1 to 3 months.
 For intervals and which MERV rating to buy, see [how often to change your furnace filter](/hvac/how-often-change-furnace-filter/). The same filter serves your AC.
 
 ## 2. Turn off power before outdoor work
@@ -85,7 +92,7 @@ The outdoor unit pulls air in through its sides and blows it out the top. Leaves
 **How:**
 
 - Remove leaves, sticks and debris from around and on top of the unit.
-- Trim plants and shrubs back so there's open space on all sides. A couple of feet is a common recommendation. Your manual may list an exact clearance.
+- Trim plants, vines and shrubs back so there's open space on all sides. Trane, for example, recommends keeping plants at least 2 feet from the unit. Your installation manual lists the exact clearance for your model.
 - Keep the area above the unit clear, with no decks, shelves or branches close overhead.
 - Check that the unit sits **level** on its pad. A badly tilted unit can be a sign the ground has shifted, which a technician should look at.
 - Point lawn mower discharge and dryer vents away from the unit in future.
@@ -119,7 +126,9 @@ Your AC pulls water out of the air. It drips into a pan under the indoor coil an
 4. Look in the drain pan with a flashlight for standing water, rust or cracks.
 5. If you have a **condensate pump**, pour water into its reservoir and check that it switches on and pumps out.
 
-Water stains or puddles near the indoor unit are worth fixing now, before summer humidity fills the pan every day.
+Also look for a **secondary drain**. Attic and some closet units often have a second pan under the unit or a second drain line that ends somewhere you'll notice, such as above a window or soffit. Water dripping from that secondary outlet means the main line is blocked, even if the AC still cools.
+
+Water stains or puddles near the indoor unit are worth fixing now, before summer humidity fills the pan every day. If water is already leaking, see [AC leaking water inside the house](/hvac/ac-leaking-water-inside/).
 
 ## 6. Check the refrigerant line insulation
 
@@ -157,7 +166,18 @@ Some checks need gauges, meters and training. [A yearly tune-up](https://www.ene
 - **Temperature drop** across the indoor coil and overall airflow.
 - **Thermostat calibration** and safety controls.
 
-Ask what's included before you book, since tune-up packages vary. If your equipment is under warranty, check whether regular maintenance is a condition of coverage and keep the receipts.
+A visit usually takes 1 to 2 hours. Trane puts typical annual maintenance at roughly $100 to $350, depending on your area and the system's age and condition. Repairs and parts are extra, and some companies charge more for coil cleaning, so ask for their written checklist before you book. A yearly maintenance plan can lower the per-visit price. If your equipment is under warranty, check whether regular maintenance is a condition of coverage and keep the receipts.
+
+## How often to do each task
+
+| Task | Who | How often |
+|---|---|---|
+| Check the air filter, replace when dirty | You | Monthly in cooling season |
+| Keep vents and registers unblocked | You | Each spring |
+| Keep plants at least 2 feet from the outdoor unit | You | Each spring, then as needed |
+| Clean the outdoor condenser coil | You (gentle rinse) | Once a year, before cooling season |
+| Check the condensate drain for water or blockage | You | Each spring |
+| Refrigerant, electrical, coil and drain service | Licensed technician | Once a year, in spring |
 
 ## Things to leave to a pro
 
@@ -171,7 +191,8 @@ Ask what's included before you book, since tune-up packages vary. If your equipm
 
 Call a [licensed HVAC technician](https://www.energystar.gov/saveathome/heating-cooling/10-tips-hiring) if:
 
-- The outdoor unit won't start, hums without the fan spinning, or the breaker trips.
+- The outdoor unit won't start, hums without the fan spinning, or the breaker trips. See [AC not turning on](/hvac/ac-not-turning-on/) for the checks to do first.
+- The system turns on and off every few minutes (short cycling) or can't reach the setpoint on a mild day.
 - You see ice on the copper lines or indoor coil.
 - The condensate drain keeps clogging or the pan is cracked.
 - You notice oily residue on the lines, hissing or bubbling sounds.

@@ -1,9 +1,10 @@
 ---
-title: "How to Shut Off Water to Your House (Main Valve, Step by Step)"
-description: "Find your main water shutoff, turn a gate or ball valve the right way, drain the lines, protect the water heater and turn the water back on safely."
+title: "How to Shut Off Water to Your House: Find the Main Valve"
+description: "Find your main water shutoff, turn a gate or ball valve the right way, use the meter box valve if you must, drain the lines and turn water back on safely."
 pubDate: 2026-12-01
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-01
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: leaks-and-drips
 tags: [main water shutoff, water valve, burst pipe, gate valve, ball valve, plumbing emergency, winter]
@@ -12,7 +13,7 @@ fixcheck: false
 difficulty: easy
 time: 5 to 20 min
 risk: low
-tools: [Flashlight, Work gloves, Adjustable wrench, Bucket and towels, Tag or label]
+tools: [Flashlight, Work gloves, Adjustable wrench, Meter or curb key (if needed), Bucket and towels, Tag or label]
 symptoms:
   - { label: "Where is my main shutoff?", to: "how-to-find-your-main-water-shutoff" }
   - { label: "Which way do I turn it?", to: "2-turn-off-the-main-valve" }
@@ -31,13 +32,15 @@ faq:
     a: "The valve at the curb or in the meter box usually belongs to your water utility and may need a special key. Some utilities allow homeowners to use it and some don't. Call them first unless it's a true emergency and you have no other way to stop the water."
   - q: "Why is water still coming out after I shut off the main?"
     a: "A little water draining from the pipes is normal. If it keeps flowing, the valve isn't closing fully, which is common with old gate valves. Open a low faucet to drain the lines, then call the water utility to shut off water at the meter or street, and have a plumber replace the valve."
+  - q: "Should I shut off the main water when I go on vacation?"
+    a: "It's a good idea for trips of more than a few days, and especially in winter, because a leak or burst pipe can run for days with no one home. Close the main, open a low faucet to relieve pressure, and set the water heater to vacation or turn off its power. In cold weather, leave the heat on so the pipes don't freeze."
   - q: "How often should I test my main water shutoff?"
     a: "Many plumbers suggest turning it off and back on once or twice a year so it doesn't seize. Do it gently, and if it's stiff, leaks at the stem or won't close fully, have it replaced before you need it in an emergency."
 ---
 
-When a pipe bursts, a water heater leaks or you need to replace a faucet, the first job is to **[shut off the water to the whole house](https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html)**. Every home on a public water supply has a **main shutoff valve** where the water line comes in, and knowing where it is can save you from a flooded floor.
+To shut off water to your house, find the **main shutoff valve** where the water line enters, then turn a **round wheel handle clockwise** until it stops or turn a **lever handle a quarter turn** so it sits across the pipe. Open a faucet on the lowest floor afterward to drain the water left in the lines. When a pipe bursts or a water heater leaks, knowing how to **[shut off the water to the whole house](https://www.redcross.org/get-help/disaster-relief-and-recovery-services/utilities-major-systems.html)** fast can save you from a flooded floor.
 
-Most main valves are on the **front wall of the basement or crawl space**, **near the water heater**, or in a **garage or utility room**. Turning it off takes seconds once you know whether you have a **round wheel handle** or a **lever handle**. Find it now, before an emergency, and label it.
+Most main valves are on the **front wall of the basement or crawl space**, **near the water heater**, in a **garage or utility room**, or, in warm climates, **outside by a hose faucet**. If the inside valve fails, the **meter box** near the street is the backup. Find your valve now, before an emergency, and label it.
 
 <figure><img src="/images/posts/how-to-shut-off-water-to-house-location.svg" alt="Diagram of where a home's water supply comes in: the utility's curb valve and meter near the street, the pipe running underground to the house, the main shutoff valve just inside the foundation wall, and the water heater and fixtures beyond it" width="640" height="400" loading="lazy" /><figcaption>The main shutoff is usually just inside the wall where the line enters.</figcaption></figure>
 
@@ -47,11 +50,12 @@ Most main valves are on the **front wall of the basement or crawl space**, **nea
 
 ## How to find your main water shutoff
 
-1. **Find where the water line enters.** Look on the wall of the basement or crawl space that faces the street, since the line usually comes in from the street side.
+1. **Find where the water line enters.** Look on the wall of the basement or crawl space that faces the street, since the line usually comes in from the street side. The valve is normally within a few feet of where the pipe comes through the wall or floor.
 2. **Check near the water heater** and in the utility room, laundry room or garage. In slab homes, look under the kitchen sink, in a closet near the water heater, or on an outside wall.
 3. **Look near the water meter.** If the meter is inside, the main valve is usually right beside it, on the house side.
-4. **Check outside** in warm climates. The valve may be on the pipe near the foundation, sometimes in a small box in the ground.
-5. **Check your home inspection report.** It often notes the location. Once you find the valve, tag it so anyone in the house can find it fast.
+4. **Check outside** in warm climates. The valve is often on the pipe that rises out of the ground near a front hose faucet. Cerritos, California, for example, tells residents the main valve sits [just below the front-yard faucet](https://cerritos.gov/home-property/utilities/water/water-shut-off-instructions). It can also be in a small box in the ground near the foundation.
+5. **Apartments and condos:** look in your unit's utility closet or near its water heater. If the shutoff serves the whole building, call the manager or maintenance line.
+6. **Check your home inspection report.** It often notes the location. Once you find the valve, tag it so anyone in the house can find it fast.
 
 ## 1. Identify the valve type
 
@@ -93,6 +97,7 @@ The water heater stays full when you shut off the main, so for a quick repair yo
 - **Electric water heater:** switch off its breaker at the panel.
 - **Gas water heater:** turn the gas control knob to **pilot** or **vacation**. Don't turn off the gas supply unless you know how to relight it.
 - **Tankless water heater:** turn it off at its switch or breaker, following the manual.
+- **Water softener or whole-house filter:** if the water will be off for a while, put a softener in bypass, following its manual, so it doesn't run a regeneration cycle with no water.
 - If the water heater itself is leaking, see our guide to a [water heater leaking](/appliances/water-heater-leaking/).
 
 ## 5. Use fixture shutoffs for small jobs
@@ -102,10 +107,22 @@ You don't always need to shut off the whole house. Most fixtures have their own 
 - **Sinks:** two small valves under the sink, one hot, one cold.
 - **Toilets:** one valve on the wall or floor behind the toilet.
 - **Washing machine:** two valves on the wall behind it.
-- **Water heater:** a valve on the cold inlet pipe at the top.
+- **Dishwasher:** usually a small valve under the kitchen sink.
+- **Refrigerator ice maker:** a small valve under the sink, behind the fridge or on a nearby basement pipe.
+- **Water heater:** a valve on the cold inlet pipe at the top. If a leak is on the hot side, closing this valve stops hot water to the whole house while cold water stays on.
 - **Outdoor faucets:** often a valve inside the house on the pipe that feeds them.
 
 Turn these clockwise to close. If they're stuck or leak after closing, use the main valve instead.
+
+## When to shut off the main water
+
+Use the main whenever the problem can't be stopped by a fixture valve:
+
+- A **burst pipe** or a leak you can't find. Our [burst pipe guide](/plumbing/burst-pipe-what-to-do/) covers what to do in the next few minutes.
+- A **leaking water heater** or a pipe with no valve of its own.
+- **Repairs** on pipes, a main valve, a pressure regulator or anything upstream of the fixture valves.
+- A **frozen pipe** that might have split. Close the main before it thaws so a hidden crack can't start leaking.
+- **Going away** for more than a few days, especially in winter.
 
 ## 6. Turn the water back on
 
@@ -115,7 +132,7 @@ Turning water back on too fast can bang the pipes and push trapped air through f
 
 1. Close the faucets you opened, except one on the lowest floor and one on the highest floor.
 2. Open the main valve **slowly**: turn a wheel counterclockwise a little at a time, or ease the lever back in line with the pipe.
-3. Let the open faucets run until the water flows smoothly without spitting air, then close them.
+3. Let the open faucets run until the water flows smoothly without spitting air, then close them. If pressure seems weak afterward, check that the main is fully open; our guide to [low water pressure](/plumbing/low-water-pressure/) covers other causes.
 4. Open each other faucet briefly to clear air. Cloudy water usually clears in a minute.
 5. Turn the water heater back on only once it's full. Run a hot faucet until water flows steadily first.
 6. Check your repair and the main valve stem for drips. To catch hidden leaks, the EPA suggests [checking your water meter](https://www.epa.gov/watersense/fix-leak-week) before and after two hours with no water use.
@@ -128,6 +145,16 @@ Homes on a private well don't have a utility meter. The shutoff is usually near 
 - Close the valve on the pipe **after the pressure tank** to stop stored water flowing to the house.
 - Open a faucet to relieve pressure.
 - To restore water, open the valve and turn the pump breaker back on.
+
+## Shutting off water at the meter box
+
+If the inside valve won't work or you can't find it, the backup is the valve at the water meter. On many homes the meter sits in a buried box with a metal or plastic lid near the street or sidewalk. In cold climates the meter is often inside instead, and the curb valve is deep underground under a small round cover.
+
+- **Call your water utility first** if you can. Many utilities own the curb valve and some don't allow customers to operate it, but most will shut it off for you in an emergency.
+- **Open the lid** with a screwdriver or the tool slot. Check for insects or animals before you reach in.
+- **Find the valve on the street side of the meter.** It usually has a flat tab instead of a handle. Some meter boxes also have a customer valve with a small handle on the house side, which you're free to use.
+- **Use a meter key or curb key** (a long T-shaped tool sold at hardware stores) on the tab and turn it clockwise until it stops. Many meter valves close in a quarter turn.
+- **Don't force it.** A seized utility valve is their job to fix.
 
 ## Valve stuck or won't shut off completely?
 

@@ -4,6 +4,7 @@ description: "How to use a fire extinguisher with the PASS method, when to fight
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: home-safety
 subcategory: fire-safety
 tags: [fire-extinguisher, fire-safety, pass-method, kitchen-fire, home-safety]
@@ -33,9 +34,13 @@ faq:
     a: "Not long. Many home-size extinguishers empty in a matter of seconds, so you only get one short chance. That's why you should only fight a small fire and always keep a clear exit behind you."
   - q: "Should I call 911 if I put the fire out myself?"
     a: "Yes. Call 911 before or while you fight the fire, and let the fire department check it afterward. Fires can keep burning inside walls, cabinets or appliances where you can't see them."
+  - q: "Can a fire extinguisher put out a lithium-ion battery fire?"
+    a: "Don't count on it. A burning e-bike, scooter or power tool battery can keep reigniting, and fire officials advise leaving the area right away and calling 911 instead of trying to put it out yourself."
 ---
 
-A portable fire extinguisher can stop a **small, contained fire** before it spreads. It is not meant for a fire that's already filling a room. Using one well comes down to three things: **knowing when to fight and when to leave**, the **PASS method**, and having the **right type** within reach.
+To use a fire extinguisher, remember **PASS**: **Pull** the pin, **Aim** low at the base of the fire, **Squeeze** the handle slowly and evenly, and **Sweep** side to side until the fire is out. Do it only when the fire is **small and not spreading**, 911 has been called and your exit is behind you.
+
+A portable extinguisher can stop a small, contained fire before it spreads. It is not meant for a fire that's already filling a room. Using one well comes down to three things: **knowing when to fight and when to leave**, the **PASS method**, and having the **right type** within reach.
 
 For most homes, the right type is a **multipurpose ABC extinguisher**. This guide covers how to use it, what the class letters mean, where to keep it and how to check it each month.
 
@@ -53,7 +58,7 @@ Answer these before you pull the pin. If any answer is no, leave.
 2. **Is the fire small and not spreading?** Think of a wastebasket, a pan on the stove or a small appliance, not a burning couch or wall.
 3. **Is the room clear of heavy smoke?** Smoke is what usually overcomes people, often before the flames reach them.
 4. **Is your exit behind you?** You must be able to back straight out if it doesn't work.
-5. **Do you have the right extinguisher, and do you know how to use it?** Check the label for the classes it covers.
+5. **Do you have the right extinguisher, and are you able to use it?** Check the label for the classes it covers. Young children shouldn't use one, and an older adult who can't hold and aim it steadily should get out instead.
 
 <figure><img src="/images/posts/how-to-use-fire-extinguisher-fight-or-flee.svg" alt="Flowchart: four yes or no questions (everyone out and 911 called, fire small and not spreading, room clear of heavy smoke, exit behind you with the right extinguisher). Any no leads to getting out, closing doors and calling 911 from outside. Yes to all leads to fighting it with PASS and leaving if it is not out fast" width="640" height="460" loading="lazy" /><figcaption>Any "no" means get out. When in doubt, get out.</figcaption></figure>
 
@@ -63,7 +68,7 @@ Stand back from the fire, often given as **about 6 to 8 feet**, with your exit b
 
 1. **Pull** the pin. Twist it to break the plastic tamper seal and pull it straight out. Keep the nozzle pointed away from you.
 2. **Aim** the nozzle or hose [**low, at the base of the fire**](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/). Spraying the flames themselves does little. You need to hit the fuel that's burning.
-3. **Squeeze** the handle slowly and evenly. Letting go stops the spray.
+3. **Squeeze** the handle slowly and evenly. Letting go stops the spray. The flames may jump briefly when the agent first hits them. That's normal, so keep going.
 4. **Sweep** from side to side across the base of the fire until it looks out. Move closer slowly as the fire shrinks.
 
 **Watch it after.** Back away, keep an eye on the area and be ready to spray again. Fires can flare back up. If the extinguisher runs empty and the fire isn't out, **leave immediately**. Many home units empty in seconds, so there's no time to experiment.
@@ -80,7 +85,7 @@ Every extinguisher label shows which classes of fire it's approved for, usually 
 | **D** | Combustible metals | Mostly industrial (magnesium, lithium metal). Rare at home |
 | **K** | Cooking oils and fats | Commercial deep fryers and restaurant kitchens |
 
-The numbers in a rating such as **2-A:10-B:C** show relative firefighting capacity. A bigger number in front of the A or B means it can handle a larger fire of that type. Class C has no number. It means the agent doesn't conduct electricity.
+The numbers in a rating such as **2-A:10-B:C** show firefighting capacity. Each point before the A equals the work of about 1.25 gallons of water, so 2-A is roughly 2.5 gallons' worth. The number before the B is the area in square feet of a flammable liquid fire it can handle, so 10-B covers about 10 sq ft. Class C has no number. It means the agent doesn't conduct electricity.
 
 Using the wrong type can make a fire worse. A water extinguisher (class A only) on a grease or electrical fire is the classic mistake.
 
@@ -91,9 +96,9 @@ A **multipurpose ABC dry chemical** extinguisher covers the fires you're most li
 **What to look for:**
 
 - **The rating.** A common recommendation for the main floor and kitchen area is **2-A:10-B:C or higher**. Smaller 1-A:10-B:C units are handy for a car, boat or workshop bench.
-- **A listing mark** from a recognized testing lab on the label.
+- **A listing mark** from a recognized testing lab on the label, such as UL.
 - **A pressure gauge** you can read at a glance.
-- **A weight you can handle.** Home units are often around 5 lb of agent, and some people find 10 lb units too heavy to aim well.
+- **A weight you can handle.** Pick the largest unit you can lift and aim comfortably. Home units are often around 5 lb of agent, and some people find 10 lb units too heavy to aim well.
 - **Rechargeable or disposable.** Rechargeable units often have a metal valve head and can be refilled by a fire equipment service. Disposable units are replaced after use. The label tells you which you have.
 
 Expect roughly **$20 to $60** for a typical home unit, more for larger rechargeable models.
@@ -110,7 +115,11 @@ Expect roughly **$20 to $60** for a typical home unit, more for larger rechargea
 4. For a fire inside the oven or microwave, **turn it off and keep the door closed.**
 5. If that doesn't work, use your ABC (or a kitchen-rated) extinguisher from a safe distance, or get out and call 911.
 
+For the full lid-on method, see our guide on [how to put out a grease fire](/home-safety/how-to-put-out-a-grease-fire/).
+
 **Electrical fires:** Water conducts electricity, so it can shock you. If you can do it safely, **unplug the appliance or switch off the breaker**, then use an extinguisher with a C rating. Once the power is off, it burns like an ordinary class A or B fire.
+
+**Lithium-ion battery fires:** A smoking or burning e-bike, scooter, laptop or power tool battery is different. It can hiss, pop and reignite, and New York State officials warn that [extinguishers do not work on lithium-ion battery fires](https://www.dhses.ny.gov/what-do-if-lithium-ion-battery-catches-fire-0). Leave the area, close the door behind you and call 911.
 
 ## 5. Keep extinguishers where you can reach them
 
@@ -122,7 +131,7 @@ An extinguisher only helps if you can grab it in a few seconds.
 - **Near the bedrooms**, so you can protect an escape route.
 - **Mounted on its bracket**, at a height everyone who might use it can reach. Not on the floor behind clutter, and not locked in a cabinet.
 
-Make sure every adult in the home knows where each one is and has read the instructions on the label.
+Make sure every adult in the home knows where each one is and has read the instructions on the label. Ask your local fire department about hands-on training. Many run classes, and a practice spray teaches you more than any article.
 
 ## 6. Check the gauge every month
 

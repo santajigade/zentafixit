@@ -1,10 +1,10 @@
 ---
-title: "Washer Not Spinning? 9 Causes and Fixes"
-description: "Washer won't spin or clothes come out soaking? Check the load balance, drain, lid lock, cycle setting, suds and belt, step by step and safely."
+title: "Washer Not Spinning? 9 Causes and Fixes (Front and Top Load)"
+description: "Washer won't spin or clothes come out soaking? Check the load balance, drain, lid lock, spin setting, suds and belt, plus Samsung, LG, Whirlpool and GE tips."
 pubDate: 2026-11-07
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-08
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: appliances
 subcategory: washers-and-dryers
 tags: [washer, washing machine, not spinning, spin cycle, lid switch, drive belt, front loader, top loader]
@@ -31,9 +31,13 @@ faq:
     a: "Yes. A washer that rocks on its feet shakes more during spin, and many washers slow down or stop the spin when they sense too much movement. Level it front to back and side to side and tighten the lock nuts on the feet."
   - q: "Is it worth fixing a washer that won't spin?"
     a: "Often, yes. Many causes are free to fix, like rebalancing the load or clearing a drain clog. A lid switch, door lock or belt is usually an affordable part. A failed motor, transmission or control board costs more, so on an older washer compare the repair quote with the price of a new machine."
+  - q: "Why does my washer pause for a few minutes before it spins?"
+    a: "Short pauses can be normal. GE says its front loaders may pause up to about three minutes after washing before they pump out, and the spin only starts once pump-out finishes. Give the washer a few minutes before you decide it's stuck, and don't turn the dial forward by hand, because that can skip the drain."
+  - q: "How do I get my washer to spin after a power outage?"
+    a: "If the power went out or a breaker tripped mid-cycle, the washer may stop with water in the drum. Once power is back, close the lid or door and run a Drain and Spin cycle. Rewash the load if it never got its rinse."
 ---
 
-When a washer won't spin, the cycle stops with soaking wet clothes, or the drum turns so slowly that the laundry drips all the way to the dryer. In most cases the washer is protecting itself, not broken. It refuses to spin when something about the load, the water or the lid doesn't look right.
+A washer that won't spin is usually protecting itself, not broken: the load is lopsided, the water hasn't drained, or the lid or door isn't locking, so it skips or cuts the spin. Fix those first, then check the spin setting, suds and drive parts, and most washers spin normally again.
 
 The most common causes are **an unbalanced load, water that hasn't drained, a lid switch or door lock that isn't registering, or a low or no-spin setting**. Less often a **worn belt, motor coupling or other drive part** has failed. Here's how to find which, starting with the free checks.
 
@@ -49,13 +53,27 @@ The most common causes are **an unbalanced load, water that hasn't drained, a li
 
 <figure><img src="/images/posts/washer-not-spinning-flow.svg" alt="Flowchart: unplug the washer for a minute, rebalance the load and run Drain and Spin. If water is still in the tub, it is a drain problem, so check the hose, filter and pump. If it drains but the drum stays still or spins slowly, check the load, lid lock, cycle, suds and drive parts" width="640" height="440" loading="lazy" /><figcaption>Whether the water drains splits the problem in two.</figcaption></figure>
 
-1. **Reset the controls.** Unplug the washer for about a minute, then plug it back in.
-2. **Rebalance the load.** Spread wet clothes evenly around the drum, or take out a single heavy item.
-3. **Run Drain and Spin** (or Rinse and Spin) with the lid or door firmly closed, and watch and listen.
-4. **Read the result.**
+1. **Give it a few minutes.** Many washers pause between stages, and some pause a few minutes before pumping out and spinning. If the display still shows time left, wait before you intervene.
+2. **Reset the controls.** Unplug the washer for about a minute, then plug it back in.
+3. **Rebalance the load.** Spread wet clothes evenly around the drum, or take out a single heavy item.
+4. **Run Drain and Spin** (or Rinse and Spin) with the lid or door firmly closed, and watch and listen.
+5. **Read the result.**
     - **Water still in the tub?** It's a drain problem (cause 2).
     - **Drains but won't spin, or spins slowly?** Work through causes 1 and 3 to 9.
     - **Shows an error code?** Look it up in your manual before you take anything apart.
+
+## Brand checks: Samsung, LG, Whirlpool and GE
+
+Each brand's own support pages add a few model-specific steps worth trying before a service call.
+
+| Brand | What their support pages suggest |
+| --- | --- |
+| Samsung | Clean the front-load pump filter, then run **Calibration** mode: with the drum empty, hold Temp. and Delay End for 3 seconds until **Cb** shows, then press Start/Pause. If the tub doesn't turn during calibration, Samsung says to request service. |
+| LG | A **UE** code means an unbalanced load or an unlevel washer. Fill the tub about two thirds, wash comforters one at a time on the Bedding cycle, don't run a mesh bag alone, then level the feet. |
+| Whirlpool | The washer remembers your last settings, so a Low or No Spin choice carries over to the next load. Select **Drain & Spin**, and use only measured HE detergent. |
+| GE | Front loaders may pause about three minutes before pump-out, and won't spin unless the **dispenser drawer** is fully closed. Add one or two similar items to a very small load. |
+
+Samsung's calibration button combination varies a little by model, so if those buttons do nothing, check your manual.
 
 ## 1. An unbalanced load
 
@@ -85,6 +103,7 @@ Washers won't spin unless they sense that the lid or door is closed, and most fr
 **Fix:**
 
 - Close the lid or door firmly. Look for a sock or a fold of the door seal caught in the latch.
+- On a front loader, push the detergent dispenser drawer fully closed. Some models, including GE front loaders, won't spin with it open.
 - On a top loader, check the small plastic tab or strike on the lid that presses into the cabinet. If it's broken, bent or loose, the switch can't sense the lid.
 - If the lock light keeps blinking or the door won't lock at all, the lid switch or door lock assembly may have failed. These are common replacement parts, but test procedures vary by model, so check your manual or call a technician.
 - Don't bypass or tape over a lid switch. It stops you reaching into a spinning drum.
@@ -100,13 +119,15 @@ A drum that's packed too tight can't spread the weight evenly, so it behaves lik
 
 ## 5. The wrong cycle or spin setting
 
-Delicate, hand wash and wool cycles spin slowly on purpose, so clothes come out wetter than usual. Many washers also let you pick a low spin speed, a **No Spin** option or a rinse hold setting that pauses the cycle with water in the tub. A setting left over from the last load is easy to miss.
+Delicate, hand wash and wool cycles spin slowly on purpose, so clothes come out wetter than usual. Many washers also let you pick a low spin speed, a **No Spin** option or a rinse hold setting that pauses the cycle with water in the tub. A setting left over from the last load is easy to miss, because many washers remember the last options you used.
 
 **Fix:**
 
 - Check the spin speed and option buttons on the console, not just the cycle knob.
 - Pick a normal or cotton cycle with a [medium or high spin](https://www.energystar.gov/products/clothes_washers) and run it again.
 - If you used a rinse hold option, run Drain and Spin. Check your manual for your model's options.
+
+A low spin leaves clothes heavy with water, which adds a lot of drying time. If loads still take ages to dry after a full spin, see why a [dryer takes too long to dry](/appliances/dryer-takes-too-long/).
 
 ## 6. Too many suds
 
@@ -150,7 +171,8 @@ These are the less common, more expensive causes. Some newer top loaders use a *
 
 ## Drum won't turn at all?
 
-- **No power or display:** check that the washer is plugged in firmly and that its breaker hasn't tripped. Many washers have their own circuit.
+- **No power or display:** check that the washer is plugged in firmly and that its breaker hasn't tripped. Many washers have their own circuit. Plug a lamp into the same outlet to test it.
+- **Stopped after a power cut:** if the power dropped mid-cycle, run Drain and Spin once it's back, then rewash if needed.
 - **Child lock or control lock:** a lock icon on the display can stop the cycle from starting. Your manual shows how to turn it off.
 - **Something jammed:** unplug the washer, empty the drum and try turning it slowly by hand. If it feels stuck or grinds, an item may be caught between the drum and the outer tub. Don't force it.
 

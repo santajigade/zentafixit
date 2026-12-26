@@ -1,9 +1,10 @@
 ---
 title: "How to Wire a 3-Way Switch: Diagrams and Step-by-Step Guide"
-description: "How 3-way switches work, which screw is the common, the cable you need and how to replace one safely, plus smart 3-way tips and a fix for odd switch behavior."
+description: "How to wire a 3-way switch: which screw is the common, the cable you need, wiring diagrams, 3-way dimmers, smart switches and fixes for odd switch behavior."
 pubDate: 2026-11-18
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-18
+updatedDate: 2026-12-26
 category: electrical
 subcategory: switches-and-dimmers
 tags: [3-way switch, light switch, switches, wiring, travelers, smart switch, 4-way switch]
@@ -33,11 +34,15 @@ faq:
     a: "Match the wire to the breaker: 14 AWG copper on a 15 A circuit and 12 AWG copper on a 20 A circuit. Between the two switches you need a 3-wire cable with ground, such as 14/3 or 12/3."
   - q: "Do I need a permit to replace a 3-way switch?"
     a: "It depends on where you live. Many areas let homeowners replace a switch like for like without a permit, while new circuits or new cable runs often need one. Check with your local building department."
+  - q: "Can I use a 3-way switch as a regular single-pole switch?"
+    a: "Yes. Connect the hot to the dark common screw and the wire to the light to one brass screw, and leave the other brass screw empty. The switch then works as a simple on and off switch, though the toggle has no ON or OFF markings."
+  - q: "Why does my 3-way switch only work when the other switch is in one position?"
+    a: "Usually a common wire and a traveler have been swapped on one of the switches, often after a replacement. A loose traveler or a worn switch can cause the same thing. Turn off the breaker and check that the common wire sits on the dark screw at each switch."
 ---
 
-A 3-way switch lets **two switches control one light**, like at the top and bottom of a staircase or at both ends of a hallway. Each switch can turn the light on or off no matter where the other one is set, which is why 3-way switches have **no ON or OFF markings**.
+To wire a 3-way switch, put the **hot wire (or the wire to the light) on the dark common screw**, connect the **two traveler wires to the two brass screws**, and connect the **bare ground to the green screw**. The travelers run in a 3-wire cable between the two switches, and the white neutrals stay spliced together in the back of the box.
 
-Wiring one comes down to three things: knowing **which screw is the common**, connecting **the two traveler wires** between the switches, and keeping track of the wires when you **replace an old switch**.
+A 3-way setup lets **two switches control one light**, like at the top and bottom of a staircase or at both ends of a hallway. Each switch can turn the light on or off no matter where the other one is set, which is why 3-way switches have **no ON or OFF markings**. Wiring one comes down to three things: knowing **which screw is the common**, connecting **the two traveler wires** between the switches, and keeping track of the wires when you **replace an old switch**.
 
 <figure><img src="/images/posts/how-to-wire-a-3-way-switch-terminals.svg" alt="Diagram of a 3-way switch showing the dark common screw, two brass traveler screws and the green ground screw, with a tip to label the wire on the dark screw before removing the old switch" width="640" height="440" loading="lazy" /><figcaption>One dark common screw, two brass travelers and a green ground.</figcaption></figure>
 
@@ -90,6 +95,8 @@ The two most common layouts are:
 
 <figure><img src="/images/posts/how-to-wire-a-3-way-switch-wiring.svg" alt="Wiring diagram: 14/2 cable from the panel brings the black hot to the common screw of switch 1, red and black travelers in 14/3 cable connect the brass screws of both switches, the common of switch 2 feeds the black wire to the light, white neutrals are spliced through both boxes to the light, and bare grounds connect to every switch and the fixture" width="640" height="460" loading="lazy" /><figcaption>The most common layout: power enters at switch 1, travelers link the switches, switch 2 feeds the light.</figcaption></figure>
 
+**How to spot power at the light:** open the fixture box (breaker off) and count the cables. If the panel cable lands there and a 3-wire cable runs down toward a switch, power is at the light. In that layout a white wire in the switch cable often carries the hot, so it must be taped black or red at both ends. Because wire roles here are easy to misread, copy the old wiring exactly or call an electrician.
+
 If you are only replacing a switch, you do not need to work out the whole layout. You just need to move each wire to the matching screw on the new switch.
 
 ## 4. Turn off the breaker and test
@@ -119,6 +126,12 @@ The wires on the brass screws are the travelers. They are interchangeable, so th
 
 Turn the breaker back on and try all four combinations: flip switch 1, then switch 2, then each again. The light should change state **every time you flip either switch**, whatever position the other one is in. If it does not, turn the breaker off again and see the troubleshooting section below.
 
+## Adding a dimmer to a 3-way circuit
+
+A regular **single-pole dimmer has only two terminals** (plus ground), so it cannot work in a 3-way circuit: the other switch stops controlling the light. Buy a dimmer labeled **3-way** or "single-pole/3-way". It has a common terminal and two traveler terminals, just like a 3-way switch, and wires the same way.
+
+With most standard (non-smart) dimmers, you use **one 3-way dimmer at one location and a regular 3-way switch at the other**. Two ordinary dimmers on the same 3-way circuit will not work properly. Lutron, for example, says you can use [only one of its Centurion dimmers](https://support.lutron.com/us/en/product/centurion/component/dimmers/c-603p/faqs/multi-location-control) in a 3-way, with a standard switch at the other end. To dim from both locations, you need a dimmer system with a matching companion dimmer. If your LED bulbs flicker or buzz after the swap, see our guide to [LED lights flickering on a dimmer](/electrical/led-lights-flicker-on-dimmer/).
+
 ## Installing a smart 3-way switch
 
 Smart 3-way switches wire differently from standard ones, and models vary a lot. Before you buy:
@@ -140,7 +153,15 @@ If the light works with one switch only when the other is in a certain position,
 3. If you labeled the common, check that it is on the dark screw. If it is on a brass screw, swap it with the wire that is on the dark screw.
 4. Also check for a **loose wire** or a cracked switch. A loose traveler causes similar symptoms.
 
-If you did not label the wires and cannot tell which is the common, stop and call an electrician. Finding it usually means testing with the power on, which is not a job for guesswork.
+**Old switch has no dark screw?** Some older switches have three screws of the same color. With the breaker off and the switch out of the box, set a multimeter to continuity and test the old switch by itself, with no wires attached:
+
+1. Touch one probe to a screw and the other probe to each of the other two screws in turn.
+2. Flip the toggle and repeat.
+3. The **common** is the one screw that connects to one of the other two screws in one toggle position and to the other screw in the other position. The two traveler screws never connect to each other.
+
+Mark that screw, and the wire that was on it, before you wire the new switch. If the problem is the wiring in the walls rather than the switch, and you cannot tell which wire in the box is the common, stop and call an electrician. Finding it then means testing with the power on, which is not a job for guesswork.
+
+**Other causes:** a worn switch that no longer clicks firmly, a wire loose on a push-in hole, or a single-pole dimmer installed by mistake. A switch that **buzzes, crackles or has a scorched plate** needs replacing, and the box should be checked for heat damage.
 
 ## What about 4-way switches?
 

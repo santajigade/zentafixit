@@ -1,9 +1,10 @@
 ---
 title: "TV Sound Out of Sync? 9 Causes and Fixes"
-description: "Why your TV sound is out of sync with the picture (picture processing, soundbar delay, audio format, Bluetooth lag or the app) and how to fix it step by step."
+description: "TV sound out of sync with the picture? Fix lip sync delay with game mode, PCM audio and AV sync settings, with menu paths for Samsung, LG, Sony and Roku TVs."
 pubDate: 2026-11-24
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-24
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: home-theater-setup
 tags: [lip-sync, audio-delay, soundbar, receiver, hdmi, earc, bluetooth, streaming]
@@ -30,11 +31,15 @@ faq:
     a: "It's usually the app, the show's audio track or the stream itself. Force close the app, try another title, switch the audio track, and clear the app's cache or reinstall it if your TV allows that. If other apps are fine, the TV and soundbar settings are not the problem."
   - q: "How do I fix lip sync on a TV with a soundbar?"
     a: "Look for a setting called something like Audio Delay, AV Sync or Lip Sync on the TV and on the soundbar. Set the TV's delay to zero first, then adjust on the soundbar in small steps while watching someone talk. Your manual will say where the setting lives."
+  - q: "Where is the audio delay setting on a Samsung TV?"
+    a: "On 2022 and newer models it's Digital Output Audio Delay, under Settings > All Settings > Sound > Expert Settings, and it works with HDMI eARC or optical. On 2021 and older models look under Settings > Sound > Expert Settings. Many Samsung soundbars also have an Audio Sync button on the remote."
+  - q: "How do I fix audio delay on a Roku TV or Roku Streambar?"
+    a: "On a Roku TV with an HDMI soundbar, go to Settings > Audio > S/PDIF and ARC/eARC and make sure Auto passthrough is checked, then turn both off and on. For a Roku Streambar or Roku TV speakers, open the Roku mobile app, go to the remote's Settings and run Adjust Audio Delay."
 ---
 
-When TV sound is out of sync, you see lips move a moment before or after you hear the words. Even a small gap is distracting, and it can come from the app, the TV, a soundbar or receiver, or a wireless speaker.
+TV sound goes out of sync when the picture and the sound take different amounts of time to reach you: the TV delays the picture while it processes it, or a soundbar, receiver or Bluetooth device delays the sound. Most of the time one setting fixes it: game mode or motion smoothing, the digital audio output set to PCM, or the AV sync (audio delay) setting on the TV or soundbar.
 
-The usual causes are **picture processing that delays the video**, **audio processing or delay settings on a soundbar or receiver**, **surround formats that take extra time to decode**, and **Bluetooth lag**. A glitch in one app or stream is also common, and that's the easiest to fix.
+The usual causes are **picture processing that delays the video**, **delay settings on a soundbar or receiver**, **surround formats that take extra time to decode** and **Bluetooth lag**. A glitch in one app or stream is also common, and that's the easiest to fix.
 
 <figure><img src="/images/posts/tv-sound-out-of-sync-flow.svg" alt="Flowchart: first check if only one app or channel is out of sync. If yes, restart the app, try another show and check the stream. If it's everything, check which speakers you're using: TV speakers point to picture processing and firmware, a soundbar or receiver points to delay settings, audio format and HDMI, and Bluetooth points to wireless lag" width="640" height="440" loading="lazy" /><figcaption>One app or everything? That first question splits the problem in two.</figcaption></figure>
 
@@ -78,6 +83,8 @@ Modern TVs can spend time "improving" the picture before showing it: motion smoo
 - Turn on **game mode** (sometimes called low-latency mode). It switches off most processing, so the picture shows sooner.
 - Or, in your normal picture mode, turn off **motion smoothing** (it has many brand names, so look for words like motion, clarity or smooth) and extra noise reduction.
 - Test the same scene before and after. If game mode fixes it but you prefer the other picture mode, add a small audio delay instead (cause 4).
+- If the sound is **late** rather than early, try the opposite: turn game mode **off** for TV and movies. Sony and Roku both suggest this, because game mode changes how much the TV delays the picture.
+- Set the **sound mode** to Standard as a test. Movie, Sports, Music and Dolby modes add audio processing that can shift timing slightly.
 
 ## 4. Soundbar or receiver audio delay
 
@@ -93,6 +100,23 @@ Look for a setting called something like **Audio Delay**, **AV Sync** or **Lip S
 4. Adjust in small steps. If sound is late, reduce the delay. If sound is early, add delay.
 5. Some devices have an **automatic lip sync** option. If yours does, try it both on and off and keep whichever looks right.
 
+### Where the setting is on popular TVs and soundbars
+
+Menu names change with the model year and software version, so treat these as a starting point and check your manual if yours differs.
+
+| Brand | Where to find it | What to try |
+|---|---|---|
+| Samsung TV (2022 and newer) | Settings > All Settings > Sound > Expert Settings > Digital Output Audio Delay | Works with HDMI eARC or optical (SPDIF). Reset Sound is at the bottom of the same menu |
+| Samsung TV (2021 and older) | Settings > Sound > Expert Settings | Auto Delay appears only with an optical (SPDIF) connection |
+| Samsung soundbar | Remote: Audio Sync button, Sound Control button or Audio Sync + / - | Adjust until lips match. Doesn't work when the soundbar source is Bluetooth or USB |
+| LG TV (webOS 6.0, 2021, or later) | Settings > All Settings > Sound > Advanced Settings > Match Screen and Sound | Try Bypass first. If still off, turn Bypass off and adjust TV Speaker Delay |
+| LG TV (webOS 5.0 or earlier) | Settings > All Settings > Sound > Additional Settings > AV Sync Adjustment | Bypass on, then off with a value from 0 to 15 |
+| Sony Google TV or Android TV | Settings > Display & Sound > Audio output > A/V sync | Sound early: A/V sync off. Sound late: A/V sync Auto or On, and Digital audio out set to PCM |
+| TCL Roku TV with an HDMI soundbar | Settings > Audio > S/PDIF and ARC/eARC | Make sure Auto passthrough is checked, then turn both off and on |
+| Roku Streambar or Roku TV speakers | Roku mobile app > Devices > Remote > Settings > Adjust Audio Delay | Follow the on-screen steps, and run it again if one pass isn't enough |
+
+On an LG TV, [the Match Screen and Sound menu](https://www.lg.com/us/support/help-library/lg-tv-audio-and-video-out-of-sync-CT10000018-20153218948779) also has a Bypass option that plays sound with no added delay, which is a quick way to see whether the TV's own delay is the problem.
+
 ## 5. The audio format (try PCM)
 
 Surround formats like Dolby Digital, Dolby Atmos and DTS have to be decoded by the soundbar or receiver, and that takes time. Some setups handle it smoothly. Others fall slightly behind, or the TV doesn't account for the delay.
@@ -102,6 +126,8 @@ Surround formats like Dolby Digital, Dolby Atmos and DTS have to be decoded by t
 - In the TV's sound settings, find the digital audio output or audio format option and set it to **PCM** (sometimes listed as stereo) as a test.
 - If sync becomes correct, the decoding step was causing the lag. You can leave it on PCM, or switch back to Auto or Bitstream and fine-tune with the delay setting in cause 4.
 - PCM over ARC is usually stereo, so you may lose true surround or Atmos. That trade-off is normal.
+- If the TV has a pass-through option, set it to **Auto** so the soundbar gets the format it expects.
+- On some TVs the delay also shows up on the TV's own speakers when a connected player or console sends Dolby or DTS. Set that device's audio output to PCM as well.
 
 ## 6. HDMI ARC or eARC setup
 
@@ -113,6 +139,7 @@ With a soundbar or receiver on HDMI ARC or eARC, the TV sends sound back down th
 
 - Make sure the cable goes into the TV port labeled ARC or eARC and the soundbar port labeled ARC, eARC or TV.
 - If both the TV and soundbar support eARC, turn on eARC in the TV's sound settings (check your manual for the name).
+- If the sound is early and nothing else helps, try eARC **off** as a test. Sony lists this for its Google TV and Android TV models.
 - Make sure HDMI-CEC is on. It's the feature that lets the devices talk to each other, and it goes by different brand names.
 - If you're stuck, try an optical cable as a test. If sync is fine on optical, the problem is in the HDMI setup. Our guide to [HDMI ARC vs eARC](/tv-audio/hdmi-arc-vs-earc/) explains ports, cables and settings in detail.
 
@@ -152,7 +179,7 @@ Sync problems are sometimes caused by software bugs that the maker fixes in an u
 ## Still out of sync on everything?
 
 - **Reset the sound settings.** Many TVs and soundbars have an option to reset audio or sound settings to defaults. Try that before a full factory reset.
-- **Take the soundbar or receiver out of the chain.** If sync is fine on the TV speakers with no soundbar connected, the audio device or its settings are the issue.
+- **Take the soundbar or receiver out of the chain.** If sync is fine on the TV speakers with no soundbar connected, the audio device or its settings are the issue. If the soundbar cuts out or goes silent as well, see [soundbar has no sound](/tv-audio/soundbar-no-sound/).
 - **Connect the streaming device straight to the soundbar or receiver**, if it has an HDMI input, and run HDMI out to the TV. This can avoid ARC delays.
 - **Factory reset** the TV or soundbar as a last step. You'll need to sign back in to apps and redo settings.
 

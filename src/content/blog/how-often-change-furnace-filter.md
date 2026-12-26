@@ -1,9 +1,10 @@
 ---
-title: "How Often Should You Change Your Furnace Filter? (And Which MERV)"
-description: "How often to change a furnace filter by thickness, when pets or allergies mean sooner, which MERV rating to buy and how to fit it the right way round."
+title: "How Often Should You Change Your Furnace Filter?"
+description: "Change a 1-inch furnace filter every 1 to 3 months and a 4 to 5-inch filter every 6 to 12 months. See when pets or allergies mean sooner and which MERV to buy."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: hvac
 subcategory: air-filters-and-air-quality
 tags: [furnace filter, air filter, merv, hvac, indoor air quality, allergies, pets]
@@ -31,11 +32,17 @@ faq:
     a: "The arrow shows the direction of airflow, so it points toward the furnace or air handler and away from the return duct where air comes in from the house."
   - q: "What happens if I never change my furnace filter?"
     a: "A clogged filter starves the system of air. The furnace can overheat and shut itself off on its high limit safety switch, the AC coil can freeze in summer, energy use goes up and dust gets pulled past the filter into the ductwork."
+  - q: "Should I change my furnace filter more often in winter?"
+    a: "Often, yes. The filter loads up fastest when the system runs the most, so check it every month during peak heating season and replace it as soon as it looks gray. In mild months with the system mostly off, it usually lasts longer."
+  - q: "How much does a furnace filter cost?"
+    a: "Carrier puts a replacement filter at roughly $10 to $50. Basic fiberglass filters sit at the low end, while pleated filters and thick 4 or 5-inch media filters cost more but last longer between changes."
   - q: "Can I run my furnace without a filter for a day?"
     a: "It's best not to. Without a filter, dust and debris go straight into the blower and onto the coil. If you have to wait for a replacement, keep the old filter in place unless it is badly damaged."
 ---
 
-Your furnace filter catches dust, lint and pet hair before they reach the blower, the heat exchanger and the AC coil. When it clogs, the whole system struggles for air. How often you change it depends mostly on **how thick the filter is**, **how dusty your home is** and **whether you have pets or allergies**.
+Change a standard 1-inch furnace filter about every 1 to 3 months and a thicker 4 or 5-inch media filter about every 6 to 12 months. Change it sooner with pets, allergies, smoking or renovation dust, or any time it looks gray and clogged.
+
+The filter catches dust, lint and pet hair before they reach the blower, the heat exchanger and the AC coil, and when it clogs the whole system struggles for air. The right interval for your home depends mostly on **how thick the filter is**, **how dusty your home is** and **whether you have pets or allergies**.
 
 There's no single interval that fits every house. The reliable habit is to **[check the filter monthly](https://www.energystar.gov/saveathome/heating-cooling)**, follow the interval printed on the filter, and replace it sooner when it looks gray and packed.
 
@@ -93,6 +100,17 @@ Some homes [load filters much faster](https://www.energy.gov/energysaver/maintai
 - **Smoking indoors** or frequent use of a wood stove or fireplace.
 - **Several people** at home most of the day, or a dusty or windy location.
 
+Carrier's own guidance gives a useful starting point for different households:
+
+| Your home | How often to check or change |
+| --- | --- |
+| No pets, normal use | Check monthly, follow the filter maker's interval |
+| One pet | Follow the filter maker's interval, checking monthly |
+| Two or more pets | Check every 30 days |
+| Smoking, wood fires, candles, heavy cooking or nearby construction | Replace at least every 30 days |
+| Peak heating or cooling season | Check monthly |
+| Vacation home or system rarely used | May last longer than the label suggests |
+
 During construction work, cover nearby return grilles if you can and check the filter weekly. If wildfire smoke is a concern in your area, look at public health guidance for your region on filters and indoor air.
 
 ## 4. Choose a sensible MERV rating
@@ -108,6 +126,8 @@ In general terms:
 - **MERV 9 to 12:** better pleated filters. Catch finer dust and more pet dander. A good middle ground for many homes with pets or allergies.
 - **MERV 13 to 16:** high efficiency. Catch smaller particles, including some smoke and bacteria. Many systems can use MERV 13, but not all.
 
+Higher MERV filters also trap more, so they tend to load up and need changing sooner than a basic filter of the same thickness. Check them monthly at first to learn how fast yours fills.
+
 Some retailers sell filters with their own rating scales instead of MERV. Those numbers are not the same as MERV, so compare using the MERV figure if the package lists one.
 
 **How:** For most homes, a **MERV 8 to 11 pleated filter** is a sensible default. If you want MERV 13 or higher for allergies or smoke, check your furnace or air handler manual for filter guidance, or ask an HVAC technician whether your system can handle it. A thicker 4 or 5-inch media cabinet often handles higher MERV filters with less airflow penalty than a 1-inch slot.
@@ -119,10 +139,12 @@ A filter that's too dense for your system, or simply clogged, chokes the airflow
 Signs your filter is too restrictive or overdue:
 
 - **Weak airflow** from the vents, or rooms far from the furnace stay cold or warm.
-- The furnace **starts, runs briefly, then shuts off** and repeats. This can be the high limit safety switch tripping from overheating. A blinking code on the furnace's control board may point to it (see [how to read furnace blinking light codes](/hvac/furnace-blinking-light-codes/)).
-- **Ice on the indoor AC coil** or the larger copper line in summer.
+- The furnace **starts, runs briefly, then shuts off** and repeats. This can be the high limit safety switch tripping from overheating, a pattern covered in our guide to [furnace short cycling](/hvac/furnace-short-cycling/). A blinking code on the furnace's control board may point to it (see [how to read furnace blinking light codes](/hvac/furnace-blinking-light-codes/)).
+- **Ice on the indoor AC coil** or the larger copper line in summer (see [AC unit freezing up](/hvac/ac-unit-freezing-up/) for how to thaw it safely).
 - A **whistling sound** at the filter slot or return grilles.
 - The filter is **bowed or sucked inward**.
+- **More dust on furniture** soon after you clean, longer run times or a jump in your heating or cooling bill.
+- A **musty or dusty smell** when the system first starts.
 
 **How:** Replace the filter first. If symptoms only started after switching to a higher MERV filter, go back to a lower rating or a thicker filter cabinet, and ask a technician to check your system's airflow.
 

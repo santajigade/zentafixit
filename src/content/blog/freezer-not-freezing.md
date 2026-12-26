@@ -4,6 +4,7 @@ description: "Freezer above 0°F or food going soft? Check the setting, door sea
 pubDate: 2026-11-20
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-20
+updatedDate: 2026-12-26
 category: appliances
 subcategory: refrigerators
 tags: [freezer, refrigerator, not freezing, defrost, evaporator fan, condenser coils]
@@ -26,17 +27,19 @@ faq:
     a: "In most frost-free models the cold comes from one coil behind the freezer back panel. If that coil is frosted over, the fan behind it has stopped, or the freezer vents are blocked, the freezer loses cold air first. Check for frost on the back wall and listen for the fan with the door switch pressed."
   - q: "How long will food stay frozen if my freezer stops working?"
     a: "USDA guidance is that a full freezer holds its temperature for about 48 hours, and a half full freezer about 24 hours, if you keep the door closed. Food that still has ice crystals or is at 40°F or below can be refrozen."
+  - q: "Why is my ice cream soft but other food is frozen?"
+    a: "Ice cream needs a colder freezer than most foods. Samsung recommends keeping it below 3°F, so a freezer running a little above 0°F can leave ice cream soft while harder foods still feel frozen. Store ice cream at the back, away from the door, and lower the freezer setting a step if it stays soft."
   - q: "How long does a new freezer take to get cold?"
-    a: "Many manufacturers say to allow up to 24 hours before a new or just restarted fridge reaches its set temperature. Load it gradually and check your manual for the exact time."
+    a: "GE and Frigidaire say to allow about 24 hours, and Samsung says up to 28 hours with the doors closed, before a new or just restarted fridge reaches its set temperature. Load it gradually and check your manual for the exact time."
   - q: "Can I add refrigerant to my freezer myself?"
     a: "No. Home refrigerators and freezers use a sealed system with no service ports for DIY top-ups. A leak or low charge needs a certified appliance technician to find, repair and recharge it."
   - q: "Is it worth repairing a freezer that won't freeze?"
     a: "Settings, seals, coils and vents cost little or nothing. A fan motor, start relay or defrost part is often a reasonable repair. A failed compressor or refrigerant leak on an older unit often costs more than it's worth, so get a quote and compare it with a replacement."
 ---
 
-When a freezer stops freezing, ice cream turns soft, meat feels spongy and frost may appear in odd places. A freezer should hold **0°F**, which is [the FDA's recommended temperature](https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety). Anything much warmer and food starts to thaw.
+If your freezer is not freezing, check that it's set cold enough, that the door seals and that food isn't blocking the vents, then clean the condenser coils. If those check out, heavy frost on the back wall or a silent fan inside the freezer usually means a failed defrost part or evaporator fan.
 
-Most of the time the cause is simple: **a wrong setting, a door that isn't sealing, blocked vents or dirty condenser coils**. If those check out, look for **frost on the back wall (a defrost problem) or a fan that has stopped**. Here's how to find which.
+A freezer should hold **0°F**, which is [the FDA's recommended temperature](https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety). Above that, ice cream goes soft, meat feels spongy and frost appears in odd places. The most common causes are **a wrong setting, a door that isn't sealing, blocked vents or dirty coils**, followed by **a defrost problem or a stopped fan**. Here's how to find which.
 
 <figure><img src="/images/posts/freezer-not-freezing-parts.svg" alt="Side cutaway of a top-freezer refrigerator: the evaporator coil, evaporator fan and defrost heater sit behind the freezer back panel; the compressor, condenser coils and condenser fan sit in the machine compartment at the bottom back; the door gasket runs around the door edge" width="640" height="440" loading="lazy" /><figcaption>The cold is made behind the freezer back panel, and the heat leaves through the coils at the bottom.</figcaption></figure>
 
@@ -62,8 +65,17 @@ Settings get bumped when you load groceries, and many dials use a 1 to 9 scale w
 
 - Set the freezer to **0°F** (or the coldest middle setting on a number dial) and wait 24 hours before judging.
 - If your display shows Celsius, 0°F is about -18°C. A [Fahrenheit to Celsius converter](https://zentacalculator.com/conversion/fahrenheit-to-celsius/) helps if your manual lists only one.
-- If the display works but nothing gets cold, check your manual for how to turn off demo mode.
-- A new fridge, or one just restarted, can take up to 24 hours to reach temperature. A big load of room-temperature food also slows it down.
+- If the display works but nothing gets cold, check for demo mode. On Samsung models, a display showing **O FF**, **OF OF** or **OFF OFF** means [Cooling Off mode is on](https://www.samsung.com/us/support/troubleshoot/TSG10003479/) and the fridge won't cool. The steps to turn it off vary by control panel, so follow your manual. On top-freezer models, also make sure no compartment is set to Off.
+- After a power outage or a glitch, reset the control: switch the fridge off at the breaker (or unplug it) for a couple of minutes, then restore power.
+- A new fridge, or one just restarted, can take up to 24 hours to reach temperature. A big load of room-temperature food also slows it down. Never put hot leftovers straight in the freezer; let them cool first.
+
+What the makers say, from their own support pages:
+
+| Brand | Freezer setting | Time to reach temperature | Clearance | Room temperature |
+|---|---|---|---|---|
+| Samsung | -2°F default, 0°F or below | Up to 28 hours | 2 inches back, top and sides | Won't cool properly below 50°F or above 110°F |
+| GE | Raise the dial one number, or lower a digital setting 1°F | About 24 hours | At least 1 inch sides, top and back | Cooling may suffer below 60°F or above 110°F |
+| Frigidaire | 0°F (acceptable -6°F to 6°F) | 24 hours | Check your manual | Don't install where it drops below 55°F |
 
 ## 2. Door not closing or a worn gasket
 
@@ -74,8 +86,9 @@ Warm, humid kitchen air sneaks in through a gap and turns into frost on food, ar
 1. Close the door on a dollar bill or a sheet of paper at several spots. If it slides out easily, the seal is weak there.
 2. Clean the gasket with warm soapy water. Sticky or dirty gaskets don't seat well.
 3. Check that nothing (an ice bin, a tray, a bag) holds the door open a fraction of an inch.
-4. Make sure the fridge leans back slightly so the doors swing shut. Your manual explains how to adjust the front feet.
-5. Replace a torn, flattened or cracked gasket with the part for your model number.
+4. Make sure the fridge leans back slightly so the doors swing shut. GE, for example, says the door should close by itself from about halfway open (45 degrees). Your manual explains how to adjust the front feet or rollers.
+5. Open the door about an inch and check that the interior light goes off. A light that stays on adds heat, usually because the door is out of line.
+6. Replace a torn, flattened or cracked gasket with the part for your model number.
 
 ## 3. Overpacked freezer or blocked vents
 
@@ -83,7 +96,7 @@ Cold air enters the freezer through vents, usually on the back wall or ceiling, 
 
 **Fix:**
 
-- Pull items an inch or two away from the back wall and any vents.
+- Pull items about 2 inches away from the back wall and any vents. Move tall items at the back forward.
 - Don't pack the freezer so tightly that air can't circulate. A full freezer is good, a crammed one is not.
 - If the vents themselves have ice in them, see cause 5.
 
@@ -95,13 +108,15 @@ The condenser coils release the heat pulled out of the freezer. When they are co
 
 1. Unplug the refrigerator.
 2. Find the coils: behind the front kick plate at the bottom, or on the back on older models.
-3. [Clean them](https://www.energystar.gov/products/refrigerators) with a coil brush and a vacuum. Once or twice a year is a good habit, more often with pets.
+3. [Clean them](https://www.energystar.gov/products/refrigerators) with a coil brush and a vacuum. Once or twice a year is a good habit, more often with pets. Some newer models (GE says most of its fridges from 2001 on) don't need coil cleaning, so check your manual.
 4. Leave the clearance your manual lists around the sides, top and back.
-5. If it lives in a garage, check your manual for the rated room temperature range. On many single-control models, a cold garage makes the compressor run less, so the freezer warms up.
+5. If it lives in a garage, check your manual for the rated room temperature range. On many single-control models, a cold garage makes the compressor run less, so the freezer warms up. Our [garage fridge in winter guide](/appliances/garage-refrigerator-cold-weather/) explains why and what helps.
 
 ## 5. Frost buildup on the evaporator coil (defrost problem)
 
 Frost-free freezers melt frost off the evaporator coil a few times a day with a small heater. If the defrost heater, defrost thermostat or control fails, frost keeps building until it blocks the airflow. The freezer warms up, often along with the fridge.
+
+Chest freezers and many small upright freezers are manual defrost: they have no heater, so frost builds up until you defrost them yourself. A thick frost layer there is normal wear, not a failed part, and the fix is steps 1 to 3 below.
 
 **Signs:** a thick white layer of frost or ice on the freezer back panel, ice on the freezer floor, or a fan that sounds like it's scraping.
 
@@ -149,7 +164,7 @@ The refrigerant runs in a sealed loop of tubing. A leak or blockage means the co
 
 - **Check power.** Plug a lamp into the same outlet. If it's dead, check the breaker and any GFCI outlet that may protect the circuit.
 - **Check the controls.** Make sure the fridge isn't switched off from its control panel and the setting isn't on its warmest stop or "off".
-- **Lights on, no cooling at all?** That points to the control board, a failed start relay, the compressor or demo mode (see causes 1 and 8).
+- **Lights on, no cooling at all?** That points to the control board, a failed start relay, the compressor or demo mode (see causes 1 and 8). Our [refrigerator not cooling at all guide](/appliances/refrigerator-not-cooling-at-all/) walks through that case in detail.
 - If the fridge side is fine and only the freezer is warm, start at causes 3, 5 and 6. If it's the other way around, see our guide to a [refrigerator not cooling while the freezer works](/appliances/refrigerator-not-cooling-freezer-works/).
 
 ## Keep your food safe while you fix it

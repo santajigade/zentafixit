@@ -1,9 +1,10 @@
 ---
-title: "Burst Pipe? What to Do Right Now"
-description: "Pipe burst and water spraying? Shut off the main water, cut power to wet areas, drain the lines, patch the leak temporarily and start drying out, step by step."
+title: "Burst Pipe? What to Do Right Now, Step by Step"
+description: "Pipe burst and water spraying? Shut off the main water, cut power to wet areas, drain the lines, patch the leak and dry out fast. Plus hidden leak signs."
 pubDate: 2026-12-08
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-08
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: leaks-and-drips
 tags: [burst pipe, water leak, frozen pipes, emergency, water damage, main shutoff, plumbing]
@@ -12,7 +13,7 @@ fixcheck: false
 difficulty: moderate
 time: 15 min to stop the water, days to dry out
 risk: danger
-tools: [Flashlight, Bucket, Towels and mop, Wet/dry vacuum, Pipe repair clamp, Epoxy putty for pipes, Fans, Dehumidifier, Phone camera]
+tools: [Flashlight, Bucket, Towels and mop, Wet/dry vacuum, Pipe repair clamp, Epoxy putty for pipes, Silicone repair tape, Fans, Dehumidifier, Phone camera]
 symptoms:
   - { label: "Water is spraying now", to: "1-shut-off-the-main-water" }
   - { label: "Water near outlets or appliances", to: "2-cut-power-to-wet-areas" }
@@ -31,11 +32,13 @@ faq:
     a: "It depends on your policy and what caused the break. Many policies treat sudden, accidental water damage differently from slow leaks or damage from a home left unheated. Take photos, keep receipts and call your insurer as soon as the water is off."
   - q: "How fast does mold grow after a leak?"
     a: "The EPA advises drying wet materials within 24 to 48 hours to help prevent mold. Start drying right away, and call a water damage restoration company if carpet, drywall or insulation is soaked."
+  - q: "Should I turn off the water if my pipes are frozen but not leaking?"
+    a: "If a pipe is frozen solid in a cold spot, closing the main is a safe move, because a split you can't see will start leaking the moment the ice melts. Open a faucet on the frozen line, warm the pipe gently with a hair dryer, never an open flame, and watch it closely as it thaws."
   - q: "Why do pipes burst when they thaw?"
     a: "Ice in a frozen pipe raises the pressure in the water trapped between the ice and a closed faucet. The pipe often splits during the freeze, but the ice holds the water in. When it thaws, water starts flowing through the split, so the leak appears as the weather warms."
 ---
 
-A burst pipe can put a lot of water on your floor fast. What you do in the first few minutes decides whether you have a wet floor or a ruined ceiling. The most important step is simple: **shut off the main water**. After that, **cut power to anything wet**, **drain the pipes**, and **start drying out** as soon as you can.
+If a pipe bursts, **shut off the main water valve** right away, then **cut power to anything wet** if you can reach the breaker panel from a dry floor. Next, **open faucets to drain the lines**, call a plumber, and **start drying out** within 24 to 48 hours. What you do in the first few minutes decides whether you end up with a wet floor or a ruined ceiling.
 
 In winter, most burst pipes are **frozen pipes that split**, often in a crawl space, an outside wall, an attic or the line to an outdoor faucet. They also fail from **old corroded pipe**, **a loose fitting** or **high water pressure**. This guide walks through what to do now, how to patch the leak until a plumber arrives, and how to dry out.
 
@@ -51,7 +54,7 @@ In winter, most burst pipes are **frozen pipes that split**, often in a crawl sp
 2. **Make it safe.** Keep people and pets away from water near electricity and away from sagging ceilings.
 3. **Cut power** to wet areas at the breaker panel, if you can reach it without standing in water.
 4. **Open faucets** at the lowest point in the house to drain the pipes.
-5. **Call a plumber.** Then call your insurer once the water is stopped.
+5. **Call a plumber.** Then call your insurer once the water is stopped. If you rent, call your landlord or building manager right away, since the shutoff may be in a locked room.
 
 ## 1. Shut off the main water
 
@@ -107,6 +110,7 @@ A temporary patch can let you turn water back on to the rest of the house until 
 
 - **Pipe repair clamp:** the best temporary fix for a split in a straight section of pipe. Buy one sized for your pipe, center the rubber pad over the split, and tighten the bolts evenly.
 - **Epoxy putty made for plumbing:** good for pinholes and small cracks. Dry the pipe, knead the putty, press it around the leak and let it cure for the time on the package before turning the water on.
+- **Self-fusing silicone repair tape:** stretch it hard as you wrap, overlapping each turn by about half, starting a few inches before the split and ending a few inches past it. It sticks to itself, not the pipe, so it works on a damp pipe but only holds back low pressure for a short time.
 - **Rubber and hose clamps:** in a pinch, wrap a piece of rubber hose or rubber sheet around the split and hold it with two or more hose clamps.
 - Push-to-connect fittings can replace a damaged section without soldering, but only if you're confident cutting and fitting pipe. Follow the fitting's instructions for your pipe type.
 - Turn the water back on slowly and watch the patch for several minutes.
@@ -146,6 +150,17 @@ Once the pipe is repaired or patched, restore water slowly.
 4. Turn the water heater back on following its label: relight or return a gas unit to its normal setting, or switch an electric one back on only after the tank is full.
 5. Check the repair and the rest of the house for new leaks over the next few hours.
 
+## Signs of a burst pipe you can't see
+
+A pipe that breaks inside a wall, ceiling or slab doesn't always spray. Watch for these clues, then shut off the main and call a plumber:
+
+- **Water pressure drops suddenly** at every faucet in the house.
+- **Hissing, running or dripping sounds** in a wall or ceiling when nothing is on. Our guide to [water running in walls](/plumbing/running-water-sound-in-walls/) walks through tracking the sound down.
+- **New stains, bubbling paint or soft drywall**, or a ceiling light fixture dripping water.
+- **Musty smell or fresh mold** in one spot that keeps coming back.
+- **The water meter keeps moving** with every faucet and appliance off. That means water is going somewhere.
+- **A water bill much higher** than the same month last year, with no change in how you use water.
+
 ## Water coming through the ceiling?
 
 A leak above a ceiling can pool on top of the drywall.
@@ -163,6 +178,18 @@ If you can't find the main shutoff, it won't turn, or it doesn't stop the water:
 - If you have a well, switch off the **well pump breaker** to stop the water.
 - Don't force a stuck valve with a long wrench. An old valve can snap and make the leak worse.
 - Keep catching water and moving belongings until the water is off.
+
+## How to stop it happening again
+
+Most winter bursts start with a frozen pipe, so after the repair, deal with the cold spot that caused it.
+
+- **Keep the heat on.** If you turn the thermostat down at night or while away, Indiana's utility consumer office advises [not setting it lower than 55°F](https://secure.in.gov/oucc/watersewer/tips-and-publications/preventing-frozen-pipes).
+- **Insulate exposed pipes** in crawl spaces, attics, garages and outside walls. Foam pipe sleeves are cheap and slip on.
+- **Open sink cabinet doors** on outside walls during a cold snap so room heat reaches the pipes.
+- **Let a faucet drip** on the coldest nights, a thin pencil-size stream on a line that has frozen before.
+- **Disconnect garden hoses** and winterize outdoor faucets in the fall. See our guide to a [frozen outdoor faucet](/plumbing/frozen-outdoor-faucet/).
+- **Check other pipes** on the same wall or run. If one froze and split, a neighbor pipe may still be frozen and about to leak as it thaws.
+- Ask your plumber about rerouting a line that keeps freezing, or about a water leak sensor or automatic shutoff valve.
 
 ## When to call a plumber
 

@@ -434,3 +434,14 @@ https://www.dell.com/support/kbdoc/en-us/000130867  # laptop-overheating
 https://www.bryant.com/en/us/products/air-conditioners/ac-not-turning-on  # ac-not-turning-on
 https://cdc.gov/niosh/falls/ladder/index.html  # homeowner-tool-kit
 https://producthelp.whirlpool.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading  # how-to-read-appliance-error-codes
+https://support.apple.com/102615  # iphone-storage-full
+https://www.dhses.ny.gov/what-do-if-lithium-ion-battery-catches-fire-0  # how-to-use-fire-extinguisher
+https://www.maine.gov/mema/hazards/natural-hazards/severe-winter-storms/roof-snow-removal  # how-much-snow-can-a-roof-hold
+https://secure.in.gov/oucc/watersewer/tips-and-publications/preventing-frozen-pipes  # burst-pipe-what-to-do
+https://cerritos.gov/home-property/utilities/water/water-shut-off-instructions  # how-to-shut-off-water-to-house
+https://support.lutron.com/us/en/product/centurion/component/dimmers/c-603p/faqs/multi-location-control  # how-to-wire-a-3-way-switch
+https://inl.gov/feature-story/electric-vehicles/  # ev-range-cold-weather
+https://rd.usda.gov/sites/default/files/UEP_Bulletin_1724D-113.pdf  # lights-flickering-whole-house
+https://www.samsung.com/us/support/troubleshoot/TSG10003479/  # freezer-not-freezing
+https://www.lg.com/us/support/help-library/lg-microwave-why-is-my-microwave-arcing-or-sparking--1430169363778  # microwave-sparking
+https://www.lg.com/us/support/help-library/lg-tv-audio-and-video-out-of-sync-CT10000018-20153218948779  # tv-sound-out-of-sync

@@ -1,9 +1,10 @@
 ---
-title: "Lights Flickering in the Whole House? 8 Causes and What to Do"
+title: "Lights Flickering in Whole House? 8 Causes and What to Do"
 description: "Why lights flicker all over your house (appliance startup, utility problems, a loose neutral or service connection) and which signs mean call for help now."
 pubDate: 2026-11-16
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-16
+updatedDate: 2026-12-26
 category: electrical
 subcategory: lighting-and-ceiling-fans
 tags: [flickering lights, dimming lights, loose neutral, electrical panel, utility, power quality]
@@ -32,11 +33,15 @@ faq:
     a: "The neutral is the return wire that balances the two 120 V halves of your service. When its connection loosens, voltage swings between the two halves: lights on one side get brighter while lights on the other dim, often when something big turns on. Treat it as urgent and call the utility and an electrician."
   - q: "Can I tighten the connections in my panel or meter myself?"
     a: "No. The main lugs and the wires from the meter stay live even with the main breaker off, and the meter belongs to the utility. Only the utility or a licensed electrician should work on them."
+  - q: "Why do my lights flicker during a storm?"
+    a: "Usually because the utility's protective devices (reclosers) briefly cut and restore power when a branch, animal or lightning causes a fault on the line. A blink lasting under a second to a few seconds is normal in bad weather. Flicker that comes with wind even on clear days can mean a loose overhead connection, so report it."
+  - q: "What voltage should my outlets read?"
+    a: "Standard US residential service is 120 V nominal and normally stays between about 114 and 126 V at the service. A plug-in meter reading well outside that range, or swinging when appliances start, is worth reporting to your utility along with a log of when it happens."
 ---
 
-When lights flicker or dim in **one** fixture, the problem is usually the bulb, the dimmer or that fixture's wiring. When they flicker **all over the house**, the cause sits further upstream: where power enters your home, at the main panel, or on the utility's equipment outside.
+Lights flickering in the whole house are usually caused by **a large appliance starting up**, **a problem on the utility's lines or transformer**, or **a loose connection at the service or main panel**. A quick dip when the AC kicks on is normal, but random flicker, or some lights getting brighter while others dim (a **loose or failing neutral**), needs the utility or an electrician soon.
 
-The most common causes are **a large appliance starting up**, **a problem on the utility side**, and **a loose connection at the service or main panel**. The one you must not ignore is a **loose or failing neutral**, which makes some lights brighter while others dim.
+That's different from flicker in **one** fixture, which is usually the bulb, the dimmer or that fixture's wiring. Whole-house flicker starts further upstream: where power enters your home, at the main panel, or on the utility's equipment outside.
 
 <figure><img src="/images/posts/lights-flickering-whole-house-flow.svg" alt="Flowchart: first ask whether only one room flickers; if yes, check that circuit, bulbs and dimmer. If the whole house flickers, ask whether some lights get brighter while others dim; if yes, it may be a loose neutral, so call the utility and an electrician now. If not, ask neighbors; if they see it too, call the utility, otherwise log when it happens and call an electrician" width="640" height="476" loading="lazy" /><figcaption>Three questions sort most whole-house flicker into the right hands.</figcaption></figure>
 
@@ -52,6 +57,17 @@ The most common causes are **a large appliance starting up**, **a problem on the
 4. **Ask a neighbor.** If houses on your street see the same thing, the problem is probably on the utility side (causes 2 and 7).
 5. **Keep a log** for a few days: date, time, weather, what was running, and how long it lasted. Utilities and electricians find problems faster with it.
 
+**Have a plug-in voltage meter?** Leave it in an outlet and watch it when the flicker happens. In the US, normal residential service [runs from about 114 to 126 volts](https://rd.usda.gov/sites/default/files/UEP_Bulletin_1724D-113.pdf). Readings that drop well below that, climb above it, or swing a lot when appliances start are worth noting in your log and reporting to the utility. For a one-time check with a multimeter, see [how to test an outlet with a multimeter](/tools/how-to-test-an-outlet-with-a-multimeter/).
+
+| What you notice | Most likely cause | Who to call |
+|---|---|---|
+| Short dip only when the AC, a pump or the fridge starts | Motor startup (cause 1) | Usually no one; an electrician if it is deep or getting worse |
+| Neighbors see it too, or it's worse at busy times | Utility lines or transformer (causes 2 and 7) | Utility |
+| Some lights brighter while others dim | Loose neutral (cause 3) | Utility now, then an electrician |
+| Comes and goes with wind or storms | Overhead drop or utility reclosers (causes 2 and 6) | Utility |
+| Random flicker, warm or buzzing panel | Loose service or panel connection (causes 4 and 5) | Licensed electrician |
+| Only one room, with heavy loads | Overloaded circuit (cause 8) | Electrician if moving loads doesn't help |
+
 ## 1. A large appliance starting up
 
 Motors draw a big burst of current for a moment when they start, several times their running current. A central AC, heat pump, well pump, sump pump or refrigerator compressor can cause a short dip in every light, especially in an older home or one far from the transformer. (Curious about the size of that burst? This [motor starting current calculator](https://zentacalculator.com/electrical/motor-starting-current/) shows the idea.)
@@ -64,6 +80,7 @@ Motors draw a big burst of current for a moment when they start, several times t
 
 - Note which appliance triggers it and tell your electrician.
 - Ask an electrician to check the service connections, the main breaker and the appliance's circuit. A loose connection makes normal startup dips much worse.
+- If one appliance shares a circuit with lights, an electrician can move it to a dedicated circuit.
 - For an AC or heat pump, an HVAC technician can check the outdoor unit. Some systems can have a soft start device added, but ask a pro whether it suits your unit.
 
 ## 2. A problem on the utility side
@@ -75,6 +92,8 @@ If neighbors see the same flicker, the cause is probably on the utility's equipm
 - Call your utility's outage or service line (on your bill or their website) and say that lights are flickering at several homes.
 - Give them your log. Many utilities can check voltage at the meter or fit a recorder to catch an intermittent problem.
 - Checking and repairing their own equipment is normally at no cost to you.
+
+**Blinks during storms:** a quick blink, from a split second to a few seconds, often happens when a branch or animal touches a line and the utility's protective devices (breakers called reclosers) cut power to that section and then restore it. Sometimes it comes just before an outage. Occasional blinks in bad weather are the system working; frequent blinks on calm days are worth reporting with your log. Because blinks can upset electronics, a [whole-house surge protector](/electrical/whole-house-surge-protector/) and a UPS for computers are worth considering.
 
 ## 3. A loose or failing neutral
 
@@ -101,7 +120,7 @@ The large wires from the meter land on the main breaker or main lugs in your pan
 
 Breakers clip onto metal bars called the bus. A breaker that is loose on the bus, or a burned spot on the bus, can make the lights on that breaker flicker. If it is the main breaker or a whole section of the bus, it can look like whole-house flicker. Some older panel types are known for poor breaker connections.
 
-**Fix:** Have an electrician inspect and repair the panel. Don't push on breakers or try to reseat them yourself. If a breaker also trips often, see [circuit breaker keeps tripping](/electrical/breaker-keeps-tripping/).
+**Fix:** Have an electrician inspect and repair the panel. Don't push on breakers or try to reseat them yourself. Popping or crackling sounds, or an arc-fault (AFCI) breaker that keeps tripping, point to arcing: turn that breaker off and call an electrician the same day. If a breaker also trips often, see [circuit breaker keeps tripping](/electrical/breaker-keeps-tripping/).
 
 ## 6. Wind or weather moving the overhead drop
 
@@ -117,7 +136,9 @@ If your power arrives on an overhead wire, wind can move it and expose a loose o
 
 The gray can on a pole or the green box on a pad usually serves several homes. If it is overloaded or failing, the whole street may see dimming at busy times, such as hot afternoons or cold evenings.
 
-**Fix:** Call the utility and mention that neighbors see it too. Only the utility can test, upgrade or replace a transformer.
+It also happens when a neighborhood adds big loads (heat pumps, EV chargers) to a transformer or service wire sized years ago, or when your own service drop is too small for the house.
+
+**Fix:** Call the utility and mention that neighbors see it too, and whether you've added a large load like an EV charger. Only the utility can test, upgrade or replace a transformer or its service wire.
 
 ## 8. An overloaded circuit
 

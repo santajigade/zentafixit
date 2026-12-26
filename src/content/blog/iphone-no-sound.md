@@ -4,6 +4,7 @@ description: "iPhone has no sound? Check silent mode, ringer volume, Bluetooth, 
 pubDate: 2026-11-22
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-22
+updatedDate: 2026-12-26
 category: phones-tablets
 subcategory: iphone-problems
 tags: [iphone, sound, speaker, volume, silent-mode, bluetooth, focus, ios]
@@ -30,9 +31,13 @@ faq:
     a: "Yes. Water in the speaker opening can muffle the sound for a while. Dry the outside, then let the phone sit in a dry spot with the speaker facing down. Don't use a hair dryer, rice or compressed air. If the sound doesn't come back after it's fully dry, have it checked."
   - q: "Why is my iPhone sound not working on calls only?"
     a: "If calls are silent but music plays, check whether the call is going to a Bluetooth device or car. Also try speakerphone during a call. If speakerphone works but the earpiece doesn't, gently clean the earpiece opening at the top of the screen."
+  - q: "Why don't calls from unknown numbers ring on my iPhone?"
+    a: "Screen Unknown Callers (Silence Unknown Callers on older iOS) may be set to Silence, which sends calls from numbers not in your contacts straight to voicemail. Go to Settings > Apps > Phone and set it to Never, or save the number to Contacts."
+  - q: "Why is there no sound on videos on my iPhone?"
+    a: "Many social media apps start videos muted, so tap the speaker icon on the video first. Then turn the volume up while the video plays and check that audio isn't going to AirPods, a Bluetooth speaker or an AirPlay TV. Silent mode does not mute most videos."
 ---
 
-When your iPhone has no sound, the cause is usually a setting, not a broken speaker. The phone has several separate sound paths (ringer, media, calls, alerts), and one switch or setting can silence just one of them.
+If your iPhone has no sound, turn off silent mode, turn off Do Not Disturb, turn up the ringer volume and make sure audio isn't going to AirPods or a Bluetooth speaker. Those settings fix most cases, because the phone has separate sound paths (ringer, media, calls, alerts) and one switch can silence just one of them.
 
 The most common causes are **silent mode, the wrong volume slider, a Bluetooth device still connected, or a Focus like Do Not Disturb**. Less often, the phone thinks headphones are plugged in, or the speaker grille is clogged. Here's how to find which.
 
@@ -67,9 +72,10 @@ Your iPhone has a ringer and alerts volume that's separate from the media volume
 **Fix:**
 
 1. Open **Settings > Sounds & Haptics**.
-2. Drag the **Ringtone and Alert Volume** slider up. You should hear a sample tone.
+2. Drag the **Ringtone and Alert Volume** slider up. You should hear a sample tone. If you hear nothing, or the speaker button on that slider looks dimmed, the speaker itself may need service (see [When to call a pro](#when-to-call-a-pro)).
 3. Turn on **Change with Buttons** if you want the side buttons to control ringer volume too. With it off, the buttons only change volume while something is playing.
 4. For media, turn the volume up while a song is playing, or use the volume slider in Control Center.
+5. If texts arrive silently, check **Text Tone** on the same screen. If it's set to **None**, pick a real tone.
 
 ## 3. Disconnect Bluetooth headphones and speakers
 
@@ -80,9 +86,11 @@ This is a very common one. Your iPhone sends audio to the last Bluetooth device 
 - Open **Control Center** and look at the music controls. The small audio output icon (a triangle with rings) shows where sound is going. Tap it and choose **iPhone**.
 - Or turn off Bluetooth briefly in **Settings > Bluetooth** and test again.
 - If AirPods keep grabbing the audio when you don't want them to, put them back in their case and close the lid.
+- AirPlay counts too. If you recently sent audio or a video to an Apple TV, smart TV or HomePod, the phone may still be streaming there. Pick **iPhone** in the same audio output menu, or stop **Screen Mirroring** in Control Center.
+- If a device you no longer use keeps connecting, go to **Settings > Bluetooth**, tap the **i** next to it and choose **Forget This Device**.
 - For calls only, check **Settings > Accessibility > Touch > Call Audio Routing**. **Automatic** is the usual choice. If it's set to Bluetooth Headset, calls go there first.
 
-If the problem is the other way round (your AirPods won't take the audio), see [AirPods not connecting](/phones-tablets/airpods-not-connecting/).
+If the problem is the other way round (your AirPods won't take the audio), see [AirPods not connecting](/phones-tablets/airpods-not-connecting/). For other headsets, cars and speakers, our [Bluetooth won't connect guide](/phones-tablets/bluetooth-wont-connect/) covers pairing step by step.
 
 ## 4. Turn off Focus or Do Not Disturb
 
@@ -94,7 +102,7 @@ A Focus mode (Do Not Disturb, Sleep, Driving, Work and others) silences calls an
 2. A small moon or other Focus icon at the top of the screen, or on the Lock Screen, means one is on.
 3. Check **Settings > Focus** for schedules. A Sleep or Work Focus can turn itself on at set times.
 4. If one person's calls never ring, check that their contact doesn't have a silent ringtone or that you haven't silenced their messages thread.
-
+5. If calls from **numbers not in your contacts** never ring, go to **Settings > Apps > Phone** and check **Screen Unknown Callers** (called Silence Unknown Callers on older iOS versions). **Silence** sends those calls straight to voicemail. Choose **Never** to let them ring, or save important numbers to Contacts.
 ## 5. Get it out of headphone mode
 
 Sometimes an iPhone thinks headphones are still plugged in. The volume indicator shows a headphone icon and the speaker stays silent. Lint or debris in the charging port, or a wired adapter that was just removed, can cause this.
@@ -104,7 +112,7 @@ Sometimes an iPhone thinks headphones are still plugged in. The volume indicator
 **Fix:**
 
 1. Plug a pair of wired headphones or an adapter in, then unplug it. This often resets the detection.
-2. Turn the phone off and shine a flashlight into the charging port. Gently loosen lint with a wooden or plastic toothpick. Never use metal, liquids or compressed air.
+2. Turn the phone off and shine a flashlight into the charging port. Gently loosen lint with a wooden or plastic toothpick. Never use metal, liquids or compressed air. Packed lint also causes charging trouble; see [iPhone not charging](/phones-tablets/iphone-not-charging/) if that's happening too.
 3. Restart the phone (cause 8).
 4. If sound comes out of only one side of your headphones, check **Settings > Accessibility > Audio & Visual** and make sure the balance slider is centered.
 
@@ -116,6 +124,7 @@ Many apps have their own mute button or volume setting. Social media apps often 
 
 - Look for a speaker icon with a line through it on the video or in the app's player, and tap it.
 - Open the app's settings and check its sound or audio options.
+- If the app's **alerts** are silent, go to **Settings > Notifications**, tap the app, and make sure **Allow Notifications** and **Sounds** are both on.
 - Close the app completely (swipe up from the bottom and hold, then swipe the app away) and reopen it.
 - If it's still silent in one app only, update or reinstall that app from the App Store.
 
@@ -125,7 +134,7 @@ Pocket lint, makeup and dust can pack into the tiny speaker openings and make so
 
 **Fix:**
 
-1. Turn the phone off and remove the case. Some cases cover part of the speaker.
+1. Turn the phone off and remove the case, plus any screen protector or film. Some cases cover part of the bottom speaker, and a misaligned protector can cover the earpiece.
 2. [Brush the bottom grilles and the earpiece](https://support.apple.com/en-us/118432) gently with a **soft, dry brush** (a clean, new soft toothbrush works).
 3. Don't push pins, needles or toothpicks into the speaker holes, and don't use compressed air or liquids. You can push debris in or damage the speaker mesh.
 4. If the phone got wet, let it dry fully with the speaker facing down before you judge the sound.
@@ -148,6 +157,7 @@ If you've done all of the above and the Voice Memos test plays nothing, or only 
 
 - **Back up your iPhone first** (iCloud or a computer) before any repair or reset.
 - **Reset All Settings** clears settings but not your data. It's under **Settings > General > Transfer or Reset iPhone > Reset**. You'll need to re-enter Wi-Fi passwords afterward. Try this only if you suspect a setting you can't find.
+- **Rule out the network on calls.** If only calls are silent or full of static, make a call with speakerphone on. Static or dropouts with good grilles and full volume often point to weak signal or the carrier. Try again later or from another spot before blaming the speaker.
 - **Think about recent events.** A drop, water exposure or a recent screen or battery repair can disconnect or damage the speaker.
 - If sound works through headphones but never through the speaker, the speaker itself is the likely fault. If it fails on headphones and speaker alike, a software or logic board problem is more likely.
 
