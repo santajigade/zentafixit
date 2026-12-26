@@ -1,9 +1,10 @@
 ---
-title: "Android Battery Draining Fast? 9 Causes and Fixes"
-description: "Android battery draining fast? Find the app or setting using power, fix screen, signal and background drain, and check whether the battery is worn out."
+title: "Android Battery Draining Fast? Samsung and Pixel Fixes"
+description: "Android battery draining fast? Find the app or setting using power on Samsung or Pixel, fix screen, signal and standby drain, and check your battery health."
 pubDate: 2026-11-08
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-08
+updatedDate: 2026-12-26
 category: phones-tablets
 subcategory: android-problems
 tags: [android, battery, battery drain, samsung, pixel, phone]
@@ -16,7 +17,7 @@ symptoms:
   - { label: "One app tops the battery list", to: "2-an-app-running-in-the-background" }
   - { label: "Drains fast with the screen on", to: "1-screen-brightness-and-display-settings" }
   - { label: "Drains overnight in standby", to: "3-weak-cellular-signal" }
-  - { label: "Started after an update", to: "6-a-recent-update-still-settling" }
+  - { label: "Started after an update or on a new phone", to: "6-a-recent-update-or-new-phone-still-settling" }
   - { label: "Old phone, battery dies quickly", to: "8-a-worn-out-battery" }
   - { label: "Phone hot or swollen", to: "phone-hot-swollen-or-draining-in-minutes" }
 faq:
@@ -32,17 +33,33 @@ faq:
     a: "Modern phones stop charging when full and many offer an adaptive or protective charging option that slows charging or caps it below 100 percent. Using that setting and avoiding heat while charging is gentler on the battery over time."
   - q: "When should I replace my Android phone battery?"
     a: "Consider it when the phone can't get through a normal day after you've fixed settings and apps, when it shuts off with charge still showing, or when battery health reads low. Replace it right away if the battery is swollen."
+  - q: "Why is my new Samsung or Pixel phone draining fast?"
+    a: "A brand new phone often uses extra power for the first few days while it restores your apps, downloads updates and optimizes them. On Pixel phones, Adaptive Battery can take a few weeks to learn how you use your apps after setup or a reset. If drain is still high after that, check the battery usage list for one app."
+  - q: "Can a virus or bad app drain my Android battery?"
+    a: "Yes. An app that runs hidden work in the background, such as showing ads or tracking you, uses power while the phone looks idle. Check the battery usage list for apps you don't recognize, uninstall them, and keep Scan apps with Play Protect turned on in the Play Store."
 ---
 
-When an Android battery drains fast, something is using more power than it should: the screen, an app working in the background, the radio hunting for signal, or a battery that has simply aged. Most of these are quick to find, because Android tracks which apps and parts of the phone use the most power.
+An Android battery drains fast when something uses more power than it should: the screen, an app working in the background, the radio hunting for signal, or a battery that has aged. To find which one, open **Settings, Battery** and check the battery usage list, because Android tracks which apps and parts of the phone use the most power.
 
-The most common causes are **a bright screen, one misbehaving app, weak cellular signal and a worn battery**. A recent system update can also cause a day or two of heavy drain. Start with the battery usage screen, then work through the fixes below.
+The most common causes are **a bright screen, one misbehaving app, weak cellular signal and a worn battery**. A recent system update or a brand new phone can also cause a few days of heavy drain. The steps below cover any Android phone, with exact paths for Samsung Galaxy and Google Pixel where they differ.
 
 <figure><img src="/images/posts/android-battery-draining-fast-flow.svg" alt="Flowchart: open the battery usage screen; if one app is at the top, restrict, update or uninstall it; if the screen is at the top, lower brightness and timeout; if it drains in standby, check signal, sync and location; if it still drains fast in safe mode with normal settings, the battery is likely worn" width="640" height="480" loading="lazy" /><figcaption>The battery usage screen points you to the cause.</figcaption></figure>
 
 <div class="key"><strong>Quick answer</strong><p>Open Settings, go to Battery and check which apps use the most power. Restrict or update the top offender, lower screen brightness and timeout, and restart the phone. If it still drains fast in safe mode, the battery is probably worn and needs replacing.</p></div>
 
 Menu names vary between makers (Samsung, Google Pixel, Motorola and others) and Android versions. If a setting isn't where we describe it, use the search bar at the top of Settings.
+
+## Samsung and Pixel battery settings at a glance
+
+| Task | Samsung Galaxy | Google Pixel |
+|---|---|---|
+| See which apps use power | Settings > Battery, then tap the battery graph | Settings > Battery > Battery usage > View by apps |
+| Limit an app in the background | Settings > Battery > Background usage limits > Sleeping apps or Deep sleeping apps | Tap the app in Battery usage > Allow background usage |
+| Built-in drain check | Settings > Device care > Optimize now | Settings > Battery > Battery diagnostics > Battery draining too quickly (Pixel 6 and later) |
+| Check battery health | Samsung Members app > Support > diagnostics > Battery status | Settings > Battery > Battery health (Pixel 8a and later) |
+| Restart | Swipe down for the Quick panel, tap the power icon, then Restart | Press Power and Volume up together, then tap Restart (Pixel 6 and later) |
+
+Paths come from the maker's own help pages and can shift slightly with each software version.
 
 ## How to tell what's causing it: quick test
 
@@ -75,10 +92,11 @@ One app stuck in a loop, constantly syncing or using location can drain a batter
 **Fix:**
 
 1. In the [battery usage list](https://support.google.com/pixelphone/answer/6090599?hl=en), tap the app that's using the most.
-2. Choose a more restrictive battery option. Names vary, such as "Restricted", "Optimized" or putting the app in "Sleeping apps".
-3. Check the Play Store for an update to that app. Developers often fix battery bugs.
-4. If it keeps draining, clear its cache (Settings, Apps, the app, Storage), or uninstall and reinstall it.
-5. Remove apps you don't use. Some run background services even when you never open them.
+2. Choose a more restrictive battery option. On a Pixel, tap **Allow background usage** and make sure **Optimized** is selected. On a Galaxy, Samsung suggests adding the app to [Sleeping apps or Deep sleeping apps](https://www.samsung.com/us/support/troubleshoot/TSG10013631/) under Background usage limits. Keep apps whose alerts you rely on, such as messaging or alarms, out of those lists.
+3. If the app is stuck right now, open **Settings, Apps**, select it and tap **Force stop**. Only do this for apps you know. Stopping a system app can make the phone misbehave.
+4. Check the Play Store for an update to that app. Developers often fix battery bugs.
+5. If it keeps draining, clear its cache (Settings, Apps, the app, Storage), or uninstall and reinstall it.
+6. Remove apps you don't use. Some run background services even when you never open them.
 
 ## 3. Weak cellular signal
 
@@ -111,13 +129,14 @@ Email, cloud photo backup, contacts and calendar accounts all check for updates.
 - Remove widgets you don't look at, especially ones that refresh live data.
 - Turn off notifications for apps that don't need them.
 
-## 6. A recent update still settling
+## 6. A recent update or new phone still settling
 
-After a major Android or security update, the phone often reorganizes apps and rebuilds its search index in the background. Battery life can be worse for a day or two, then return to normal.
+After a major Android or security update, the phone often reorganizes apps and rebuilds its search index in the background. Battery life can be worse for a day or two, then return to normal. A new phone does the same for its first few days while it restores and updates your apps, and on a Pixel, Adaptive Battery can take a few weeks to learn your habits after setup or a factory reset.
 
 **Fix:**
 
 - Keep the phone charged and give it a couple of days.
+- Check for a newer system update (on a Pixel, **Settings, System, Software update**). Makers sometimes ship a fix for a drain bug in the next update.
 - Update all apps in the Play Store, since older app versions sometimes clash with a new system update.
 - If drain stays high after a few days, restart the phone and check the battery usage list again.
 
@@ -129,8 +148,8 @@ Lithium-ion batteries lose capacity faster when they get hot, and a hot phone al
 
 - Avoid using heavy apps while the phone charges.
 - Use the original charger or a certified one that matches your phone.
-- Turn on your phone's battery protection or adaptive charging option if it has one.
-- See our guide on an [Android phone overheating](/phones-tablets/android-phone-overheating/) if it runs hot often.
+- Turn on your phone's battery protection or adaptive charging option if it has one. On a Galaxy it's under **Settings, Battery, Battery protection**, which limits charging to 80 percent or a level you set.
+- See our guide on an [Android phone overheating](/phones-tablets/android-phone-overheating/) if it runs hot often. Cold drains batteries too: if the percentage plunges outdoors in winter, read why a [phone dies in cold weather](/phones-tablets/phone-dies-in-cold-weather/).
 
 ## 8. A worn-out battery
 
@@ -138,7 +157,9 @@ Every phone battery slowly holds less charge as it goes through charge cycles. A
 
 **Fix:**
 
-- Check battery health if your phone shows it in Settings, or use your maker's diagnostics app if it has one.
+- **Pixel 8a and later:** open **Settings, Battery, Battery health**. "Normal" means capacity is within limits. "Reduced" means it has fallen below 80 percent, and Google suggests considering a replacement. Earlier models such as the Pixel 7 and 8 don't show a health status.
+- **Samsung Galaxy:** open the **Samsung Members** app, tap **Support**, run the diagnostics and choose **Battery status**. A battery degradation alert on the phone is another sign to have it inspected.
+- **Other brands:** look in the battery section of Settings, or use the maker's support or diagnostics app.
 - If the battery tests poor, get it replaced by the maker or an authorized repair shop. Most modern phones have sealed batteries that are not meant to be swapped at home.
 - Compare the repair cost with the phone's age. On an older phone, it may still be worth it if the rest of the phone works well.
 
@@ -146,13 +167,25 @@ Every phone battery slowly holds less charge as it goes through charge cycles. A
 
 Hotspot, screen mirroring, high-resolution video recording and live navigation all use a lot of power. Running a few of them together drains a battery fast even when everything is healthy.
 
-**Fix:** Turn on **battery saver** or power saving mode when you need the battery to last, and switch off hotspot and other features as soon as you're done with them.
+**Fix:** Turn on **battery saver** or power saving mode when you need the battery to last, and switch off hotspot and other features as soon as you're done with them. On a Galaxy it's **Settings, Battery, Power saving**, which also turns off the Always On Display.
+
+## 10. An unknown or suspicious app
+
+An app you don't remember installing, or one from outside the Play Store, can run hidden work in the background, such as loading ads, and drain the battery while the phone looks idle.
+
+**Fix:**
+
+1. Scan the battery usage list for names you don't recognize, and uninstall anything you didn't choose to install.
+2. In the Play Store, tap your profile icon, open **Play Protect** and check that **Scan apps with Play Protect** is on. Google turns it on by default and it checks your apps from time to time.
+3. Install apps only from the Play Store or your phone maker's store.
 
 ## Phone hot, swollen or draining in minutes?
 
 - **Back is bulging, the screen is lifting, or the case no longer fits flat:** stop using and charging the phone. A swollen battery can be a fire risk. Don't press on it or try to open it. Take it to the maker or a repair shop.
 - **Very hot with light use:** turn it off, let it cool away from soft surfaces, then check for a rogue app in safe mode.
 - **Drops from full to empty in minutes:** back up your data and get the battery tested.
+- **Healthy battery but drain won't stop:** a factory data reset is the last resort. It erases everything on the phone, so back up photos, contacts and app data first, then set the phone up again and add apps back one at a time.
+- **Phone won't charge at all now:** see our guide to an [Android phone not charging](/phones-tablets/android-not-charging/).
 
 ## When to call a pro
 

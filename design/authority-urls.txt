@@ -457,3 +457,8 @@ https://support.logi.com/hc/en-us/articles/4969903989271-Are-Logi-Bolt-devices-c
 https://bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain  # dishwasher-not-draining
 https://www.lg.com/us/support/help-library/lg-washer-how-to-clean-the-tub-of-your-lg-washing-machine--20150635948425  # washer-smells-bad
 https://www.epa.gov/septic/how-care-your-septic-system  # shower-drain-clogged
+https://kb.netgear.com/1096/How-to-troubleshoot-NETGEAR-powerlines-connectivity  # powerline-adapter-not-working
+https://www.samsung.com/us/support/troubleshoot/TSG10013631/  # android-battery-draining-fast
+https://cadet.glendimplexamericas.com/en-us/support/technical-troubleshooting  # baseboard-heater-not-working
+https://support.microsoft.com/en-us/windows/hardware/drivers/error-codes-in-device-manager-in-windows  # usb-not-recognized
+https://www.samsung.com/us/support/answer/ANS00060149/  # refrigerator-water-filter

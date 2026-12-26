@@ -1,9 +1,10 @@
 ---
-title: "AirPods Not Connecting? 8 Fixes for AirPods and Other Earbuds"
-description: "AirPods or wireless earbuds not connecting? Charge and reseat them, free them from other devices, forget and re-pair, reset them and clean the contacts."
+title: "AirPods Not Connecting? 8 Fixes for iPhone, Android and PC"
+description: "AirPods or earbuds not connecting? Charge and reseat them, pick them in Control Center, free them from other devices, then forget, reset (by model) and re-pair."
 pubDate: 2026-11-16
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-16
+updatedDate: 2026-12-26
 category: phones-tablets
 subcategory: bluetooth-and-pairing
 tags: [airpods, earbuds, bluetooth, pairing, iphone, android, windows]
@@ -18,21 +19,25 @@ symptoms:
   - { label: "They connect to my laptop or tablet", to: "4-check-if-theyre-connected-to-another-device" }
   - { label: "Still fails after re-pairing", to: "6-reset-the-earbuds" }
   - { label: "Only one earbud works", to: "only-one-earbud-works" }
-  - { label: "Using them with Android or Windows", to: "android-and-windows-notes" }
+  - { label: "Using them with a Mac, Android or Windows", to: "mac-android-and-windows-notes" }
 faq:
   - q: "Why won't my AirPods connect to my iPhone?"
     a: "The usual reasons are a flat case or earbuds, earbuds that aren't sitting properly in the case, a connection to another device like an iPad or Mac, or a saved pairing that has gone stale. Charge them, put them back in the case, forget them in Settings > Bluetooth and pair them again."
   - q: "How do I reset AirPods?"
-    a: "Put both AirPods in the case and close the lid for about 30 seconds. Forget them in your iPhone's Bluetooth settings. Then open the lid and hold the button on the case for about 15 seconds until the light flashes amber, then white. Some newer cases have no button, so check Apple's instructions for your model."
+    a: "Put both AirPods in the case, close the lid for 30 seconds and forget them in Settings > Bluetooth. Open the lid. On AirPods 1 to 3 and AirPods Pro 1 or 2, hold the button on the back of the case for about 15 seconds. On AirPods 4, AirPods 5 and AirPods Pro 3, double-tap the front of the case three times as the light changes. Either way, wait for the light to flash amber, then white."
   - q: "How do I reset other wireless earbuds?"
     a: "It varies by brand. Many use a long press on a case button, or a long press on both earbuds, often while they sit in the open case. Check the manual or the maker's support page for your exact model."
   - q: "Can I use AirPods with an Android phone or a Windows PC?"
-    a: "Yes. They work as regular Bluetooth earbuds. Open the case lid, hold the case button until the light flashes white, then pick them from the Bluetooth list. Some Apple-only features, like automatic switching between Apple devices, won't work."
+    a: "Yes. They work as regular Bluetooth earbuds. Open the case lid, hold the case button (or double-tap the front on buttonless cases) until the light flashes white, then pick them from the Bluetooth list. Some Apple-only features, like automatic switching between Apple devices, won't work."
+  - q: "My AirPods case has no button. How do I pair them?"
+    a: "AirPods 4, AirPods 5 and AirPods Pro 3 have no setup button. With both buds in the case and the lid open, double-tap the front of the case until the status light flashes white. Then hold the open case next to your iPhone and follow the setup card."
+  - q: "How do I check my AirPods firmware version?"
+    a: "With the AirPods connected, open Settings > Bluetooth on your iPhone, tap the info (i) button next to them and scroll to the About section. Updates install on their own while the case is plugged in, near an iPhone that is on Wi-Fi."
   - q: "Why do my earbuds keep connecting to my laptop instead of my phone?"
     a: "Most earbuds reconnect to the last device they used, and some switch automatically between devices signed in to the same account. Turn off Bluetooth on the laptop or tablet, or disconnect the earbuds there, then connect from your phone."
 ---
 
-When AirPods or other true wireless earbuds won't connect, the problem is usually simple. The most common causes are a **flat case or earbuds**, **earbuds not seated properly in the case**, a connection to **another phone, tablet or laptop**, or a **stale saved pairing** on your phone.
+AirPods usually won't connect because the case or buds are flat, Bluetooth is stuck, or they're already connected to another device. Charge them, close them in the case for 15 seconds, open the lid next to your unlocked iPhone, and if that fails, forget, reset and re-pair them. In more detail, the usual culprits are a **flat case or earbuds**, **earbuds not seated properly in the case**, a connection to **another phone, tablet or laptop**, or a **stale saved pairing** on your phone.
 
 These fixes work for AirPods and for other brands of wireless earbuds on iPhone, Android and Windows. Work through them in order. The first five solve most problems. (If you're having trouble with headphones, speakers or a car system too, see our general guide on [why Bluetooth won't connect](/phones-tablets/bluetooth-wont-connect/).)
 
@@ -81,6 +86,7 @@ Bluetooth on your phone can get stuck after an update, after sleep or after a lo
 - **iPhone:** open **Settings > Bluetooth**, turn it off, wait 10 seconds and turn it on. Use Settings rather than Control Center, which only disconnects accessories.
 - **Android:** open **Settings** and find **Bluetooth** (often under **Connected devices** or **Connections**). Turn it off and on.
 - Put the buds back in the case, close the lid for about 30 seconds, then open it next to the phone.
+- If they show as connected but you hear nothing, put them in your ears, open **Control Center**, tap the **AirPlay** button on the music controls and [select your AirPods](https://support.apple.com/en-us/118576) as the output.
 - If that doesn't help, restart the phone fully and try again.
 
 ## 4. Check if they're connected to another device
@@ -102,7 +108,7 @@ Your phone keeps a security key for every paired device. If the earbuds were res
 
 1. **iPhone:** go to **Settings > Bluetooth**, tap the **info (i)** button next to the earbuds and tap **Forget This Device**, then confirm.
 2. **Android:** in the Bluetooth or Connected devices screen, tap the **gear** or the earbuds' name and choose **Forget** or **Unpair**.
-3. Put the earbuds in **pairing mode**. For AirPods, open the lid next to the iPhone and follow the setup card. If no card appears, [hold the case button](https://support.apple.com/en-us/118576) until the light flashes white. For other brands, this is usually a long press on the case button or on both buds. Check the manual.
+3. Put the earbuds in **pairing mode**. For AirPods, open the lid next to the iPhone and follow the setup card. If no card appears, hold the setup button on the back of the case until the light flashes white. On AirPods 4, AirPods 5 and AirPods Pro 3, which have no button, double-tap the front of the case instead. For other brands, this is usually a long press on the case button or on both buds. Check the manual.
 4. Select the earbuds from your phone's Bluetooth list.
 
 ## 6. Reset the earbuds
@@ -115,10 +121,16 @@ If re-pairing doesn't work, reset the earbuds themselves. This clears their own 
 
 1. Put both AirPods in the case and close the lid. Wait about 30 seconds.
 2. On your iPhone, forget them (**Settings > Bluetooth**, tap **info (i)**, **Forget This Device**).
-3. Open the lid. [Press and hold the button](https://support.apple.com/en-us/118531) on the back of the case for about **15 seconds**, until the status light flashes **amber, then white**.
+3. Open the lid and do the reset for your model from the table below. [Wait for the status light](https://support.apple.com/en-us/118531) to flash **amber, then white**.
 4. With the lid open, hold the case next to your iPhone and follow the setup steps on screen.
 
-Some newer AirPods cases have no physical button and over-ear models work differently. Check Apple's support site for your exact model.
+| Model | How to reset |
+|---|---|
+| AirPods (1st, 2nd, 3rd generation), AirPods Pro (1st, 2nd generation) | Lid open, hold the setup button on the back of the case for about 15 seconds |
+| AirPods 4 (both models), AirPods 5, AirPods Pro 3 | Lid open, double-tap the front of the case while the light is on, again when it flashes white, and a third time when it flashes faster |
+| AirPods Max | Charge to at least 50%, then hold the listening mode button and the Digital Crown for 15 seconds |
+
+If the light never flashes white, close the lid for 20 seconds, open it and repeat the steps.
 
 **Fix for other earbuds:** reset methods vary a lot between brands and models. Common ones are a long press on the case button, or a long press on the touch areas of both buds while they sit in the open case. Check the manual or the maker's app before you try, so you know what the light should do.
 
@@ -141,10 +153,12 @@ Software bugs on either side can cause pairing problems that updates fix.
 
 - **iPhone:** **Settings > General > Software Update**.
 - **Android:** look in **Settings** for **System update** or **Software update** (the location varies by brand).
-- **AirPods** update their firmware automatically. Leave them in the case, charging, near your iPhone while it's connected to Wi-Fi.
+- **AirPods** update their firmware automatically. To see the version, tap **info (i)** next to them in **Settings > Bluetooth** and scroll to **About**. To nudge an update, plug in the case, close the lid with the buds inside and leave it next to your iPhone on Wi-Fi for at least 30 minutes, then open the lid and check again.
 - **Other earbuds** usually update through the maker's companion app. Install it, connect the buds and check for updates.
 
 ## Only one earbud works?
+
+If both buds connect but your iPhone stays silent with every output, see [iPhone no sound](/phones-tablets/iphone-no-sound/) instead.
 
 - **Charge both buds.** Put them both in the case, close the lid and check each bud's battery level. A flat bud is the most common cause.
 - **Clean the contacts** on the silent bud and in its case well (cause 7), then reseat it.
@@ -153,7 +167,13 @@ Software bugs on either side can cause pairing problems that updates fix.
 - **Reset the earbuds** (cause 6). This often brings back a bud that lost sync with its partner.
 - If one bud still won't connect after a reset, it may be faulty. Many makers sell single replacement buds.
 
-## Android and Windows notes
+## Mac, Android and Windows notes
+
+**Mac:**
+
+- Choose **Apple menu > System Settings > Bluetooth** and make sure Bluetooth is on. If your AirPods are listed, click **Connect**.
+- If they aren't listed, put them in pairing mode (setup button or double-tap, as above) next to the Mac and connect them when they appear.
+- If they keep jumping to the Mac from your iPhone, disconnect them on the Mac or turn its Bluetooth off while you test.
 
 **Android:**
 
@@ -166,7 +186,7 @@ Software bugs on either side can cause pairing problems that updates fix.
 - Open **Settings > Bluetooth & devices** and make sure Bluetooth is on.
 - Choose **Add device**, then **Bluetooth**, with the earbuds in pairing mode next to the PC.
 - To remove an old pairing, find the earbuds under **Bluetooth & devices**, open the menu next to them and choose **Remove device**, then pair again.
-- If the earbuds connect but play no sound, check that they're selected as the output device in the sound settings.
+- If the earbuds connect but play no sound, check that they're selected as the output device in the sound settings. Our guide to [no sound on Windows 11](/pc-laptops/windows-11-no-sound/) covers the rest.
 
 ## When to call a pro
 

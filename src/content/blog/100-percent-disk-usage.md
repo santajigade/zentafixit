@@ -1,9 +1,10 @@
 ---
-title: "100% Disk Usage on Windows? 9 Fixes That Work"
-description: "Windows stuck at 100% disk usage in Task Manager? Find the app causing it, tame indexing, updates and antivirus scans, and check if your drive is failing."
+title: "100% Disk Usage in Windows 11 or 10? 9 Fixes That Work"
+description: "Windows stuck at 100% disk usage in Task Manager? Find the app causing it, tame indexing, updates and scans, free up space, repair files and check the drive."
 pubDate: 2026-11-17
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-17
+updatedDate: 2026-12-26
 category: pc-laptops
 subcategory: slow-pc-fixes
 tags: [windows 11, windows 10, disk usage, task manager, slow pc, hard drive, ssd]
@@ -29,11 +30,15 @@ faq:
     a: "It can if the PC is short on memory. When RAM fills up, Windows moves data to the page file on the disk, which keeps the drive busy. Check the Memory graph in Task Manager. If it's nearly full most of the time, more RAM helps."
   - q: "Will an SSD fix 100% disk usage?"
     a: "On a PC with a spinning hard drive, it's usually the biggest single improvement. An SSD handles many small reads and writes far faster, so the same background work finishes quickly instead of keeping the drive pinned."
+  - q: "Why is the disk at 100% when no app in Task Manager is using much?"
+    a: "The drive itself may be the bottleneck. A slow or failing hard drive can sit at 100% while doing little work. On some Windows 10 PCs with certain SSDs, a storage driver problem (StorAHCI.sys in MSI mode) makes Windows keep resetting the drive. Check drive health first, then the storage driver and firmware."
+  - q: "Can low disk space cause 100% disk usage?"
+    a: "It can make things worse. Microsoft notes that a nearly full drive can slow the PC and block updates, and Windows has less room for its page file and temporary files. Use Settings > System > Storage > Cleanup recommendations to clear space."
   - q: "Can 100% disk usage damage my computer?"
     a: "High usage by itself doesn't harm a healthy drive. But a drive that's failing can show high usage and long delays, so check its health and back up your files if you see warnings, clicking or errors."
 ---
 
-When Task Manager shows **Disk 100%**, your drive is busy reading or writing as fast as it can. Everything else waits for it, so apps open slowly, the Start menu lags and the PC feels frozen, even when the processor is barely working.
+100% disk usage in Windows means your drive is reading or writing as fast as it can, so everything else waits for it. To fix it, open Task Manager, sort by the Disk column and deal with whatever sits at the top; if nothing stands out, the drive itself (often an old hard drive) is the bottleneck. Apps open slowly, the Start menu lags and the PC feels frozen, even when the processor is barely working.
 
 The most common causes are **Windows Update or search indexing working in the background**, **an antivirus scan or cloud sync**, **too many startup apps**, **low memory**, and **an older spinning hard drive** that just can't keep up. A failing drive can cause it too, so it's worth checking.
 
@@ -120,16 +125,17 @@ Every app that starts with Windows reads from the disk at the same moment. On a 
 
 For more ways to speed up a slow PC, see [computer running slow on Windows](/pc-laptops/computer-running-slow-windows/).
 
-## 7. Check whether memory is full
+## 7. Check whether memory or drive space is low
 
-When RAM is full, Windows moves data out to the page file on the disk. That paging keeps the disk busy and makes everything slow.
+When RAM is full, Windows moves data out to the page file on the disk. That paging keeps the disk busy and makes everything slow. A nearly full drive adds to it, since Windows has less room for the page file, updates and temporary files.
 
 **Fix:**
 
 - In Task Manager's **Performance** tab, click **Memory**. If it's close to full most of the time, that's part of the problem.
 - Close browser tabs and apps you aren't using.
-- Leave the page file on its default setting, which Windows manages. Turning it off can cause crashes.
-- If memory is always nearly full with your normal apps, adding RAM is the fix, if your PC can be upgraded. Check the maker's support page for your model.
+- Leave the page file on its default setting, which Windows manages. Turning it off can cause crashes. If someone changed it, press Windows + R, type `sysdm.cpl`, then go to **Advanced > Performance Settings > Advanced > Change** and tick **Automatically manage paging file size for all drives**.
+- If memory is always nearly full with your normal apps, adding RAM is the fix, if your PC can be upgraded. See [how to add RAM to a laptop](/pc-laptops/how-to-add-ram-to-laptop/) and check the maker's support page for your model.
+- Check free space in **Settings > System > Storage**. If the C: drive is nearly full, open **Cleanup recommendations** and clear temporary files, large or unused files and apps you don't use.
 
 ## 8. Check the drive for errors and health
 
@@ -141,7 +147,8 @@ A failing drive retries reads over and over, which can show as 100% usage with v
 2. Right-click Start and open **Terminal (Admin)** or **Windows PowerShell (Admin)**.
 3. Type `Get-PhysicalDisk` and press Enter. Look at the **HealthStatus** column. Anything other than Healthy is a warning.
 4. Type `chkdsk C: /scan` and press Enter to check the file system for errors without restarting.
-5. Your drive maker may also offer a free diagnostic tool on its support site.
+5. Repair damaged Windows files. In the same admin window, run `DISM.exe /Online /Cleanup-image /Restorehealth`, wait for it to finish, then run `sfc /scannow`. Don't close the window until the scan reaches 100%.
+6. Your drive maker may also offer a free diagnostic tool on its support site, and many SSD makers offer firmware updates there. Find your drive's model name in **Device Manager > Disk drives**.
 
 If the drive shows warnings, clicks, or keeps getting errors, replace it soon.
 
@@ -157,7 +164,8 @@ If Task Manager's Performance tab says **HDD**, your PC has a spinning hard driv
 
 ## Still at 100% after all that?
 
-- Make sure Windows, your drivers and your BIOS are up to date from the PC maker's support page.
+- Make sure Windows, your drivers and your BIOS are up to date from the PC maker's support page. Our guide to [updating drivers in Windows 11](/pc-laptops/update-drivers-windows-11/) shows where to look.
+- **Windows 10 with an SSD and no busy process?** Some SSDs on the built-in AHCI driver stall when MSI mode is on, and Windows keeps resetting the drive. In **Device Manager > IDE ATA/ATAPI controllers**, open **Standard SATA AHCI Controller > Driver > Driver Details**. If it lists `StorAHCI.sys`, the fix is a registry change described in Dell's support article on this issue. Create a restore point first, or ask a repair shop to do it.
 - Try a **clean boot**: in `msconfig` on the Services tab, check **Hide all Microsoft services**, then disable the rest and restart. If the problem goes away, turn services back on a few at a time to find the culprit. Undo this when you're done.
 - As a last resort, back up your files and [use **Settings > System > Recovery > Reset this PC**](https://support.microsoft.com/en-us/windows/experience/backup-recovery/reset-your-pc).
 

@@ -1,9 +1,10 @@
 ---
-title: "Furnace Maintenance Checklist Before Winter"
+title: "Furnace Maintenance Checklist: 9 Steps Before Winter"
 description: "A pre-winter gas furnace checklist: change the filter, test CO alarms, clear vents and outdoor pipes, check the drain and flame, then test-run the heat."
 pubDate: 2026-11-14
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-14
+updatedDate: 2026-12-26
 category: hvac
 subcategory: seasonal-maintenance
 tags: [furnace, gas furnace, maintenance, fall, winter, filter, carbon monoxide, condensate drain]
@@ -33,9 +34,11 @@ faq:
     a: "Some handy homeowners do, but it means removing panels and handling parts near the gas burners. If you're not comfortable with that, leave it for the yearly tune-up, where it's a routine step."
   - q: "Do I need a carbon monoxide alarm if I have a gas furnace?"
     a: "Yes. Any home with fuel-burning appliances or an attached garage should have working CO alarms, typically on every level and outside sleeping areas. Follow the alarm maker's placement instructions."
+  - q: "How much does a furnace tune-up cost?"
+    a: "Carrier puts a typical inspection and tune-up at about $70 to $400, depending on your area and what the visit includes, and says a thorough one takes about 1 to 2 hours. Ask for the checklist before you book so you can compare quotes."
 ---
 
-A gas furnace that sat idle all summer deserves an hour of attention before you need it. Most of this checklist is simple: **a fresh filter, working CO and smoke alarms, clear space around the furnace, open vents, clear outdoor pipes, a flowing condensate drain and a test run**. The checks that need gauges and training belong to a **yearly professional tune-up**.
+Before winter, a homeowner can handle most furnace maintenance in an hour or two: **a fresh filter, working CO and smoke alarms, clear space around the furnace, open vents, clear outdoor pipes, a flowing condensate drain and a test run**. The checks that need gauges and training (gas pressure, combustion and the heat exchanger) belong to a **yearly professional tune-up** in early fall.
 
 Pick a mild fall day. If anything turns up a problem, you still have time to get it fixed before the first cold night.
 
@@ -57,6 +60,19 @@ Pick a mild fall day. If anything turns up a problem, you still have time to get
 8. **Test-run the heat** with the thermostat.
 9. **Book a professional tune-up** if it's been a year or more.
 
+## How often to do each task
+
+Some jobs are once a season, others are worth repeating through the winter.
+
+| Task | How often | Who |
+|---|---|---|
+| Check the air filter | Monthly; replace when dirty (often every 1 to 3 months) | You |
+| Test CO and smoke alarms | Monthly | You |
+| Humidifier pad | Each heating season (check the humidifier manual) | You |
+| Clear outdoor intake and exhaust pipes | Each fall and after every snowstorm | You |
+| Check the condensate drain | Each fall, and if you see water near the furnace | You |
+| Tune-up: gas pressure, combustion, heat exchanger | Once a year, in fall | HVAC technician |
+
 ## 1. Replace the filter and humidifier pad
 
 A clogged filter starves the furnace of airflow. The heat exchanger can overheat, and a safety switch then shuts the burners off, so you get short bursts of heat and cold rooms.
@@ -77,7 +93,7 @@ A furnace problem can release **carbon monoxide**, a gas you can't see or smell.
 
 **How:**
 
-- Press and hold the **test button** on each CO and smoke alarm until it sounds.
+- Press and hold the **test button** on each CO and smoke alarm until it sounds. Make this a monthly habit, not just a fall one.
 - Replace batteries in battery-powered alarms, and the backup battery in hardwired ones.
 - Check the **date on the back**. Smoke alarms are generally replaced every 10 years. CO alarms often have a shorter life, so follow the replace-by date the maker prints on it.
 - Make sure you have [CO alarms on each level](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms) and near sleeping areas, following the alarm maker's instructions.
@@ -115,7 +131,7 @@ High-efficiency furnaces usually vent through **two plastic (PVC) pipes** that r
 
 - Find where the pipes end outside. Look for **leaves, grass, bird or wasp nests**, spider webs and debris inside the openings.
 - Clear the area around them, and trim back shrubs.
-- In winter, keep **snow and ice** off the pipe ends, especially after drifting snow. Check them after every big storm.
+- In winter, keep **snow and ice** off the pipe ends, especially after drifting snow. Check them after every big storm. If a buried pipe has already shut the furnace down, see [what to do when the furnace vent is blocked by snow](/hvac/furnace-vent-blocked-by-snow/).
 - Don't add your own screens or caps. If the pipes are cracked, sagging or have come apart, call a technician.
 
 Older furnaces usually vent through a metal pipe into a chimney instead (see step 7).
@@ -156,6 +172,8 @@ If you see anything other than steady blue, turn the furnace off at the thermost
 3. Set the thermostat to **HEAT** and a few degrees above room temperature.
 4. Within a minute or two, you should hear the small draft fan start, then the burners light. The main blower usually follows after a short delay.
 5. Within a few minutes, warm air should come from the vents.
+6. Let it run a full cycle and **listen**. A soft whoosh at ignition and steady fan noise are normal. Banging, rattling, squealing or grinding are not; see [why a furnace makes noise](/hvac/furnace-making-noise/).
+7. Walk through the house after 20 to 30 minutes. Every room should be warming, and the furnace should shut off on its own once the thermostat setting is reached.
 
 A dusty smell on the first run is common and should fade. If the furnace won't start, starts and shuts off, or blows cold air, turn it off and see [why a furnace won't turn on](/hvac/furnace-not-turning-on/). Many furnaces also have a status light that blinks a code, and the code chart is usually on the inside of the panel door.
 
@@ -164,7 +182,8 @@ A dusty smell on the first run is common and should fade. If the furnace won't s
 Some checks need instruments and training. [A yearly tune-up](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist), ideally in early fall, usually includes:
 
 - **Heat exchanger inspection** for cracks or corrosion, which can leak exhaust into the air you breathe.
-- **Gas pressure** checked and adjusted to the manufacturer's setting.
+- **Gas pressure** checked and adjusted to the manufacturer's setting, and gas connections checked for leaks.
+- **Temperature rise** measured between the return and supply ducts and compared with the maker's spec on the furnace label.
 - **Combustion check**, often with an analyzer, plus a look at the venting.
 - **Burner and flame sensor cleaning.** A dirty flame sensor is a common reason a furnace lights and then shuts off.
 - **Ignitor, electrical connections and controls** tested.
@@ -188,6 +207,8 @@ Call a licensed HVAC technician if:
 - The flue pipe is rusted, gapped or loose, or a PVC vent pipe is damaged.
 - The furnace short cycles, won't light, or keeps shutting off.
 - The condensate drain leaks or keeps clogging.
+- Heat is uneven between rooms, the house never reaches the set temperature, or heating bills jump with no change in weather or settings.
+- You hear banging, squealing or grinding during the test run.
 - It's been more than a year since the last professional tune-up.
 
 Tell them what you've already done (filter, alarms, pipes, drain). It saves time and lets them focus on the checks you can't do yourself.

@@ -1,9 +1,10 @@
 ---
 title: "Tankless Water Heater Not Heating? 9 Causes and Fixes"
-description: "Why a gas or electric tankless water heater runs cold or lukewarm: low flow, a dirty inlet screen, scale, gas supply, venting, error codes and breakers."
+description: "Why a gas or electric tankless water heater runs cold or lukewarm, with fixes for low flow, scale, gas, venting, breakers and Rinnai and Navien error codes."
 pubDate: 2026-11-15
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-15
+updatedDate: 2026-12-26
 category: appliances
 subcategory: water-heaters
 tags: [tankless water heater, no hot water, descaling, gas water heater, electric water heater, error codes]
@@ -16,7 +17,7 @@ symptoms:
   - { label: "Cold at a low-flow tap only", to: "1-flow-too-low-to-turn-the-heater-on" }
   - { label: "Hot, then cold with two showers", to: "2-too-many-fixtures-running-at-once" }
   - { label: "Error code on the display", to: "7-ignition-or-flame-failure-error" }
-  - { label: "Electric unit, display is dark", to: "8-tripped-breakers-electric-units" }
+  - { label: "Electric unit, display is dark", to: "8-tripped-breaker-or-high-limit-electric-units" }
   - { label: "Lukewarm everywhere, hard water", to: "4-scale-buildup-in-the-heat-exchanger" }
   - { label: "Dead after a cold night", to: "no-hot-water-at-all-or-frozen-in-winter" }
 faq:
@@ -30,11 +31,17 @@ faq:
     a: "The water coming into your house is much colder in winter, so the unit has to raise it by more degrees. At the same flow rate it can fall short. Run fewer fixtures at once or open the tap a little less so the heater can keep up."
   - q: "What does the error code on my tankless water heater mean?"
     a: "Codes differ between brands and even between models, so look up the exact code in your manual or on the label inside the cover. Many units also show a short description or let you scroll recent codes."
+  - q: "How do I reset a tankless water heater?"
+    a: "Many gas units have a Reset or power button on the front panel; Navien's manuals suggest pressing Reset for minor issues. You can also switch the unit off at its power switch or breaker for a minute. Electric units such as Bosch's have a red high-limit reset button on each heating module, pressed only with the power off. If the same code or trip comes back, stop resetting and call a technician."
+  - q: "Why does my tankless water heater shut off in the middle of a shower?"
+    a: "Usually the flow dropped below the activation point, often because you turned the shower valve toward cold, which cuts hot flow. Clogged showerheads and inlet screens, scale, a blocked vent and overheating protection codes can also shut it down mid-shower. Note any code on the display before you reset it."
 ---
 
-A tankless water heater only fires when it [senses water moving through it](https://www.energystar.gov/products/whole_home_tankless_gas_water_heaters/how-it-works), then heats that water on the way past. If anything stops it from sensing flow, getting fuel or power, or moving heat into the water, you get cold or lukewarm water.
+A tankless water heater that won't heat is usually getting too little water flow to switch on, being asked for more hot water than it can make, clogged with scale, or short of gas or power. Open one hot tap fully and watch the unit: if it never fires, check the inlet screen, gas valve or breakers and any error code; if it fires but the water is only warm, cut demand, raise the setpoint or flush it.
 
-The most common causes are **water flow too low to switch the unit on, too many taps running at once, scale buildup, and a gas or power supply problem**. This guide covers both gas and electric tankless units.
+A tankless unit only fires when it [senses water moving through it](https://www.energystar.gov/products/whole_home_tankless_gas_water_heaters/how-it-works), then heats that water on the way past. If anything stops it from sensing flow, getting fuel or power, or moving heat into the water, you get cold or lukewarm water.
+
+The most common causes are **water flow too low to switch the unit on, too many taps running at once, scale buildup, and a gas or power supply problem**. This guide covers both gas and electric tankless units, including the most common Rinnai and Navien error codes.
 
 <figure><img src="/images/posts/tankless-water-heater-not-heating-flow.svg" alt="Flowchart: open one hot tap fully and check the display. A dark display points to breakers or freezing. A display that is on but never fires points to flow, gas, venting or an error code. A unit that fires but gives only warm water points to demand, setpoint, scale or crossed plumbing" width="640" height="420" loading="lazy" /><figcaption>What the display does when you open a hot tap tells you where to look.</figcaption></figure>
 
@@ -54,13 +61,15 @@ The most common causes are **water flow too low to switch the unit on, too many 
 
 ## 1. Flow too low to turn the heater on
 
-Every tankless unit has a minimum activation flow. Below it, the flow sensor never tells the burner or elements to start. Many units need somewhere around a quarter to a half gallon per minute; your manual lists the exact figure. Low-flow faucets, a tap opened only slightly, and a clogged **inlet water filter screen** can all keep flow under that line.
+Every tankless unit has a minimum activation flow. Below it, the flow sensor never tells the burner or elements to start. The figure varies a lot: Navien's NPE manual asks for at least 0.5 gallons per minute (GPM) at the faucet, while Bosch lists 0.8 GPM for its RP17PT and RP27PT electric units. Your manual gives the exact number. Low-flow faucets, a tap opened only slightly, and a clogged **inlet water filter screen** can all keep flow under that line.
 
 **Fix:**
 
 - Open the hot tap fully. If it heats at full flow but not at a trickle, that is the cause.
 - Clean the faucet aerator or showerhead, which can clog with grit and scale.
 - Clean the inlet filter screen. With power and gas off, close the cold isolation valve, open a hot tap to relieve pressure, then unscrew the screen (usually on the cold inlet at the bottom of the unit, check your manual). Rinse it, brush it with an old toothbrush and refit it.
+- **Goes cold when you mix in cold water?** Turning a shower valve toward cold reduces the hot flow, and if it falls below the activation point the heater shuts off. Bosch notes this happens more when the incoming water is warm (above about 70°F), so it is common in summer and in warm states. Lower the setpoint a little so you can run the tap more toward hot, or fit a higher-flow showerhead.
+- Check that both isolation valves under the unit are fully open, especially after a flush or service visit.
 
 ## 2. Too many fixtures running at once
 
@@ -126,19 +135,36 @@ On gas units, an ignition or flame failure code means the unit tried to light an
 - Look up the exact code in your manual or on the label inside the cover. Our guide to [reading appliance error codes](/appliances/how-to-read-appliance-error-codes/) explains how to find it. Do not guess from codes for a different brand.
 - Turn the unit off and on once (or use its reset). If the same code returns, stop and call a technician.
 
-## 8. Tripped breakers (electric units)
+Common codes from two widely sold gas brands, taken from Rinnai's diagnostic code guide and manuals and Navien's NPE remote controller manual:
 
-Whole-house electric tankless units draw a lot of current, often through two or more double-pole breakers. If one trips, the unit may run on reduced power and give lukewarm water, or not run at all.
+| Brand | Code | What it means | What you can safely check |
+| --- | --- | --- | --- |
+| Rinnai | 10 | Air supply or exhaust blockage | Clear the outside vent terminal; clean the intake air filter under the front cover; check the condensate drain is not clogged or frozen |
+| Rinnai | 11 | No ignition | Gas valve fully open, propane in the tank; then call a technician |
+| Rinnai | 12 | Flame failure | Nothing blocking the outside vent terminal; then call a technician |
+| Rinnai | LC, LC0 to LC9, or 00 | Scale buildup in the heat exchanger; the unit locks out | Flush it (cause 4). Pressing the on/off button five times gives a temporary 70 hours of use |
+| Navien | E003 | Ignition failure | Main gas supply valve open |
+| Navien | E012 | Flame loss | Clean the intake air filter |
+| Navien | E016 | Heat exchanger overheating | Turn off for at least 30 minutes, clean the cold inlet filter, flush the heat exchanger |
+| Navien | E760 | Flushing or service alarm | Flush the unit or have the installer service it |
+
+For any code that points to the gas valve, flame rod, fan or circuit board, stop at these checks and call a technician.
+
+## 8. Tripped breaker or high limit (electric units)
+
+Whole-house electric tankless units draw a lot of current, often through two or more double-pole breakers. If one trips, the unit may run on reduced power and give lukewarm water, or not run at all. Each heating module also has a thermal cut-out (high-limit switch) that shuts it off if it overheats.
 
 **Fix:**
 
 - At the panel, find every breaker labeled for the water heater. Push any tripped one fully to OFF, then back to ON.
 - If a breaker trips again, do not keep resetting it. That points to a wiring, element or unit fault for an electrician.
-- A display that is lit does not mean every heating circuit is on, so check them all.
+- A display that is lit does not mean every heating circuit is on, so check them all. If breakers keep tripping elsewhere in the house too, see our [breaker keeps tripping guide](/electrical/breaker-keeps-tripping/).
+- **Reset the high limit.** With every breaker for the unit off, remove the cover and press the red reset button on each heating module (Bosch's RP models have one per module). If it trips again, the cause may be debris on the inlet screen, preheated water fed into the inlet or a failing element. Bosch warns its units are not designed for preheated water or recirculation.
+- **Check the voltage.** Electric units are rated for 240 V. Bosch says its units give only about 75% of their output on 208 V, a supply common in apartments and condos, so a unit that has always been a little weak may simply be on 208 V.
 
 ## 9. Crossed plumbing or a faulty mixing valve
 
-A worn single-handle faucet or shower cartridge, or a recirculation valve, can let cold water leak into the hot line. You get lukewarm water at some or all taps even though the heater is fine.
+A worn single-handle faucet or shower cartridge, or a recirculation system without a working check valve on its return line, can let cold water leak into the hot line. You get lukewarm water at some or all taps even though the heater is fine.
 
 **Fix:**
 
@@ -148,6 +174,7 @@ A worn single-handle faucet or shower cartridge, or a recirculation valve, can l
 
 ## No hot water at all, or frozen in winter?
 
+- **Valves closed:** after a flush or repair, make sure the cold inlet and hot outlet isolation valves are open again. On electric units, Bosch says to run all hot taps until the air stops before you turn the power back on.
 - **Dark display:** check the breakers or the 120 V outlet that powers a gas unit's fan and controls. A GFCI on that circuit may have tripped.
 - **Frozen unit:** units in garages, attics or outside walls can freeze, especially during a power outage, because built-in freeze protection needs power. Do not run it. Restore power and let it thaw, then check for leaks. If it is cracked or leaking, call a plumber. Your manual explains how to drain it before long outages in freezing weather.
 
@@ -159,6 +186,6 @@ Call a licensed plumber, gas technician or electrician if:
 - The same error code returns after one reset.
 - A breaker trips again after you reset it.
 - You see leaks, scorch marks or a cracked unit after a freeze.
-- It never keeps up even with one tap running, after flushing and cleaning the filter.
+- It never keeps up even with one tap running, after flushing and cleaning the filter. If your tank heater has the same weak-output problem, our [water heater not hot enough guide](/appliances/water-heater-not-hot-enough/) covers that side.
 
 Gas line sizing, venting and wiring on tankless units all follow manufacturer instructions and local codes, so leave those to a pro.

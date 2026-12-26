@@ -1,9 +1,10 @@
 ---
 title: "TV Has Sound but No Picture? 8 Causes and Fixes"
-description: "TV has sound but no picture? Check screen off mode, the input and HDMI cable, do a flashlight backlight test and learn when it's a board or panel fault."
+description: "TV has sound but no picture? Turn off screen off mode, check the input and HDMI cable, run Samsung and LG built-in tests, then do a flashlight backlight test."
 pubDate: 2026-11-18
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-18
+updatedDate: 2026-12-26
 category: tv-audio
 subcategory: smart-tvs
 tags: [tv, smart-tv, black-screen, backlight, hdmi, oled, picture]
@@ -30,9 +31,15 @@ faq:
     a: "If it's a setting, a cable or the source, the fix is free or cheap. If it's the backlight, a board or the panel, check your warranty first, then get a written repair quote and compare it with the cost of a new TV. A cracked or failed panel is usually not worth repairing."
   - q: "Can I replace TV backlight strips myself?"
     a: "We don't recommend it. It means removing the back and opening up the screen layers, close to a power supply whose capacitors can hold a dangerous charge after unplugging. It's easy to crack the panel too. Leave it to a TV repair shop."
+  - q: "Why does my Samsung TV have sound but no picture?"
+    a: "Press Home first. If the menu shows, the TV works: check the source, then run the HDMI Cable Test under Settings, Support, Device Care, Self Diagnosis, Signal Information. On TVs with a One Connect Box, check that cable for kinks and reseat both ends. If the menu never appears, Samsung treats it as a power or service issue."
+  - q: "Why does my LG TV screen go black while the sound keeps playing?"
+    a: "The most common cause is the Screen Off option in Energy Saving, which turns off the picture and leaves sound on. Press any button except power or volume to bring the picture back, then set Energy Saving to Off so it doesn't happen again."
 ---
 
-A TV that plays sound with a black screen is clearly on, so the good news is that the power supply and the speakers are working. Something between the picture source and the screen has stopped. Often it's **a screen off or power saving setting**, **the wrong input or a sleeping device**, or **a loose or faulty HDMI cable**.
+When a TV has sound but no picture, the cause is usually **a screen off or power saving setting**, **the wrong input or a sleeping device**, or **a loose or faulty HDMI cable**, and less often a failed backlight or board. Press Home or Menu on the remote first: if the TV's own menu appears, the screen works and the problem is the source, not the TV.
+
+The good news is that the TV is clearly on, so the power supply and speakers are working; something between the picture source and the screen has stopped.
 
 If those check out, the problem may be **a frozen software state** you can clear with a power cycle or update, or a hardware fault: **a failed backlight**, the **T-con board** or **main board**, or the panel itself. One button press and one flashlight tell you which side you're on.
 
@@ -59,6 +66,7 @@ Many smart TVs have a **screen off**, **picture off** or **audio only** option t
 
 - Press a button such as volume, Home or the power button briefly. On many TVs that wakes the screen.
 - Look for the option under the power, eco, energy saving or picture settings and turn it off. The name and location vary, so check your manual.
+- **LG webOS TVs:** the Energy Saving menu has a **Screen Off** choice that plays sound only. LG says to press any button **except power and volume** to bring the picture back. Then go to Settings, All Settings, General, Energy Saving and choose **Off** (older models list Energy Saving under Picture).
 
 ## 2. Check the input, source device and app
 
@@ -68,7 +76,7 @@ If the TV's own menus show up fine, the screen is working. The black picture is 
 
 - **Press Input or Source** and step through each input. You may be on an input where a device is on but showing nothing.
 - **Restart the device.** Cable boxes, consoles and streaming sticks can freeze with audio still playing. Unplug it for 30 seconds.
-- **Black only in one app?** The app is the problem, not the TV. Close it, restart the TV, then update or reinstall the app. Try another app to confirm.
+- **Black only in one app?** The app is the problem, not the TV. Close it, restart the TV, then update or reinstall the app. Try another app to confirm. For Netflix specifically, see [Netflix not working on your TV](/tv-audio/netflix-not-working-on-tv/), and for a Roku stick or Roku TV, see [Roku not working](/tv-audio/roku-not-working/).
 - **Black only on protected content,** such as paid streaming or a cable box, can be a copy protection (HDCP) handshake failure. The fixes are in our guide to [a TV that shows No Signal on HDMI](/tv-audio/tv-no-signal-hdmi/).
 
 ## 3. Reseat or swap the HDMI cable and port
@@ -81,6 +89,8 @@ A cable that's loose, bent or too slow for 4K HDR can carry sound while the vide
 2. Try a **different HDMI port** on the TV, then change the input to match.
 3. Swap in a **known-good cable**. For 4K at 60Hz with HDR, use one labeled [Premium High Speed or Ultra High Speed](https://www.hdmi.org/resource/cables).
 4. Connect the device **straight to the TV**, skipping any soundbar, receiver or splitter, to see if one of them is the weak link.
+5. **Samsung TVs:** many models have a built-in [HDMI Cable Test](https://www.samsung.com/us/support/troubleshooting/TSG10002233/) under Settings, Support, Device Care, Self Diagnosis, Signal Information. Stay on the HDMI input you're testing. It's meant for cables under about 6 feet, and older models don't have it.
+6. **Samsung TVs with a One Connect Box:** check the thin One Connect cable for kinks or anything resting on it and reseat both ends. If unplugging the box makes a message appear on the TV, Samsung says the box itself needs replacing.
 
 ## 4. Power cycle the TV properly
 
@@ -100,10 +110,12 @@ A very dark picture can look like no picture at all in a bright room. Power savi
 
 **Fix:**
 
-- Change the **picture mode** to a standard preset.
+- Change the **picture mode** to a standard preset. An **Eco** picture mode can dim the screen a lot.
 - Turn **energy saving** or **eco** mode off, and turn off any automatic brightness or ambient light option.
 - Raise the **backlight** or **brightness** setting. On LCD TVs, the backlight setting controls how bright the screen glows.
 - Many TVs also offer a "reset picture settings" option.
+- **Picture shows for a moment, then goes black?** That pattern often points to a power saving or energy saving feature. Turn it fully off and restart the TV.
+- **Samsung TVs:** run the **Picture Test** under Settings, All Settings, Support, Device Care, Self Diagnosis. Follow the on-screen steps; a test image that shows normally means the panel can display a picture, so look again at the source and settings.
 
 ## 6. Update or reset the TV software
 
@@ -113,7 +125,7 @@ Software bugs can leave the screen blank after an update or a power cut.
 
 - If you can see the menu, even faintly, run a **software update** from the support or system settings.
 - Can't see anything? Many makers offer the update as a USB download on their support site. Follow their instructions for your model exactly.
-- As a last resort, do a **factory reset**. It erases your Wi-Fi, app sign-ins and settings. Some TVs allow a reset with a button combination when the screen is dark, but this varies, so check your manual rather than guessing.
+- As a last resort, do a **factory reset**. It erases your Wi-Fi, app sign-ins and settings, so write down your Wi-Fi password and the apps and accounts you use first. Some TVs allow a reset with a button combination when the screen is dark, but this varies, so check your manual rather than guessing.
 
 <figure><img src="/images/posts/tv-has-sound-but-no-picture-signal-path.svg" alt="Diagram of the path inside a TV: the source feeds the main board, which sends sound to the speakers and picture through the T-con board to the LCD panel. A power board drives the backlight LEDs that light the panel. Notes show a T-con fault causes lines or a black screen, and a backlight or power board fault leaves a faint image under a flashlight. OLED TVs have no backlight" width="640" height="420" loading="lazy" /><figcaption>Sound and picture split at the main board, so one can fail without the other.</figcaption></figure>
 

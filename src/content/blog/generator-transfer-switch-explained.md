@@ -1,9 +1,10 @@
 ---
-title: "Generator Transfer Switch vs Interlock Kit: Which Do You Need?"
-description: "Transfer switch or interlock kit for a portable generator? How each works, why a backfeed cord is deadly, inlet boxes, 120/240 V, sizing and permits."
+title: "Generator Transfer Switch vs Interlock Kit Explained"
+description: "How a generator transfer switch works, manual vs automatic vs interlock kit, why a backfeed cord is deadly, inlet boxes, 120/240 V, sizing and permits."
 pubDate: 2026-11-14
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-14
+updatedDate: 2026-12-26
 category: electrical
 subcategory: generators-and-transfer-switches
 tags: [generator, transfer switch, interlock kit, inlet box, backfeeding, power outage]
@@ -29,15 +30,17 @@ faq:
     a: "Usually yes. Most US cities and counties require an electrical permit and inspection for a transfer switch, interlock kit or inlet box, because it changes your service panel. Check with your local building department. A licensed electrician normally pulls the permit."
   - q: "What size transfer switch do I need?"
     a: "Match it to your generator's largest outlet. A generator with an L14-30 outlet usually pairs with 30 A transfer equipment, and a 50 A outlet with 50 A equipment. Check the generator's label and the transfer switch instructions, and let your electrician confirm."
+  - q: "Can I use an automatic transfer switch with a portable generator?"
+    a: "Generally no. Automatic transfer switches are built to work with a standby generator that can start itself when the ATS signals it. Generac, for example, says its ATS units are designed for its own home standby generators and does not recommend them with a portable. For a portable, use a manual transfer switch or a listed interlock kit."
   - q: "Can a 120 V generator power my house through a transfer switch?"
     a: "It can power 120 V circuits only, such as lights, outlets, a refrigerator or a furnace blower, if the transfer equipment is designed for it. It cannot run 240 V loads like a well pump, electric water heater or central AC. Check the transfer switch manual."
   - q: "Can I run the generator in the garage with the door open?"
     a: "No. Carbon monoxide builds up fast in garages, even with the door open. Run it outdoors, well away from windows, doors and vents, with the exhaust pointing away from the house. Common guidance is at least 20 feet. Follow your generator manual."
 ---
 
-A portable generator can keep your fridge, furnace, sump pump and lights running in an outage, if it connects to your house the safe way. There are **three proper options**: a **manual transfer switch**, an **interlock kit** on your main panel, or an **automatic transfer switch** (mostly used with permanent standby generators).
+A generator transfer switch connects your home's circuits to either the utility or a generator, never both at once, so you can run the house on generator power without sending it back onto the power lines. For a portable generator, the safe choices are a **manual transfer switch** or an **interlock kit** on your main panel; permanent standby generators use an **automatic transfer switch**.
 
-All three do the same essential job: they make it **impossible for the generator and the utility to feed your wiring at the same time**. The one thing you should never do is plug the generator into a dryer or wall outlet with a homemade double-plug cord.
+All three do the same essential job: they make it **impossible for the generator and the utility to feed your wiring at the same time**, and they stop utility power from reaching the generator when it comes back. The one thing you should never do is plug the generator into a dryer or wall outlet with a homemade double-plug cord.
 
 <figure><img src="/images/posts/generator-transfer-switch-explained-power-path.svg" alt="Two power paths compared. Unsafe: generator, double male cord, dryer outlet, panel, then out through the meter to the utility lines where a line worker can be shocked. Safe: generator, cord, outdoor inlet box, transfer switch or interlock, then house circuits, with the utility disconnected" width="640" height="440" loading="lazy" /><figcaption>Transfer equipment keeps generator power inside your house.</figcaption></figure>
 
@@ -74,6 +77,8 @@ A manual transfer switch is a separate box, [mounted next to your main panel](ht
 - You choose the circuits at install time. Adding more later means another electrician visit.
 - Each circuit switches separately, so you can add loads one at a time.
 - It works with almost any panel, which makes it the go-to when no interlock is listed for yours.
+- Some switches use one master switch for all circuits instead of one per circuit.
+- **Smart or load-managing models** watch how much power is available and keep high-priority circuits on, which lets a smaller generator run the essentials.
 
 ## 2. Interlock kit
 
@@ -95,6 +100,9 @@ An automatic transfer switch (ATS) watches utility power. When it drops out, the
 
 - It's almost always part of a **permanently installed standby generator**, fueled by natural gas or propane, not a portable unit you wheel out.
 - Some cover the whole house, some a set of essential circuits, and some shed big loads like AC when the generator nears its limit.
+- Whole-house units are often **service entrance rated**: they include their own main breaker and can be installed at the point where utility power enters the home.
+- Standby generators run a short weekly or periodic **exercise cycle**. On Generac systems the ATS does not move your house to the generator during it unless the utility actually fails.
+- An ATS is **not a match for a portable generator**, which can't start itself on command. Makers such as Generac don't recommend pairing the two.
 
 ## 4. Inlet box and generator cord
 
@@ -159,9 +167,15 @@ Hire a **licensed electrician**. They'll confirm the panel can take the equipmen
 
 ## Using it safely during an outage
 
-- **Set up:** [generator outdoors and far from the house](https://www.cpsc.gov/Newsroom/News-Releases/2024/Stay-Safe-While-Staying-Warm-This-Winter-CPSC-Warns-Consumers-to-be-Cautious-When-Using-Generators-Furnaces-and-Space-Heaters), cord connected to the inlet before you start it.
-- **Switch over:** main off (or circuits to GEN), start the generator, then turn on the generator side and add loads one at a time.
-- **Switch back** when power returns: generator breaker off, back to utility, then stop the generator. Refuel only with the engine off and cool. The [power outage checklist](/home-safety/power-outage-checklist/) covers the rest of your plan.
+Follow the steps in your transfer equipment manual. The usual order for a manual switch or interlock is:
+
+1. **Turn off the circuits** on the transfer switch (or the large breakers in the panel for an interlock), so nothing loads the generator as it starts.
+2. **Set up the generator** [outdoors and far from the house](https://www.cpsc.gov/Newsroom/News-Releases/2024/Stay-Safe-While-Staying-Warm-This-Winter-CPSC-Warns-Consumers-to-be-Cautious-When-Using-Generators-Furnaces-and-Space-Heaters), then connect the cord to the generator and the inlet box.
+3. **Start the generator** and let it warm up for a short time.
+4. **Switch to generator:** move the transfer switch to GEN, or turn the main breaker off, slide the interlock plate and turn the generator breaker on.
+5. **Add loads one at a time,** most important first, and give each motor load such as a well pump or fridge a few seconds to start before the next.
+
+When utility power returns, switch back to LINE (or generator breaker off, plate back, main on), turn your circuits back on, then stop the generator and unplug the cord. Refuel only with the engine off and cool. Clear [panel labels](/electrical/breaker-panel-labels/) make the switching much easier in the dark. Our [portable generator safety](/electrical/portable-generator-safety/) guide and the [power outage checklist](/home-safety/power-outage-checklist/) cover the rest of your plan.
 
 ## When to call an electrician
 

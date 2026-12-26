@@ -1,9 +1,10 @@
 ---
-title: "Power Outage: Is the Food in Your Fridge and Freezer Still Safe?"
-description: "Is fridge and freezer food safe after a power outage? The 4 hour and 48 hour rules, the 40°F test, and what to keep, toss or refreeze."
+title: "Fridge Food After a Power Outage: What to Keep or Toss"
+description: "How long fridge and freezer food stays safe after a power outage: the 4 hour and 48 hour rules, the 40°F test, and which foods to keep, toss or refreeze."
 pubDate: 2026-12-24
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-24
+updatedDate: 2026-12-26
 category: appliances
 subcategory: refrigerators
 tags: [power outage, food safety, refrigerator, freezer, refreezing, winter storm, appliance thermometer]
@@ -27,6 +28,10 @@ faq:
     a: "A full freezer holds its temperature for about 48 hours and a half-full freezer for about 24 hours, as long as the door stays closed. A freezer packed tight with food stays colder longer than a nearly empty one."
   - q: "Can I refreeze food that has thawed?"
     a: "Yes, if it still has ice crystals or it has stayed at 40°F or below. It may lose some quality, such as texture, but it is safe. Thawed meat, poultry, seafood and leftovers that have been above 40°F for more than 2 hours should be thrown out."
+  - q: "Is mayonnaise safe after a power outage?"
+    a: "Usually, yes. USDA's chart lets you keep opened mayonnaise, tartar sauce and horseradish unless they were above 50°F for more than 8 hours. Creamy dressings such as ranch are different and should be thrown out after 2 hours above 40°F."
+  - q: "Is food in the fridge safe if the power went out overnight?"
+    a: "Only if you can confirm it stayed cold. Check the fridge thermometer as soon as you wake up. If it reads 40°F or below, the food is fine. If it's above 40°F or you have no thermometer and the outage lasted more than 4 hours, throw out meat, dairy, eggs and leftovers."
   - q: "Can I just smell or taste the food to see if it went bad?"
     a: "No. Bacteria that cause food poisoning usually don't change how food looks, smells or tastes. Never taste food to decide whether it's safe. Go by the temperature and the time."
   - q: "Can I put my food outside in the snow during a winter outage?"
@@ -35,7 +40,9 @@ faq:
     a: "Medicines are not covered by food rules. Check the label or package insert for how long it can stay out of the fridge, and call your pharmacist or doctor if it got warm. Don't guess with medicine your health depends on."
 ---
 
-When the power goes out, the clock starts on everything in your fridge and freezer. Some food can sit for hours with no harm, and some becomes risky once it warms up. The good news is that you don't have to guess: **how long the power was off**, **whether you kept the doors closed** and **the temperature inside** tell you almost everything.
+Food in a closed refrigerator stays safe for about 4 hours without power, a full freezer for about 48 hours and a half-full one for about 24 hours. After that, throw out perishable fridge food such as meat, milk, eggs and leftovers that has been above 40°F for 2 hours or more, and refreeze frozen food only if it still has ice crystals or is at 40°F or below.
+
+You don't have to guess about the rest: **how long the power was off**, **whether you kept the doors closed** and **the temperature inside** tell you almost everything.
 
 This guide walks you through the decision, item by item, so you keep what's safe and throw out only what you must. It follows USDA and FDA food safety guidance for US homes.
 
@@ -74,6 +81,7 @@ Cold food is safe at **40°F or below** in the fridge, and frozen food should be
 - **Have a thermometer?** If the fridge reads 40°F or below when the power comes back, the food inside is safe.
 - **No appliance thermometer?** Use a food thermometer on individual items. Check the warmest spots: the door shelves and the front of the top shelf.
 - **No thermometer at all and the outage passed 4 hours?** You can't confirm the temperature, so throw out the high-risk foods in the next section.
+- **Power went out overnight or while you were away?** You don't know how long the food was warm, so go by touch and thermometer. Anything that feels lukewarm, or reads above 40°F, gets thrown out if it's on the high-risk list.
 - Buy two inexpensive appliance thermometers before the next storm. They make this decision easy.
 
 <figure><img src="/images/posts/fridge-food-after-power-outage-keep-toss.svg" alt="Two-column chart for fridge food held above 40 degrees F for more than 2 hours. Throw out: meat, poultry and seafood; lunch meat and hot dogs; milk, cream and yogurt; soft or shredded cheese; eggs and egg dishes; leftovers, cooked pasta and rice; cut fruit and opened baby formula. Usually fine to keep: hard cheese such as cheddar and parmesan; butter and margarine; whole fruit and raw vegetables; ketchup, mustard and jelly; peanut butter and pickles; bread, rolls and plain cakes; opened fruit juice." width="640" height="460" loading="lazy" /><figcaption>A quick sort for fridge food that got warm. Check the USDA chart for anything not listed.</figcaption></figure>
@@ -82,11 +90,12 @@ Cold food is safe at **40°F or below** in the fridge, and frozen food should be
 
 These foods let bacteria grow quickly once they warm up. Throw them out if they've been **above 40°F for 2 hours or more**:
 
-- Raw or cooked **meat, poultry, fish and seafood**, including lunch meat, hot dogs, bacon and sausage.
+- Raw or cooked **meat, poultry, fish and seafood**, including lunch meat, hot dogs, bacon and sausage. **Soy meat substitutes and tofu** go too.
 - **Milk, cream, yogurt** and **soft cheeses** such as cottage cheese, ricotta, brie and shredded cheese.
 - **Eggs** and egg dishes, custards and puddings.
-- **Cooked leftovers**, casseroles, soups, cooked pasta, rice and potatoes.
-- **Cut fruit** and prepared salads.
+- **Cooked leftovers**, casseroles, soups, leftover pizza, cooked pasta, rice and potatoes.
+- **Cut fruit**, cooked vegetables, cut or bagged greens and prepared salads.
+- **Opened vegetable juice**, **opened spaghetti sauce** and **opened creamy dressings** such as ranch or blue cheese.
 - **Opened baby formula.**
 - Cream-filled pastries and cheesecake, and cookie dough.
 
@@ -96,12 +105,23 @@ These foods let bacteria grow quickly once they warm up. Throw them out if they'
 
 Some foods are low risk because they're acidic, dry, salty or simply raw produce. These are usually safe even if they were above 40°F for a while:
 
-- **Hard cheeses** such as cheddar, Swiss and parmesan.
+- **Hard cheeses** such as cheddar, Swiss and parmesan, plus processed cheese and grated parmesan in a can or jar.
 - **Butter and margarine.**
-- **Whole fresh fruit** and **uncut raw vegetables.**
+- **Whole fresh fruit**, **uncut raw vegetables**, dried fruit and opened canned fruit.
 - **Condiments** like ketchup, mustard, relish, pickles, jelly and peanut butter.
 - **Bread, rolls, muffins** and plain cakes without cream filling.
 - **Opened fruit juice.**
+
+Sauces and dressings are where most people get stuck. They split by what they're made of:
+
+| Item (opened) | After the fridge was above 40°F for 2+ hours |
+| --- | --- |
+| Mayonnaise, tartar sauce, horseradish | Keep, unless it was above 50°F for more than 8 hours |
+| Creamy dressings (ranch, blue cheese) | Throw out |
+| Vinegar-based dressings (Italian, vinaigrette) | Keep |
+| Spaghetti sauce | Throw out |
+| Ketchup, mustard, relish, jelly | Keep |
+| Barbecue, soy and taco sauce | Keep |
 
 **Fix:** Keep these, but throw out anything that looks moldy, smells off or got soaked by meat juices from a leaking package. Everything else on this list can go back into the fridge once it's cold again.
 
@@ -112,9 +132,10 @@ A freezer is much more forgiving than a fridge. The key test is simple: **ice cr
 **Fix:**
 1. Open the freezer and check each package. Squeeze or look for ice crystals, or use a food thermometer.
 2. **Still has ice crystals or reads 40°F or below:** refreeze it. Some items, like ice cream or fish, may lose texture, but they're safe.
-3. **Fully thawed and above 40°F for more than 2 hours:** throw out meat, poultry, seafood, casseroles, leftovers, ice cream and frozen meals.
-4. Thawed **bread, plain fruit and fruit juice** are lower risk. Check the USDA chart before you refreeze them.
-5. Throw out any food that dripped raw meat juice onto it.
+3. **Thawed but above 40°F for 2 hours or less:** cook meat and poultry right away rather than refreezing it raw, then eat or chill the cooked food.
+4. **Fully thawed and above 40°F for more than 2 hours:** throw out meat, poultry, seafood, casseroles, leftovers, ice cream and frozen meals.
+5. Thawed **bread, plain fruit and fruit juice** are lower risk. Check the USDA chart before you refreeze them.
+6. Throw out any food that dripped raw meat juice onto it.
 
 A simple trick for next time: freeze a cup of water, put a coin on top once it's solid and leave it in the freezer. If you come home after a trip and the coin is at the bottom, the freezer thawed and refroze while you were gone.
 
@@ -125,11 +146,11 @@ If the outage is still going, a few steps buy you hours.
 **Fix:**
 - **Keep the doors shut.** The FoodSafety.gov advice is to [keep the doors closed](https://www.foodsafety.gov/blog/avoid-foodborne-illness-during-temporary-power-outages) as much as possible.
 - **Move fridge food to coolers** with ice or frozen gel packs if the power will be out for more than 4 hours. Put a thermometer in the cooler too.
-- **Add block ice or dry ice** to the fridge or freezer if you can buy it. Handle dry ice with thick gloves, never touch it bare-handed, and keep the room ventilated.
+- **Add block ice or dry ice** to the fridge or freezer if you can buy it. USDA's storm brochure says about 50 pounds of dry ice should keep a full 18 cubic foot freezer frozen for 2 days. Handle dry ice with thick gloves, never touch it bare-handed, and keep the room ventilated.
 - **Group frozen food together** in the freezer so it stays cold longer.
 - **Don't put food outside in the snow.** Sun can thaw it, outdoor temperatures change through the day and animals can reach it. Instead, fill containers with water, let them freeze outside and use them as ice packs.
 
-If you run a portable generator for the fridge, read our [portable generator safety guide](/electrical/portable-generator-safety/) first, and see the full [power outage checklist](/home-safety/power-outage-checklist/) for everything else in the house.
+If you run a portable generator for the fridge, read our [portable generator safety guide](/electrical/portable-generator-safety/) first. A battery power station can also keep a fridge going for a while; see [what size power station you need](/solar-power/what-size-power-station-do-i-need/) to check whether yours can. Then see the full [power outage checklist](/home-safety/power-outage-checklist/) for everything else in the house.
 
 ## 7. Restart the fridge and restock safely
 
@@ -138,7 +159,7 @@ When power comes back, the fridge needs time to pull its temperature down before
 **Fix:**
 1. Wipe up spills and melted ice, and clean any shelves that had meat juices on them.
 2. Let the fridge run until its thermometer reads **40°F or below**, and the freezer **0°F or below**, before you add food.
-3. If the fridge or freezer doesn't get cold within several hours, see [refrigerator not cooling at all](/appliances/refrigerator-not-cooling-at-all/). A power surge or a tripped breaker can leave it running but not cooling.
+3. If the fridge or freezer doesn't get cold within several hours, see [refrigerator not cooling at all](/appliances/refrigerator-not-cooling-at-all/), or [freezer not freezing](/appliances/freezer-not-freezing/) if only the freezer stays soft. A power surge or a tripped breaker can leave it running but not cooling.
 4. Restock with the coldest food first and avoid opening the door often for the first few hours.
 
 ## Still not sure about something?

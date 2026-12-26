@@ -1,9 +1,10 @@
 ---
-title: "When and How to Change a Refrigerator Water Filter"
-description: "How often to change your refrigerator water filter, the signs it's due, where to find it, and how to swap, flush and reset it in about 10 minutes."
+title: "Refrigerator Water Filter: When and How to Change It"
+description: "Change a refrigerator water filter about every 6 months. Find it, swap it, flush it and reset the filter light on Whirlpool, GE, LG and Samsung fridges."
 pubDate: 2026-11-25
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-25
+updatedDate: 2026-12-26
 category: plumbing
 subcategory: water-filters-and-softeners
 tags: [refrigerator, water filter, ice maker, water dispenser, filter replacement, nsf]
@@ -30,12 +31,16 @@ faq:
   - q: "Are black specks in the water normal after a filter change?"
     a: "Tiny black specks right after installing a new filter are usually loose carbon from the filter itself. They are harmless and should flush out as you run the recommended amount of water. If they keep appearing after flushing, contact the filter maker."
   - q: "Can I run my refrigerator without a water filter?"
-    a: "Some refrigerators work without a filter, some need a bypass plug that came with the fridge, and some won't dispense water at all. Check your manual before removing the old filter without a replacement ready."
+    a: "It depends on the model. Many Whirlpool-family fridges go into bypass mode and keep dispensing unfiltered water with the filter removed, some brands need a bypass plug that came with the fridge, and some won't dispense at all. Check your manual before removing the old filter without a replacement ready."
+  - q: "Do I need to turn off the water to change a refrigerator filter?"
+    a: "For most filters inside the fridge or behind the base grille, no: the housing seals itself when the filter comes out, so expect only a few drips. Some makers, including Samsung for several of its filters, say to turn off the supply first, so follow your manual. Always shut the water off for an in-line filter on the line behind the fridge."
   - q: "Are generic refrigerator water filters safe?"
     a: "Some are fine, but not all are tested. Look for certification to NSF/ANSI standards from an accredited body such as NSF, IAPMO or WQA, and check that the claims you care about, such as lead reduction, are listed. A filter that only says it fits your model tells you nothing about how well it filters."
 ---
 
-The water filter in your refrigerator cleans the water that goes to the door dispenser and the ice maker. Over time it fills up with what it traps, the flow slows down, and it stops doing its job. Changing it is one of the easiest jobs in the house, and most people can do it in about 10 minutes.
+Change your refrigerator water filter about every 6 months, or sooner if the filter light comes on or the dispenser slows down. To change it, twist or push the old cartridge out, lock the new one in, run a few gallons through the dispenser and reset the filter light, which takes about 10 minutes.
+
+The filter cleans the water that goes to the door dispenser and the ice maker. Over time it fills up with what it traps, the flow slows down, and it stops doing its job.
 
 What matters is getting the **timing** right, buying a filter that **matches your model** and is **properly certified**, and **flushing the new filter** before you drink from it.
 
@@ -62,7 +67,8 @@ Signs it's time:
 - The **filter light** or message on the fridge comes on. Many fridges base this on time or water use, not on the filter's actual condition, so treat it as a reminder.
 - **Water flow from the dispenser slows** to a trickle.
 - **Water or ice tastes or smells** like chlorine, metal or the freezer.
-- **Ice cubes are smaller** or the ice maker makes less ice than usual.
+- **Ice cubes are smaller, hollow or cloudy,** or the ice maker makes less ice than usual.
+- **The dispenser sputters** or beeps, or you see dark flecks in the water long after the last change.
 
 Write the date on the new filter with a marker, or set a phone reminder, so you don't have to guess next time.
 
@@ -88,8 +94,9 @@ The steps vary a little by style, so follow the label on the filter cover or you
 
 1. Put a towel under the filter. A little water will spill.
 2. Turn the old filter about a quarter turn counterclockwise, or as the arrows show, and pull it straight out.
-3. Remove the protective cap from the new filter. Compare it to the old one to be sure the shape matches.
-4. Push the new filter in and turn it clockwise until it stops or lines up with the mark. Don't force it.
+3. Remove the protective cap and any wrapping from the new filter. Compare it to the old one to be sure the shape matches, and check that the O-rings on the end are in place and not twisted.
+4. Some base grille filters screw into a separate cap or knob. If yours does, move that cap from the old filter to the new one before installing.
+5. Push the new filter in and turn it clockwise until it stops or lines up with the mark. Don't force it. Close the filter cover firmly.
 
 **Push-in filters:**
 
@@ -98,11 +105,18 @@ The steps vary a little by style, so follow the label on the filter cover or you
 
 **In-line filters behind the fridge:**
 
-1. Turn off the water supply valve to the fridge.
+1. Turn off the water supply valve to the fridge. If you can't find it, see [how to shut off the water to your house](/plumbing/how-to-shut-off-water-to-house/).
 2. Disconnect the filter from the tubing using the fittings, with a towel underneath.
 3. Connect the new filter with the flow arrow pointing toward the fridge, then turn the water back on and check for drips.
 
-If a twist-in filter is stuck, make sure you are turning it the right way. Don't use tools on the filter housing, which can crack it.
+### Filter stuck or won't come out?
+
+- **Check the direction.** Almost all twist-in filters come out counterclockwise. Look for arrows on the filter or housing.
+- **Check for a release.** Some filters have a button, a latch or a cover with squeeze tabs that must be opened first. Some must be swung out of their slot before they pull straight out.
+- **Turn off the water supply** to the fridge, then try again.
+- **Use a better grip,** such as a rubber jar opener or dish glove, on the filter body only.
+
+Don't use pliers or wrenches on the filter housing, which can crack it and cause a leak. If it still won't move, call the maker's support line or an appliance technician.
 
 ## 4. Flush the new filter
 
@@ -119,9 +133,23 @@ Check around the filter for drips after flushing. If it leaks, take it out and r
 
 ## 5. Reset the filter light
 
-Most fridges don't know you changed the filter until you reset the reminder. On many models you press and hold a button labeled something like **Filter**, **Reset Filter** or **Water Filter** for a few seconds until the light changes. Some models use a combination of buttons or a menu on a display.
+Most fridges don't know you changed the filter until you reset the reminder. On many models you press and hold a button labeled **Filter**, **Filter Reset** or **Water Filter** for about 3 seconds until the light changes. Some models use a combination of buttons or a menu on a display.
 
-The exact method varies by brand and model, so check your manual or the inside of the door if this doesn't work.
+| Brand | Common reset methods (varies by model) |
+| --- | --- |
+| Whirlpool, KitchenAid | Hold **Water Filter** for 3 seconds; or hold **Light** and **Ice Type** for 3 seconds; or press **Options**, then **Filter Reset**, then **Measured Fill** |
+| GE, GE Profile | Hold **Reset Water Filter** for a few seconds until the light goes off; models with RFID filters reset on their own |
+| LG | Hold the **Water Filter** button (on some models shared with **Express Freeze** or **Ice Plus**) for 3 to 5 seconds; or use Filter Management in the LG ThinQ app |
+| Samsung | Hold **Filter Reset** for 3 seconds; on Family Hub models go to Fridge Manager, then Fridge Settings, then Water Filter, then Reset |
+
+On most Samsung models you [hold Filter Reset for three seconds](https://www.samsung.com/us/support/answer/ANS00060149/) on the control panel, and Samsung recommends a new filter every six months.
+
+**Light won't reset?**
+
+- **Unlock the controls first.** A locked control panel ignores the reset button. Hold the lock button for about 3 seconds to unlock it.
+- **Don't hold too long.** On some GE models, holding the pad too long turns the light off and back on again. Try a hold of just a few seconds.
+- **Press the center of the button.** Touch controls may not register a press near the edge.
+- **Try the other method** for your brand in the table, or search your manual for "filter". On GE models with RFID filters, the reminder can't be reset by hand: it resets itself when a new RFID filter goes in.
 
 ## 6. Choose a certified filter
 
@@ -152,7 +180,8 @@ If the ice maker still won't work after the change, see our guide to an [ice mak
 
 - **Check the supply valve** behind the fridge or under the sink is fully open.
 - **Check the tubing** behind the fridge isn't kinked after pushing the fridge back.
-- **Check your home's water pressure.** Many fridges need a minimum pressure to dispense properly, listed in the manual.
+- **Check your home's water pressure.** Many fridges need a minimum pressure to dispense properly, listed in the manual. If every faucet is weak too, see our guide to [low water pressure in the house](/plumbing/low-water-pressure/).
+- **Test without the filter,** if your fridge supports bypass mode. If water flows well with the filter out, the new filter is faulty or not seated.
 - **Check for a frozen line** in the door if the fridge is set very cold. Set the fresh food section to around 37°F and give it time.
 
 ## When to call a pro

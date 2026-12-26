@@ -1,9 +1,10 @@
 ---
-title: "Mac Won't Turn On? 9 Causes and Fixes"
+title: "Mac Won't Turn On? 9 Fixes for MacBook, iMac and Mac mini"
 description: "Mac won't turn on or start up? Check power and charging, force a restart, rule out the display, then use macOS Recovery, safe mode or a firmware revive."
 pubDate: 2026-11-20
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-20
+updatedDate: 2026-12-26
 category: pc-laptops
 subcategory: mac-problems
 tags: [mac, macbook, imac, wont turn on, startup, macos recovery, apple silicon]
@@ -20,6 +21,10 @@ symptoms:
   - { label: "Stuck on the logo or progress bar", to: "7-start-up-in-safe-mode" }
   - { label: "Spilled liquid or dropped it", to: "mac-still-wont-turn-on" }
 faq:
+  - q: "Why won't my MacBook turn on even when it's plugged in?"
+    a: "Most often the battery is fully drained and needs several minutes on the charger before the power button responds, or the charger, cable or port isn't delivering power. Plug the charger straight into a wall outlet, try the other ports and flip the USB-C plug, then hold the power button for 10 seconds and press it again. A Mac can also be on with a dark screen, so press Caps Lock and watch for its light."
+  - q: "What do the MagSafe light colors mean?"
+    a: "On MagSafe 3, Apple says steady amber means the battery is charging and steady green means it's full or on charging hold. Amber that flashes three times and stops can mean a hardware problem. Amber that keeps flashing means disconnect everything, clean the connector and port with a dry soft brush, and reconnect: wall first, then the adapter, then the Mac."
   - q: "How do I force a Mac to turn on?"
     a: "Press and hold the power button (Touch ID on many MacBooks) for about 10 seconds, release it, then press it once more. Make sure the Mac is connected to a working outlet first. On MacBooks, give a flat battery some time on the charger before trying."
   - q: "Do I have an Apple silicon or Intel Mac?"
@@ -34,7 +39,7 @@ faq:
     a: "It depends on the cause. A new charger is a modest cost, while a logic board, display or battery repair out of warranty can cost hundreds of dollars. Check your warranty or AppleCare coverage before paying for repairs."
 ---
 
-When a Mac won't turn on, the cause is usually simpler than it looks: **no power reaching it** (a bad outlet, cable or charger), **a MacBook battery that ran completely flat**, or a Mac that is actually on but showing **a black screen**. Less often, the Mac powers up but **can't finish starting macOS**, or the hardware itself has failed.
+A Mac that won't turn on is usually not getting power (**a bad outlet, cable, charger or port**), has **a MacBook battery that ran completely flat**, or is actually on but showing **a black screen**. Plug it into a working wall outlet with its own charger, wait a few minutes, then hold the power button for 10 seconds and press it again; that fixes most cases. Less often, the Mac powers up but **can't finish starting macOS**, or the hardware itself has failed.
 
 The first job is to tell "no power at all" apart from "powers on but won't start up." Several steps differ between **Apple silicon** Macs (M1 and later) and older **Intel** Macs, and each section says which it applies to.
 
@@ -52,6 +57,21 @@ The first job is to tell "no power at all" apart from "powers on but won't start
 4. **Look and listen for signs of life:** fan noise, a startup chime, a keyboard backlight, the Caps Lock light when you press it, or a charging light on older MagSafe connectors.
     - **No signs of life at all?** Focus on causes 1, 2 and 3, then the last two sections.
     - **Signs of life but a black screen, or it stops partway through startup?** Go to causes 4 to 9.
+    - **A symbol on the screen?** Check the table below first.
+
+## What the startup screen symbol means
+
+If anything appears on the screen, the Mac has power and the problem is startup, not power. Apple's guide to a Mac that doesn't start up all the way lists the screens; these are the common ones.
+
+| What you see | What it means | Where to go |
+| --- | --- | --- |
+| Folder with a flashing question mark | The Mac can't find a startup disk | Cause 6 |
+| Exclamation point in a circle | Firmware needs to be revived or restored, for example after a power cut during an update | Cause 9 |
+| Globe with a warning symbol | The Mac tried to start macOS Recovery over the internet and couldn't | Check your Wi-Fi or Ethernet, then try Recovery again |
+| Options with a gear icon | The startup options screen | Choose your disk, or Options for Recovery (cause 6) |
+| Lock icon with a password field | The Mac has a firmware password | Enter that password |
+| Drawing of a mouse or keyboard | The Mac can't detect a keyboard, mouse or trackpad | Reconnect or charge it, or use a wired one |
+| Blank gray, black or blue screen | Startup stalled, often software | Causes 4, 5 and 7 |
 
 ## 1. Check the power source and charger
 
@@ -60,10 +80,13 @@ A tripped outlet, a loose cable or a failed power adapter is the most common rea
 **Fix:**
 
 - Plug directly into a wall outlet you've just tested. If it's on a GFCI or a switched outlet, make sure it's reset and switched on.
-- Check the cable at both ends for bent pins, damage, dirt or lint in the port. Unplug and reseat it firmly.
-- On a MacBook, try a different USB-C port, or the MagSafe port if your model has one.
+- Check the cable at both ends for bent pins, damage, dirt or lint in the port. Apple's repair guide says to clean ports with a small, dry, nonmetallic soft brush, with cables unplugged, and to avoid compressed air, metal tools and liquids. Then reseat the plug firmly.
+- On a MacBook, try every USB-C port, flip the USB-C plug over, and try the MagSafe port if your model has one. Apple notes that USB-C takes priority if both USB-C and MagSafe 3 are connected.
+- If the MacBook normally charges through a monitor or dock, connect its own charger directly. A dock or display may not supply enough power to start a flat Mac.
 - Borrow a charger rated for your Mac if you can. Very low wattage chargers may not power some MacBooks.
 - On an iMac or Mac mini, unplug the power cord, wait about 15 seconds, plug it back in and wait a few seconds before pressing the power button.
+
+**MagSafe 3 light check:** Apple says the light glows green for about a second when you connect it, then shows **amber** while charging and **green** when full. Amber that **flashes three times and stops** can mean a hardware problem. Amber that **keeps flashing** means: disconnect the cable from the Mac and the adapter, unplug the adapter, clean the port and connector, restart if you can, then reconnect wall, adapter and Mac in that order. No light at all with a known-good outlet points to the adapter or cable.
 
 If the MacBook powers on but won't charge, see our guide to a [laptop that's plugged in but not charging](/pc-laptops/laptop-plugged-in-not-charging/).
 
@@ -73,7 +96,7 @@ If a MacBook's battery drains to zero, it may not respond to the power button st
 
 **Fix:**
 
-- Leave it connected to its charger for at least 15 to 30 minutes, longer if it sat unused for weeks.
+- Leave it connected to its charger for at least 15 to 30 minutes, longer if it sat unused for weeks. (Apple's repair guide for recent Apple silicon MacBooks suggests at least 10 minutes before you judge it.)
 - Then hold the power button for about 10 seconds, release it, and press it again.
 - Many recent MacBooks start up on their own when you open the lid or connect power, so don't be surprised if it springs to life while charging.
 - If it only ever works while plugged in, the battery may need service. If it starts, check **System Settings > Battery** for a battery health or service message.
@@ -88,6 +111,8 @@ A Mac can freeze in a state that looks exactly like "off." A forced restart clea
 2. Release it, wait a few seconds, then press it once normally.
 3. If nothing happens, repeat once more while the Mac is plugged in.
 
+A MacBook can also be in **safe sleep**, which looks just like a dead Mac. Apple's fix is to connect the charger to an outlet first, then press the power button.
+
 ## 4. Rule out a display problem
 
 If you heard the fans, a chime or saw a keyboard light, the Mac may be on with a blank screen. The display brightness, a sleeping display, or a failed screen or cable can all look like a dead Mac.
@@ -97,7 +122,7 @@ If you heard the fans, a chime or saw a keyboard light, the Mac may be on with a
 - Press the **brightness up** key several times.
 - Press the Caps Lock key. If its light toggles, the Mac is running.
 - Connect an external monitor or TV. If a picture appears there, the built-in display or its connection likely needs service.
-- On a desktop Mac, check the monitor's power, input source and cable.
+- On a desktop Mac, check the monitor's power, input source and cable. If the monitor says "No signal," our [monitor no signal guide](/gadgets/monitor-no-signal/) walks through cables, ports and input settings.
 
 ## 5. Unplug every accessory
 
@@ -105,7 +130,7 @@ A faulty USB hub, dock, external drive or other accessory can stop a Mac from st
 
 **Fix:**
 
-- Disconnect everything except power: hubs, docks, drives, printers, SD cards, displays and other cables.
+- Disconnect everything except power: hubs, docks, drives, printers, SD cards, displays and other cables. (A Mac mini, Mac Studio or Mac Pro needs its display, so keep that connected.)
 - Try starting up again. If it works, reconnect accessories one at a time to find the one causing trouble.
 
 ## 6. Repair the startup disk in macOS Recovery
@@ -145,7 +170,7 @@ On Intel Macs, the System Management Controller (SMC) handles power, the battery
 
 ## 9. Revive the firmware with Apple Configurator
 
-Rarely, for example after a power cut during a macOS update, the firmware can become unresponsive. Apple's fix is to **revive** the firmware from a **second Mac** running Apple Configurator, connected with a supported USB-C cable. This works for Apple silicon Macs and Intel Macs with the T2 chip.
+Rarely, for example after a power cut during a macOS update, the firmware can become unresponsive. An **exclamation point in a circle** at startup is Apple's sign that this has happened. Apple's fix is to **revive** the firmware from a **second Mac** running Apple Configurator, connected with a supported USB-C cable. This works for Apple silicon Macs and Intel Macs with the T2 chip.
 
 **Fix:**
 

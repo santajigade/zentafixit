@@ -1,9 +1,10 @@
 ---
-title: "Phantom Power: How to Find and Cut Standby Power Use"
-description: "Find the devices drawing phantom power with a plug-in watt meter, work out what standby use costs you, and cut it with smart strips and settings."
+title: "Phantom Power at Home: How to Find and Cut Vampire Power"
+description: "Phantom (vampire) power can cost a home up to $100 a year. Find the worst devices with a watt meter, see what each costs, then cut it with smart strips."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: solar-power
 subcategory: energy-saving
 tags: [phantom power, standby power, vampire power, energy saving, smart power strip, electric bill]
@@ -31,9 +32,15 @@ faq:
     a: "They help when you have a group of devices used together, like a TV with a soundbar and console. When the main device turns off, the strip cuts power to the others. How much you save depends on how much those devices draw in standby, so measure first."
   - q: "Does a TV use power when it's turned off?"
     a: "Yes, a little. Most newer TVs use about 1 W or less in standby, but features like quick start, voice control or network standby can raise that. Turning those off in the TV's settings lowers standby use, at the cost of a slower startup."
+  - q: "Does a surge protector stop phantom power?"
+    a: "Only when you switch it off. A regular power strip or surge protector passes standby power through like a wall outlet. Flip its switch when the devices are idle, or use a smart power strip that cuts the extra outlets for you."
+  - q: "What uses the most phantom power in a house?"
+    a: "Usually cable or satellite boxes with a DVR, game consoles set to instant-on, desktop computers and older TVs or audio gear. Anything with a remote, a clock or display, an external power adapter or a constant network connection draws some power all the time. A watt meter tells you which ones matter in your home."
+  - q: "Is this the same as phantom power on a microphone?"
+    a: "No. Microphone phantom power is a low DC voltage, usually 48 V, that a mixer or audio interface sends down the mic cable to run a condenser mic. Household phantom power is the standby electricity your devices draw from the wall when they look off."
 ---
 
-**Phantom power** (also called standby or vampire power) is the electricity devices use when they look switched off. A TV waiting for its remote, a cable box keeping its clock and guide updated, a game console ready to download updates: each draws a little power, all day, every day.
+**Phantom power** (also called standby or vampire power) is the electricity your devices use when they look switched off but are still plugged in. It can cost the average US household as much as $100 a year, and you cut it by measuring each device with a watt meter, then switching off only the ones that draw real power. A TV waiting for its remote, a cable box keeping its guide updated, a game console ready to download updates: each draws a little, all day, every day.
 
 One device rarely matters much. But a home can have dozens, and **a few bad ones** (cable and satellite boxes, game consoles in instant-on mode, older electronics) do most of the damage. The way to find them is to **measure**, then cut power only where it's worth it.
 
@@ -53,11 +60,13 @@ One device rarely matters much. But a home can have dozens, and **a few bad ones
 
 Most electronics never fully turn off when you press the power button. They keep a small circuit running so they can respond to a remote, keep a clock, stay connected to Wi-Fi or download updates. Power adapters (the boxes on cords) can also draw a little even with nothing attached.
 
+A quick way to spot suspects: almost anything with a **remote control, a clock or status light, an external power adapter, a built-in battery or a constant Wi-Fi connection** draws some power around the clock.
+
 The US Department of Energy [has estimated that standby power](https://www.energy.gov/node/483433) can account for roughly 5 to 10 percent of home electricity use. Your share depends on what you own and how it's set up, which is why measuring beats guessing.
 
 ## 2. Get a plug-in watt meter
 
-A **plug-in watt meter** (sometimes called an electricity usage monitor) [sits between the device and the wall outlet](https://standby.lbl.gov/frequently-asked-questions) and shows how many watts flow through it. Basic ones cost roughly $15 to $30 at hardware stores and online. Many also total up kWh over time.
+A **plug-in watt meter** (sometimes called an electricity usage monitor) [sits between the device and the wall outlet](https://standby.lbl.gov/frequently-asked-questions) and shows how many watts flow through it. Basic ones cost roughly $15 to $30 at hardware stores and online. Many also total up kWh over time. Before you buy, ask your public library or electric utility: some lend meters for free.
 
 A **smart plug with energy monitoring** does the same job and shows readings in an app. Note that the smart plug itself uses a little standby power.
 
@@ -65,6 +74,7 @@ Limits to know:
 
 - They work on standard **120 V plug-in devices** only. They [can't measure hardwired or 240 V appliances](https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use) like the water heater, furnace or electric dryer.
 - Check the meter's **maximum load** before using it with a space heater or anything that draws a lot of power.
+- Readings **below about 1 W** are less precise on most meters. Treat them as "tiny" rather than an exact number.
 
 ## 3. Measure each device in its off state
 
@@ -100,7 +110,7 @@ The formula:
 
 **Watts × hours ÷ 1,000 × rate per kWh = cost**
 
-A device that's always plugged in runs about **8,760 hours a year** (24 × 365).
+A device that's always plugged in runs about **8,760 hours a year** (24 × 365). A handy shortcut: every watt drawn around the clock is about 8.8 kWh a year.
 
 <figure><img src="/images/posts/phantom-power-standby-cost.svg" alt="Bar chart of yearly cost of standby power at an example rate of 15 cents per kWh, running all year: 5 W costs about $7, 10 W about $13, 25 W about $33, 50 W about $66. Formula: watts × 8,760 hours ÷ 1,000 × rate" width="640" height="400" loading="lazy" /><figcaption>At an example rate of 15 cents per kWh. Check your bill for yours.</figcaption></figure>
 
@@ -116,10 +126,10 @@ Your electric bill shows your actual rate (look for the price per kWh, including
 
 Once you know which groups waste power, cut it without remembering to unplug things.
 
-- **Smart power strips (load-sensing):** one "control" outlet for the main device, such as a TV or computer. When it turns off, the strip cuts power to the "switched" outlets for the soundbar, console, speakers and printer. Some also have "always on" outlets.
-- **Advanced power strips** may also turn things off after a period of no activity, using a motion sensor or remote control signals.
+- **Smart power strips (load-sensing, often sold as Tier 1):** one "control" outlet for the main device, such as a TV or computer. When you turn it off, the strip cuts power to the "switched" outlets for the soundbar, console, speakers and printer. Some also have "always on" outlets. They pay off best when the switched devices together draw roughly 10 W or more in standby, and the strip itself should use under 1 W.
+- **Tier 2 advanced power strips** go further: after a set time with no activity, sensed by a motion sensor or by watching for remote control signals, they can turn off the main device too.
 - **Plug-in timers or smart plugs** can cut power on a schedule, for example to a home office setup or a coffee maker overnight.
-- A **regular power strip with a switch** works too, if you'll actually use it.
+- A **regular power strip or surge protector** saves nothing by itself, since it passes standby power through. It only helps if you flip its switch off when you're done. Our guide to [power strips vs surge protectors](/electrical/power-strip-vs-surge-protector/) explains which one your electronics need.
 
 Don't put devices that need constant power on a switched outlet: the router, a DVR that records shows, or anything that needs overnight updates.
 
@@ -130,6 +140,7 @@ Many devices let you trade a few seconds of startup time for lower standby power
 - **Instant-on, quick start, fast start or rest mode** (TVs and game consoles). Choose the energy-saving or full shutdown option.
 - **Network standby, wake on LAN or remote start** (TVs, receivers, soundbars, PCs).
 - **Auto power off or sleep timers** (printers, monitors, speakers, PCs).
+- **Computers:** shut down a desktop at the end of the day instead of just logging off, and switch off the monitor and printer rather than leaving them in sleep.
 
 Names and menus differ between brands and models, so check your manual or the maker's support page.
 
@@ -144,9 +155,15 @@ Some things should stay on even though they draw standby power:
 - DVRs that record, and devices set to install updates overnight
 - Inkjet printers, if the manual warns that cutting power stops maintenance cycles
 
+Unplugging some devices can reset clocks, presets or saved settings, so check the manual first. On the other hand, things you rarely use (a guest room TV, a toaster oven, a spare console) can simply stay unplugged, and it's worth pulling the plug on the TV area and home office before you leave for several days.
+
+## 9. Pick low-standby models when you replace something
+
+Newer products often use far less standby power than the ones they replace, but network features can eat into that. When you shop for a TV, console, computer or appliance, check the spec sheet for standby or network standby watts, and favor ENERGY STAR certified models, which generally have lower standby power than comparable uncertified ones.
+
 ## Want to check the whole house?
 
-Look at your home's **baseline**: the power it draws in the middle of the night when nothing major is running. Many utilities with smart meters show hourly use online. Find the lowest hours overnight, ignore the fridge and HVAC cycling, and that floor is roughly your always-on load. A high floor that you can't explain with your measurements is worth chasing. For bigger jumps in your bill, see [why your electric bill is suddenly high](/solar-power/electric-bill-suddenly-high/).
+Look at your home's **baseline**: the power it draws in the middle of the night when nothing major is running. Many utilities with smart meters show hourly use online. Find the lowest hours overnight, ignore the fridge and HVAC cycling, and that floor is roughly your always-on load. A high floor that you can't explain with your measurements is worth chasing. Easy ones to miss: a second fridge or freezer in the garage, a hot water recirculation pump, heated towel racks, an aquarium heater and pump, and smart home hubs and cameras. For bigger jumps in your bill, see [why your electric bill is suddenly high](/solar-power/electric-bill-suddenly-high/).
 
 ## When to call an electrician
 

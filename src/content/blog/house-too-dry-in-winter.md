@@ -1,9 +1,10 @@
 ---
 title: "House Too Dry in Winter? How to Add Humidity Safely"
-description: "Static shocks, dry skin and cracking wood floors? Learn why your house gets so dry in winter, the right humidity level, and safe ways to add moisture."
+description: "House too dry in winter? Learn why heated air gets so dry, the right humidity for each outdoor temperature, and why a humidifier may not be keeping up."
 pubDate: 2026-12-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-03
+updatedDate: 2026-12-26
 category: hvac
 subcategory: air-filters-and-air-quality
 tags: [humidity, humidifier, dry air, winter, static, hygrometer, whole-house humidifier, furnace]
@@ -33,11 +34,13 @@ faq:
     a: "Yes. Static builds up more easily when the air is dry, so frequent shocks from door handles and blankets are a common sign that indoor humidity has dropped below about 30 percent."
   - q: "How do I get rid of white dust from my humidifier?"
     a: "White dust comes from minerals in tap water sprayed into the air by ultrasonic and some cool mist humidifiers. Use distilled or demineralized water, or switch to an evaporative model, which leaves minerals behind in the wick."
+  - q: "Why is my house still dry with a humidifier running?"
+    a: "Usually the humidifier is too small for the space, the room door is closed, or air leaks are pulling in dry air faster than it can add moisture. With a whole-house humidifier, check that the water valve is open, the pad isn't scaled and the bypass damper is in the winter position."
 ---
 
-When winter arrives, many homes turn bone dry. You get **static shocks** from door handles, **dry skin and lips**, a scratchy throat in the morning, and sometimes **gaps in wood floors** or trim that weren't there in summer.
+Your house gets too dry in winter because **cold outdoor air holds very little water**, and when it leaks inside and gets heated, its relative humidity drops, often below 30 percent. Fix it by **measuring humidity first**, **sealing air leaks**, and adding moisture with a **portable or whole-house humidifier** until you reach 30 to 50 percent, without overdoing it.
 
-The main cause is simple: **cold outdoor air holds very little water**, and when it leaks into your house and gets heated, its relative humidity drops. The usual fixes are **measuring humidity first**, **sealing air leaks**, and adding moisture with a **portable or whole-house humidifier** without overdoing it.
+Dry air shows up as **static shocks** from door handles, **dry skin and cracked lips**, itchy eyes, a scratchy throat or nosebleeds in the morning, and sometimes **gaps in wood floors** or trim that weren't there in summer. Wood furniture can crack, and guitars and pianos drift out of tune.
 
 <figure><img src="/images/posts/house-too-dry-in-winter-why.svg" alt="Diagram showing cold outdoor air with little moisture leaking into a house through gaps, being warmed by the furnace, and ending up as warm indoor air with low relative humidity, plus the fixes: seal leaks and add moisture" width="640" height="380" loading="lazy" /><figcaption>Heating cold air doesn't remove water, but it lowers the relative humidity.</figcaption></figure>
 
@@ -73,9 +76,19 @@ Guessing is how people end up with wet windows and mold. A **digital hygrometer*
 - On very cold days, stay closer to 30 to 35 percent. The colder the glass, the less humidity it takes to fog it.
 - Many whole-house humidifier controls lower the target as the outdoor temperature drops. Follow the chart on your control or in its manual.
 
+Humidifier makers publish guides like this one for setting the humidistat in cold weather. Lower the setting a few hours before a cold snap arrives:
+
+| Outdoor temperature | Indoor humidity setting |
+|---|---|
+| 20°F | About 35 percent |
+| 0°F | About 25 percent |
+| -20°F | About 15 percent |
+
+These lower settings protect your windows and walls. They're not the comfortable ideal, just the most the house can safely hold in that cold. Older single-pane windows may fog even below these numbers; if they do, turn it down further.
+
 ## 3. Seal air leaks that bring in dry air
 
-Every gap that lets cold air in also pushes moist indoor air out. Sealing drafts is often the cheapest way to raise winter humidity, and it lowers your heating bill too.
+Every gap that lets cold air in also pushes moist indoor air out. Even outdoor air that is fully saturated at 32°F ends up at only about 25 percent relative humidity once it's warmed to 70°F, and colder air ends up drier still. Sealing drafts is often the cheapest way to raise winter humidity, and it lowers your heating bill too.
 
 **Fix:**
 
@@ -84,6 +97,8 @@ Every gap that lets cold air in also pushes moist indoor air out. Sealing drafts
 - Fit **foam gaskets** behind outlet and switch covers on exterior walls. Turn off the circuit breaker before removing a cover.
 - Keep the fireplace damper closed when the fireplace isn't in use.
 - Don't block combustion air openings for a furnace or water heater. Those need fresh air to work safely.
+
+Our [drafty house guide](/hvac/drafty-house/) shows how to find the leaks that matter most, including attic hatches and gaps around recessed lights.
 
 ## 4. Use a portable humidifier the right way
 
@@ -123,6 +138,16 @@ Small everyday sources add up. These won't replace a humidifier in a very dry ho
 - Simmer water on the stove only while you are in the kitchen, and never leave it unattended.
 - Houseplants release a little moisture as they're watered.
 - Keep the thermostat a little lower. Warmer indoor air has a lower relative humidity, so a degree or two cooler helps.
+
+## Still dry with a humidifier running?
+
+If your hygrometer won't climb past the low 30s, the humidifier is losing the race against dry air coming in. Check these in order:
+
+- **Too small for the space.** A tabletop unit sized for a bedroom can't humidify an open floor plan. Compare the room size on the box with the area it's actually serving, and close the door of the room you want to humidify.
+- **Exhaust fans running for hours.** Bathroom and kitchen fans pull moist air out and draw dry outdoor air in. Run them during and shortly after showers and cooking, not all day.
+- **A fresh-air system set too high.** If your home has a ventilator (an HRV or ERV) or a fresh-air intake on the furnace, ask your HVAC technician whether its winter setting is bringing in more outdoor air than needed.
+- **The house is kept very warm.** Every degree warmer lowers relative humidity a little. Try a degree or two cooler.
+- **A whole-house humidifier that isn't working.** A **bypass** model only adds moisture when the furnace blower runs, and it needs the water valve open, a clean pad and the bypass damper set to winter. A **fan-powered** model has its own fan. Work through our [whole-house humidifier not working](/hvac/humidifier-not-working/) guide if the pad stays dry.
 
 ## Signs you have added too much
 

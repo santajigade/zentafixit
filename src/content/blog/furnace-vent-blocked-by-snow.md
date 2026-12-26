@@ -4,6 +4,7 @@ description: "How to find the furnace vent and intake pipes outside, clear snow 
 pubDate: 2026-12-21
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-21
+updatedDate: 2026-12-26
 category: hvac
 subcategory: furnaces
 tags: [furnace vent, intake pipe, snow, ice, carbon monoxide, high-efficiency furnace, winter storm]
@@ -29,13 +30,17 @@ faq:
     a: "Your installation manual sets the clearance for your model. Many manuals ask for the pipe ends to sit at least 12 inches above the snow level. As a practical habit, dig out a wide open area below and in front of the pipes so a drift can't slide back over them."
   - q: "Is steam from the furnace vent normal in winter?"
     a: "Yes. A high-efficiency furnace makes moist exhaust, and it shows as a white plume in cold air. A steady plume while the furnace runs is a good sign. Some frost near the pipe end is common, but ice that narrows the opening is not."
+  - q: "Why does my furnace vent keep freezing up?"
+    a: "Frost at the tip is normal, but repeated ice buildup usually points to the installation. A pipe that sags can hold water that freezes, and an exhaust that blows back at the intake can ice it over. Pipe ends too close to the usual snow level also get buried often. An HVAC technician can check the slope, supports and spacing."
+  - q: "The vents are clear but the furnace stopped in the cold. What else freezes?"
+    a: "The condensate drain. If the drain hose runs through a cold garage, crawl space or outside wall, it can freeze and back water up, and the furnace shuts down. Thaw it gently with warm towels and have it rerouted or protected if it happens again."
   - q: "Can I put a screen or cover over the vent pipe to keep snow out?"
     a: "Not unless your furnace manual allows that exact part. Moist exhaust freezes on mesh and can close the opening. Boxes, buckets and tarps are also unsafe because they trap exhaust near the intake."
 ---
 
-After a heavy storm, the furnace stops, or it starts and quits every few minutes. Before you call for service, look outside. Many newer gas furnaces breathe through **two plastic pipes on a side wall**, and those pipes can be low enough for a drift, a roof slide or a snow blower to bury them.
+If snow is blocking your furnace vent, turn the furnace off at the thermostat, clear the snow from both outside pipes by hand, then turn the heat back on and watch one full cycle. If a carbon monoxide (CO) alarm is sounding or anyone feels ill, skip all of that: get everyone out and call 911.
 
-This is a heating problem and a safety problem. The exhaust pipe carries combustion gases, including carbon monoxide (CO), out of the house. Clearing it is usually a 15 minute job, but the order matters.
+Many newer gas furnaces breathe through **two plastic pipes on a side wall**, and those pipes can be low enough for a drift, a roof slide or a snow blower to bury them. The furnace then stops, or it starts and quits every few minutes. This is a heating problem and a safety problem. The exhaust pipe carries combustion gases, including carbon monoxide (CO), out of the house. Clearing it is usually a 15 minute job, but the order matters.
 
 <figure><img src="/images/posts/furnace-vent-blocked-by-snow-flow.svg" alt="Flowchart: if a carbon monoxide alarm is sounding or anyone feels ill, get out and call 911. If not, turn the furnace off at the thermostat, clear the snow around both pipes by hand, then restart. If it runs a full cycle, check the pipes again during the storm. If it stops again, leave it off and call an HVAC technician." width="640" height="440" loading="lazy" /><figcaption>Check for CO danger first, then clear, then restart.</figcaption></figure>
 
@@ -50,6 +55,18 @@ Don't go looking for the vent while an alarm is sounding. Get everyone and the p
 Stay out until responders say the house is safe. They can measure the air, which you can't do by feel. Our guide to a [carbon monoxide alarm going off](/home-safety/carbon-monoxide-alarm-going-off/) covers what happens next and how to tell an alarm from a low battery chirp.
 
 If there are no alarms and no symptoms, carry on with the steps below.
+
+## Signs snow is the reason the furnace stopped
+
+Snow is the likely cause when the heat quit during or right after a storm and you notice one or more of these:
+
+- **The small exhaust fan runs, but the burners never light.** It may stop, wait and try again several times.
+- **The burners light, then shut off** after a short run.
+- **The control board light blinks a pressure switch code.** The wording on the door chart varies by brand, for example "pressure switch open" or "pressure switch did not close".
+- **There is a mound of ice or a thick frost ring** around the end of the exhaust pipe.
+- **No white plume comes out** of the exhaust pipe while the furnace is trying to run.
+
+None of these prove it on their own, because a clogged filter or a failed part can do the same. Looking at the pipes outside is the fastest way to know.
 
 ## 1. Find the pipes outside
 
@@ -99,6 +116,20 @@ Some furnaces lock themselves out after several failed starts and wait before th
 
 If the furnace runs for a short time and quits with clear pipes, snow may not be the cause. A dirty filter, a blocked drain or a weak flame sensor can look the same. See [furnace short cycling](/hvac/furnace-short-cycling/).
 
+## Pipes clear but it still quits? Check the condensate drain
+
+A high-efficiency furnace makes water as well as exhaust. That water runs through a trap and a small drain hose to a floor drain or a condensate pump. If the hose passes through a cold garage, crawl space or outside wall, it can freeze in a hard cold snap. Bryant's installation manual for one condensing model warns that a plugged condensate drain or a failed pump may make the furnace shut down.
+
+**Fix:**
+
+1. Turn the furnace off at the thermostat.
+2. Look for water on the floor around the furnace or a pump tank that is full and not running.
+3. Follow the drain hose and find the section that runs through a cold space. That is where ice forms.
+4. Thaw it slowly with towels soaked in warm tap water. Don't use boiling water, a torch or a heat gun on plastic drain parts.
+5. Once water drips freely from the end of the hose, turn the heat back on.
+
+If the drain freezes every winter, ask a technician to reroute it to an inside drain or protect it. Bryant's manual recommends a heat tape kit made for condensate lines where the furnace area can freeze. Our [heat tape guide](/plumbing/heat-tape-for-pipes/) explains how self-regulating tape works. For water you find around the cabinet in any season, see [furnace leaking water](/hvac/furnace-leaking-water/).
+
 ## Why a covered pipe stops the furnace
 
 The exhaust fan has to pull air through the furnace before the burners are allowed to light. A **pressure switch** checks for that airflow. When snow covers either pipe, the airflow drops, the switch opens and the control stops the burners.
@@ -118,6 +149,8 @@ A partly covered pipe is harder to spot. The furnace may run for a while, then q
 - **Check during the storm.** With heavy or blowing snow, look every few hours and once before bed.
 - **Ask about raising the pipes.** If drifts reach them most winters, an HVAC technician can often extend or move them. Pipe length, slope and spacing all affect the furnace, so this isn't a job to improvise.
 - **Test the CO alarms.** You need one on every level and outside each sleeping area.
+- **Rent or live in a condo?** Ask the landlord or building manager now who clears the vents after a storm, and check them yourself anyway.
+- **Going away in winter?** Ask a neighbor to look at the pipes after each snowfall while you are gone.
 
 Skip home-made fixes. A bucket, box or tarp over the pipe can trap exhaust, and a mesh screen can ice over.
 
