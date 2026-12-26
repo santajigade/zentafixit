@@ -1,12 +1,13 @@
 ---
-title: "Microwave Not Heating? Causes and What's Safe to Check"
-description: "Microwave runs but food stays cold? Check demo mode, power level, the door, the outlet and vents safely, and learn which faults need a technician."
+title: "Microwave Not Heating? 6 Causes and Safe Fixes"
+description: "Microwave runs but food stays cold? Check demo mode, the timer, power level, door, outlet and vents, with brand steps for GE, Samsung, Whirlpool and Panasonic."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: appliances
 subcategory: ovens-and-microwaves
-tags: [microwave, not heating, magnetron, door switch, demo mode, high voltage]
+tags: [microwave, not heating, magnetron, door switch, demo mode, control lock, high voltage]
 image: { src: /images/featured/microwave-not-heating.webp, alt: "Illustration of a countertop microwave with its light on and a cold cup inside" }
 difficulty: easy
 time: 5 to 20 min
@@ -14,7 +15,7 @@ risk: danger
 tools: [Microwave-safe cup, Owner's manual, Plug-in outlet tester]
 symptoms:
   - { label: "Runs, light on, food stays cold", to: "1-demo-mode-or-child-lock-is-on" }
-  - { label: "Heats, but very slowly", to: "2-power-level-set-too-low" }
+  - { label: "Heats, but very slowly", to: "2-timer-mode-delay-start-or-a-low-power-level" }
   - { label: "Won't start when the door closes", to: "3-door-not-closing-or-a-door-switch-problem" }
   - { label: "Plugged into an extension cord", to: "4-outlet-extension-cord-or-circuit-problem" }
   - { label: "Buzzed, then stopped heating", to: "6-failed-high-voltage-parts-magnetron-diode-capacitor" }
@@ -27,14 +28,18 @@ faq:
   - q: "Is it worth fixing a microwave that won't heat?"
     a: "For many countertop microwaves, a magnetron repair costs close to the price of a new unit, so replacing it often makes more sense. Over-the-range and built-in models cost more to replace, so a repair is more often worth a quote."
   - q: "How do I get my microwave out of demo mode?"
-    a: "It varies by brand. On many models you press and hold a specific button or enter a short key sequence. Check your owner's manual or the manufacturer's website for the exact steps for your model."
+    a: "It varies by brand. On select GE countertop models, power the microwave off for 1 minute, then within 1 to 2 minutes of power-up hold POWER LEVEL and 0 together for 3 seconds. On Samsung models with an Options or My Settings button, set option 6 to 2. Panasonic sequences differ by model. For other brands, check the owner's manual."
+  - q: "Why does my microwave timer count down fast but not heat?"
+    a: "A countdown that runs much faster than normal is a typical sign of demo mode, at least on Samsung microwaves. Exit demo mode using the steps for your model. If you can't find demo mode in your manual and the timer still races, the control needs service."
+  - q: "Why does my microwave light stay on with the door closed?"
+    a: "The door switches turn the light on and off as the door opens and closes. If the light stays on with the door shut, or doesn't come on when you open it, a door switch or latch may not be engaging. That can also stop the microwave from heating. The switches sit inside the cabinet, so have a technician replace them."
   - q: "Is it bad to run a microwave empty?"
     a: "Yes. With nothing inside to absorb the energy, it can reflect back and damage the magnetron. Always put food or a cup of water inside when testing."
 ---
 
-A microwave that lights up, hums and spins the turntable but leaves food cold is frustrating. Sometimes the cause is a simple setting. Other times, a part in the high-voltage circuit that makes the heat has failed.
+A microwave that runs but doesn't heat is usually stuck in demo mode, set to the kitchen timer or a low power level, or isn't sensing that the door is closed. If none of those is the cause, a high-voltage part that makes the heat (the magnetron, diode or capacitor) has most likely failed.
 
-The common causes are **demo mode or a low power level, a door that isn't closing properly, a weak outlet or extension cord, or a failed magnetron, high-voltage diode or capacitor**. You can safely check the first few yourself. The last group is a job for a technician, or a sign it's time to replace the microwave.
+The common causes are **demo mode or control lock, timer mode or a low power level, a door that isn't closing properly, a weak outlet or extension cord, blocked vents, or a failed magnetron, high-voltage diode or capacitor**. You can safely check the first five yourself. The last one is a job for a technician, or a sign it's time to replace the microwave.
 
 <figure><img src="/images/posts/microwave-not-heating-safe-zone.svg" alt="Diagram of a microwave: the settings, door, door seal, outlet and vents on the outside are marked safe to check; the cabinet interior holding the magnetron, high-voltage capacitor, diode and transformer is marked never open" width="640" height="420" loading="lazy" /><figcaption>Everything on the outside is safe to check. Never remove the outer cabinet.</figcaption></figure>
 
@@ -46,7 +51,7 @@ The common causes are **demo mode or a low power level, a door that isn't closin
 
 <figure><img src="/images/posts/microwave-not-heating-flow.svg" alt="Flowchart: check the display for demo or lock, then heat a cup of water on high for one minute; if it won't start check the door and outlet; if it runs but the water stays cold it needs a technician; if the water gets hot check power level and cookware" width="640" height="440" loading="lazy" /><figcaption>The water test tells you whether the microwave makes heat at all.</figcaption></figure>
 
-1. **Look at the display.** Does it say DEMO, show a lock symbol, or show a power level other than high? Fix that first (causes 1 and 2).
+1. **Look at the display.** Does it say DEMO, D, LOC or L, show a padlock, or show a power level other than high? Fix that first (causes 1 and 2).
 2. **Do the water test.** Put about 1 cup of water in a microwave-safe mug or glass measuring cup. Heat it on **high for 1 minute**.
 3. **Feel the water carefully.** It should be clearly hot. If it's cold or barely warm, the microwave isn't producing heat.
 4. **Note what else happens.**
@@ -56,23 +61,32 @@ The common causes are **demo mode or a low power level, a door that isn't closin
 
 ## 1. Demo mode or child lock is on
 
-Many microwaves have a **demo mode** for showroom floors. In demo mode, the light, fan and turntable work and the timer counts down, but the microwave produces no heat. It can be switched on by accident with a button combination, or after a power outage on some models.
+Many microwaves have a **demo mode** for showroom floors. In demo mode, the light, fan and turntable work and the timer counts down, but the magnetron never switches on, so nothing heats. It can be switched on by accident with a button combination. On Samsung models, a timer that counts down much faster than normal is a giveaway.
 
-A **child lock** (control lock) stops the microwave from starting at all, and may show a lock symbol or a short message on the display.
+A **child lock** (control lock) stops the microwave from starting at all. Whirlpool models, for example, show "LOC", "L" or a padlock icon when it's on.
 
-**Fix:**
+**Fix:** use the steps for your brand below. Unplugging the microwave usually does **not** clear demo mode.
 
-- Look for "DEMO", "D" or a lock symbol on the display.
-- Look up how to exit demo mode or unlock the controls in your owner's manual. It's often a held button or a short key sequence, but it varies by brand, so follow your manual.
-- Unplugging for a minute can reset some displays, but it doesn't clear demo mode on every model.
+| Brand | What you see | How to turn it off |
+|---|---|---|
+| GE (select countertop models with 0 to 9 pads) | Runs with no heat | Power off for 1 minute. Within 1 to 2 minutes of power-up, before setting the clock, hold **POWER LEVEL** and **0** together for 3 seconds |
+| Samsung | Timer counts down very fast | On models with an **Options** or **My Settings** button, set option **6** to **2**. Otherwise follow your manual |
+| Panasonic | "D" or "DEMO MODE PRESS ANY KEY" | The key sequence differs by model. Many use **Power Level**, then **Start** 4 times, then **Stop/Reset** 4 times. Check Panasonic's support site or your manual for yours |
+| Whirlpool, KitchenAid, Maytag | LOC, L or padlock (control lock) | Control lock: follow the lock steps in your manual. Demo mode: see the owner's manual |
 
-## 2. Power level set too low
+If your manual doesn't mention demo mode but the timer still races with no heat, the control needs service.
+
+## 2. Timer mode, Delay Start or a low power level
+
+Many microwaves have a **kitchen timer** (often a Timer or Kitchen Timer pad) that counts down without cooking. It's easy to press by mistake, and the display looks almost the same as a normal cook. Some models also have **Delay Start**, which waits before it begins.
 
 If someone used a low power setting for defrosting or softening butter, some models remember it. At 10 to 30 percent power, the microwave cycles on and off and food heats slowly.
 
 **Fix:**
 
-- Clear the settings and start a fresh cook on **high** (full) power.
+- Press Stop/Cancel to clear everything, then set a normal cook time and press Start. On many models, a full-power cook is just the number pads and Start; to change power, press Power Level (or Cook Power) after the time and enter a level.
+- If a Delay Start or timer indicator shows, cancel it and start again.
+- Make sure the power level is **high** (full, or 100%).
 - Check whether a sensor or auto-cook program is selected. These choose their own power and time.
 - Large, dense or frozen foods take longer. Stir or rotate halfway through, and use the defrost setting for frozen food.
 
@@ -80,8 +94,11 @@ If someone used a low power setting for defrosting or softening butter, some mod
 
 A microwave has several **door switches** (interlocks) that stop it running while the door is open. If the door doesn't close fully, or the latch hooks don't press the switches, the microwave may not start or may stop partway.
 
+A sign of a switch problem: the inside light stays on with the door shut, or doesn't come on when you open it.
+
 **Fix (outside only):**
 
+- **New microwave?** Remove any shipping spacer or packing material from inside the door and the cavity.
 - Close the door firmly. Check that nothing is caught in it and that food spills aren't keeping it from sealing.
 - Look at the latch hooks on the door. If one is broken, bent or loose, the switches can't engage.
 - Clean the door edge and the inner frame with a damp cloth and mild soap.
@@ -104,9 +121,10 @@ Microwaves have built-in protection that can shut them off if they overheat. Blo
 
 **Fix:**
 
-- Make sure the vents on the sides, top or back aren't blocked. Leave the clearance your manual asks for.
+- Make sure the vents on the sides, top or back aren't blocked. Leave the clearance your manual asks for on the left, right, top and back. Too little space can stop heating or make it weak.
+- **Over-the-range model that never heated since it was installed?** Check the vent setup against the installation instructions, or have the installer check it.
 - Let the microwave cool for 30 minutes if it stopped during a long cook, then try the water test again.
-- Use containers marked microwave-safe. [Never use metal](https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens) or dishes with metal trim, which can cause sparks.
+- Use containers marked microwave-safe. [Never use metal](https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens) or dishes with metal trim, which can cause sparks. If you see flashes inside, see [why a microwave is sparking](/appliances/microwave-sparking/).
 
 ## 6. Failed high-voltage parts (magnetron, diode, capacitor)
 
@@ -127,6 +145,7 @@ If the display is blank and nothing happens:
 - Check that it's plugged in firmly and that the outlet works (cause 4).
 - Check the breaker panel and any GFCI outlets on the kitchen counter. A tripped GFCI can cut power to other outlets on the same circuit.
 - Unplug it for a minute, then plug it back in.
+- If the display shows an error code instead of going blank, look it up in your manual. Our guide to [reading appliance error codes](/appliances/how-to-read-appliance-error-codes/) explains where to find them.
 - If the outlet works and the microwave is still dead, an internal fuse, door switch or control board has likely failed. These are behind the cabinet, so call a technician or replace the unit.
 
 ## Repair or replace?

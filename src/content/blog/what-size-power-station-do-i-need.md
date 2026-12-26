@@ -1,9 +1,10 @@
 ---
-title: "What Size Portable Power Station Do I Need for a Power Outage?"
+title: "What Size Power Station Do I Need for a Power Outage?"
 description: "Size a portable power station for a power outage: add up running watts, check surge, estimate watt-hours and allow for inverter losses, with a worked example."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: solar-power
 subcategory: portable-power-stations
 tags: [power station, power outage, battery backup, solar generator, watt-hours, refrigerator]
@@ -27,13 +28,19 @@ faq:
     a: "Multiply the rating by about 0.85 to allow for inverter losses, then divide by the watts you're using. A 1,000 Wh station gives roughly 850 Wh of usable AC power, so about 8 hours at 100 W or about 4 hours at 200 W. Real results vary by model and temperature."
   - q: "Can I plug a power station into a wall outlet to power my house?"
     a: "No. Never backfeed your home through an outlet with a double-male cord. It can energize utility lines and injure line workers, and it can overload your home's wiring. To power house circuits, have a licensed electrician install a transfer switch or a power inlet with an interlock."
+  - q: "Is a 1,000 Wh power station enough for a power outage?"
+    a: "For phones, lights, a laptop and your internet overnight, usually yes. It gives about 850 Wh of usable AC power. It can also run a typical full-size fridge for roughly half a day, but not a fridge plus everything else for 24 hours. For that, look at 2,000 to 3,000 Wh or plan to recharge."
+  - q: "What size power station do I need for a CPAP?"
+    a: "Multiply the CPAP's watts by your hours of sleep and divide by 0.85. A machine drawing 30 to 60 W for 8 hours needs roughly 300 to 560 Wh per night. Using the humidifier raises that a lot. Turning it off, or using the maker's DC cable, lowers it. Ask your CPAP maker for its battery guidance."
+  - q: "What size power station do I need for 3 days?"
+    a: "Add up one day of watt-hours, multiply by 3 and divide by 0.85. A modest list of about 1,100 Wh a day (fridge, router, lights, phones) needs about 3,900 Wh. A smaller station plus solar panels or an expansion battery can cover the same outage."
   - q: "Can a power station run a well pump or central AC?"
     a: "Many well pumps and central air conditioners run on 240 V and have large startup surges. Most portable power stations only supply 120 V, so they can't run these. A few larger systems can, but they need an electrician to connect them properly."
   - q: "Is it safe to use a power station indoors?"
     a: "Yes. Battery power stations don't burn fuel, so they make no carbon monoxide, unlike gas generators. Keep them dry, give the vents space, and follow the manufacturer's charging and temperature limits."
 ---
 
-A portable power station is a big rechargeable battery with built-in outlets. To size one for a power outage you need two numbers: **how many watts** your devices draw at once, and **how many watt-hours** they use over the time you need them to run.
+For a typical outage, a station of about **1,000 Wh** keeps a router, lights, phones and a laptop going overnight, while keeping a full-size fridge running for 24 hours takes roughly **2,000 to 3,000 Wh** plus a surge rating above the fridge's startup draw. To size one exactly you need two numbers: **how many watts** your devices draw at once, and **how many watt-hours** they use over the time you need them to run.
 
 Most people get it wrong in one of two ways: they buy a station that **can't handle the startup surge** of a fridge or pump, or one with **too little battery** to last the night. These steps take care of both.
 
@@ -47,6 +54,20 @@ Most people get it wrong in one of two ways: they buy a station that **can't han
 2. **Add the running watts** of everything that might run at the same moment. This sets the minimum **output rating** (W).
 3. **Find the biggest startup surge** (usually a fridge or pump). This sets the minimum **surge rating**.
 4. **Multiply watts by hours** for each item and add them up. Divide by 0.85. This sets the minimum **battery capacity** (Wh).
+
+## Quick size chart: what each size can run
+
+Check it against your own numbers. It assumes about 85% of the rated capacity reaches your AC devices, a 20 W router and modem, and a fridge that uses about 1.4 kWh a day (the example in step 7).
+
+| Station size | Usable AC energy | Realistic outage use |
+| --- | --- | --- |
+| 300 to 500 Wh | about 250 to 425 Wh | Phones, LED lights and a router and modem for 12 to 20 hours. Not a fridge. |
+| About 1,000 Wh | about 850 Wh | Router, lights, phones and a laptop overnight, or a fridge alone for roughly 14 hours |
+| About 2,000 Wh | about 1,700 Wh | A fridge alone for about a day, or a fridge plus small electronics through one night |
+| 3,000 to 4,000 Wh | about 2,550 to 3,400 Wh | The full 24-hour plan in step 7 (fridge, internet, laptop, lights, phones) with room to spare |
+| 5,000 Wh or more | about 4,250 Wh or more | Nearly two days of that plan, or longer with solar. Larger units are often expandable and on wheels. |
+
+Stations under about 1,000 Wh are easy to carry. Units of 2,000 Wh and up often weigh around 40 lb or more, so think about where it will sit and how you'll move it.
 
 ## 1. Learn the difference between watts and watt-hours
 
@@ -78,7 +99,7 @@ The figures below are **typical approximate ranges only**. Your appliances may b
 | Coffee maker | 600 to 1,200 W | None |
 | Space heater | Up to 1,500 W | None |
 
-If a label lists amps and volts instead of watts, multiply them, or use this [amps to watts calculator](https://zentacalculator.com/electrical/amps-to-watts/).
+If a label lists amps and volts instead of watts, multiply them, or use this [amps to watts calculator](https://zentacalculator.com/electrical/amps-to-watts/). Nameplate figures are maximums, so the result is usually higher than what the device draws most of the time. That gives you a safe margin for output watts, but it can make your watt-hour total look bigger than it really is.
 
 If someone in your home relies on powered medical equipment, ask the device maker or your provider about battery runtime and backup options too.
 
@@ -107,13 +128,17 @@ Now work out how much energy you'll use. For each device:
 
 Be realistic about hours. Lights run in the evening, a laptop maybe a few hours, a router all day.
 
-A fridge is the tricky one, because its compressor cycles on and off. The best guide is the yellow **EnergyGuide label** (or the spec sheet), which lists estimated **kWh per year**. Divide by 365 for a daily figure. Many modern fridges land around 1 to 2 kWh per day. Keep the doors closed during an outage and it will use less.
+A fridge is the tricky one, because its compressor cycles on and off. The best guide is the yellow **EnergyGuide label** (or the spec sheet), which lists estimated **kWh per year**. Divide by 365 for a daily figure. Many modern fridges land around 1 to 2 kWh per day. Keep the doors closed during an outage and it will use less. A fridge in a hot garage, an older side-by-side or a nearly empty fridge will use more, so size for your worst case.
+
+Closed doors also buy you time: an unopened fridge [keeps food cold for about 4 hours](https://www.fda.gov/food/emergencies/power-outages-key-tips-consumers-about-food-safety) with no power at all. For short outages, you may not need to put it on the station right away.
+
+**Planning for more than one day?** Multiply your daily total by the number of days. Three days of a 1,100 Wh daily list is 3,300 Wh before losses, or about 3,900 Wh of battery. If that's more than you want to buy, plan to recharge (step 8) instead.
 
 ## 6. Allow for inverter losses
 
 Turning the battery's DC power into 120 V AC wastes some energy as heat. Most power station inverters are roughly **85 to 90% efficient**, and the station itself uses a little power just to stay on.
 
-**Fix:** Divide your total watt-hours by **0.85** to get the battery size you need. If you can charge phones and laptops from the USB or USB-C ports instead of the AC outlets, you skip some of that loss.
+**Fix:** Divide your total watt-hours by **0.85** to get the battery size you need. If you can charge phones and laptops from the USB or USB-C ports instead of the AC outlets, you skip some of that loss. Turn the AC output off when nothing needs it, because the inverter draws power just by being on.
 
 You can check your runtime numbers with this [inverter battery backup calculator](https://zentacalculator.com/everyday-life/inverter-battery-backup/).
 
@@ -147,7 +172,19 @@ Long outages need a recharge plan. Most stations can charge from a wall outlet, 
 - **Rough planning:** 400 W of panels × 5 sun hours × 0.75 for real-world losses ≈ 1,500 Wh on a good day. That could cover a fridge but not much more.
 - Point panels at the sun, keep them out of shade, and move them during the day if you can.
 
-## 9. Use it safely
+## 9. Compare battery type and features
+
+Two stations with the same watt-hours can suit an outage very differently. Check the spec sheet for:
+
+- **Battery chemistry.** LiFePO4 (LFP) batteries are rated for far more charge cycles than older NMC lithium-ion packs, and most new stations use them. They're a little heavier for the same capacity.
+- **Expansion batteries.** Some stations accept add-on batteries. Buying a mid-size unit you can expand later is often cheaper than buying the largest one up front.
+- **UPS or pass-through mode.** If a CPAP, router or desktop PC must not blink off when the grid drops, look for a UPS mode and its listed switchover time in milliseconds. If it isn't listed, don't assume it.
+- **Outlets.** Count the AC outlets, and check for a 30 A RV outlet or 120/240 V output if you plan to connect to a home inlet later.
+- **Recharge speed.** A station that refills from the wall in an hour or two is handy when power comes and goes during a storm.
+
+See [how long home battery backup lasts](/solar-power/home-battery-backup-runtime/) for runtime math on larger systems.
+
+## 10. Use it safely
 
 - **Never backfeed your house.** Don't plug a power station (or generator) into a wall outlet with a double-male cord. It can [energize utility lines and injure line workers](https://archive.cdc.gov/www_cdc_gov/disasters/poweroutage/workersafety.html), and it bypasses your breakers.
 - Run devices from the station's own outlets with properly rated extension cords. Don't chain several cords together.
@@ -157,7 +194,7 @@ Long outages need a recharge plan. Most stations can charge from a wall outlet, 
 
 ## Need to power whole circuits or the whole house?
 
-If you want to run hardwired loads like a furnace blower or a well pump, or power circuits through your panel, the station must connect through a **transfer switch** or a **power inlet box with an interlock kit**. This keeps your home disconnected from the grid while the station feeds it.
+If you want to run hardwired loads like a furnace blower or a well pump, or power circuits through your panel, the station must connect through a **transfer switch** or a **power inlet box with an interlock kit**. This keeps your home disconnected from the grid while the station feeds it. Our [transfer switch guide](/electrical/generator-transfer-switch-explained/) explains the options.
 
 Some larger power stations and home battery systems are designed for this. It needs a **licensed electrician**, and often a permit, to install. For whole-home backup, a permanently installed home battery or standby generator may suit you better than a portable unit.
 

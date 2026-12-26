@@ -1,9 +1,10 @@
 ---
-title: "No Hot Water? Water Heater Troubleshooting"
-description: "No hot water at home? Check the breaker, reset button and elements on electric heaters, the pilot and gas valve on gas, and error codes on tankless units."
+title: "No Hot Water? 8 Water Heater Causes and Fixes"
+description: "No hot water in the house? Check the breaker and red reset button on electric heaters, the pilot, gas valve and status light on gas, and codes on tankless."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: appliances
 subcategory: water-heaters
 tags: [water heater, no hot water, pilot light, reset button, heating element, tankless, sediment]
@@ -27,14 +28,18 @@ faq:
   - q: "What temperature should my water heater be set to?"
     a: "120°F is a commonly recommended setting. It gives enough hot water for most homes, saves energy and lowers the risk of scalding. Check your manual before going higher."
   - q: "How long does it take a water heater to heat up?"
-    a: "It depends on the tank size, the heater's power and how cold the incoming water is. Gas heaters usually recover faster than electric ones."
+    a: "It depends on the tank size, the heater's power and how cold the incoming water is. Gas heaters usually recover faster than electric ones. In winter, colder incoming water makes every tank take longer."
+  - q: "Why is there hot water at the sink but not in the shower?"
+    a: "The water heater is working, so the problem is the shower valve. A worn cartridge or an anti-scald limit stop set too low keeps the valve from opening fully to the hot side. Adjusting the stop or replacing the cartridge usually fixes it."
+  - q: "What does the blinking light on my gas water heater mean?"
+    a: "Many newer gas heaters have an electronic gas control with a status light. On many A.O. Smith models, one short flash every 3 seconds means the pilot is lit and the control is working. Other flash patterns are fault codes listed on the label or in your manual. No light at all usually means the pilot is out."
   - q: "What should I do if I smell gas near my water heater?"
     a: "Leave the house right away. Don't switch lights or appliances on or off, light anything or use a phone inside. Once you're outside, call your gas company's emergency line or 911."
   - q: "How often should I flush my water heater?"
     a: "Many manufacturers recommend flushing a tank heater about once a year, and more often with hard water. Your manual gives the schedule and steps for your model."
 ---
 
-No hot water is a problem you notice fast, usually in the shower. Luckily, many causes are simple: a tripped breaker, a pilot light that went out or a setting that got bumped.
+No hot water from every tap means your water heater has lost its heat source: usually a tripped breaker or red reset button on an electric tank, a pilot that went out on a gas tank, or an error code on a tankless unit. If only one shower or faucet runs cold, the heater is fine and the problem is in that fixture.
 
 What to check depends on your heater. On **electric** tanks, start with **the breaker, the high-limit reset button and the heating elements**. On **gas** tanks, check **the pilot or igniter, the gas valve and the thermocouple**. On **tankless** units, start with **the error code and the water flow**.
 
@@ -95,8 +100,10 @@ Older and many standard gas tanks use a small **standing pilot flame** that ligh
 
 - Find the **lighting instructions label** on the tank. Follow it exactly. It usually tells you to turn the control to OFF, wait a set time for gas to clear, then turn it to PILOT, hold it down and press the igniter.
 - Many newer gas heaters have a sealed combustion chamber. Don't try to light them with a match unless the label says to.
+- **Check the status light** on electronic gas controls. On many A.O. Smith standard gas models, a single flash every 3 seconds means the pilot is lit and the control is working, a faster or repeating pattern is a fault code (look it up on the label or in the manual), and no light means the pilot is out. If the pilot lights but the light stays dark, firmly reseat the wire connectors on the control, pulling on the plug, not the wires.
+- Some of these models also have a **thermal switch with its own reset button**. It trips when the burner isn't getting enough combustion air. After pressing it, clean the air intake filter or flame arrestor as your manual describes. If it keeps tripping, have a pro check the venting.
 - On electronic ignition models, make sure the unit is plugged in and the outlet works. Check for a blinking status light and look up its meaning in the manual.
-- If the pilot keeps going out, see cause 5.
+- If the pilot keeps going out, see cause 5 and our full guide to [a water heater pilot light that keeps going out](/appliances/water-heater-pilot-light-out/).
 
 ## 5. Gas valve, gas supply or thermocouple (gas)
 
@@ -117,7 +124,7 @@ Tankless heaters only fire when enough water flows through them. They also show 
 
 **Fix:**
 
-- Look up the exact code in your owner's manual or on the maker's website. Codes differ between brands, so don't guess.
+- Look up the exact code in your owner's manual or on the maker's website. Codes differ between brands, so don't guess. Our [tankless water heater not heating guide](/appliances/tankless-water-heater-not-heating/) covers the common ones.
 - Make sure the unit has power. Most gas tankless heaters also need 120 V for their controls and fan.
 - Open the hot tap wider. A very low flow, like a slow trickle, may not be enough to turn the heater on.
 - Clean the inlet water filter screen, if your model has one. Your manual shows where it is.
@@ -149,6 +156,16 @@ If the water is warm but not hot, the thermostat may be set too low or may have 
 - **Electric:** the thermostats are behind the access panels. [Turn off the breaker](https://basc.pnnl.gov/diy-guides/check-water-heater-temperature) before adjusting them, and set the upper and lower thermostats to the same setting.
 - **120°F** is a commonly recommended setting. It's hot enough for most homes and [lowers the risk of scalding](https://www.energy.gov/node/3520390). Wait a few hours, then check the temperature at a tap with a thermometer.
 - If you often run out, your tank may be too small for your household. A bigger tank or a different heater type may help. To estimate how long your tank takes to reheat, try this [water heater time calculator](https://zentacalculator.com/other/water-heater-time/).
+
+## No hot water after a new install or in cold weather?
+
+A few causes don't fit the usual list. Manufacturers such as GE Appliances list these in their own troubleshooting charts:
+
+- **Reversed water connections.** If a new heater was piped with hot and cold swapped, you get lukewarm water that runs out fast. A plumber needs to correct the piping.
+- **Colder incoming water in winter.** The tank takes longer to heat and the hot runs out sooner. Turn the setting up slightly and insulate exposed hot pipes, especially on outside walls.
+- **A faucet left open or leaking.** A dripping hot tap or a running fixture keeps drawing hot water. Close every tap and check for leaks.
+- **Recirculation pump set too high.** If your home has one, a flow rate that's too high can cool the tank. Check its settings.
+- **Power cut or storm.** After an outage, check the breaker and, on gas units with electronic controls or a power vent fan, that the outlet has power.
 
 ## Hot water at some taps but not others?
 

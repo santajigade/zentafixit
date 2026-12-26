@@ -4,6 +4,7 @@ description: "The basic tool kit every homeowner needs: which hand tools, power 
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: tools
 subcategory: tool-buying-guides
 tags: [tool-kit, hand-tools, cordless-drill, voltage-tester, multimeter, homeowner, buying-guide]
@@ -18,6 +19,7 @@ symptoms:
   - { label: "Do I need a cordless drill?", to: "5-a-cordless-drill" }
   - { label: "Hanging shelves or a TV?", to: "6-a-stud-finder" }
   - { label: "Which electrical testers?", to: "7-a-non-contact-voltage-tester-and-a-multimeter" }
+  - { label: "Plunger, ladder and extras?", to: "9-a-plunger-a-step-ladder-and-fix-it-extras" }
   - { label: "How much should I spend?", to: "where-to-spend-and-where-to-save" }
 faq:
   - q: "What tools should every homeowner have?"
@@ -30,9 +32,13 @@ faq:
     a: "For basic jobs, a non-contact voltage tester is the quick first check. A multimeter tells you the actual voltage, tests batteries and fuses and is a more reliable way to confirm a circuit is dead. Many homeowners end up wanting both."
   - q: "What safety gear should be in a basic tool kit?"
     a: "At minimum, safety glasses marked ANSI Z87.1. Work gloves, hearing protection for loud power tools and a dust mask for sanding or drilling drywall are good additions."
+  - q: "Do I need an impact driver as well as a drill?"
+    a: "Not at first. A drill/driver with an adjustable clutch handles most household screws and all your drilling. An impact driver is worth adding if you build decks, fences or furniture and drive many long screws, since it does that with less effort and wrist strain."
+  - q: "Which plunger should a homeowner buy first?"
+    a: "Get a flange plunger for toilets. Its soft extension seals in the curved toilet drain. A flat cup plunger works better on sinks and tubs. Many homes keep one of each, stored separately for hygiene."
 ---
 
-You don't need a garage full of tools to handle most jobs around the house. A **small set of good hand tools**, a **cordless drill** and a couple of **electrical testers** cover hanging pictures, tightening loose hinges, assembling furniture, swapping a light fixture and most of the fixes on this site.
+The first tools every homeowner should buy are a **screwdriver set, a 25-foot tape measure, a claw hammer, pliers, an adjustable wrench, a utility knife, a flashlight and safety glasses**. Add a **cordless drill**, a level, a stud finder, a plunger and a couple of **electrical testers** next, and you can handle hanging pictures, tightening loose hinges, assembling furniture, clearing a clogged toilet and most of the fixes on this site.
 
 The trick is to **buy the everyday tools first**, choose decent quality for the ones you'll use most and add specialty tools only when a real job calls for them.
 
@@ -46,7 +52,8 @@ The trick is to **buy the everyday tools first**, choose decent quality for the 
 2. **Add a cordless drill** as soon as you start hanging shelves, curtain rods or anything heavy.
 3. **Add a level and a stud finder** before you mount anything on a wall.
 4. **Add electrical testers** before you change an outlet, switch or light fixture.
-5. **Keep it all in one place**, such as a toolbox or tool bag, so you're not hunting for a screwdriver mid-job.
+5. **Add a plunger and a step ladder** in the first week. Clogs and burned-out ceiling bulbs don't wait for a shopping trip.
+6. **Keep it all in one place**, such as a toolbox or tool bag, so you're not hunting for a screwdriver mid-job.
 
 ## 1. Screwdrivers: the tool you'll use most
 
@@ -136,6 +143,34 @@ If you'll ever replace an outlet, a switch or a light fixture, you need a way to
 
 Good additions: **work gloves**, **hearing protection** for loud power tools and **dust masks** for sanding or drilling drywall.
 
+## 9. A plunger, a step ladder and fix-it extras
+
+These aren't glamorous, but they are the items new homeowners most often wish they had on day one.
+
+**What to buy:**
+
+- A **flange plunger** for toilets (the soft extra lip seals in the toilet drain) and a flat **cup plunger** for sinks and tubs.
+- A **2 or 3-step stepladder** for ceiling lights, smoke alarms and high shelves. Pick one with the [right size and duty rating](https://cdc.gov/niosh/falls/ladder/index.html), printed on its label, for your weight plus what you carry. Never stand on the top step or top cap.
+- A **hex key (Allen wrench) set** in inch and metric sizes for furniture, faucet handles and towel bars. A 1/4 inch hex key also frees many jammed garbage disposals.
+- A **caulk gun** and a **2-inch putty knife** for resealing tubs, sinks and windows and for patching small holes in drywall.
+- A small **pry bar** for lifting trim, pulling stubborn nails and opening stuck windows.
+- Later, a **socket set** with a ratchet in SAE and metric sizes. It's faster than an adjustable wrench on bed frames, lawn equipment and appliance feet.
+
+**Supplies to keep on hand:** an assortment of wood screws, drywall anchors and picture hangers, duct tape, painter's tape, electrical tape, spare batteries for smoke alarms and testers, and a heavy-duty extension cord labeled for outdoor use if you work outside.
+
+## Which tools for common first jobs
+
+| Job | Tools you'll use |
+| --- | --- |
+| Hang a heavy shelf or TV mount | Stud finder, cordless drill and bits, level, tape measure, screwdriver |
+| Assemble flat-pack furniture | Screwdriver or drill/driver, hex keys, rubber mallet or hammer |
+| Clear a clogged toilet or sink | Flange or cup plunger, rubber gloves, bucket and towels |
+| Replace a light fixture or outlet | Non-contact voltage tester, multimeter, screwdrivers, wire stripper, step ladder |
+| Reseal a tub or sink | Utility knife, putty knife, caulk gun, painter's tape |
+| Tighten a loose drain under a sink | Tongue-and-groove pliers, flashlight, bucket |
+
+**Know your shutoffs too.** Tools help most in an emergency when you already know [how to shut off the water to your house](/plumbing/how-to-shut-off-water-to-house/) and which breaker controls which room. A clearly [labeled breaker panel](/electrical/breaker-panel-labels/) saves guesswork every time you work on a light or an outlet.
+
 ## Where to spend and where to save
 
 - **Spend more** on the tools you'll use most and that affect safety or results: screwdrivers, the tape measure, the cordless drill and your electrical testers.
@@ -149,7 +184,7 @@ Skip these until a real job needs them, then decide whether to buy or rent:
 
 - Circular saws, miter saws and other large power tools.
 - Specialty plumbing tools such as a basin wrench or a drain snake.
-- Ladders taller than a step stool, unless you already need one for gutters or ceiling fixtures.
+- Extension ladders and stepladders taller than about 3 steps, unless you already need one for gutters, high ceilings or ceiling fans.
 
 ## When to call a pro
 

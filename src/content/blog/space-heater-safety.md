@@ -1,9 +1,10 @@
 ---
-title: "Space Heater Safety: How to Use One Safely"
-description: "How to use a space heater safely this winter: where to put it, how to plug it in, the safety features to look for and the warning signs to stop using it."
+title: "Space Heater Safety Tips: How to Use One Safely"
+description: "Space heater safety tips: keep 3 feet clear, plug into a wall outlet, turn it off at night, pick tip-over and overheat shutoff, and know when to stop using it."
 pubDate: 2026-12-02
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-02
+updatedDate: 2026-12-26
 category: home-safety
 subcategory: fire-safety
 tags: [space heater, fire safety, winter, extension cord, carbon monoxide, electric heater, tip-over switch]
@@ -33,11 +34,17 @@ faq:
     a: "Only if the heater is specifically made and labeled for indoor use, and you follow its ventilation rules. Never use outdoor or camping heaters inside. Fuel-burning heaters can produce carbon monoxide, so you need working CO alarms. Some areas restrict indoor use of unvented fuel heaters, so check local rules."
   - q: "Why does my space heater keep tripping the breaker?"
     a: "A 1,500 W heater uses most of a standard 15 amp circuit. Running another heater, a microwave, a hair dryer or a vacuum on the same circuit can overload it. Move the heater to an outlet on a different circuit."
+  - q: "Is a space heater safe in a child's or baby's room?"
+    a: "Not while the child sleeps. The CPSC advises never leaving a heater on while you sleep or placing one close to a sleeping person, and keeping children away from heaters. Warm the room before bedtime, then switch the heater off and unplug it."
+  - q: "Do electric space heaters give off carbon monoxide?"
+    a: "No. Electric heaters don't burn fuel, so they don't make carbon monoxide. Their main risks are fire and overloaded cords or outlets. Propane, kerosene and gas heaters burn fuel and can produce carbon monoxide, so they need CO alarms and proper ventilation."
 ---
 
-A space heater is a quick way to warm a cold room, but it needs more care than most appliances. It puts a lot of heat into a small area and draws a heavy, steady current from the outlet. Most problems come from **things too close to the heater**, **extension cords or power strips**, and **heaters left running unattended**.
+To use a space heater safely, keep it **3 feet** from anything that can burn, plug it **directly into a wall outlet**, and **turn it off** when you leave the room or go to sleep. Choose a model with tip-over and overheat shutoff and a UL, ETL or CSA mark, and keep working smoke alarms nearby.
 
-The good news is that the rules are simple. **Buy a heater with tip-over and overheat shutoff**, **plug it straight into a wall outlet**, **keep 3 feet clear**, and **turn it off when you leave or sleep**. Fuel-burning heaters add one more: **carbon monoxide**.
+A space heater puts a lot of heat into a small area and draws a heavy, steady current from the outlet. Most problems come from **things too close to the heater**, **extension cords or power strips**, and **heaters left running unattended**.
+
+Fuel-burning heaters add one more risk: **carbon monoxide**. The sections below cover each rule, plus the warning signs that mean a heater should go.
 
 <figure><img src="/images/posts/space-heater-safety-clear-zone.svg" alt="Top-down view of a room corner: a space heater plugged directly into a wall outlet with a dashed 3 foot clear zone around it; a bed, curtains and a sofa sit outside the zone, and a power strip and extension cord are crossed out" width="640" height="420" loading="lazy" /><figcaption>Wall outlet, hard floor, and a 3 foot clear zone on every side.</figcaption></figure>
 
@@ -51,7 +58,7 @@ The good news is that the rules are simple. **Buy a heater with tip-over and ove
 2. **Inspect the cord and plug.** No cracks, frayed spots, melted plastic or loose blades.
 3. **Pick the spot.** A hard, level floor, out of walkways, with 3 feet clear on every side.
 4. **Use a wall outlet** that isn't already powering another heater or a big appliance.
-5. **Test your smoke alarm.** If the heater burns fuel, test your CO alarm too.
+5. **Test your smoke alarm.** The CPSC advises a smoke alarm on every level and inside every bedroom. If the heater burns fuel, test your CO alarm too.
 
 ## 1. Choose a heater with built-in safety features
 
@@ -65,6 +72,17 @@ The heater itself matters. Look for:
 
 Ceramic, oil-filled radiator and infrared heaters are all common. None is fire-proof, so the same rules apply to every type. If your heater is old and lacks tip-over or overheat shutoff, consider replacing it.
 
+Fuel-burning heaters have their own safety devices. Check for these before you buy or use one:
+
+| Heater type | Safety feature to look for | Main extra risk |
+| --- | --- | --- |
+| Electric (ceramic, oil-filled, infrared) | Tip-over switch, overheat shutoff, guard over the element | Fire from things too close; overloaded cords and outlets |
+| Kerosene | Automatic tip-over cutoff; use only 1-K kerosene, never gasoline | Flare-up fires, carbon monoxide and other fumes |
+| Unvented gas or propane | Oxygen depletion sensor (ODS) that shuts it off as oxygen drops | Carbon monoxide |
+| Vented gas | Spill switch or thermal shutoff if venting fails; professional install | Carbon monoxide if the vent is blocked |
+
+If you live in a manufactured or mobile home, use only heating equipment designed for mobile homes.
+
 ## 2. Plug it straight into a wall outlet
 
 Most space heaters are rated about 1,500 W, which draws about **12.5 amps** at 120 V. That's a heavy, steady load. Extension cords and power strips that aren't built for it can **overheat and melt**, even if the heater seems fine.
@@ -76,6 +94,7 @@ Most space heaters are rated about 1,500 W, which draws about **12.5 amps** at 1
 - Plug the heater [**directly into a wall outlet**](https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_portable-heater-fire-safety_flyer.pdf), and push the plug all the way in.
 - Don't run the cord under rugs, carpets or furniture, where heat builds up and damage goes unseen.
 - Don't share the outlet with another high-power appliance.
+- Our [extension cord safety guide](/home-safety/extension-cord-safety/) explains why cords and power strips overheat under heavy loads.
 - If the plug fits loosely or the outlet gets warm, use a different outlet and have that one checked. See [warm or hot outlet](/home-safety/outlet-warm-hot/).
 
 ## 3. Keep 3 feet clear on every side
@@ -86,6 +105,7 @@ Most heater fires start when something that can burn is too close. Keep [at leas
 
 - Measure once with a tape measure so you know what 3 feet looks like.
 - Never dry clothes or shoes on or near a heater.
+- Keep it away from paint, gasoline, solvents and other flammable liquids, so a garage or workshop is a poor spot unless the heater is made for it.
 - Keep kids and pets out of the zone. A play area or a pet bed is not a good spot for a heater.
 
 ## 4. Set it on a hard, level floor
@@ -94,7 +114,7 @@ A heater on a bed, a sofa cushion or a thick rug can tip over or block its own a
 
 **Do this:**
 
-- Place it on a hard, level floor, out of walkways and away from doors where it could be knocked over.
+- Place it on a hard, level floor, out of walkways and away from doors where it could be knocked over. Never let it block an exit you'd need in a fire.
 - Keep the air intake and outlet grilles clear. Vacuum dust off the grilles when the heater is unplugged and cool.
 
 ## 5. Turn it off when you leave or go to sleep
@@ -120,8 +140,11 @@ Kerosene, propane and other fuel-burning heaters burn fuel in your living space.
 **Do this:**
 
 - Use only heaters **made and labeled for indoor use**, and follow their ventilation instructions. Never bring outdoor patio heaters, camping heaters or grills inside.
-- Install **CO alarms** on every level and near sleeping areas, and test them.
-- Use only the fuel the manufacturer specifies, and refuel outdoors with the heater off and cool.
+- Install **CO alarms** on every level and outside each sleeping area, and test them.
+- Use only the fuel the manufacturer specifies (for kerosene heaters, 1-K kerosene), and refuel outdoors with the heater off and cool.
+- With an unvented heater, keep doors open to the rest of the house and follow the maker's instructions for fresh air.
+- Have gas and kerosene heaters inspected every year.
+- Never heat your home with an oven or stove.
 - Some areas restrict indoor use of unvented fuel heaters, so check local rules.
 
 If your CO alarm goes off, get everyone outside and call 911. See [carbon monoxide alarm going off](/home-safety/carbon-monoxide-alarm-going-off/).
@@ -134,6 +157,7 @@ Dust on the element can smell when it burns off and, over time, can be a fire ri
 
 - Before first use each winter, unplug it, vacuum the grilles and check the cord, plug and case.
 - Run it in a room you're in for the first few minutes. A faint dusty smell that fades quickly is common. A strong burning smell is not.
+- Check for frayed or split wires and brown heat marks on the case, plug or outlet. Don't use it until a problem is fixed or the heater is replaced.
 
 ## Warning signs: stop using it now
 
@@ -142,7 +166,7 @@ Unplug the heater and stop using it if you notice:
 - **A hot plug or outlet,** or browned or melted plastic on either.
 - **A burning or melting smell** that doesn't fade after a few minutes.
 - **Sparks, crackling or buzzing** from the heater or outlet.
-- **It doesn't shut off** when tipped over (test on a clear floor) or keeps running past its thermostat setting.
+- **It doesn't shut off** when tipped over (test on a clear floor) or keeps running past its thermostat setting. If it shuts off too often instead, see [space heater keeps shutting off](/hvac/space-heater-keeps-shutting-off/).
 - **The breaker trips** every time it runs, even alone on the circuit.
 - **A damaged cord,** cracked case or loose parts.
 

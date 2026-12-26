@@ -1,9 +1,10 @@
 ---
 title: "Power Outage Checklist: What to Do Before, During and After"
-description: "A power outage checklist for US homes: what to stock before, how to keep food cold and run a generator safely during, and what to check after power returns."
+description: "Power outage checklist for US homes: what to do when the power goes out, what to stock before, how to stay safe and warm during, and what to check after."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: home-safety
 subcategory: storm-and-outage-prep
 tags: [power-outage, storm-prep, generator-safety, food-safety, carbon-monoxide, emergency-kit]
@@ -17,7 +18,8 @@ symptoms:
   - { label: "What should be in my kit?", to: "1-before-build-an-outage-kit" }
   - { label: "How long will my fridge last?", to: "4-during-keep-the-fridge-and-freezer-closed" }
   - { label: "Running a generator safely", to: "5-during-run-a-generator-safely" }
-  - { label: "Is my food still safe?", to: "7-after-check-what-food-is-safe" }
+  - { label: "Is my food still safe?", to: "8-after-check-what-food-is-safe" }
+  - { label: "Too hot or too cold at home", to: "7-during-stay-warm-or-cool-and-in-touch" }
   - { label: "Power's back but some rooms aren't", to: "power-back-but-part-of-the-house-is-still-dead" }
 faq:
   - q: "How long does food last in the fridge during a power outage?"
@@ -30,11 +32,17 @@ faq:
     a: "Yes, unplug computers, TVs, game consoles and other sensitive electronics. When power comes back, it can briefly spike or flicker. Leave one light switched on as a signal, and plug things back in gradually once power is steady."
   - q: "Do I need to reset my breakers after a power outage?"
     a: "Usually not. Most homes come back on by themselves when the utility restores power. If some rooms are still dead, check the panel for a tripped breaker and any GFCI outlets that need resetting."
+  - q: "What should I do with refrigerated medicine like insulin during an outage?"
+    a: "Keep it in a cooler with ice packs and ask your doctor or pharmacist what to do. CDC guidance is to throw away refrigerated medicines after the power has been out for a day or more unless the label says otherwise. If a life depends on the drug, use it until you can get a new supply."
+  - q: "How do I find out when the power will be back?"
+    a: "Report the outage, then check your utility's outage map, app or text alerts, which often show the affected area and an estimated restoration time. Keep a battery or hand-crank radio for local news in case cell service or your phone battery fails."
   - q: "Is it safe to use candles during a power outage?"
     a: "Flashlights and battery lanterns are safer. If you do use candles, keep them in sturdy holders away from anything that can burn, never leave them unattended and put them out before you sleep."
 ---
 
-A power outage is usually just an inconvenience, but a few things turn it into a real danger: **carbon monoxide from a generator or improvised heater**, **spoiled food**, **fires from candles** and **people who depend on powered medical equipment**. A bit of preparation takes care of most of it.
+When the power goes out, check whether it's just your home, report it to your utility, switch to flashlights, keep the fridge and freezer closed and unplug sensitive electronics. Before an outage, stock water, lights, a charged power bank and medicines; after one, check food temperatures and your breaker panel.
+
+Most outages are just an inconvenience, but a few things turn them into a real danger: **carbon monoxide from a generator or improvised heater**, **spoiled food**, **fires from candles**, **extreme heat or cold** and **people who depend on powered medical equipment**.
 
 This checklist runs in three parts: what to have **before** the lights go out, what to do **during** the outage and what to check **after** power comes back.
 
@@ -63,6 +71,17 @@ Put these in one easy-to-find bin or shelf:
 - **A battery or hand-crank radio** for updates if cell service is down.
 - **Shelf-stable food** that needs no cooking, a manual can opener and a first aid kit.
 - **Some cash**, since card readers and ATMs may be down.
+- **A paper list of phone numbers** for family, neighbors, your doctor and your utility, in case your phone dies.
+
+The Red Cross suggests a carry-along kit with **at least 3 days** of supplies and a **stay-at-home supply for 2 weeks** if you can manage it.
+
+**Also before a storm or planned shutoff:**
+
+- **Sign up for alerts** from your utility (outage texts or app) and your local emergency management office.
+- **Keep your car's gas tank at least half full.** Gas station pumps need electricity too.
+- **Find the manual release on your garage door opener** and carry a house key if the garage is how you usually get in.
+- **Plug electronics into surge protectors.** See [power strip vs surge protector](/electrical/power-strip-vs-surge-protector/) for the difference.
+- **Fill the bathtub** or large containers with water for washing and flushing toilets, especially if you're on a well.
 
 ## 2. Before: prepare the fridge and freezer
 
@@ -114,25 +133,49 @@ Portable generators produce **carbon monoxide** fast. It has no color or smell.
 - **Unplug** computers, TVs, consoles, microwaves and anything with a circuit board. Power can come back with a surge or flicker on and off.
 - **Leave one lamp switched on** so you notice when power returns.
 - **Use flashlights instead of candles.** If you use candles, keep them away from curtains, kids and pets and never leave them burning unattended.
-- **Don't heat the home with a [gas oven](https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_heating-your-home_safely_flyer.pdf), stove or outdoor heater.** In cold weather, layer clothing, close off unused rooms and gather in one room.
-- **In hot weather**, stay hydrated, keep blinds closed and check on older neighbors. Go to a cooling center if it gets dangerous.
 - **Garage doors:** most openers have a manual release cord. Check your manual so you know how to use it safely.
-- **Driving:** treat dark traffic signals as an all-way stop.
+- **Driving:** avoid it where you can. Treat dark traffic signals as an all-way stop.
+- **Water:** follow any boil-water or other advisory from local officials. Bottled, boiled or treated water is safe to drink.
 
-## 7. After: check what food is safe
+## 7. During: stay warm or cool and in touch
+
+Heat and cold are the biggest health risks in a long outage, especially for babies, older adults and anyone with a medical condition.
+
+**In cold weather:**
+
+- **Don't heat the home with a [gas oven](https://ready.gov/sites/default/files/2023-12/ready-gov_winterready_heating-your-home_safely_flyer.pdf), stove or outdoor heater.** Layer clothing, close off unused rooms and gather in one room with blankets.
+- **Protect your pipes.** Let a faucet drip slowly on very cold nights. Our guide to [keeping your house warm in a winter outage](/home-safety/keep-house-warm-power-outage/) has more.
+- **Watch for hypothermia.** A body temperature below 95°F needs medical attention right away.
+
+**In hot weather:**
+
+- **Stay on the lowest floor**, keep blinds closed on the sunny side and wear light, loose clothing.
+- **Drink plenty of water** and don't rely on fans alone when it's very hot. Cool showers help.
+- **Go to a cooling center**, library or mall if your home gets dangerously hot.
+
+**Stay in touch:**
+
+- **Let family know you're OK** and check on older neighbors and anyone living alone.
+- **Save your phone battery:** lower the screen brightness, close apps you aren't using and switch on low power mode.
+- **Know when to leave.** If your home gets too hot or too cold, or someone's medical device is running out of battery, go to a friend's home, a hotel or a warming, cooling or charging center.
+
+## 8. After: check what food is safe
 
 1. **Check the thermometers** before you open anything else.
 2. **Throw out perishable food** (meat, poultry, fish, eggs, milk, soft cheese, cooked leftovers) that has been **above 40°F for 2 hours or more**.
 3. **Freezer food** that still has **ice crystals** or reads **40°F or below** can generally be refrozen. Quality may suffer, but it's safe.
 4. **Never taste food** to decide. Spoiled food can look and smell fine. **When in doubt, throw it out.**
-5. **Medicines** that needed refrigeration: ask your pharmacist or doctor before using them.
+5. **Medicines** that needed refrigeration: ask your pharmacist or doctor before using them. The CDC advises throwing out [refrigerated medicines after a day or more](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) without power unless the label says otherwise.
 
-## 8. After: reset breakers and check appliances
+For a full list of which foods to keep or toss, see [is the food in your fridge still safe after an outage](/appliances/fridge-food-after-power-outage/).
+
+## 9. After: reset breakers and check appliances
 
 - **Plug things back in gradually**, starting with the most important, once power has been steady for a few minutes. That avoids a big inrush all at once.
 - **Check the fridge and freezer** are running and cooling back down. Reset clocks and timers.
 - **Check heating and cooling.** Some systems have a short built-in delay before restarting. If yours doesn't come back, check its switch and breaker, then the manual.
 - **Restart your internet** if it doesn't come back on its own: modem first, then router.
+- **Check for surge damage.** Look for electronics that won't power on, and smell for anything burning. Don't use equipment that sat in floodwater.
 - **Refill and recharge** your kit: batteries, power banks, water and fuel.
 
 ## Power back but part of the house is still dead?
@@ -146,7 +189,7 @@ Portable generators produce **carbon monoxide** fast. It has no color or smell.
 
 Call your **utility** (or 911 for danger) if:
 
-- A **power line is down** or sparking. Stay far away and keep others back.
+- A **power line is down** or sparking. Stay at least 35 feet away, keep others back and don't drive over it. If a line falls on your car, stay inside until help arrives.
 - Your home is still out when neighbors have power, or lights are **unusually dim or bright**. That can be a problem on the utility side.
 
 Call a **licensed electrician** if:
@@ -155,3 +198,5 @@ Call a **licensed electrician** if:
 - You smell burning, see scorch marks or an outlet feels warm.
 - Your home **flooded** or water reached outlets, appliances or the panel. Don't turn anything on until it's checked.
 - You want a **transfer switch or interlock** installed for a generator.
+
+If you suspect damage to your gas line, call your gas company. Only a professional should turn the gas back on.

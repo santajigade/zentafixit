@@ -425,3 +425,12 @@ https://support.roku.com/article/360034303013  # soundbar-no-sound
 https://products.geappliances.com/appliance/gea-support-search-content?contentId=15901  # refrigerator-making-noise
 https://www.hp.com/us-en/tech-takes/printers/glossary/ink-subscriptions.html  # printer-not-printing
 https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-ac-voltage-with-a-digital-multimeter  # how-to-test-an-outlet-with-a-multimeter
+https://eero.com/support/articles/where-should-i-place-my-eeros  # mesh-wifi-placement
+https://www.nih.gov/node/29741  # best-thermostat-setting-winter
+https://www.tesla.com/support/energy/powerwall/mobile-app/storm-watch  # home-battery-backup-runtime
+https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html  # power-outage-checklist
+https://www.fda.gov/food/emergencies/power-outages-key-tips-consumers-about-food-safety  # what-size-power-station-do-i-need
+https://www.dell.com/support/kbdoc/en-us/000130867  # laptop-overheating
+https://www.bryant.com/en/us/products/air-conditioners/ac-not-turning-on  # ac-not-turning-on
+https://cdc.gov/niosh/falls/ladder/index.html  # homeowner-tool-kit
+https://producthelp.whirlpool.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading  # how-to-read-appliance-error-codes

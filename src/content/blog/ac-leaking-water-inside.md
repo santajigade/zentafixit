@@ -1,9 +1,10 @@
 ---
-title: "AC Leaking Water Inside? 8 Causes and Fixes"
-description: "Why your air conditioner is leaking water inside the house: a clogged condensate drain, a frozen coil, a cracked pan, a failed pump and more, with safe fixes."
+title: "AC Leaking Water Inside the House? 8 Causes and Fixes"
+description: "AC leaking water inside? Most leaks come from a clogged condensate drain, a frozen coil, a cracked pan or a failed pump. Find which one and fix it safely."
 pubDate: 2026-11-11
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-11
+updatedDate: 2026-12-26
 category: hvac
 subcategory: air-conditioners
 tags: [ac, air conditioner, condensate drain, leak, drain pan, condensate pump, water]
@@ -26,13 +27,19 @@ faq:
     a: "Turn it off until you find the cause. Water can damage floors, ceilings and drywall quickly and can reach wiring near the unit. If the coil is frozen, running it longer makes the ice and the leak worse. Many systems with a float switch will shut themselves off anyway once the pan fills."
   - q: "How do I unclog my AC drain line?"
     a: "Turn the system off, find where the drain line ends outside or at a floor drain, and suck the clog out with a wet/dry shop vacuum held tightly over the pipe end. Then pour about a cup of distilled white vinegar into the access port near the indoor unit to help clear what is left, unless your manual says otherwise."
+  - q: "Why is my AC leaking water after I turn it off?"
+    a: "A little water can keep dripping into the pan for a short while after cooling stops, and that is normal as long as it drains away. A puddle that forms after shutdown usually means ice on the coil is melting faster than the drain can carry it, or the pan or drain line is blocked or cracked. Check the filter and look for ice first."
+  - q: "Can a leaking AC cause mold?"
+    a: "Yes. Standing water in the pan, wet drywall, soaked insulation and damp carpet are all places mold can start, and a musty smell near the unit or vents is a common early sign. Dry the area quickly, fix the leak, and have a pro assess any water that got into walls or ceilings."
   - q: "Why is my AC leaking water only when it's very humid?"
     a: "On humid days the system pulls far more water out of the air. A drain line that is partly clogged, sagging or poorly sloped can keep up on mild days and overflow on muggy ones. Clear and check the line, and look for sweating ducts in hot attics."
   - q: "How much does it cost to fix an AC water leak?"
     a: "Clearing a clogged drain line yourself costs little more than a shop vacuum and some vinegar. Replacing a condensate pump or a float switch is a moderate repair. A rusted primary pan that is built into the coil, or a refrigerant leak that freezes the coil, usually costs much more and needs an HVAC technician."
 ---
 
-An air conditioner makes water as it cools. Humid air passes over the cold indoor coil, moisture condenses on it, drips into a drain pan and flows away through [a condensate drain line](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist). When you see water inside the house, that water has found a different way out.
+An AC leaking water inside the house almost always means the water it pulls out of the air can't leave through its drain. Turn the system off, check for a clogged drain line or ice on the indoor coil, and you'll find the cause in most cases.
+
+That water is normal: humid air passes over the cold indoor coil, moisture condenses on it, drips into a drain pan and flows away through [a condensate drain line](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist). It only becomes a problem when it finds a different way out.
 
 Most indoor leaks come from **a clogged condensate drain line**, **a frozen evaporator coil** that floods the pan as it melts, a **cracked or rusted drain pan**, or a **failed condensate pump**. Less often, the line has come apart, the unit isn't level, or ducts are sweating in a hot attic.
 
@@ -52,9 +59,23 @@ Most indoor leaks come from **a clogged condensate drain line**, **a frozen evap
     - **Pan dry or nearly dry, but water below it?** The pan is cracked or a fitting has come loose (causes 4 and 6).
 5. **Check any small pump box** next to the unit. If it is full and the pump doesn't run when you lift its float, the pump has failed (cause 5).
 
+## Where is the water? What it usually means
+
+| Where you see water | What it usually means | What to do |
+|---|---|---|
+| Puddle around the indoor unit | Clogged drain, cracked pan, failed pump or melting ice | Turn cooling off and work through causes 1 to 5 |
+| Dripping from a pipe over a window or soffit | The secondary drain is working because the main drain is blocked | Clear the primary drain (cause 2) |
+| A little dripping right after the AC stops | Leftover condensate draining from the coil | Normal if it drains away and no puddle forms |
+| Puddle that forms after the AC stops | Ice on the coil is melting or the drain is restricted | Check the filter and look for ice (cause 3) |
+| Ceiling stains, or drips at ceiling vents | Overflow from an attic unit, or sweating ducts | Check the attic unit and ducts (causes 2 and 7) |
+| Water around the outdoor unit of a heat pump in winter | Normal melt from the defrost cycle | Nothing, unless water pools against the house |
+| Water near wiring or the furnace controls | A shock and equipment hazard | Turn power off if you can do so safely and call a technician |
+
+Water from a furnace cabinet in summer is often AC condensate too, since the coil sits on top of the furnace. Our guide to a [furnace leaking water](/hvac/furnace-leaking-water/) covers the heating side.
+
 ## 1. A clogged condensate drain line
 
-This is the most common cause. Over time, dust, algae and slime grow inside the drain line, especially near the trap (the U-shaped bend near the unit). Water backs up into the pan and spills over the edge.
+This is the most common cause. Over time, dust, algae, mold and even spider webs build up inside the drain line, especially near the trap (the U-shaped bend near the unit). Water backs up into the pan and spills over the edge. A musty smell near the unit or a gurgling sound from the line are common early signs.
 
 **Fix:**
 
@@ -63,7 +84,7 @@ This is the most common cause. Over time, dust, algae and slime grow inside the 
 3. Hold a **wet/dry shop vacuum** hose tightly over the pipe end (wrap a rag around the joint to seal it) and run it for a minute or two. You'll often pull out a slug of slime and water.
 4. Find the **access port** on the line near the indoor unit. It is often a capped T-shaped fitting or a small vent pipe.
 5. Pour in about **a cup of distilled white vinegar**, wait about 30 minutes, then flush with water and confirm it drains out the far end. Check your manual first, as some makers recommend plain water only. Never mix vinegar with bleach or other cleaners.
-6. Repeat the vinegar flush every few months during cooling season to help keep algae from coming back.
+6. Repeat the vinegar flush every few months during cooling season to help keep algae from coming back. Our [AC maintenance checklist](/hvac/ac-maintenance-checklist/) shows where this fits in a spring tune-up.
 
 ## 2. The secondary drain is carrying water
 
@@ -119,13 +140,14 @@ Drain line joints can pull apart, especially after other work near the unit, and
 
 ## 7. Sweating ducts or vents
 
-Supply ducts carry very cold air. In a hot, humid attic or crawlspace, water can condense on the outside of a duct or a ceiling vent (register), then drip through the ceiling. This looks like a leak but is not coming from the unit at all.
+Supply ducts carry very cold air. In a hot, humid attic or crawlspace, water can condense on the outside of a duct or a ceiling vent (register), then drip through the ceiling. This looks like a leak but is not coming from the unit at all. Watch for brown rings or bubbling paint around ceiling vents, and metal grilles that bead with water in bathrooms and kitchens.
 
 **Fix:**
 
 - Check attic ducts for missing, torn or wet insulation and gaps at the joints.
 - [Seal duct joints](https://www.energystar.gov/saveathome/heating-cooling/duct-sealing) with foil tape or mastic and replace damaged insulation.
-- If vents themselves drip, it can point to high indoor humidity or low airflow. A technician can check both.
+- Replace a dirty filter and keep furniture and drapes off the vents so air keeps moving.
+- If vents still drip, indoor humidity may be too high or airflow too low. A technician can check both.
 
 ## 8. The unit isn't level
 

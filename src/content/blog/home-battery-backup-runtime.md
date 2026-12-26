@@ -1,9 +1,10 @@
 ---
-title: "Home Battery Backup: How Long Will It Run My House?"
-description: "Estimate how long a home battery will run your house in an outage: kWh vs kW, usable capacity, essential loads, a worked example and solar recharge."
+title: "How Long Will a Home Battery Backup Last in an Outage?"
+description: "A 10 to 15 kWh home battery runs essentials 1 to 2 days, but AC or electric heat only hours. Estimate your runtime with Powerwall, Enphase and Franklin specs."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: solar-power
 subcategory: battery-backup
 tags: [home battery, battery backup, power outage, kwh, essential loads, solar battery]
@@ -29,13 +30,17 @@ faq:
     a: "It's a small subpanel that holds only the circuits you want backed up, like the fridge, some lights, outlets and the furnace fan. The battery powers that panel during an outage, so big loads can't drain it. Some newer systems can back up the whole main panel and manage loads instead."
   - q: "Will my solar panels recharge the battery during an outage?"
     a: "Only if the system is designed for it. Most battery systems paired with solar can recharge in daylight during an outage. Solar without a battery shuts off when the grid goes down. How much it recharges depends on weather, season and how much you're using at the same time."
+  - q: "How long will a Tesla Powerwall run my house?"
+    a: "Tesla's datasheet lists Powerwall 3 at 13.5 kWh and 11.5 kW continuous. At an average 1 kW of essentials that is roughly 12 hours of continuous draw, which often stretches past a day because essentials rarely run flat out. Central AC or a heat pump can cut it to a few hours. Solar recharge in daylight extends it."
+  - q: "Can a home battery run a gas furnace in winter?"
+    a: "Usually yes, and for a long time. A gas furnace needs electricity only for the blower fan, igniter and controls, a few hundred watts while running. Put the furnace circuit on your backed-up panel and add its daily use to your list. Electric furnaces, heat pumps in deep cold and space heaters drain a battery far faster."
   - q: "How many batteries do I need for a whole house?"
     a: "Work out your daily kWh from your electric bill (monthly kWh divided by about 30), decide how many days you want, and divide by one battery's usable capacity. Whole-house backup with AC or electric heat often needs several batteries. Backing up essentials only needs far fewer."
 ---
 
-A home battery stores energy for when the grid goes down. How long it lasts depends on just two things: **how much energy it can deliver (kWh)** and **how fast your house uses it (kW)**. A battery that keeps a fridge, lights and Wi-Fi going for two days can be flat in a few hours if central AC or an electric water heater is running.
+A typical home battery with 10 to 15 kWh of capacity runs **essentials only** (fridge, lights, Wi-Fi, phone charging, a gas furnace fan) for **about one to two days**, but it can be flat in **a few hours** if central AC, a heat pump in deep cold or electric heat is running. Runtime is simply **usable kWh divided by how fast your house uses it (kW)**.
 
-So the honest answer to "how long?" is: it depends on **what you choose to run**. This guide shows how to estimate it for your own home, with a worked example you can copy.
+So the honest answer to "how long?" is: it depends on **what you choose to run**, how full the battery is when the power fails, and whether solar can recharge it. This guide shows how to estimate it for your own home, with real model specs and a worked example you can copy.
 
 <figure><img src="/images/posts/home-battery-backup-runtime-kwh-vs-kw.svg" alt="Diagram comparing a water tank to a battery: tank size is energy in kWh and sets how long it lasts, the tap size is power in kW and sets how much can run at once. Runtime equals usable kWh divided by average kW" width="640" height="400" loading="lazy" /><figcaption>kWh is the size of the tank. kW is how wide the tap opens.</figcaption></figure>
 
@@ -50,6 +55,18 @@ So the honest answer to "how long?" is: it depends on **what you choose to run**
 3. **List the loads** you'll run during an outage and estimate their daily kWh.
 4. **Divide** the battery energy by your daily kWh to get days of backup.
 5. **Check power (kW)**: the biggest loads that run at the same time, plus any startup surge, must fit within the battery's ratings.
+
+## Runtime by battery model
+
+Here are three popular home batteries, using the energy and power figures their makers publish. Runtimes are rough: stated kWh, less the 10 percent planning allowance, divided by a steady load. Real homes don't draw a flat load, so treat these as a floor for planning, not a promise.
+
+| Battery (one unit) | Energy (maker's figure) | Continuous power | At 0.5 kW | At 1 kW | At 3 kW |
+| --- | --- | --- | --- | --- | --- |
+| Tesla Powerwall 3 | 13.5 kWh | 11.5 kW | about 24 h | about 12 h | about 4 h |
+| FranklinWH aPower 2 | 15 kWh | 10 kW | about 27 h | about 13.5 h | about 4.5 h |
+| Enphase IQ Battery 5P | 5.0 kWh usable | 3.84 kVA | about 9 h | about 4.5 h | about 1.5 h |
+
+Sources: Tesla's Powerwall 3 datasheet, FranklinWH's aPower 2 product page and Enphase's IQ Battery 5P datasheet. A load of 0.5 kW is roughly a fridge, lights, internet and a TV averaged over the day. A load of 3 kW is about what a running central AC or a couple of space heaters add. Most of these systems can be stacked: two units roughly double the hours.
 
 ## 1. Know the difference between kWh and kW
 
@@ -67,9 +84,9 @@ Some batteries advertise a total capacity but let you use only part of it, to pr
 Two more things reduce what you actually get:
 
 - **Conversion losses.** Power goes through an inverter to become 120/240 V AC, and some is lost as heat. Taking off about 10 percent is a reasonable planning allowance. Check your spec sheet for the round-trip efficiency.
-- **Backup reserve.** If your battery also cycles daily to save on your bill, it may not be full when an outage starts. Most systems let you set a **backup reserve**, a level it won't go below in normal use. If storms are forecast, raise it.
+- **Backup reserve.** If your battery also cycles daily to save on your bill, it may not be full when an outage starts. Most systems let you set a **backup reserve**, a level it won't go below in normal use. If storms are forecast, raise it to 100 percent in the app. Some systems do this for you: [Tesla's Storm Watch feature](https://www.tesla.com/support/energy/powerwall/mobile-app/storm-watch) lets you keep a low reserve day to day while the battery reacts to severe weather alerts.
 
-Cold also matters. Batteries in an unheated garage in winter may limit output to protect themselves. Check the maker's temperature range.
+Cold also matters. Batteries in an unheated garage or outdoors may limit charging or output to protect themselves. Tesla lists Powerwall 3's operating range as -4°F to 122°F, with output reduced above 104°F, and Enphase lists the IQ Battery 5P as charging from -4°F. Check your own model's range, especially for outdoor installs in the northern states.
 
 ## 3. Choose your essential loads
 
@@ -81,7 +98,7 @@ Whole-home backup sounds best, but the more you back up, the faster the battery 
 - Furnace fan or boiler controls (for gas or oil heat)
 - Sump pump, well pump or medical equipment if you need them
 
-Some newer systems back up the whole main panel and use **smart load control** to switch off big loads like the water heater or AC when the battery runs low. Either way, decide your list before you size anything.
+Some newer systems back up the whole main panel and use **smart load control** (built into the battery system or added with a smart electrical panel) to switch off big loads like the water heater or AC when the battery runs low. Either way, decide your list before you size anything.
 
 To [estimate each load's daily kWh](https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use), use **watts × hours used per day ÷ 1,000**. For a fridge, take the yearly kWh on its EnergyGuide label and divide by 365.
 
@@ -114,7 +131,9 @@ These are the loads that decide whether a battery lasts days or hours.
 
 - **Central AC and heat pumps** often draw several kilowatts while running, plus a startup surge. They can use more energy in an afternoon than the whole essentials list uses in a day. Check the nameplate on the outdoor unit for its ratings and ask your installer whether the battery can start it. A **soft-start kit**, fitted by an HVAC pro, is a common way to reduce the surge.
 - **Electric furnaces, baseboard heat and electric water heaters** draw a lot of power for long periods. Most essential-loads plans leave them off.
-- **Gas furnaces** need only power for the blower fan and controls, which is far easier to back up.
+- **Gas furnaces** need only power for the blower fan, igniter and controls, which is far easier to back up.
+- **Heat pumps in winter** work harder as it gets colder, and many switch on electric backup strips that draw far more. A heat pump that runs most of a frigid night can empty a single battery before morning. If you rely on one, keep the setpoint steady and modest during an outage.
+- **Space heaters** usually draw about 1.5 kW on high. One running for a few hours can use more energy than the rest of the essentials list does all day.
 - **Well pumps** are often 240 V and have a big startup surge, but they run in short bursts, so their daily energy is modest. The battery must be able to deliver 240 V and the surge. Check the pump's nameplate and confirm with your installer.
 
 ## 6. Add solar recharge
@@ -130,14 +149,14 @@ Things to know:
 ## 7. Stretch your runtime during an outage
 
 - **Turn off big loads** you don't need: electric water heater, dryer, oven, extra freezers you can empty.
-- **Keep the fridge and freezer shut** as much as possible.
+- **Keep the fridge and freezer shut** as much as possible. If the battery does run out, use our guide to [what food is safe after a power outage](/appliances/fridge-food-after-power-outage/).
 - **Run heavy loads in the sunniest hours** if you have solar.
 - **Raise the backup reserve** when a storm is forecast so the battery starts full.
 - **Watch the app.** Most systems show charge level and power use in real time.
 
 ## Want backup for the whole house?
 
-It's possible, but it usually means several batteries and either load management or giving up AC and electric heat during long outages. Start with your daily kWh from your bill, multiply by the days you want, and divide by one battery's usable capacity. If the number is big, an essential loads panel plus a battery, or a standby generator for long outages, may be the better value. For short outages and smaller needs, a [portable power station](/solar-power/what-size-power-station-do-i-need/) can cover a fridge and a few essentials.
+It's possible, but it usually means several batteries and either load management or giving up AC and electric heat during long outages. Start with your daily kWh from your bill, multiply by the days you want, and divide by one battery's usable capacity. If the number is big, an essential loads panel plus a battery, or a standby generator for long outages, may be the better value. See how a [generator transfer switch](/electrical/generator-transfer-switch-explained/) connects a generator safely if you go that way. For short outages and smaller needs, a [portable power station](/solar-power/what-size-power-station-do-i-need/) can cover a fridge and a few essentials.
 
 ## When to call an electrician or installer
 

@@ -1,9 +1,10 @@
 ---
-title: "AC Not Turning On? 8 Causes and Fixes"
-description: "Central AC won't turn on at all? Check thermostat settings, breakers, the outdoor disconnect, a tripped float switch and a blown fuse, step by step."
+title: "AC Not Turning On? 9 Causes, Fixes and How to Reset It"
+description: "AC not turning on? Check the thermostat, breakers, indoor switch and outdoor disconnect, a dirty filter, the float switch and fuse, then reset it safely."
 pubDate: 2026-11-04
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-04
+updatedDate: 2026-12-26
 category: hvac
 subcategory: air-conditioners
 tags: [ac, air conditioner, thermostat, breaker, capacitor, float switch, cooling]
@@ -30,9 +31,15 @@ faq:
     a: "A dirty filter usually makes the AC run poorly rather than not start. But it can cause the coil to freeze, and the melting ice can overflow the drain pan and trip the float switch, which does shut the system off."
   - q: "Is there a reset button on my AC unit?"
     a: "Most central AC outdoor units don't have a reset button. Some indoor units, float switches and newer systems do. Check the labels on your equipment or the manual before pressing anything."
+  - q: "How do I reset my central air conditioner?"
+    a: "Turn the thermostat off, switch off the AC breaker, wait about 30 minutes, then turn the breaker back on and set the thermostat to COOL below room temperature. If it still won't start, or the breaker trips, call a technician."
+  - q: "Why is the indoor fan running but the outside AC unit isn't?"
+    a: "The thermostat and indoor unit are working, but the outdoor unit isn't getting power or isn't starting. Check its breaker and the outdoor disconnect. If both are on, the usual causes are a failed capacitor, a stuck contactor or a safety lockout, which need a technician."
 ---
 
-When your central air won't turn on at all, the cause is usually something that cuts power or a safety switch that stops the system on purpose. Nothing in the house blows, the outdoor unit stays silent, and the thermostat may even look dead.
+If your AC won't turn on, the cause is usually a missing power or control signal: the thermostat is on the wrong mode or has dead batteries, a breaker or switch is off, or a safety switch has shut the system down on purpose. Check those first, in that order, because most take only a few minutes and no tools.
+
+When nothing starts, the house stays warm, the outdoor unit stays silent, and the thermostat may even look dead.
 
 The most common causes are **thermostat settings or dead batteries**, a **tripped breaker or outdoor disconnect**, a **furnace door that isn't closed**, and a **full condensate pan that tripped the float switch**. Most of these take minutes to check yourself.
 
@@ -47,7 +54,7 @@ The most common causes are **thermostat settings or dead batteries**, a **trippe
 1. **Set the thermostat to COOL**, fan to AUTO, and set the temperature at least 3 °F below the room temperature.
 2. **Wait 5 to 10 minutes.** Many thermostats delay the compressor after a setting change to protect it.
 3. **Listen and look.** Is the indoor blower running? Go outside: is the outdoor fan spinning, or is the unit humming or clicking?
-    - **Nothing runs anywhere:** check causes 1 to 5.
+    - **Nothing runs anywhere:** check causes 1 to 5 and 9.
     - **Indoor fan runs, outdoor unit silent:** check causes 2, 6 and 7.
     - **Outdoor unit hums but the fan doesn't spin:** see cause 6.
 
@@ -60,7 +67,7 @@ A blank screen, a schedule overriding your setting, or the system switch on HEAT
 - Replace the batteries if your thermostat uses them, even if the screen still shows something. Low batteries can drop the call for cooling.
 - Confirm the mode is **COOL** and any hold or schedule isn't setting a higher temperature.
 - For smart thermostats, check the app for a lockout, an energy-saving event, or an "equipment off" alert. If the screen is blank and it has no batteries, it may have lost its 24 V power from the furnace (see cause 5).
-- If you recently replaced the thermostat, recheck the wiring against the labels you noted on the old one.
+- If you recently replaced the thermostat, recheck the wiring against the labels you noted on the old one. For a dead display, see our guide to a [blank thermostat screen](/smart-home/thermostat-blank-screen/).
 
 ## 2. Tripped breaker or outdoor disconnect
 
@@ -68,6 +75,7 @@ Central AC usually has two power sources: a breaker for the indoor furnace or ai
 
 **Fix:**
 
+- Check the **indoor power switch**. Many furnaces have one that looks like a light switch on the wall or ceiling near the unit, and it's easy to flip off by mistake. Make sure it's ON.
 - At the panel, find breakers labeled AC, condenser, furnace or air handler. A tripped breaker sits in the middle or looks different from the rest. Push it fully to **OFF**, then back to **ON**.
 - Open the outdoor disconnect box. If it has a pull-out block, make sure it's pushed in the right way (most are marked ON). If someone serviced the unit or mowed nearby, it may have been left off.
 - Some disconnects contain cartridge fuses. Replacing those is best left to a technician or electrician.
@@ -123,6 +131,35 @@ If the thermostat is blank even with fresh batteries, and the board fuse is fine
 
 **Fix:** Check that wires are firmly seated at the thermostat base. Beyond that, measuring the 24 V circuit is a job for a technician or a confident DIYer with a multimeter.
 
+## 9. Dirty air filter or a frozen coil
+
+A badly clogged filter starves the indoor coil of air. The coil can ice over, the system may shut off, and melting ice can overflow the pan and trip the float switch (cause 4).
+
+**Fix:**
+
+- Find the filter in the return air grille or in a slot beside the furnace or air handler. If it looks gray and clogged, replace it with the same size, printed on its frame.
+- If you see ice on the coil or the copper lines, turn the system off at the thermostat and wait until it has fully melted before trying again. Our guide to an [AC unit freezing up](/hvac/ac-unit-freezing-up/) covers the other causes.
+- Check filters monthly in summer. [Bryant's guidance](https://www.bryant.com/en/us/products/air-conditioners/ac-not-turning-on) gives these typical replacement intervals:
+
+| Filter type | Typical replacement |
+|---|---|
+| 1-inch disposable fiberglass | About every 30 days |
+| 1-inch pleated | Every 60 to 90 days |
+| 4- or 5-inch media | About every 6 months |
+
+Pets, dust and heavy use shorten these intervals.
+
+## How to reset your AC
+
+Most central systems don't have a reset button you can reach. A power reset clears many control glitches and is safe to try once:
+
+1. Turn the thermostat to **OFF**.
+2. Switch the AC breaker (and the furnace or air handler breaker) to **OFF**.
+3. Wait about **30 minutes**.
+4. Turn the breakers back on, set the thermostat to **COOL** below room temperature, and wait 5 to 10 minutes for the compressor delay.
+
+Don't try to force the outdoor unit on by pushing the contactor or bypassing a switch. If the reset doesn't work, the system has a fault that needs a technician.
+
 ## Breaker trips or you smell burning?
 
 - **Breaker trips as soon as the AC starts:** this points to a shorted compressor, a failed motor or a wiring fault. Leave the breaker off and call a pro.
@@ -137,6 +174,6 @@ Call a [licensed HVAC technician](https://www.energystar.gov/saveathome/heating-
 - The breaker trips again after one reset.
 - The board fuse blows again after you replace it.
 - You've checked the thermostat, breakers, disconnect, door switch and drain, and the system still won't start.
-- The unit needs refrigerant or electrical work inside the cabinet.
+- The unit needs refrigerant or electrical work inside the cabinet. Low refrigerant can trigger a low-pressure safety lockout that keeps the outdoor unit off, and only a certified technician can find the leak and recharge it.
 
 [Yearly maintenance](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) catches many of these problems early. Changing the filter regularly and keeping the condensate drain clear are the two jobs most worth doing yourself.

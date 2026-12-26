@@ -1,9 +1,10 @@
 ---
-title: "Laptop Overheating? 8 Causes and Fixes That Work"
-description: "Laptop running hot or fans roaring? Clear blocked vents and dust, stop busy background apps, adjust power mode and spot a failing fan or swollen battery."
+title: "Laptop Overheating? 9 Causes and Fixes That Work"
+description: "Laptop overheating or fans roaring? Clear blocked vents and dust, stop busy apps, switch power mode, update BIOS, test the fan and spot a swollen battery."
 pubDate: 2026-11-09
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-09
+updatedDate: 2026-12-26
 category: pc-laptops
 subcategory: laptop-battery-and-charging
 tags: [laptop, overheating, fan, cooling, windows, mac, battery]
@@ -32,9 +33,15 @@ faq:
     a: "The fan speeds up when the processor is working hard or when dust is blocking airflow. Check Task Manager or Activity Monitor for an app using lots of CPU, then clean the vents. A grinding or clicking noise points to a worn fan."
   - q: "Can overheating damage my laptop?"
     a: "Laptops protect themselves by slowing down and shutting off, so sudden damage is rare. Running hot for long periods does wear out the battery faster and can shorten the life of other parts, so it's worth fixing."
+  - q: "Why is my laptop overheating all of a sudden?"
+    a: "A sudden change usually has a simple trigger: a new app or browser tab stuck at high CPU, a Windows or macOS update running in the background, a switch to a performance power mode, or a new spot like a bed or a sunny window. Check Task Manager or Activity Monitor first. If none of that explains it, run the maker's fan test."
+  - q: "Is it normal for a laptop to get hot while gaming or charging?"
+    a: "Warm, yes. Gaming, video editing and fast charging all make extra heat, and the fan will get loud. It is not normal if the laptop is hot while idle, shuts itself off, or gets too hot to touch on the keyboard or palm rest."
 ---
 
-A laptop packs a fast processor, a graphics chip and a battery into a thin case, and a small fan has to pull all that heat out through narrow vents. When anything blocks that airflow, or the chips work harder than usual, the laptop gets hot, the fan roars, and performance drops.
+A laptop overheats when its fan can't carry heat out as fast as the processor makes it, most often because the vents are blocked by a bed or lap, the fan is clogged with dust, or an app is keeping the processor busy. Move it to a hard surface, close the busy app and clean the vents, and most laptops cool down within minutes.
+
+Everything that makes heat (the processor, the graphics chip and the battery) sits in a thin case, and one small fan has to push that heat out through narrow vents. When airflow drops or the chips work harder than usual, the laptop gets hot, the fan roars, and performance drops.
 
 The usual causes are **blocked vents from a soft surface**, **dust in the fan**, **a background app keeping the processor busy**, and **a high-performance power setting**. Less often it's a **failing fan**, **dried-out thermal paste** or **a swollen battery**. Start with the free, quick fixes below.
 
@@ -43,6 +50,15 @@ The usual causes are **blocked vents from a soft surface**, **dust in the fan**,
 <div class="key"><strong>Quick answer</strong><p>Put the laptop on a hard, flat surface, then check Task Manager (Windows) or Activity Monitor (Mac) for an app using lots of CPU. If it still runs hot, shut it down and blow dust out of the vents with compressed air while holding the fan still. A grinding fan, a bulging case or repeated heat shutdowns need a repair shop.</p></div>
 
 > **Safety first:** If the case is bulging, the trackpad lifts or the lid won't close flat, the battery may be swollen. Stop using the laptop, unplug it, and don't press on it or try to puncture it. When you use compressed air, power off and unplug first, keep the can upright, use short bursts, and hold the fan still so it can't overspin. Don't open a laptop that is under warranty unless the maker says that's allowed.
+
+## Signs your laptop is overheating
+
+- The fan runs fast and loud even when you're only browsing or typing.
+- The keyboard, palm rest or bottom is too hot to keep your hand on.
+- Games, video or apps suddenly stutter, lag or freeze. This is thermal throttling: the chip slows itself down to cool off.
+- The screen goes black or the laptop shuts off without warning, often under heavy use.
+
+Warmth near the vent during gaming, video calls or charging is normal. Heat while idle, or any of the signs above, is not.
 
 ## How to tell what's causing it: quick test
 
@@ -147,12 +163,32 @@ Lithium-ion batteries can swell as they age or after heat damage. A swollen batt
 - Store it on a hard, non-flammable surface away from anything that can burn, and take it to the maker's service center or a repair shop for a battery replacement.
 - Don't throw a swollen battery in the trash. Ask the repair shop to recycle it, or use a battery drop-off point.
 
+## 9. Outdated BIOS, drivers or cooling settings
+
+Laptop makers tune fan speed and power limits in the BIOS (firmware) and in their own control apps. Old firmware, an old graphics or chipset driver, or a cooling setting left on its loudest, hottest mode can make the laptop run hotter than it should.
+
+**Fix:**
+
+1. Install pending updates: **Settings**, then **Windows Update**, then **Check for updates**. Include optional driver updates. Our guide on how to [update drivers in Windows 11](/pc-laptops/update-drivers-windows-11/) walks through it.
+2. Get BIOS and thermal software updates from your maker's support app or website, using your exact model or serial number. Keep the laptop plugged in during a BIOS update and don't turn it off.
+3. Check the maker's cooling or thermal setting and pick a balanced, quiet or cool option rather than a performance one.
+
+Dell, for example, [recommends updating drivers and the BIOS](https://www.dell.com/support/kbdoc/en-us/000130867) and checking the thermal profile before deeper troubleshooting. Here is where some makers put their fan test and cooling settings:
+
+| Brand | Built-in fan or hardware test | Cooling setting |
+|---|---|---|
+| Dell | Press **F12** at the Dell logo, choose **Diagnostics**, then run the fan test | **Thermal Management** in BIOS (**F2** at startup): Balanced, Quiet, Optimized or Cool if available. Also in Dell Optimizer or the MyDell app |
+| Lenovo ThinkPad (many models) | Varies by model, see your user guide | The Windows power mode sets the cooling mode: best power efficiency is coolest and quietest, best performance allows the highest temperature and fan speed |
+| Apple Mac | Apple silicon: hold the power button until **Options** appears, then hold **Command-D**. Intel: hold **D** at startup | No fan setting. Use **Low Power Mode** to cut heat |
+
+If a fan test fails, write down the error code it shows. The repair shop or the maker's support team will ask for it.
+
 ## Shuts down from heat or won't stay on?
 
 When a laptop switches itself off without warning, often while gaming, streaming or on a video call, it's usually a thermal shutdown: the chip hit its limit and the laptop cut power to protect itself.
 
 1. Let it cool completely, for 15 to 30 minutes, on a hard surface.
-2. Start it up and work through causes 1 to 4 before doing anything demanding.
+2. Start it up and work through causes 1 to 4 and 9 before doing anything demanding.
 3. If it shuts off again during light use, the fan or cooling system is likely failing (causes 6 and 7).
 
 Safe operating temperatures vary by chip and laptop design, so there's no one number to aim for. If you want to check, use the maker's support app or the chip maker's specifications for your model rather than a figure from a forum.

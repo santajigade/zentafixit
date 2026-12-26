@@ -1,9 +1,10 @@
 ---
 title: "Furnace Blowing Cold Air? 9 Causes and Fixes"
-description: "Furnace blowing cold air? Check the thermostat fan setting, filter, flame sensor, pilot, gas valve, condensate drain and ducts, in a safe order."
+description: "Furnace blowing cold air? Check the thermostat fan and batteries, filter, flame sensor, pilot, gas or oil supply, condensate drain and ducts, in a safe order."
 pubDate: 2026-11-07
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-08
+updatedDate: 2026-12-26
 category: hvac
 subcategory: furnaces
 tags: [furnace, heating, cold air, thermostat, flame sensor, gas furnace, hvac]
@@ -28,13 +29,17 @@ faq:
     a: "Yes. A clogged filter cuts airflow, the furnace overheats, and a high-limit safety switch shuts the burners off. The blower keeps running to cool things down, so you feel cool air. Replace the filter and the problem often stops."
   - q: "Should I reset my furnace if it keeps blowing cold air?"
     a: "You can reset it once: turn the furnace power switch off, wait about 30 seconds and turn it back on. If it goes back to blowing cold air, don't keep resetting it. Find the cause or call an HVAC technician."
+  - q: "How long should a furnace take to blow warm air?"
+    a: "Usually a minute or two after the blower starts. The burners light first, and many furnaces hold the blower off until the heat exchanger warms, so air sitting in cold ducts comes out first. If it is still cool after several minutes, the burners are not staying lit or the blower is running without heat."
+  - q: "Can dead thermostat batteries make a furnace blow cold air?"
+    a: "Yes. Weak batteries can make a thermostat act up long before the screen goes blank, and some models run on batteries alone. Swap in fresh ones, then confirm the mode is HEAT, the fan is on AUTO and the set point is above room temperature."
   - q: "What should I do if I smell gas near my furnace?"
     a: "Leave the house right away with everyone in it. Don't touch light switches, the thermostat or anything that could make a spark, and don't use your phone until you're outside. Call your gas company's emergency line or 911 from outside, and don't go back in until they say it's safe."
 ---
 
-When a furnace blows cold air, the blower is running but the burners are **not lit, or not staying lit**. Sometimes nothing is wrong at all: the fan is set to run all the time, or you're feeling the cool air at the very start of a cycle.
+A furnace blows cold air when the blower is running but the burners are **not lit, or have shut off early**. The usual causes are **the thermostat fan set to ON, a clogged air filter, a dirty flame sensor, no gas or a pilot that's out and, on high-efficiency furnaces, a blocked condensate drain**.
 
-The most common real causes are **the thermostat fan set to ON, a clogged air filter, a dirty flame sensor, a closed gas valve and, on high-efficiency furnaces, a blocked condensate drain**. Start with the free checks and work down.
+Sometimes nothing is wrong at all: you're feeling the cool air at the very start or end of a cycle. Start with the free checks below and work down.
 
 <figure><img src="/images/posts/furnace-blowing-cold-air-flow.svg" alt="Flowchart: check that the thermostat is on HEAT with the fan on AUTO; if the fan was on ON, switch it to AUTO; if the air turns warm after a minute or two that is normal; if it blows warm then turns cold, check the filter; if it is never warm, check the flame sensor, pilot, gas valve and condensate drain" width="640" height="440" loading="lazy" /><figcaption>When the cold air happens points you to the cause.</figcaption></figure>
 
@@ -62,7 +67,9 @@ On **ON**, the blower runs nonstop, even when the burners are off. Between heati
 **Fix:**
 
 - Set the fan to **AUTO**.
-- Confirm the mode is **HEAT**, not COOL, OFF or a schedule that is holding a low temperature.
+- Confirm the mode is **HEAT**, not COOL, OFF or AUTO switching to cooling, and that the set point is a few degrees above room temperature.
+- On a programmable or smart thermostat, check the schedule. A setback period, a vacation hold or a clock that is off after a daylight saving change can keep the heat from coming on when you expect it.
+- **Replace the batteries** if your thermostat uses them. Some models run on batteries alone and others use them as backup, and weak batteries can cause odd behavior before the screen goes blank.
 - If you just installed a new thermostat, check that it is set up for a gas furnace, not a heat pump or electric heat. The wrong system type can make the fan run without the burners. Check the thermostat's installation guide.
 
 ## 2. Cool air at the start or end of a cycle (normal)
@@ -83,8 +90,8 @@ A clogged filter cuts airflow. Heat builds up in the furnace, and a **high-limit
 1. Turn off the furnace power switch.
 2. Slide out the filter and note the size printed on the frame.
 3. Replace it if it's grey or clogged, with the airflow arrow pointing toward the furnace.
-4. Make sure supply vents and return grilles aren't blocked by furniture or rugs.
-5. Turn the power back on. [Check the filter monthly](https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently) during heating season.
+4. Make sure supply vents and return grilles aren't blocked by furniture, rugs or curtains, and open any vents you closed. Shutting too many vents restricts airflow the same way a dirty filter does.
+5. Turn the power back on. [Check the filter monthly](https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently) during heating season. Our guide on [how often to change a furnace filter](/hvac/how-often-change-furnace-filter/) covers filter types and schedules.
 
 If it still overheats with a clean filter and open vents, a technician should check the blower and the limit switch. Never bypass a limit switch.
 
@@ -96,8 +103,9 @@ Modern furnaces light the burners with a **hot surface igniter** or a spark. A t
 
 **Fix:**
 
-- Reset the power once and watch. If you see the flame light and drop out, the flame sensor is the usual suspect.
+- Reset the power once and watch. If you see the flame light and drop out, the flame sensor is the usual suspect. A blinking status light often confirms it: match the pattern on our [furnace blinking light codes](/hvac/furnace-blinking-light-codes/) page or the chart inside the door.
 - Many homeowners clean it: power and gas off, remove the sensor (usually one screw), lightly rub the rod with a fine abrasive pad or emery cloth, wipe it and refit it.
+- While it's out, look at the white porcelain base. A cracked base or heavy soot means the sensor should be replaced, not cleaned.
 - If the igniter never glows or sparks, it may be cracked or failed. That's a job for a technician.
 - Not comfortable working near the burners and gas valve? Call a pro. Our guide to a [furnace not turning on](/hvac/furnace-not-turning-on/) covers ignition lockouts in more detail.
 
@@ -109,12 +117,13 @@ Older furnaces often have a **standing pilot**: a small flame that stays lit all
 
 - Look through the viewport for the small pilot flame.
 - If it's out, follow the **relighting instructions on the label** inside the furnace door exactly. Don't guess the steps.
-- If it won't stay lit, the thermocouple or pilot assembly may need attention. Call a technician.
+- A healthy pilot flame is mostly blue. A weak, flickering or yellow flame points to a dirty pilot opening and can let the pilot go out again.
+- If it won't stay lit, the **thermocouple** (the safety sensor that holds the gas valve open while the pilot burns) or the pilot assembly may need attention. Call a technician.
 - If you smell gas at any point, stop and follow the safety steps above.
 
-## 6. Gas supply is off
+## 6. Gas, propane or oil supply is off
 
-If the inducer runs and the igniter glows or clicks but there's no flame, the furnace may not be getting gas.
+If the inducer runs and the igniter glows or clicks but there's no flame, the furnace may not be getting fuel.
 
 **Fix:**
 
@@ -122,6 +131,7 @@ If the inducer runs and the igniter glows or clicks but there's no flame, the fu
 - Some furnaces also have an ON/OFF control on the gas valve inside the cabinet. Check your manual or the door label.
 - Check another gas appliance. If the stove or water heater won't light either, contact your gas company.
 - On **propane**, check the tank gauge.
+- On an **oil furnace**, check the tank gauge too. If the tank has oil but the burner won't fire, a clogged oil filter is a common cause. Press the red reset button on the burner control once at most. If it trips again, stop and call your oil service company.
 
 ## 7. Condensate drain or pressure switch (high-efficiency)
 

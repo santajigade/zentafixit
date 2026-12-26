@@ -1,10 +1,10 @@
 ---
-title: "Appliance Error Codes: How to Find What Yours Means"
-description: "How to look up any washer, dryer, fridge, dishwasher or oven error code: find the model number, the manual and the hidden tech sheet, then reset safely."
+title: "How to Read Appliance Error Codes on Any Brand"
+description: "How to read any washer, dryer, fridge, dishwasher or oven error code or blinking light pattern: find the model number, manual and tech sheet, then reset safely."
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-26
 category: appliances
 subcategory: appliance-error-codes
 tags: [error codes, appliances, washer, dryer, refrigerator, dishwasher, oven, model number]
@@ -29,13 +29,17 @@ faq:
     a: "Many codes clear with a power cycle: unplug the appliance or switch off its breaker, wait a few minutes, then restore power. Some models also have a button sequence to clear codes, which is listed in the manual or tech sheet."
   - q: "What is a tech sheet on an appliance?"
     a: "It's a folded technical sheet meant for service technicians, often tucked inside the appliance behind a panel or kick plate. It usually lists error codes, diagnostic tests and wiring diagrams for that model."
+  - q: "How do I read a blinking light error code?"
+    a: "On appliances without a screen, the control flashes a light in groups. Count the flashes in the first group, note the pause, then count the second group, and watch the pattern repeat a few times to be sure. On many Whirlpool brand dishwashers, for example, 7 flashes then 1 flash means code F7 E1. Then look that pair up in the manual or tech sheet."
+  - q: "Does every code on the display mean something is broken?"
+    a: "No. Some codes are reminders or status messages. On LG washers, CL means the child lock is on and tCL is a reminder to run the tub clean cycle. Samsung washers show dn while downloading an update and Ur while retrying to balance a load. Check the manual before assuming a fault."
   - q: "Is it safe to keep using an appliance that shows an error code?"
     a: "Sometimes the code is minor, like an unlatched door or a clogged filter. If it relates to heating, gas, water leaks or electrical faults, or keeps returning, stop using the appliance until you've found the cause or had it checked."
 ---
 
-Modern appliances watch themselves. When a washer can't drain, a dishwasher can't heat water, or a fridge sensor reads out of range, the control board stores an **error code** and shows it on the display, as **blinking lights** or as a **series of beeps**.
+To read an appliance error code, **write down the exact code** (or count the blinking lights), **find your model number**, and look the code up in the **owner's manual or the technician's sheet** hidden inside many appliances. The code tells you which system the control board flagged, such as draining, filling, the door lock or a sensor.
 
-The catch is that codes aren't universal. The same letters can mean different things on two brands, or even two models from the same brand. The way to get the real meaning is always the same: **write down the exact code**, **find your model number**, then check the **manual or the technician's sheet** hidden inside many appliances.
+Codes aren't universal. When a washer can't drain or a fridge sensor reads out of range, the board shows a code on the display, as **blinking lights** or as a **series of beeps**, and the same letters can mean different things on two brands, or even two models from the same brand. That's why the model number matters more than the code alone.
 
 <figure><img src="/images/posts/how-to-read-appliance-error-codes-lookup.svg" alt="Flowchart for looking up an appliance error code: write down the exact code, find the model number tag, check the owner's manual, look for the tech sheet inside the appliance, fix the simple cause and power cycle once; if the code comes back, contact the manufacturer or a repair technician" width="640" height="440" loading="lazy" /><figcaption>Same steps for any brand: code, model number, manual, tech sheet.</figcaption></figure>
 
@@ -60,7 +64,18 @@ Small details matter. A code can show on a digital display, as a **number of fla
 **How:**
 
 - Write it exactly, including letters, numbers and any dash or space. Watch for look-alikes such as the letter O and zero, the letter S and 5, or a lowercase b and 6 on segment displays.
-- For blinking lights, count the flashes between pauses, the same way you would for [furnace blinking light codes](/hvac/furnace-blinking-light-codes/). A short phone video helps.
+- For blinking lights, count the flashes between pauses, the same way you would for [furnace blinking light codes](/hvac/furnace-blinking-light-codes/). Many codes come in two groups: on Whirlpool brand dishwashers, [the first group of flashes](https://producthelp.whirlpool.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading) is the F number and the second group, after a short pause, is the E number, so 7 flashes then 1 flash is F7 E1. A short phone video makes counting easy.
+
+**What the big brands' codes look like:**
+
+| Brand (example appliance) | Code format | Examples |
+| --- | --- | --- |
+| Whirlpool (dishwashers) | F number plus E number, on a display or as flash groups | F8 E4 (water in the drip tray), F9 E1 (long drain) |
+| LG (washers) | Two letters | OE (won't drain), IE (not enough water), UE (unbalanced load), dE (door) |
+| Samsung (washers) | Number and letter pairs, with several codes for the same fault | 4C or 4E (not filling), nd or 5E (not draining), UE or Ub (unbalanced) |
+
+Samsung notes that a few of its washer codes mean different things on different models, and that washers without a display show faults as light combinations. A blinking light only signals a fault if the washer also stops working normally.
+- Photograph the code **before** you unplug anything. Some codes disappear after a power cycle, and the photo is your only record.
 - Note **what was happening**: which cycle or setting, how far into the cycle, and whether you heard noises or saw water.
 - Take a photo of the display. It's useful if you end up calling for service.
 
@@ -119,6 +134,7 @@ Many codes are stored until the control board restarts. A **power cycle** clears
 1. **Unplug** the appliance, or switch off its **breaker** if it's hardwired or you can't reach the plug.
 2. **Wait a few minutes.** This lets the control board fully discharge.
 3. **Restore power** and start a short cycle while you watch.
+4. **Run one full normal cycle** to be sure the fix holds. A code that only appears near the end of a cycle won't show up in a quick test.
 
 Some models also have a **button sequence** to clear codes. It's listed in the manual or tech sheet, so don't guess. For gas water heaters and other gas appliances, follow the reset or relight steps on the appliance label exactly, and don't keep resetting a gas appliance that shuts itself off.
 
@@ -132,7 +148,9 @@ Codes usually point to a general area. Even without the exact meaning, the categ
 - **Temperature sensors:** many appliances use small thermistors whose resistance changes with temperature. A loose connection or failed sensor can trigger a code. (Here's how [NTC and PTC thermistors work](https://www.instrumentationblog.in/ntc-ptc-thermistor-working/).)
 - **Heating, motors and control boards:** usually a repair job.
 
-Once you know the meaning from your manual, check the simple causes first: hoses, filters, latches, airflow, power supply.
+A code names the system that failed a check, not the exact part. An "unbalanced load" code may only need the laundry spread out (see [washer not spinning](/appliances/washer-not-spinning/)), and a draining code is more often a clogged filter than a dead pump. Check the simple causes first: hoses, filters, latches, airflow, power supply. Test a part before you buy one.
+
+**Codes that aren't faults.** Some codes are reminders or status messages, so check the manual before you start fixing anything. On LG washers, **CL** means the child lock is on, **tCL** is a reminder to run the tub clean cycle, and **SUD** means too many suds, usually from too much detergent. Samsung washers show **dn** while downloading an update and **Ur** while retrying to balance a load.
 
 ## 7. If the code keeps coming back
 

@@ -1,9 +1,10 @@
 ---
 title: "What Temperature Should You Set Your Thermostat in Winter?"
-description: "The Department of Energy's winter thermostat numbers, how much a setback really saves, why heat pumps need different rules, and the floor for protecting pipes."
+description: "Set your thermostat to 68°F to 70°F in winter when home, then 7°F to 10°F lower at night or away. DOE numbers, heat pump rules and the 55°F pipe floor."
 pubDate: 2026-12-10
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-12-10
+updatedDate: 2026-12-26
 category: hvac
 subcategory: seasonal-maintenance
 tags: [thermostat, winter, heating, energy saving, setback, heat pump, furnace, frozen pipes]
@@ -18,11 +19,27 @@ symptoms:
   - { label: "Does turning it down at night save money?", to: "what-a-setback-saves-and-what-it-doesnt" }
   - { label: "I have a heat pump", to: "your-heating-system-changes-the-rules" }
   - { label: "How low is too low?", to: "how-low-you-can-go-without-freezing-pipes" }
+  - { label: "Is 65°F or 72°F OK?", to: "is-65f-too-cold-is-72f-too-warm" }
+faq:
+  - q: "What temperature should I set my thermostat in winter?"
+    a: "The U.S. Department of Energy suggests about 68°F to 70°F while you're home and awake, or the lowest number that feels comfortable. Set it 7°F to 10°F lower while you sleep or when the house is empty for 4 hours or more."
+  - q: "What should I set my thermostat to at night in winter?"
+    a: "With a furnace or boiler, 7°F to 10°F below your daytime setting, so about 60°F to 63°F if you use 70°F by day. Program it to return to normal shortly before you get up. With a heat pump and a basic thermostat, keep it steady or drop only a degree or two."
+  - q: "Is 72°F too high for heat in winter?"
+    a: "It's not unsafe, but each degree above what you need costs money. DOE estimates about 1% of your energy bill per degree, so 72°F instead of 68°F could add roughly 4% if held all day. Try lowering one degree a week until it stops feeling comfortable."
+  - q: "What temperature should I leave my house at when I go on vacation in winter?"
+    a: "No lower than 55°F to protect pipes, and higher if pipes run along outside walls, in a crawl space or in cabinets on exterior walls. Leave cabinet doors under sinks open and ask someone to check the house."
+  - q: "Should I turn my heat off when I leave the house?"
+    a: "No. Lower it instead. Turning heat off entirely in cold weather risks frozen pipes, and a setback of 7°F to 10°F captures most of the savings while keeping the house safe."
+  - q: "Does turning the thermostat way up heat the house faster?"
+    a: "No. Most furnaces and heat pumps put out heat at a fixed rate whether you set 70°F or 85°F. A higher number only makes the system run longer and overshoot. With a heat pump, a big jump can also bring on costly backup heat."
 ---
 
-There is no single magic number, but there is an official starting point. The U.S. Department of Energy (DOE) suggests **68°F to 70°F while you're awake**, and **lower while you sleep or are out**. The bigger question is how far to turn it down, for how long, and whether your type of heating system rewards that habit or punishes it.
+Set your thermostat to **68°F to 70°F while you're home and awake** in winter, then **7°F to 10°F lower while you sleep or are out for 4 hours or more**. Those are the U.S. Department of Energy's (DOE) numbers, and they work for most homes with a furnace or boiler.
 
-Below are DOE's own numbers, why the "it costs more to reheat" belief is wrong, and where heat pumps, radiant floors and empty houses need different settings.
+The details depend on your heating system and household. Heat pumps, radiant floors, older relatives and empty houses all need slightly different settings, and the "it costs more to reheat" belief is wrong. Below are DOE's own numbers and where to adjust them.
+
+<div class="key"><strong>Quick answer</strong><p>68°F to 70°F when home and awake, 7°F to 10°F lower for about 8 hours overnight or while you're out. Heat pumps with a basic thermostat do better at one steady setting. Never go below 55°F in an empty house.</p></div>
 
 ## The starting point is 68°F to 70°F
 
@@ -75,6 +92,28 @@ DOE's frozen pipe article adds context rather than a number. The safe setting de
 
 Treat 55°F as the floor for a long trip, not a nightly target, and stay higher if pipes run along exterior walls or through a crawl space. Our [frozen pipes guide](/plumbing/frozen-pipes/) covers what to do if one freezes anyway.
 
+## Is 65°F too cold? Is 72°F too warm?
+
+These are the numbers people ask about most. Here's how they fit the advice above.
+
+- **65°F during the day:** Fine if everyone is healthy and comfortable, and it saves money. It also works as a gentle overnight setting if a full setback feels too cold.
+- **60°F to 62°F at night:** That's the full 7°F to 10°F DOE setback from 68°F to 70°F. Good for a furnace or boiler house with healthy adults and warm bedding.
+- **72°F or higher:** Not harmful, just more expensive. DOE's rough rule is about 1% of your bill per degree, so dropping from 72°F to 68°F is worth trying.
+- **Older adults:** A National Institutes of Health article on hypothermia notes that [for older people, some experts suggest](https://www.nih.gov/node/29741) keeping the home at least 68°F. Skip deep setbacks in rooms where an older relative sleeps.
+- **Babies, illness or medical equipment:** Ask your doctor or pediatrician what room temperature they want, and set the schedule around that rather than around savings.
+
+If you want to go lower, drop one degree at a time and give it a few days. Most households stop noticing after a week, and a sweater or a heavier blanket covers the rest.
+
+## Habits that waste heat or backfire
+
+- **Turning the dial way up to warm up faster.** Most furnaces and heat pumps deliver heat at a fixed rate. Setting 80°F doesn't heat the house faster than 70°F, it just runs longer and overshoots. On a heat pump, a big jump can also trigger expensive backup heat.
+- **Turning the heat off when you leave.** In a cold snap that risks frozen pipes, and it saves little over a proper setback. Lower it instead.
+- **Fighting a schedule by hand.** Pressing the arrows every morning usually creates a hold that cancels the program. If your thermostat shows a hold or override message, the schedule isn't running until you cancel it (check your manual for how).
+- **Setting back a heat pump on a basic thermostat.** See the table above: keep it steady unless the thermostat is made for heat pumps.
+- **Chasing a cold room with the thermostat.** If one room is cold, raising the whole house overheats everything else. Check vents, drafts and the filter first. Our guide on [a furnace that runs but the house stays cold](/hvac/furnace-running-house-still-cold/) walks through those checks.
+
+Smart thermostats help with the hold problem. Features such as away detection, phone geofencing and learning schedules apply the setback automatically when the house empties and bring it back before you return. A smart model that isn't connected can't do any of that, so if yours dropped off Wi-Fi, see [smart thermostat not connecting to Wi-Fi](/smart-home/smart-thermostat-not-connecting-to-wifi/).
+
 ## Pick your settings
 
 Use this as a quick plan, then adjust by a degree at a time until it feels right.
@@ -82,6 +121,7 @@ Use this as a quick plan, then adjust by a degree at a time until it feels right
 | Situation | Suggested setting |
 |---|---|
 | Home and awake | 68°F to 70°F, or the lowest comfortable number |
+| Older adult in the home | At least 68°F where they spend time and sleep |
 | Asleep, furnace or boiler | 7°F to 10°F below your daytime setting |
 | Out for 4 hours or more, furnace or boiler | 7°F to 10°F below your daytime setting |
 | Heat pump, basic thermostat | One steady setting day and night |

@@ -4,6 +4,7 @@ description: "Wi-Fi says connected but nothing loads? Find out if it's your devi
 pubDate: 2026-11-03
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-03
+updatedDate: 2026-12-26
 category: networking
 subcategory: slow-internet-fixes
 tags: [wi-fi, no internet, router, modem, dns, windows, isp]
@@ -28,11 +29,15 @@ faq:
     a: "Give the modem a few minutes to reconnect, until its online or internet light is steady, before you plug the router back in. Then give the router a minute or two to start up. Some modems take longer after an outage or an update."
   - q: "Can a bad Ethernet cable cause no internet on Wi-Fi?"
     a: "Yes. The cable between the modem and the router carries all your internet traffic. If it's loose or damaged, Wi-Fi still connects to the router but nothing reaches the internet. Reseat it or swap it for a spare."
+  - q: "What does 'No Internet, secured' mean on Windows?"
+    a: "Secured just means your Wi-Fi network uses a password and encryption, and that part is working. No Internet means Windows can't reach the internet through it. Treat it exactly like connected, no internet: check other devices, restart the modem and router, then fix this PC's IP, DNS, proxy or VPN settings."
+  - q: "Why does my Android phone say connected without internet?"
+    a: "It's the same problem: the phone joined the Wi-Fi network but can't get online through it. Turn off mobile data and test another device on the same Wi-Fi. If others work, forget and rejoin the network, then reset the phone's network settings. On a Samsung Galaxy that's Settings > General management > Reset > Reset network settings."
   - q: "Will a Windows network reset delete anything?"
     a: "It removes and reinstalls your network adapters and sets networking components back to default. You'll need to re-enter Wi-Fi passwords, and VPN or virtual switch software may need to be set up again. Your files are not affected."
 ---
 
-When your device shows full Wi-Fi bars but nothing loads, the Wi-Fi link to your router is working. What's broken is the next step: the router talking to the internet, or your device getting the right address and DNS settings from the router.
+Wi-Fi connected but no internet means your device has a good link to your router, but the router can't reach the internet or your device has bad IP, DNS or VPN settings. Restart the modem first and then the router, and if only one device is stuck, the fix is on that device.
 
 The most common causes are **a modem or router that needs a restart**, **an outage at your internet provider**, **a loose cable between the modem and router**, and on a single device, **a VPN, a stuck IP address or bad DNS settings**. The first job is finding out which side the problem is on.
 
@@ -82,7 +87,7 @@ A cable that has worked loose stops internet traffic even though Wi-Fi still con
 
 - Push in both ends of the **coax, fiber or phone line** going into the modem, and the **Ethernet cable** between the modem and router.
 - Make sure the cable from the modem goes into the router's **WAN or internet port**, which is often a different color or set apart from the others.
-- Look at the modem's lights. An online, internet or link light that's off, blinking for a long time or red usually means the modem can't reach your provider. Light colors and meanings vary, so check your provider's guide for your model.
+- Look at the modem's lights. An online, internet or link light that's off, blinking for a long time or red usually means the modem can't reach your provider. Light colors and meanings vary, so check your provider's guide for your model, or see our guide to [modem lights and what they mean](/networking/modem-lights-meaning/).
 - Try a spare Ethernet cable between the modem and router if you have one.
 
 ## 4. Restart the device and toggle airplane mode
@@ -94,6 +99,8 @@ When only one device is stuck, a simple restart fixes a surprising number of cas
 1. Turn on **airplane mode**, wait 10 seconds, then turn it off. On a laptop, you can also turn Wi-Fi off and on.
 2. If that doesn't help, fully **restart the device**.
 3. Check the date and time are correct. A clock that's far off can make secure websites fail to load.
+4. **Try the other Wi-Fi band.** Many routers broadcast a 2.4 GHz and a 5 GHz network, sometimes with names ending in 2G and 5G. If both show up in your list, join the other one. Older devices may not support every band, so check the router's documentation.
+5. Move closer to the router. A device at the edge of the signal can stay "connected" with too weak a link to load anything.
 
 ## 5. Forget the network and reconnect
 
@@ -123,14 +130,19 @@ A VPN routes all your traffic through another server. If the VPN can't connect, 
 
 Your device needs an IP address from the router and a working **DNS** server to turn website names into addresses. If apps like messaging work but websites don't, DNS is a likely suspect.
 
+On Windows, the Wi-Fi panel shows **No Internet** (or **No Internet, secured**) under the network name when this is the problem.
+
 **Fix on Windows:**
 
 1. Search for **Command Prompt**, right-click it and choose **Run as administrator**.
 2. Run these one at a time:
+    - `netsh winsock reset`
+    - `netsh int ip reset`
     - `ipconfig /release`
     - `ipconfig /renew`
     - `ipconfig /flushdns`
-3. Run `ipconfig` and look at the IPv4 address. One starting with **169.254** means the device didn't get an address from the router. Restart the router (fix 1).
+3. Restart the PC after the `netsh` commands if they report that a restart is needed.
+4. Run `ipconfig` and look at the IPv4 address. One starting with **169.254** means the device didn't get an address from the router. Restart the router (fix 1).
 
 **Fix on a Mac:** open your Wi-Fi network's **Details** in System Settings, go to **TCP/IP** and click **Renew DHCP Lease**.
 
@@ -142,11 +154,12 @@ If one Windows PC still won't get online, a network reset reinstalls the network
 
 **Fix:**
 
-1. **Windows 11:** go to **Settings > Network & internet > Advanced network settings > Network reset**. **Windows 10:** go to **Settings > Network & Internet > Status > Network reset**.
-2. Click **Reset now** and confirm. The PC restarts.
-3. If it still fails, open **Device Manager**, expand **Network adapters**, and update the Wi-Fi driver, or download the latest one from your laptop maker's website using another device.
+1. **Windows 11:** first try the **Network and Internet troubleshooter** in the **Get Help** app. It runs automatic checks and fixes many common faults.
+2. **Windows 11 network reset:** go to **Settings > Network & internet > Advanced network settings > Network reset**. **Windows 10:** go to **Settings > Network & Internet > Status > Network reset**.
+3. Click **Reset now** and confirm. The PC restarts.
+4. If it still fails, open **Device Manager**, expand **Network adapters**, and update the Wi-Fi driver, or download the latest one from your laptop maker's website using another device.
 
-Phones have a [similar option](https://support.apple.com/en-us/111786). On iPhone it's **Settings > General > Transfer or Reset iPhone > Reset > Reset Network Settings**. Android's location varies by brand, usually under System or General management.
+Phones have a [similar option](https://support.apple.com/en-us/111786). On iPhone it's **Settings > General > Transfer or Reset iPhone > Reset > Reset Network Settings**. On a **Samsung Galaxy** it's **Settings > General management > Reset > Reset network settings**. On a **Google Pixel**, look under **Settings > System > Reset options** and pick the network reset, not **Erase all data**. Other Android brands put it under System or General management.
 
 ## 9. Update the router firmware
 
@@ -161,7 +174,7 @@ Old router firmware can cause dropped connections and problems with newer device
 
 ## Still no internet on any device?
 
-- **Connect a laptop directly to the modem** with an Ethernet cable, bypassing the router. If that works, the router is the problem. Try a factory reset of the router (and set it up again) or replace it.
+- **Connect a laptop directly to the modem** with an Ethernet cable, bypassing the router. If that works, the router is the problem. Try a factory reset of the router (and set it up again) or replace it. Our guide on [how to reset a router](/networking/how-to-reset-router/) explains the difference between a restart and a factory reset.
 - **If even a direct connection fails**, and there's no announced outage, the problem is the modem or your provider's line. Call your provider. They can test the line and the modem remotely.
 - **A modem you bought yourself** may need to be activated or re-registered with your provider after a reset. Your provider can do this over the phone.
 

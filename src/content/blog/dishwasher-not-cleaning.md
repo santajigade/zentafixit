@@ -4,6 +4,7 @@ description: "Dishes still dirty, gritty or cloudy after a cycle? Clean the filt
 pubDate: 2026-11-06
 reviewedBy: Santaji Gadepatil
 reviewedDate: 2026-11-06
+updatedDate: 2026-12-26
 category: appliances
 subcategory: dishwashers
 tags: [dishwasher, not cleaning, dirty dishes, dishwasher filter, spray arm, rinse aid, hard water, detergent]
@@ -28,13 +29,17 @@ faq:
     a: "Around 120°F at the kitchen tap is a common guideline. Run the kitchen tap hot until it stays hot before you start a cycle, so the dishwasher fills with hot water instead of the cold water sitting in the pipe."
   - q: "Can I use regular dish soap in a dishwasher?"
     a: "No. Hand dish soap makes a huge amount of suds that can leak out of the door and stop the dishwasher from washing properly. Use only detergent made for automatic dishwashers."
+  - q: "Why is my dishwasher not cleaning the top rack?"
+    a: "Usually the upper or middle spray arm is clogged, or it can't spin because a tall item on the bottom rack hits it. Spin the arms by hand, clear their holes with a toothpick, and check that a half-load or upper-rack-only option isn't turned on."
+  - q: "Why are there black or gray marks on my dishes?"
+    a: "Usually aluminum pans or utensils rubbing against other dishes during the wash. Keep aluminum items away from plates and glasses, or wash them by hand."
   - q: "How often should I clean the dishwasher filter?"
     a: "Many manufacturers suggest checking it about once a month, more often if you run it daily or don't scrape plates. Your manual gives the schedule for your model."
 ---
 
-When a dishwasher runs a full cycle and the dishes still come out with food stuck on, a gritty coating or a cloudy film, the machine isn't getting enough clean, hot, soapy water onto every surface. That can happen in the filter, the spray arms, the racks, the detergent or the water supply.
+A dishwasher that leaves food, grit or film on dishes is almost always short of clean, hot, soapy water, and the usual culprits are **a dirty filter, clogged spray arms, dishes blocking the water, the wrong detergent amount and water that isn't hot enough**. Cleaning the filter and spray arms, loading so nothing blocks the arms, and running the kitchen tap hot before a Normal or Heavy cycle fixes most cases.
 
-The most common causes are **a dirty filter, clogged spray arms, dishes blocking the water, the wrong detergent amount and water that isn't hot enough**. Most are free to fix in under an hour.
+The rest come down to rinse aid, hard water, a weak water fill or the wrong cycle option. Most are free to fix in under an hour.
 
 <figure><img src="/images/posts/dishwasher-not-cleaning-flow.svg" alt="Flowchart: run the kitchen tap hot and run a Normal or Heavy cycle, then check what is left on the dishes; food bits or grit points to the filter, spray arms and loading; a white cloudy film points to a vinegar soak test for hard water or etching; detergent residue points to water heat, fill and the dispenser" width="640" height="470" loading="lazy" /><figcaption>What is left on the dishes points you to the most likely causes.</figcaption></figure>
 
@@ -48,6 +53,15 @@ The most common causes are **a dirty filter, clogged spray arms, dishes blocking
 2. **Check where the dirt is.** Dirty only on the top rack or only on one side usually means one spray arm is blocked or not spinning.
 3. **Test your hot water.** Run the kitchen tap until it's hot, fill a cup and check it with a [cooking thermometer](https://basc.pnnl.gov/diy-guides/check-water-heater-temperature). Around 120°F is a common guideline.
 4. **Watch the fill.** A few minutes into a cycle, carefully open the door (most models pause when you do). You should see water covering the bottom of the tub around the filter. Little or none points to cause 8.
+
+| What you see | Most likely cause | Start with |
+| --- | --- | --- |
+| Food bits or grit on everything | Clogged filter or dirty tub | Cause 1 |
+| Top rack dirty, bottom rack clean | Upper or middle spray arm blocked, or a rack-only wash option on | Causes 2 and 9 |
+| Bottom rack dirty | Lower arm blocked, big items shadowing it, or a full filter | Causes 1 to 3 |
+| Silverware still dirty | Crowded basket or utensils nested together | Cause 3 |
+| White, chalky film | Hard water or no rinse aid | Causes 5 and 6 |
+| Pod or powder left in the cup | Cold first fill or a blocked dispenser door | Causes 4 and 7 |
 
 ## 1. Dirty or clogged filter
 
@@ -86,7 +100,9 @@ Water has to reach every dirty surface. Overloaded racks, nested bowls and big p
 - Don't nest bowls or spoons, and leave space between items.
 - Put large pots and pans on the bottom rack, angled down, not on top of other dishes.
 - Keep tall items, cutting boards and sheet pans away from the detergent cup door and the spray arms. Spin the arms by hand after loading.
-- Scrape off food scraps, but you [don't usually need to pre-rinse](https://www.energystar.gov/products/dishwashers).
+- Scrape off food scraps, but you [don't usually need to pre-rinse](https://www.energystar.gov/products/dishwashers). Whirlpool notes that dishes rinsed spotless can make a soil sensor choose a lighter wash.
+- Don't overfill the silverware basket, and mix utensils so spoons and forks don't nest. Whirlpool suggests handles down for most pieces, but knives with the blade pointing down.
+- Keep aluminum pans and utensils away from glasses and plates. Aluminum rubbing against them can leave black or gray marks.
 
 ## 4. Wrong detergent or the wrong amount
 
@@ -118,7 +134,7 @@ Hard water carries calcium and magnesium. They leave a white, chalky film on gla
 1. Soak a cloudy glass in white vinegar for about five minutes. If the film wipes off, it's mineral buildup. If it stays, the glass is etched, and that damage is permanent (see cause 4).
 2. Run an empty cycle with a dishwasher cleaner made for hard water, following its label. Check your manual before using vinegar or other acids in the tub.
 3. Keep rinse aid filled and use a detergent formulated for hard water.
-4. If you have a water softener, make sure it has salt and is regenerating. A failed softener lets hard water through.
+4. If you have a water softener, make sure it has salt and is regenerating. A failed softener lets hard water through (see [water softener not working](/plumbing/water-softener-not-working/)).
 
 ## 7. Water not hot enough
 
@@ -128,6 +144,7 @@ Detergent dissolves and cuts grease best in hot water. If the first fill is cold
 
 - Run the kitchen tap hot until it stays hot before you start the dishwasher.
 - Check the tap temperature with a cooking thermometer. Around 120°F is a common guideline. Turning a water heater much higher [raises the risk of scalding](https://www.energy.gov/node/3520390) at other taps, so don't go above what's safe for your home.
+- Don't start the dishwasher right after a bath, shower or a hot laundry load has used up the hot water. GE says its dishwashers need supply water of at least 120°F and can't heat cold water enough to wash well, so the dishwasher must be connected to the hot water line.
 - If the tap never gets hot, the problem is the water heater. See our [no hot water](/appliances/no-hot-water/) guide.
 - Turn on any high temperature or sanitize option your model offers for heavily soiled loads.
 - If the dishes and tub feel cool at the end of a cycle even with hot tap water, the dishwasher's heater or temperature sensor may have failed. That's a technician job.
@@ -140,7 +157,8 @@ A dishwasher uses a fairly small amount of water, so a weak fill means the spray
 
 - Under the sink, find the dishwasher's water shutoff valve and make sure it's fully open. Check the supply line for kinks.
 - Find the float in the tub floor (often a small dome or cylinder near the front). Lift it gently: it should move up and down freely. Clean away any debris around it.
-- Low water pressure throughout the house affects fill too. Check other taps.
+- Low water pressure throughout the house affects fill too. Check other taps. GE lists 20 to 120 psi as the working range for its dishwashers.
+- A hammering noise at fill time can point to a failing inlet valve.
 - The water inlet valve, behind the lower kick plate, has a small screen that can clog with sediment. Turn off both the power and the water before removing the kick plate. If the screen is clear and the fill is still low, the valve may need replacing. If you're not comfortable with water and wiring connections, call a technician.
 
 ## 9. The wrong wash cycle
@@ -150,15 +168,29 @@ Quick or express cycles use shorter wash times and are meant for lightly soiled 
 **Fix:**
 
 - Use Normal or Auto for everyday loads and Heavy or Pots for baked-on food.
+- Check for a half-load, zone or single-rack option (GE calls it Wash Zones). If it's on, only one rack gets full spray, so the other comes out dirty. Turn it off for full loads.
+- Add any heated wash, high temp or prewash option your model offers for dried-on food.
 - Save Quick cycles for lightly used dishes you're running soon after a meal.
 - Don't stop the cycle early or open the door often. Your manual explains what each cycle and option does on your model.
+
+## Brand tips: GE, Whirlpool and Bosch
+
+Each maker's support pages add a few brand-specific points.
+
+| Brand | What the maker's support page adds |
+| --- | --- |
+| GE | Supply water at least 120°F, pressure 20 to 120 psi, Fine and Ultra-Fine filters (on models that have them) cleaned once a month, and Wash Zones turned off for full loads |
+| Whirlpool | Scrape but don't pre-rinse so the Sensor cycle reads the soil, use Heavy for pots and casseroles, and clean the tub with a dishwasher cleaner every 30 days |
+| Bosch | Don't pre-rinse, since detergent needs some food soil to work on, wash the filter with soap and a soft brush, and adjust the upper rack and flex tines so tall items clear the spray arms |
+
+For any other brand, search the maker's support site for "not cleaning" plus your model number from your manual or the rating label.
 
 ## Still dirty after every fix?
 
 - Run an empty cycle with a dishwasher cleaner to clear grease and scale from the tub, arms and hoses.
 - Run the garbage disposal before starting the dishwasher, since both drain into the same pipe.
 - Listen during the wash. A steady swishing sound means the pump is spraying. A hum with little spraying, or silence, points to a pump problem.
-- If a code appears on the display, look up the exact code in your owner's manual or on the maker's website. Codes differ by brand, so don't guess.
+- If a code appears on the display, look up the exact code in your owner's manual or on the maker's website. Codes differ by brand, so don't guess. Our guide to [reading appliance error codes](/appliances/how-to-read-appliance-error-codes/) shows where to find them.
 
 ## When to call a pro
 
