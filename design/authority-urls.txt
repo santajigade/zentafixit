@@ -140,7 +140,7 @@ https://www.energy.gov/es/energysaver/thermostats  # best-thermostat-setting-win
 https://www.energy.gov/energysaver/weatherize/air-sealing-your-home/weatherstripping  # condensation-on-windows, drafty-house, how-to-winterize-your-home
 https://www.energy.gov/energysaver/do-it-yourself-savings-project-seal-air-leaks-caulk  # drafty-house, house-too-dry-in-winter, humidifier-not-working
 https://www.energy.gov/node/374305  # furnace-blinking-light-codes, furnace-maintenance-checklist, furnace-making-noise, furnace-smells-like-burning, heat-pump-vs-furnace, radiator-not-heating
-https://www.energy.gov/energysaver/articles/tips-air-ducts  # furnace-blowing-cold-air, furnace-making-noise, furnace-short-cycling, furnace-running-house-still-cold
+https://www.energy.gov/energysaver/articles/tips-air-ducts  # furnace-blowing-cold-air, furnace-making-noise, furnace-short-cycling, furnace-running-house-still-cold, one-room-colder-than-others
 https://www.energy.gov/energysaver/air-source-heat-pumps  # heat-pump-blowing-cold-air, heat-pump-iced-over, heat-pump-not-heating, heat-pump-running-constantly, thermostat-wire-colors
 https://www.energy.gov/energysaver/heat-pump-systems  # heat-pump-running-constantly, heat-pump-vs-furnace
 https://www.energy.gov/energysaver/articles/estimating-appliance-and-home-electronic-energy-use  # cost-to-run-christmas-lights, electric-bill-suddenly-high, home-battery-backup-runtime, phantom-power-standby, ups-for-wifi-router, what-size-power-station-do-i-need
@@ -175,7 +175,7 @@ https://www.energystar.gov/products/whole_home_tankless_gas_water_heaters/how-it
 https://www.energystar.gov/products/clothes_washers  # washer-not-spinning, washer-smells-bad
 https://www.energystar.gov/products/ev_chargers  # ev-home-charging-cost, level-1-vs-level-2-charging
 https://www.energystar.gov/saveathome/seal_insulate/attic-insulation-project  # ice-dams-on-roof
-https://www.energystar.gov/saveathome/heating-cooling/duct-sealing  # ac-blowing-hot-air, ac-leaking-water-inside
+https://www.energystar.gov/saveathome/heating-cooling/duct-sealing  # ac-blowing-hot-air, ac-leaking-water-inside, one-room-colder-than-others
 https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist  # ac-leaking-water-inside, ac-maintenance-checklist, ac-making-noise, ac-not-turning-on, ac-running-not-cooling, ac-unit-freezing-up
 https://www.energystar.gov/saveathome/heating-cooling/10-tips-hiring  # ac-maintenance-checklist, ac-not-turning-on
 https://www.energystar.gov/products/ask-the-experts/how-keep-your-hvac-system-working-efficiently  # ac-running-not-cooling, ac-unit-freezing-up, furnace-blowing-cold-air, furnace-not-turning-on, furnace-running-house-still-cold
@@ -209,7 +209,7 @@ https://www.usfa.fema.gov/downloads/pdf/publications/clothes_dryer_fire_safety_f
 https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/  # burning-smell-from-outlet, outlet-not-working, outlet-sparks-when-plugging-in, power-strip-vs-surge-protector
 https://www.usfa.fema.gov/prevention/vehicle-fires/electric-vehicles/  # nema-14-50-vs-hardwired
 https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/  # candle-fire-safety
-https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/  # fireplace-safety, space-heater-safety
+https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/  # fireplace-safety, space-heater-safety, one-room-colder-than-others
 https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf  # fireplace-safety, keep-house-warm-power-outage, how-to-winterize-your-home
 https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/  # how-to-put-out-a-grease-fire, how-to-use-fire-extinguisher
 https://www.usfa.fema.gov/downloads/pdf/publications/electrical-fire-safety-infographic.pdf  # outlet-warm-hot
@@ -244,8 +244,8 @@ https://www.ready.gov/sites/default/files/2023-12/ready-gov_winterready_heating-
 
 ## consumer.ftc.gov
 https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network  # how-to-reset-router, router-not-working, secure-home-wifi-router, smart-tv-wont-connect-wifi, unknown-devices-on-wifi
-https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home  # alexa-not-responding, smart-bulb-not-connecting, smart-home-routines-not-working, smart-lock-not-working, smart-plug-wont-connect, smart-thermostat-not-connecting-to-wifi
-https://consumer.ftc.gov/articles/how-secure-your-voice-assistant-protect-your-privacy  # alexa-not-responding
+https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home  # alexa-not-responding, smart-bulb-not-connecting, smart-home-routines-not-working, smart-lock-not-working, smart-plug-wont-connect, smart-thermostat-not-connecting-to-wifi, alexa-light-ring-colors
+https://consumer.ftc.gov/articles/how-secure-your-voice-assistant-protect-your-privacy  # alexa-not-responding, alexa-light-ring-colors
 
 ## fcc.gov
 https://www.fcc.gov/sites/default/files/fcc_speed_test_app_tip_sheet.pdf  # how-to-test-internet-speed
@@ -472,3 +472,5 @@ https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project  #
 https://solutions.moen.com/Article_Library/Shower_Faucet:_Leaking-_PosiTemp_Valve  # leaking-shower-faucet
 https://www.se.com/us/en/faqs/FA158934/  # ups-for-wifi-router
 https://products.geappliances.com/appliance/gea-support-search-content?contentId=21058  # water-softener-not-working
+## developer.amazon.com
+https://developer.amazon.com/en-US/alexa/branding/echo-guidelines/identity-guidelines/light-ring  # alexa-light-ring-colors

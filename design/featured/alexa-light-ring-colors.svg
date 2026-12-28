@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- speaker seen from above -->
+  <circle cx="600" cy="300" r="220" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="600" cy="300" r="190" fill="#fff" stroke="#0f2240" stroke-width="6"/>
+  <!-- light ring segments -->
+  <g fill="none" stroke-width="26" stroke-linecap="butt">
+    <path d="M600 135A165 165 0 0 1 765 300" stroke="#7aace8"/>
+    <path d="M765 300A165 165 0 0 1 600 465" stroke="#ffd23f"/>
+    <path d="M600 465A165 165 0 0 1 435 300" stroke="#7aace8"/>
+    <path d="M435 300A165 165 0 0 1 600 135" stroke="#1d5fae"/>
+  </g>
+  <circle cx="600" cy="300" r="120" fill="#f3f6fa" stroke="#0f2240" stroke-width="4"/>
+  <!-- buttons -->
+  <g fill="none" stroke="#0f2240" stroke-width="6" stroke-linecap="round">
+    <circle cx="600" cy="240" r="16"/><path d="M546 300h28M626 300h28M640 286v28"/>
+    <path d="M592 352v14a8 8 0 0 0 16 0v-14"/>
+  </g>
+  <circle cx="600" cy="300" r="10" fill="#0f2240"/>
+  <!-- glow ticks -->
+  <g stroke="#ffd23f" stroke-width="6" stroke-linecap="round"><path d="M860 200l40-24M880 300h46M860 400l40 24"/></g>
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M380 50h440M380 40v20M820 40v20"/><path d="M320 80v440M310 80h20M310 520h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

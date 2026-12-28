@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="420" fill="#f3f6fa"/>
+  <defs><marker id="orcdmp" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d5fae"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Balancing dampers on the branch ducts</text>
+  <rect x="40" y="60" width="560" height="50" rx="8" fill="#dfe9f7" stroke="#1d5fae" stroke-width="2"/>
+  <text x="56" y="90" font-size="14" font-weight="700" fill="#0f2240">Main supply trunk from the furnace</text>
+  <path d="M410 85H580" stroke="#1d5fae" stroke-width="2" marker-end="url(#orcdmp)"/>
+  <g stroke-width="2">
+    <rect x="120" y="110" width="44" height="160" fill="#fff" stroke="#0f2240"/>
+    <rect x="300" y="110" width="44" height="160" fill="#fff" stroke="#0f2240"/>
+    <rect x="480" y="110" width="44" height="160" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a"/>
+  </g>
+  <g stroke="#d9442b" stroke-width="5" stroke-linecap="round">
+    <path d="M128 170L156 150"/>
+    <path d="M322 146V174"/>
+    <path d="M502 146V174"/>
+  </g>
+  <g fill="#0f2240"><circle cx="142" cy="160" r="4"/><circle cx="322" cy="160" r="4"/><circle cx="502" cy="160" r="4"/></g>
+  <g stroke-width="2">
+    <rect x="40" y="282" width="180" height="58" rx="8" fill="#fff" stroke="#d5dee8"/>
+    <rect x="232" y="282" width="180" height="58" rx="8" fill="#fff" stroke="#d5dee8"/>
+    <rect x="424" y="282" width="180" height="58" rx="8" fill="#fff" stroke="#1f8a5b"/>
+  </g>
+  <g font-size="13" fill="#14202c">
+    <text x="56" y="306" font-weight="700">Warm room nearby</text>
+    <text x="56" y="326" fill="#566475">Damper partly closed</text>
+    <text x="248" y="306" font-weight="700">Hall or bathroom</text>
+    <text x="248" y="326" fill="#566475">Damper open</text>
+    <text x="440" y="306" font-weight="700">Cold room, far end</text>
+    <text x="440" y="326" fill="#566475">Damper fully open</text>
+  </g>
+  <g font-size="13" fill="#566475">
+    <text x="176" y="164">Handle</text>
+    <text x="536" y="200">Longest</text>
+    <text x="536" y="218">branch</text>
+  </g>
+  <text x="24" y="376" font-size="13" fill="#566475">Handle in line with the duct: open. Handle across the duct: closed.</text>
+  <text x="24" y="396" font-size="13" fill="#566475">Change one or two dampers at a time and mark where you set them.</text>
+</svg>

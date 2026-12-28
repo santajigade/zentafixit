@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- house outline -->
+  <path d="M260 250L600 70L940 250" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="290" y="250" width="620" height="320" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="5" fill="none"><path d="M290 410H910M600 250V570M760 250V410"/></g>
+  <!-- duct -->
+  <rect x="330" y="520" width="540" height="26" rx="6" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <!-- warm air arrows in warm rooms -->
+  <g stroke="#ffd23f" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M400 500v-50M440 500v-40M480 500v-50"/>
+    <path d="M680 500v-50M720 500v-40"/>
+    <path d="M420 390v-60M470 390v-50"/>
+    <path d="M660 390v-60M700 390v-50"/>
+  </g>
+  <!-- weak air to corner room -->
+  <g stroke="#9fc4f0" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="10 14">
+    <path d="M835 520V420"/><path d="M835 390v-60"/>
+  </g>
+  <!-- cold corner room highlight -->
+  <rect x="768" y="258" width="134" height="144" fill="#dfe9f7"/>
+  <g stroke="#1d5fae" stroke-width="5" stroke-linecap="round"><path d="M835 290v60M809 305l52 30M809 335l52-30"/></g>
+  <!-- window -->
+  <rect x="800" y="440" width="70" height="60" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <path d="M835 440v60M800 470h70" stroke="#0f2240" stroke-width="3"/>
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M290 600h620"/><path d="M960 250v320M950 250h20M950 570h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

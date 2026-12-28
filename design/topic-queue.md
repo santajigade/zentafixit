@@ -6,7 +6,7 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 
 ## Tech brand plus problem (priority since 2026-12-26)
 Santaji's decision (2026-12-26): Search Console shows TV, streaming, smart home and networking guides rank far better than plumbing or HVAC head terms, and big sites cover brand-specific problems less. Take at least 1 guide a day from this section (top down), and never 2 of the same type on one day (for example two ISP light guides). Make each guide genuinely specific to the brand or device: its real menu names, light colors, reset steps and model differences from the maker's own support pages, linked as authority sources.
-- [ ] smart-home/smart-speakers | alexa-light-ring-colors | Alexa Light Ring Colors: What Red, Orange, Yellow and Blue Mean
+- [x] smart-home/smart-speakers | alexa-light-ring-colors | Alexa Light Ring Colors: What Red, Orange, Yellow and Blue Mean
 - [ ] tv-audio/streaming-problems | roku-remote-not-working | Roku Remote Not Working? Fixes for Simple and Voice Remotes
 - [ ] networking/isp-guides | xfinity-router-blinking-orange | Xfinity Router Blinking Orange? What It Means and Fixes
 - [ ] tv-audio/smart-tvs | samsung-tv-red-light-blinking | Samsung TV Red Light Blinking? What It Means and Fixes
@@ -209,4 +209,4 @@ Santaji's decision (2026-12-26): Search Console shows TV, streaming, smart home 
 - [x] hvac/seasonal-maintenance | gas-fireplace-wont-light | Gas Fireplace Won't Light or Stay Lit? Causes and Fixes
 - [x] hvac/furnaces | furnace-running-house-still-cold | Furnace Running but House Still Cold? Causes and Fixes
 - [x] plumbing/leaks-and-drips | frozen-drain-pipe | Frozen Drain Pipe? How to Thaw It Safely
-- [ ] hvac/seasonal-maintenance | one-room-colder-than-others | One Room Colder Than the Rest of the House? Fixes
+- [x] hvac/seasonal-maintenance | one-room-colder-than-others | One Room Colder Than the Rest of the House? Fixes
