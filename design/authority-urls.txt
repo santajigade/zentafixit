@@ -101,7 +101,7 @@ https://www.cpsc.gov/Newsroom/News-Releases/1992/Using-A-Snow-Thrower-Could-Caus
 https://www.cpsc.gov/Recalls/2026/Hampton-Bay-Halwin-52-Inch-Ceiling-Fans-Recalled-Due-to-Impact-and-Injury-Hazards-Manufactured-by-Youngo-Limited  # ceiling-fan-wobbling
 
 ## epa.gov
-https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home  # bathtub-draining-slowly, burst-pipe-what-to-do, dishwasher-leaking, frozen-outdoor-faucet, frozen-pipes, house-too-dry-in-winter, frozen-drain-pipe
+https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home  # bathtub-draining-slowly, burst-pipe-what-to-do, dishwasher-leaking, frozen-outdoor-faucet, frozen-pipes, house-too-dry-in-winter, frozen-drain-pipe, frost-in-attic
 https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens  # microwave-not-heating, microwave-sparking
 https://www.epa.gov/section608/section-608-technician-certification-requirements  # ac-blowing-hot-air, ac-leaking-water-inside, ac-maintenance-checklist, ac-making-noise, refrigerator-not-cooling-at-all, refrigerator-not-cooling-freezer-works
 https://www.epa.gov/greenvehicles/plug-electric-vehicle-charging-basics  # level-1-vs-level-2-charging
@@ -468,9 +468,15 @@ https://www.energystar.gov/products/freezers  # garage-refrigerator-cold-weather
 https://www.hotwater.com/info-center/water-heater-leaking.html  # water-heater-leaking
 https://www.outagamie.gov/files/assets/county/v/1/hhs-ph/documents/preventing-and-thawing-frozen-pipes.pdf  # frozen-outdoor-faucet
 https://www.hotwater.com/info-center/how-to-light-a-pilot-light.html  # water-heater-pilot-light-out
-https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project  # ice-dams-on-roof
+https://www.energystar.gov/saveathome/seal_insulate/attic-air-sealing-project  # ice-dams-on-roof, frost-in-attic
 https://solutions.moen.com/Article_Library/Shower_Faucet:_Leaking-_PosiTemp_Valve  # leaking-shower-faucet
 https://www.se.com/us/en/faqs/FA158934/  # ups-for-wifi-router
 https://products.geappliances.com/appliance/gea-support-search-content?contentId=21058  # water-softener-not-working
 ## developer.amazon.com
 https://developer.amazon.com/en-US/alexa/branding/echo-guidelines/identity-guidelines/light-ring  # alexa-light-ring-colors
+https://basc.pnnl.gov/resource-guides/managing-indoor-humidity-and-ventilation-cold-weather  # frost-in-attic
+https://basc.pnnl.gov/resource-guides/condensation-control-attics-and-roofs-cold-weather  # frost-in-attic (checked, not linked)
+https://support.roku.com/article/fix-your-roku-remote-simple-or-voice  # roku-remote-not-working
+https://support.roku.com/article/pair-your-voice-remote  # roku-remote-not-working
+https://support.roku.com/article/how-do-i-resolve-problems-with-my-roku-ir-infrared-remote  # roku-remote-not-working
+https://support.roku.com/article/simple-remote-setup  # roku-remote-not-working (checked, not linked)

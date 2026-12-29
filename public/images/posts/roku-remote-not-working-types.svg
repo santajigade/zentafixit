@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Which Roku remote do you have?</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="20" y="52" width="190" height="320" rx="8"/>
+    <rect x="225" y="52" width="190" height="320" rx="8"/>
+    <rect x="430" y="52" width="190" height="320" rx="8"/>
+  </g>
+  <!-- remote drawings -->
+  <g fill="#f3f6fa" stroke="#0f2240" stroke-width="2">
+    <rect x="95" y="70" width="40" height="110" rx="18"/>
+    <rect x="300" y="70" width="40" height="110" rx="18"/>
+    <rect x="505" y="70" width="40" height="110" rx="18"/>
+  </g>
+  <g fill="none" stroke="#0f2240" stroke-width="2">
+    <circle cx="115" cy="100" r="11"/><circle cx="320" cy="100" r="11"/><circle cx="525" cy="100" r="11"/>
+  </g>
+  <g fill="#ffd23f" stroke="#c9a10a" stroke-width="1.5">
+    <circle cx="320" cy="130" r="6"/><circle cx="525" cy="130" r="6"/>
+  </g>
+  <rect x="517" y="170" width="16" height="6" rx="2" fill="#1d5fae"/>
+  <g font-size="14" font-weight="700" fill="#0f2240" text-anchor="middle">
+    <text x="115" y="212">Simple remote</text>
+    <text x="320" y="212">Voice remote</text>
+    <text x="525" y="212">Rechargeable voice</text>
+  </g>
+  <g font-size="13" fill="#14202c" text-anchor="middle">
+    <text x="115" y="242">No voice button</text>
+    <text x="115" y="266">Infrared signal</text>
+    <text x="115" y="290">Must point at Roku</text>
+    <text x="115" y="314">No pairing needed</text>
+    <text x="320" y="242">Mic or search button</text>
+    <text x="320" y="266">Wireless signal</text>
+    <text x="320" y="290">No need to point</text>
+    <text x="320" y="314">Pairs: button or</text>
+    <text x="320" y="334">Back + Home, 5 sec</text>
+    <text x="525" y="242">Mic button, USB port</text>
+    <text x="525" y="266">Wireless signal</text>
+    <text x="525" y="290">Charge 5 hours or more</text>
+    <text x="525" y="314">Restart: hold 20 sec</text>
+    <text x="525" y="334">Then pair again</text>
+  </g>
+  <text x="24" y="392" font-size="12" fill="#566475">Yellow dot: the voice button. Look under the battery cover for a pairing button.</text>
+</svg>
