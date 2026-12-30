@@ -436,7 +436,7 @@ https://cdc.gov/niosh/falls/ladder/index.html  # homeowner-tool-kit
 https://producthelp.whirlpool.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading  # how-to-read-appliance-error-codes
 https://support.apple.com/102615  # iphone-storage-full
 https://www.dhses.ny.gov/what-do-if-lithium-ion-battery-catches-fire-0  # how-to-use-fire-extinguisher
-https://www.maine.gov/mema/hazards/natural-hazards/severe-winter-storms/roof-snow-removal  # how-much-snow-can-a-roof-hold
+https://www.maine.gov/mema/hazards/natural-hazards/severe-winter-storms/roof-snow-removal  # how-much-snow-can-a-roof-hold, snow-on-solar-panels
 https://secure.in.gov/oucc/watersewer/tips-and-publications/preventing-frozen-pipes  # burst-pipe-what-to-do
 https://cerritos.gov/home-property/utilities/water/water-shut-off-instructions  # how-to-shut-off-water-to-house
 https://support.lutron.com/us/en/product/centurion/component/dimmers/c-603p/faqs/multi-location-control  # how-to-wire-a-3-way-switch
@@ -480,3 +480,11 @@ https://support.roku.com/article/fix-your-roku-remote-simple-or-voice  # roku-re
 https://support.roku.com/article/pair-your-voice-remote  # roku-remote-not-working
 https://support.roku.com/article/how-do-i-resolve-problems-with-my-roku-ir-infrared-remote  # roku-remote-not-working
 https://support.roku.com/article/simple-remote-setup  # roku-remote-not-working (checked, not linked)
+## xfinity.com
+https://www.xfinity.com/support/articles/xfi-gateway-led-lights  # xfinity-router-blinking-orange
+https://www.xfinity.com/support/articles/internet-connectivity-troubleshooting  # xfinity-router-blinking-orange
+https://www.xfinity.com/support/articles/troubleshooting-your-cable-modem  # xfinity-router-blinking-orange
+https://www.xfinity.com/support/articles/storm-ready-lights  # xfinity-router-blinking-orange (checked, not linked)
+## enphase.com
+https://enphase.com/blog/homeowners/solar-extreme-weather-tips-resilient-installation  # snow-on-solar-panels
+https://www.energy.gov/sites/default/files/2021-09/pv-system-owners-guide-to-weather-vulnerabilities.pdf  # snow-on-solar-panels

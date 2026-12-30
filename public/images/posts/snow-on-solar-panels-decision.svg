@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="420" fill="#f3f6fa"/>
+  <defs><marker id="sd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker></defs>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Should you clear snow off your panels?</text>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <path d="M320 58l150 52-150 52-150-52z"/>
+    <path d="M480 196l130 44-130 44-130-44z"/>
+    <rect x="330" y="320" width="130" height="72" rx="8"/>
+  </g>
+  <rect x="30" y="200" width="270" height="92" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <rect x="470" y="320" width="140" height="72" rx="8" fill="#dfe9f7" stroke="#1d5fae" stroke-width="2"/>
+  <g fill="none" stroke="#0f2240" stroke-width="1.8" marker-end="url(#sd)">
+    <path d="M170 110h-5v88"/><path d="M470 110h10v84"/><path d="M480 284v12h-85v22"/><path d="M480 296h60v22"/>
+  </g>
+  <g font-size="14" fill="#14202c" text-anchor="middle">
+    <text x="320" y="106">Can you reach them</text>
+    <text x="320" y="124">from the ground?</text>
+    <text x="480" y="245">Need power soon?</text>
+    <text x="150" y="102" font-size="12" fill="#566475">no</text>
+    <text x="496" y="160" font-size="12" fill="#566475">yes</text>
+    <text x="425" y="310" font-size="12" fill="#566475">no</text>
+    <text x="562" y="312" font-size="12" fill="#566475">yes</text>
+    <text x="165" y="228" font-weight="700">Leave them alone</text>
+    <text x="165" y="250">Snow slides off with sun</text>
+    <text x="165" y="270">or time. Never climb up.</text>
+    <text x="395" y="350" font-weight="700">Wait for</text>
+    <text x="395" y="368">it to melt</text>
+    <text x="540" y="346" font-weight="700">Brush gently</text>
+    <text x="540" y="363" font-size="13">soft tool, from</text>
+    <text x="540" y="379" font-size="13">the ground</text>
+  </g>
+  <text x="30" y="410" font-size="13" fill="#d9442b" font-weight="700">Never: metal tools, hot water, salt, de-icer or climbing onto the roof</text>
+</svg>

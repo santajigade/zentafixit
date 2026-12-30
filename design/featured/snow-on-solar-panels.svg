@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- sun -->
+  <circle cx="1010" cy="130" r="56" fill="#ffd23f"/>
+  <g stroke="#ffd23f" stroke-width="7" stroke-linecap="round"><path d="M1010 40v-22M1010 242v-22M920 130h-22M1122 130h-22M946 66l-16-16M1074 194l16 16M1074 66l16-16M946 194l-16 16"/></g>
+  <!-- house -->
+  <rect x="330" y="360" width="520" height="230" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="540" y="460" width="90" height="130" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="390" y="420" width="100" height="80" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <rect x="690" y="420" width="100" height="80" fill="#fff" stroke="#0f2240" stroke-width="4"/>
+  <path d="M290 370L590 150L890 370z" fill="#f3f6fa" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <!-- panels on left slope -->
+  <g stroke="#0f2240" stroke-width="4" fill="#1d5fae">
+    <path d="M370 330L470 257L520 296L420 369z"/>
+    <path d="M470 257L570 184L620 223L520 296z"/>
+  </g>
+  <g stroke="#dfe9f7" stroke-width="2"><path d="M403 306l50 39M436 282l50 39M503 233l50 39M536 209l50 39"/></g>
+  <!-- snow cap on upper part -->
+  <path d="M462 250L570 172L632 220C604 242 584 230 562 254C540 276 516 262 500 286C486 280 470 268 462 250z" fill="#ffffff" stroke="#9fc4f0" stroke-width="3"/>
+  <path d="M362 326L470 248L478 256C450 280 430 274 412 300C398 316 380 322 368 334z" fill="#ffffff" stroke="#9fc4f0" stroke-width="3"/>
+  <!-- snowflakes -->
+  <g fill="#ffffff"><circle cx="180" cy="140" r="7"/><circle cx="240" cy="230" r="5"/><circle cx="130" cy="300" r="6"/><circle cx="700" cy="90" r="5"/><circle cx="790" cy="200" r="6"/><circle cx="1080" cy="320" r="5"/><circle cx="980" cy="420" r="7"/><circle cx="160" cy="470" r="5"/></g>
+  <!-- dimension line -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M330 610V600M850 610V600"/><path d="M250 370V150M240 150h20M240 370h20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

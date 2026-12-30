@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="420" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Clear from the ground, out of the drop zone</text>
+  <rect x="0" y="360" width="640" height="16" fill="#fff" stroke="#d5dee8" stroke-width="2"/>
+  <rect x="230" y="230" width="70" height="130" fill="#d9442b" fill-opacity=".14" stroke="#d9442b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="300" y="230" width="260" height="130" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <rect x="400" y="290" width="40" height="70" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+  <rect x="470" y="260" width="56" height="40" fill="#dfe9f7" stroke="#0f2240" stroke-width="2"/>
+  <path d="M262 236L430 118L598 236" fill="none" stroke="#0f2240" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M302 208L398 142L392 134L296 200z" fill="#1d5fae" stroke="#0f2240" stroke-width="1.5"/>
+  <path d="M296 200L392 134L385 124L289 190z" fill="#fff" stroke="#566475" stroke-width="1.5"/>
+  <path d="M610 140V360M598 146h24" fill="none" stroke="#566475" stroke-width="3"/>
+  <path d="M610 150Q585 210 560 246" fill="none" stroke="#14202c" stroke-width="1.5"/>
+  <g stroke="#0f2240" stroke-width="3" stroke-linecap="round" fill="none">
+    <circle cx="150" cy="290" r="10" fill="#fff"/>
+    <path d="M150 300v35M150 335l-10 25M150 335l10 25M150 310l12 6"/>
+  </g>
+  <path d="M158 316L294 210" stroke="#566475" stroke-width="3" stroke-linecap="round"/>
+  <rect x="288" y="200" width="16" height="12" rx="3" fill="#ffd23f" stroke="#c9a10a" stroke-width="1.5" transform="rotate(-35 296 206)"/>
+  <path d="M330 120L338 176" stroke="#566475" stroke-width="1.2"/>
+  <g font-size="13" fill="#14202c">
+    <text x="250" y="112">Snow on panels</text>
+    <text x="30" y="214">Soft foam rake</text>
+    <text x="30" y="230">on a long pole</text>
+    <text x="265" y="300" font-size="12" fill="#d9442b" font-weight="700" text-anchor="middle">Drop</text>
+    <text x="265" y="316" font-size="12" fill="#d9442b" font-weight="700" text-anchor="middle">zone</text>
+    <text x="615" y="100" text-anchor="end">Keep tools away</text>
+    <text x="615" y="116" text-anchor="end">from service wires</text>
+  </g>
+  <text x="30" y="400" font-size="13" fill="#566475">Stand to the side, never under the roof edge, and never on the roof.</text>
+</svg>

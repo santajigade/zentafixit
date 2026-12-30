@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">What the Xfinity gateway light means</text>
+  <g font-size="12" fill="#566475" font-weight="700"><text x="80" y="64">LIGHT</text><text x="270" y="64">WHAT IT MEANS</text></g>
+  <g fill="#fff" stroke="#d5dee8" stroke-width="2">
+    <rect x="24" y="74" width="592" height="52" rx="8"/>
+    <rect x="24" y="132" width="592" height="52" rx="8"/>
+    <rect x="24" y="190" width="592" height="52" rx="8"/>
+    <rect x="24" y="248" width="592" height="52" rx="8"/>
+  </g>
+  <rect x="24" y="306" width="592" height="60" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a" stroke-width="2"/>
+  <circle cx="52" cy="100" r="11" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <circle cx="52" cy="158" r="11" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <circle cx="52" cy="158" r="16" fill="none" stroke="#566475" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="52" cy="216" r="11" fill="#d9442b" stroke="#0f2240" stroke-width="2"/>
+  <circle cx="52" cy="274" r="11" fill="#1d5fae" stroke="#0f2240" stroke-width="2"/>
+  <circle cx="52" cy="274" r="16" fill="none" stroke="#566475" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="52" cy="336" r="11" fill="#ffd23f" stroke="#0f2240" stroke-width="2"/>
+  <circle cx="52" cy="336" r="16" fill="none" stroke="#566475" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <g font-size="14" fill="#14202c">
+    <text x="80" y="105" font-weight="700">Solid white</text>
+    <text x="80" y="163" font-weight="700">White, during setup</text>
+    <text x="80" y="221" font-weight="700">Solid red</text>
+    <text x="80" y="279" font-weight="700">Blinking blue</text>
+    <text x="80" y="331" font-weight="700">Orange, amber or</text>
+    <text x="80" y="349" font-weight="700">any other color</text>
+    <text x="270" y="105">Working and online</text>
+    <text x="270" y="163">Still activating: finish the setup steps</text>
+    <text x="270" y="221">No internet connection: contact Xfinity</text>
+    <text x="270" y="279">WPS mode, pairing a device</text>
+    <text x="270" y="331">Connecting to Xfinity systems:</text>
+    <text x="270" y="349" font-weight="700">wait about 15 minutes</text>
+  </g>
+  <text x="24" y="390" font-size="12" fill="#566475">Dashed ring: can blink. Orange and amber aren't named in Xfinity's chart.</text>
+</svg>

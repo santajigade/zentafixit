@@ -8,7 +8,7 @@ Slugs must not equal any existing guide slug or any subcategory slug.
 Santaji's decision (2026-12-26): Search Console shows TV, streaming, smart home and networking guides rank far better than plumbing or HVAC head terms, and big sites cover brand-specific problems less. Take at least 1 guide a day from this section (top down), and never 2 of the same type on one day (for example two ISP light guides). Make each guide genuinely specific to the brand or device: its real menu names, light colors, reset steps and model differences from the maker's own support pages, linked as authority sources.
 - [x] smart-home/smart-speakers | alexa-light-ring-colors | Alexa Light Ring Colors: What Red, Orange, Yellow and Blue Mean
 - [x] tv-audio/streaming-problems | roku-remote-not-working | Roku Remote Not Working? Fixes for Simple and Voice Remotes
-- [ ] networking/isp-guides | xfinity-router-blinking-orange | Xfinity Router Blinking Orange? What It Means and Fixes
+- [x] networking/isp-guides | xfinity-router-blinking-orange | Xfinity Router Blinking Orange? What It Means and Fixes
 - [ ] tv-audio/smart-tvs | samsung-tv-red-light-blinking | Samsung TV Red Light Blinking? What It Means and Fixes
 - [ ] smart-home/smart-thermostats | nest-no-power-to-rh-wire | Nest Thermostat Says No Power to Rh Wire? Fixes
 - [ ] tv-audio/streaming-problems | fire-stick-remote-not-working | Fire TV Stick Remote Not Working? Fixes
@@ -211,6 +211,6 @@ Santaji's decision (2026-12-26): Search Console shows TV, streaming, smart home 
 - [x] plumbing/leaks-and-drips | frozen-drain-pipe | Frozen Drain Pipe? How to Thaw It Safely
 - [x] hvac/seasonal-maintenance | one-room-colder-than-others | One Room Colder Than the Rest of the House? Fixes
 - [x] hvac/seasonal-maintenance | frost-in-attic | Frost in the Attic? Causes and How to Stop It
-- [ ] solar-power/home-solar | snow-on-solar-panels | Snow on Solar Panels: Should You Clear It and How?
+- [x] solar-power/home-solar | snow-on-solar-panels | Snow on Solar Panels: Should You Clear It and How?
 - [ ] ev-charging/charger-troubleshooting | ev-wont-charge-in-cold | EV Charging Slowly or Not at All in the Cold? Why and What Helps
 - [ ] hvac/seasonal-maintenance | electric-fireplace-not-heating | Electric Fireplace Not Heating? Causes and Fixes
