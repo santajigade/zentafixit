@@ -89,7 +89,7 @@ https://www.cpsc.gov/s3fs-public/5032.pdf  # extension-cord-safety
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms  # drafty-house, furnace-leaking-water, furnace-maintenance-checklist, how-to-winterize-your-home
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Home-Heating-Equipment  # radiator-not-heating, furnace-running-house-still-cold
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Poison-Prevention-Information-Center  # bathtub-draining-slowly, clogged-sink-drain
-https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters  # cost-to-run-space-heater, electric-bill-suddenly-high, thermostat-blank-screen, ups-beeping
+https://cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters  # cost-to-run-space-heater, electric-bill-suddenly-high, thermostat-blank-screen, ups-beeping, electric-fireplace-not-heating
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Holiday-Safety  # cost-to-run-christmas-lights
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center  # ups-for-wifi-router
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Micromobility-Information-Center  # drill-battery-not-charging
@@ -195,7 +195,7 @@ https://www.esfi.org/5-easy-steps-to-a-safer-home/  # gfci-afci-requirements
 https://www.esfi.org/home-wiring-safety-tips/  # gfci-outlet-keeps-tripping, home-ev-charger-not-charging, how-to-reset-gfci-outlet, how-to-wire-a-3-way-switch, led-lights-flicker-on-dimmer, light-switch-not-working
 https://esfi.org/ground-fault-circuit-interrupter  # gfci-outlet-keeps-tripping, how-to-replace-an-outlet, how-to-reset-gfci-outlet, outdoor-lights-tripping-gfci-rain
 https://esfi.org/arc-fault-circuit-interrupters-afcis-prevent-fires  # how-to-replace-an-outlet
-https://www.esfi.org/dont-overload-your-home/  # outlet-not-working, outlet-sparks-when-plugging-in, power-strip-vs-surge-protector, space-heater-keeps-shutting-off
+https://www.esfi.org/dont-overload-your-home/  # outlet-not-working, outlet-sparks-when-plugging-in, power-strip-vs-surge-protector, space-heater-keeps-shutting-off, electric-fireplace-not-heating
 https://www.esfi.org/home-surge-protective-devices  # power-strip-vs-surge-protector, whole-house-surge-protector
 https://www.esfi.org/electric-vehicle-charging-safety/  # level-2-charger-installation, nema-14-50-vs-hardwired
 https://www.esfi.org/indoor-lights-and-electrical-decorations-safety-tips/  # christmas-tree-fire-safety
@@ -389,7 +389,7 @@ https://assets.dewalt.com/GLOBALBOM/QU/DCB606C/1/Instruction_Manual/EN/NA485664_
 https://support.apple.com/guide/mac-help/change-order-network-services-mac-mchlp2711/mac  # ethernet-not-working
 https://help.netflix.com/en/node/62405  # netflix-not-working-on-tv
 https://www.samsung.com/us/support/troubleshooting/TSG10002233/  # tv-no-signal-hdmi
-https://www.samsung.com/us/support/troubleshoot/TSG10002218  # tv-wont-turn-on
+https://www.samsung.com/us/support/troubleshoot/TSG10002218  # tv-wont-turn-on, samsung-tv-red-light-blinking
 https://www.insinkerator.com/en-us/support/fixing-a-jammed-garbage-disposal  # garbage-disposal-not-working
 https://www.samsung.com/us/support/troubleshoot/TSG10003766/  # refrigerator-leaking-water
 https://support.microsoft.com/en-us/windows/cd304490-7f8c-1838-40a6-3394ff525dbd  # laptop-plugged-in-not-charging
@@ -488,3 +488,7 @@ https://www.xfinity.com/support/articles/storm-ready-lights  # xfinity-router-bl
 ## enphase.com
 https://enphase.com/blog/homeowners/solar-extreme-weather-tips-resilient-installation  # snow-on-solar-panels
 https://www.energy.gov/sites/default/files/2021-09/pv-system-owners-guide-to-weather-vulnerabilities.pdf  # snow-on-solar-panels
+
+## Added 2026-12-31 (opened with WebFetch)
+https://www.samsung.com/us/support/troubleshoot/TSG10002365/  # samsung-tv-red-light-blinking
+https://www.dimplex.com/en-us/support/troubleshooting-and-faqs/electric-fireplace-technical-support  # electric-fireplace-not-heating

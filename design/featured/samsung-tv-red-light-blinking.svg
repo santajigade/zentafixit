@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7aace8" stroke-opacity=".16"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#7aace8" stroke-opacity=".3"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0f2240"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#G)"/>
+  <!-- TV -->
+  <rect x="250" y="100" width="700" height="400" rx="14" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="270" y="120" width="660" height="350" rx="6" fill="#14202c" stroke="#0f2240" stroke-width="4"/>
+  <path d="M300 140l160 0" stroke="#566475" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+  <path d="M560 500l-30 50h140l-30-50z" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <rect x="490" y="548" width="220" height="16" rx="8" fill="#f3f6fa" stroke="#ffffff" stroke-width="3"/>
+  <!-- blinking red standby light -->
+  <circle cx="600" cy="486" r="30" fill="#d9442b" opacity=".3"/>
+  <circle cx="600" cy="486" r="9" fill="#d9442b" stroke="#0f2240" stroke-width="2"/>
+  <g stroke="#ffd23f" stroke-width="6" stroke-linecap="round"><path d="M560 470l-24-14M640 470l24-14M556 500l-26 8M644 500l26 8"/></g>
+  <!-- power plug and cord -->
+  <path d="M950 420c80 0 90 60 120 90" fill="none" stroke="#f3f6fa" stroke-width="10" stroke-linecap="round"/>
+  <rect x="1050" y="500" width="70" height="60" rx="10" fill="#f3f6fa" stroke="#ffffff" stroke-width="4"/>
+  <g stroke="#0f2240" stroke-width="6" stroke-linecap="round"><path d="M1070 515v-20M1100 515v-20"/></g>
+  <!-- power symbol -->
+  <g fill="none" stroke="#ffd23f" stroke-width="10" stroke-linecap="round"><path d="M600 230v60"/><path d="M560 250a60 60 0 1 0 80 0"/></g>
+  <!-- dimension lines -->
+  <g stroke="#9fc4f0" stroke-width="2" stroke-dasharray="6 8" fill="none"><path d="M210 100v400M200 100h20M200 500h20"/><path d="M250 65h700M250 55v20M950 55v20"/></g>
+  <rect x="0" y="606" width="1200" height="24" fill="#ffd23f"/>
+</svg>

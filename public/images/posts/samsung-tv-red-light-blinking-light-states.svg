@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="380" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Samsung TV red standby light: what it means</text>
+  <g stroke-width="2">
+    <rect x="24" y="54" width="592" height="88" rx="8" fill="#fff" stroke="#1f8a5b"/>
+    <rect x="24" y="156" width="592" height="88" rx="8" fill="#fff" stroke="#0f2240"/>
+    <rect x="24" y="258" width="592" height="98" rx="8" fill="#ffd23f" fill-opacity=".45" stroke="#c9a10a"/>
+  </g>
+  <circle cx="64" cy="98" r="12" fill="#d9442b"/>
+  <circle cx="64" cy="200" r="12" fill="#fff" stroke="#566475" stroke-width="2"/>
+  <circle cx="64" cy="307" r="12" fill="#d9442b"/>
+  <g fill="none" stroke="#d9442b" stroke-width="2.5" stroke-linecap="round"><path d="M42 288l-6-6M86 288l6-6M42 326l-6 6M86 326l6 6"/></g>
+  <g fill="#14202c" font-size="14">
+    <text x="104" y="84" font-weight="700" fill="#1f8a5b">Solid red, TV off: normal standby</text>
+    <text x="104" y="106" font-size="13">The TV has power. Try the remote, fresh batteries,</text>
+    <text x="104" y="126" font-size="13">then the power button on the TV itself.</text>
+    <text x="104" y="186" font-weight="700">No light at all</text>
+    <text x="104" y="208" font-size="13">No power reaching the TV, or it is on with a black screen.</text>
+    <text x="104" y="228" font-size="13">Check the outlet, then press a button on the TV.</text>
+    <text x="104" y="288" font-weight="700">Keeps blinking, TV won't start or stay on</text>
+    <text x="104" y="312" font-size="13">Unplug 30 seconds, use a wall outlet (no surge protector)</text>
+    <text x="104" y="334" font-size="13">and disconnect HDMI devices. Still blinking: the TV needs service.</text>
+  </g>
+</svg>
