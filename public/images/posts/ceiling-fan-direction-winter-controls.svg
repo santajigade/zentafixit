@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="400" fill="#f3f6fa"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="#0f2240">Where the direction control usually is</text>
+  <g fill="#fff" stroke="#d5dee8" stroke-width="2">
+    <rect x="20" y="52" width="186" height="286" rx="8"/>
+    <rect x="227" y="52" width="186" height="286" rx="8"/>
+    <rect x="434" y="52" width="186" height="286" rx="8"/>
+  </g>
+  <!-- motor housing -->
+  <rect x="109" y="70" width="8" height="40" fill="#0f2240"/>
+  <rect x="68" y="110" width="90" height="60" rx="22" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <g fill="#dfe9f7" stroke="#0f2240" stroke-width="2"><path d="M68 150H30l-4 8h42z"/><path d="M158 150h38l4 8h-42z"/></g>
+  <rect x="98" y="170" width="30" height="30" rx="6" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <rect x="140" y="124" width="14" height="22" rx="3" fill="#ffd23f" stroke="#c9a10a" stroke-width="2"/>
+  <rect x="143" y="128" width="8" height="8" rx="2" fill="#0f2240"/>
+  <!-- remote -->
+  <rect x="290" y="72" width="60" height="180" rx="16" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <g fill="#dfe9f7" stroke="#0f2240" stroke-width="1.5">
+    <rect x="304" y="92" width="32" height="16" rx="4"/><rect x="304" y="116" width="32" height="16" rx="4"/><rect x="304" y="140" width="32" height="16" rx="4"/><rect x="304" y="164" width="32" height="16" rx="4"/>
+  </g>
+  <circle cx="320" cy="212" r="16" fill="#ffd23f" stroke="#c9a10a" stroke-width="2"/>
+  <g fill="none" stroke="#0f2240" stroke-width="2"><path d="M310 210a10 10 0 0 1 18 -5"/><path d="M330 214a10 10 0 0 1 -18 5"/></g><g fill="#0f2240"><path d="M324 201l7 1l-3 7z"/><path d="M316 223l-7 -1l3 -7z"/></g>
+  <!-- wall control -->
+  <rect x="487" y="82" width="80" height="150" rx="8" fill="#fff" stroke="#0f2240" stroke-width="2"/>
+  <g fill="#dfe9f7" stroke="#0f2240" stroke-width="1.5">
+    <rect x="507" y="100" width="40" height="22" rx="4"/><rect x="507" y="130" width="40" height="22" rx="4"/><rect x="507" y="160" width="40" height="22" rx="4"/>
+  </g>
+  <rect x="507" y="190" width="40" height="22" rx="4" fill="#ffd23f" stroke="#c9a10a" stroke-width="2"/>
+  <g font-size="14" font-weight="700" fill="#0f2240" text-anchor="middle">
+    <text x="113" y="272">Motor housing</text>
+    <text x="320" y="272">Remote</text>
+    <text x="527" y="272">Wall control</text>
+  </g>
+  <g font-size="13" fill="#566475" text-anchor="middle">
+    <text x="113" y="294">Small slide switch</text>
+    <text x="113" y="312">above the blades</text>
+    <text x="320" y="294">Button with two</text>
+    <text x="320" y="312">curved arrows</text>
+    <text x="527" y="294">Reverse button</text>
+    <text x="527" y="312">on some models</text>
+  </g>
+  <text x="24" y="366" font-size="13" fill="#14202c">Smart and Wi-Fi fans may reverse only from their app.</text>
+  <text x="24" y="386" font-size="12" fill="#566475">Turn the fan off and let it stop before using a housing switch.</text>
+</svg>

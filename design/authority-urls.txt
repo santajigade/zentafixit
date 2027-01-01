@@ -72,7 +72,7 @@ https://support.apple.com/en-us/102501  # second-monitor-not-detected
 
 ## cpsc.gov
 https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers  # furnace-blinking-light-codes, furnace-not-turning-on, furnace-short-cycling, furnace-smells-like-burning, gas-stove-burner-not-lighting, heat-pump-vs-furnace, gas-fireplace-wont-light
-https://www.cpsc.gov/Recalls  # how-to-read-appliance-error-codes
+https://www.cpsc.gov/Recalls  # how-to-read-appliance-error-codes, ceiling-fan-direction-winter
 https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf  # tankless-water-heater-not-heating, water-heater-leaking, water-heater-not-hot-enough
 https://cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet  # water-heater-not-hot-enough, water-heater-pilot-light-out
 https://www.cpsc.gov/s3fs-public/5133(1).pdf  # breaker-panel-labels, breaker-wont-reset
@@ -129,12 +129,12 @@ https://www.epa.gov/recycle/electronics-donation-and-recycling  # tv-has-sound-b
 
 ## energy.gov
 https://www.energy.gov/node/3520390  # dishwasher-not-cleaning, no-hot-water
-https://www.energy.gov/energysaver/articles/fans-cooling  # ceiling-fan-not-working
+https://www.energy.gov/energysaver/articles/fans-cooling  # ceiling-fan-not-working, ceiling-fan-direction-winter
 https://www.energy.gov/energysaver/lighting-controls  # led-lights-flicker-on-dimmer, light-switch-not-working
 https://www.energy.gov/eere/buildings/articles/doe-publishes-new-report-dimming-leds-phase-cut-dimmers  # led-lights-flicker-on-dimmer
 https://www.energy.gov/energysaver/articles/ev-charging-home  # home-ev-charger-not-charging
 https://www.energy.gov/sites/prod/files/2016/06/f32/NFPA_DryerWasherSafetyTips.pdf  # dryer-vent-cleaning
-https://www.energy.gov/energysaver/maintaining-your-air-conditioner  # ac-running-not-cooling, ac-unit-freezing-up, furnace-leaking-water, house-too-humid, how-often-change-furnace-filter, thermostat-not-working
+https://www.energy.gov/energysaver/maintaining-your-air-conditioner  # ac-running-not-cooling, ac-unit-freezing-up, furnace-leaking-water, house-too-humid, how-often-change-furnace-filter, thermostat-not-working, nest-no-power-to-rh-wire
 https://www.energy.gov/energysaver/electric-resistance-heating  # baseboard-heater-not-working, thermostat-c-wire-adapter, thermostat-wire-colors
 https://www.energy.gov/es/energysaver/thermostats  # best-thermostat-setting-winter, heat-pump-blowing-cold-air, heat-pump-emergency-heat
 https://www.energy.gov/energysaver/weatherize/air-sealing-your-home/weatherstripping  # condensation-on-windows, drafty-house, how-to-winterize-your-home
@@ -492,3 +492,6 @@ https://www.energy.gov/sites/default/files/2021-09/pv-system-owners-guide-to-wea
 ## Added 2026-12-31 (opened with WebFetch)
 https://www.samsung.com/us/support/troubleshoot/TSG10002365/  # samsung-tv-red-light-blinking
 https://www.dimplex.com/en-us/support/troubleshooting-and-faqs/electric-fireplace-technical-support  # electric-fireplace-not-heating
+https://support.google.com/googlenest/answer/10191637  # nest-no-power-to-rh-wire
+https://support.google.com/googlenest/answer/9452748  # nest-no-power-to-rh-wire
+https://www.energystar.gov/products/holiday/ceiling_fans  # ceiling-fan-direction-winter

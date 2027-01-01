@@ -10,7 +10,7 @@ Santaji's decision (2026-12-26): Search Console shows TV, streaming, smart home 
 - [x] tv-audio/streaming-problems | roku-remote-not-working | Roku Remote Not Working? Fixes for Simple and Voice Remotes
 - [x] networking/isp-guides | xfinity-router-blinking-orange | Xfinity Router Blinking Orange? What It Means and Fixes
 - [x] tv-audio/smart-tvs | samsung-tv-red-light-blinking | Samsung TV Red Light Blinking? What It Means and Fixes
-- [ ] smart-home/smart-thermostats | nest-no-power-to-rh-wire | Nest Thermostat Says No Power to Rh Wire? Fixes
+- [x] smart-home/smart-thermostats | nest-no-power-to-rh-wire | Nest Thermostat Says No Power to Rh Wire? Fixes
 - [ ] tv-audio/streaming-problems | fire-stick-remote-not-working | Fire TV Stick Remote Not Working? Fixes
 - [ ] smart-home/smart-lighting-and-plugs | philips-hue-lights-unreachable | Philips Hue Lights Unreachable? Fixes
 - [ ] networking/isp-guides | spectrum-modem-blinking-blue | Spectrum Modem Blinking Blue or White? Fixes
@@ -214,5 +214,5 @@ Santaji's decision (2026-12-26): Search Console shows TV, streaming, smart home 
 - [x] solar-power/home-solar | snow-on-solar-panels | Snow on Solar Panels: Should You Clear It and How?
 - [ ] ev-charging/charger-troubleshooting | ev-wont-charge-in-cold | EV Charging Slowly or Not at All in the Cold? Why and What Helps
 - [x] hvac/seasonal-maintenance | electric-fireplace-not-heating | Electric Fireplace Not Heating? Causes and Fixes
-- [ ] electrical/lighting-and-ceiling-fans | ceiling-fan-direction-winter | Ceiling Fan Direction in Winter: Which Way Should It Spin?
+- [x] electrical/lighting-and-ceiling-fans | ceiling-fan-direction-winter | Ceiling Fan Direction in Winter: Which Way Should It Spin?
 - [ ] plumbing/leaks-and-drips | well-pump-frozen | Well Pump or Pressure Switch Frozen? How to Thaw It Safely

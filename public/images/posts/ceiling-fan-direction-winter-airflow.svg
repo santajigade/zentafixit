@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Open Sans, Arial, sans-serif">
+  <rect width="640" height="420" fill="#f3f6fa"/>
+  <defs>
+    <marker id="cfr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d9442b"/></marker>
+    <marker id="cfb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d5fae"/></marker>
+    <marker id="cfn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f2240"/></marker>
+  </defs>
+  <text x="24" y="30" font-size="17" font-weight="700" fill="#0f2240">Winter vs summer fan direction</text>
+  <g font-size="14" font-weight="700" fill="#0f2240" text-anchor="middle">
+    <text x="165" y="60">Winter: clockwise, low</text>
+    <text x="475" y="60">Summer: counterclockwise</text>
+  </g>
+  <g fill="#fff" stroke="#0f2240" stroke-width="2">
+    <rect x="30" y="72" width="270" height="268" rx="8"/>
+    <rect x="340" y="72" width="270" height="268" rx="8"/>
+  </g>
+  <g fill="#0f2240">
+    <rect x="162" y="72" width="6" height="18"/><rect x="150" y="90" width="30" height="12" rx="4"/><rect x="115" y="100" width="100" height="5" rx="2"/>
+    <rect x="472" y="72" width="6" height="18"/><rect x="460" y="90" width="30" height="12" rx="4"/><rect x="425" y="100" width="100" height="5" rx="2"/>
+  </g>
+  <g fill="none" stroke="#d9442b" stroke-width="2.5" marker-end="url(#cfr)">
+    <path d="M205 84H282V322H200"/>
+    <path d="M125 84H48V322H130"/>
+  </g>
+  <path d="M165 322V114" fill="none" stroke="#0f2240" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#cfn)"/>
+  <g fill="none" stroke="#1d5fae" stroke-width="2.5" marker-end="url(#cfb)">
+    <path d="M475 112V300"/><path d="M450 112L415 300"/><path d="M500 112L535 300"/>
+  </g>
+  <g stroke="#566475" stroke-width="2"><path d="M30 330h270"/><path d="M340 330h270"/></g>
+  <g font-size="13" fill="#14202c" text-anchor="middle">
+    <text x="165" y="364">Warm air moves down the walls</text>
+    <text x="165" y="382" fill="#566475">Little or no breeze below the fan</text>
+    <text x="475" y="364">Breeze blows straight down</text>
+    <text x="475" y="382" fill="#566475">Feels cooler, same room temperature</text>
+  </g>
+  <text x="24" y="408" font-size="12" fill="#566475">Direction as seen standing below the fan, looking up.</text>
+</svg>
